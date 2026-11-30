@@ -70,6 +70,7 @@
 - [s-kaldun-2025-dop1r2-memory-phases](wiki/sources/s-kaldun-2025-dop1r2-memory-phases.md)：Kaldun 2025, *eLife*
 - [s-tumkaya-2025-synthetic-memory-inception](wiki/sources/s-tumkaya-2025-synthetic-memory-inception.md)：Tumkaya 2025, *iScience*
 - [s-minnick-2026-untrained-connectome](wiki/sources/s-minnick-2026-untrained-connectome.md)：Minnick 2026, *arXiv:*
+- [s-takemura-2017-alpha-lobe-connectome](wiki/sources/s-takemura-2017-alpha-lobe-connectome.md)：Takemura 2017, *eLife*
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -156,6 +157,7 @@
 - [e-nblast](wiki/entities/e-nblast.md)：NBLAST 形態比對演算法（NBLAST）
 - [e-neuprint](wiki/entities/e-neuprint.md)：neuPrint 連結體查詢介面（neuPrint）
 - [e-visual-projection-neuron](wiki/entities/e-visual-projection-neuron.md)：視覺投射神經元（visual projection neuron, VPN）
+- [e-mb043c](wiki/entities/e-mb043c.md)：MB043C split-GAL4 品系（PAM-α1）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

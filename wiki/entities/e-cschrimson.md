@@ -58,6 +58,7 @@ confidence: high
 | [[s-aso-2023-upwind-neurons]] | 四組獎賞 DAN（MB043C＝α1、MB213B＝β1β2、MB312C＝γ4、MB109B＋MB315C＝γ5β′2a）與糖受器神經元（Gr64f split-GAL4）；另以 Chrimson88 活化 MBON（MB082C、MB310C、G0239-GAL4）、以 ChrimsonR 活化 PAM 群（R58E02-LexA） | 代替糖寫入區室專一的記憶；約 63 條品系的迎風活化篩選；電生理與鈣成像中活化上游 MBON |
 | [[s-yamada-2023-second-order-conditioning]] | 行為：各型 PAM 的 split-GAL4（MB043C、MB109B＋MB315C、MB213B、MB312C、MB032B、MB196B）與糖受器神經元 Gr64f-GAL4；中間神經元 SMP108（SS67221、SS45234）、SMP353/354（SS33917）。電生理與成像：R58E02-LexA、MB043-split-LexA | 以光代替糖寫下一階記憶，再測它能不能教出二階記憶；光活化 SMP108 當增強訊號；離體以多巴胺感測器 DA2m 看活化 SMP108 時各區室收到多少多巴胺 |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲，而且活化的不是 DAN**：Basin（GMR72F11，當人工懲罰）、各型 MBON（18 型）、CN-33、全部 KC（GMR14H06-LexA）、ORN42b | 以人工懲罰配天生喜歡的氣味做訓練；逐型活化 MBON 判定它推動靠近還是走開；看匯聚神經元活化後的行為效果，以及 KC→匯聚神經元的功能連結（離體加 PTX／MCA 拆開興奮與抑制） |
+| [[s-takemura-2017-alpha-lobe-connectome]] | PAM-α1（MB043C）、PPL1-α3（MB630B）、PPL1-α3＋其他 PPL1（MB065B、MB504B）、PPL1-α′2α2（MB058B）；生理另用 Chrimson-tdTomato 與 ChrimsonR | 行為：以光代替糖寫入獎賞記憶，再於**測試時**給光看記憶表現；未訓練果蠅的光偏好。627 nm、34.9 µW/mm²、1 s 開 1 s 關 × 30 |
 
 ## 已知的問題
 
@@ -79,4 +80,4 @@ confidence: high
 - 其他操作工具：[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-tnt]]、[[e-p2x2]]
 - 概念：[[c-us-substitution]]、[[c-cs-us-timing]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-ex-vivo-explant]]
 - 主題：[[t-timing-rules]]、[[t-mbon-dan-feedback]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]

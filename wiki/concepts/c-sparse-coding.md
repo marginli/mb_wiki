@@ -48,6 +48,7 @@ confidence: medium
 | [[s-minnick-2026-untrained-connectome]] | 把連結體原樣跑成脈衝網路，量各層的活化比例與重疊度，再掃描嗅葉膽鹼性局部神經元的輸出增益，看編碼密度怎麼變 | **原樣版任一氣味都活化 68% 的 KC、重疊度 0.90，與實驗差一個數量級**；把增益調到 0.15 才落回果蠅的範圍。更關鍵的是：原樣版在完全沒有輸入時仍有 67% 的 KC 在放電 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 全腦連結體中，數每顆視覺 Kenyon 細胞（KCγ-d）收到幾個不重複的視覺輸入，並以主成分分析、條件輸入分析與左右半腦配對檢定連法是否有結構 | **每顆 KCγ-d 只收 1–7 個輸入、中位數 3**（嗅覺 KC 為 5–6），這是**解剖層**的稀疏，與本頁其他兩篇的活動層稀疏不是同一個量。連法與隨機取樣相符，但可取樣的母體極窄（全腦 7,851 顆視覺投射神經元中只有 469 顆接到視覺 KC），參與比 9.1 遠低於嗅覺的 15.4 |
 | [[s-li-2020-mb-connectome]] | 在 [[e-hemibrain]] 上檢驗**嗅覺 uPN → KC 的取樣是不是隨機的**，兩套方法：(1) 對二元連結矩陣（門檻 5 個突觸）做主成分分析，與一組洗牌模型比較——洗牌模型**保留每顆 KC 的連結總數（即爪數分布）與每條 uPN 的平均連結機率，其他結構一概不保留**；(2) 空間洗牌：求出每個 uPN 突觸前小球的形心，把連結在半徑 r 內隨機重新指派，看參與比與「維度」怎麼變 | **答案是「不是隨機，但偏離幅度小」。** 偏離的來源是 **KC 型別 × 嗅小球的交互作用**（α′/β′ 與 α/β 偏重少數嗅小球，最顯著的是 DP1m 與 DM1；γ 的分布比較平均），**不是個別 KC 挑特定的 PN 組合**——這兩種結構對記憶容量的意義完全不同。空間組織讓 KC 表徵的**維度下降**（α/β 約 15%、α′/β′ 約 8.5%、γ 約 0）。論文的總結句自己把結論限得很緊：這個空間結構對維度的影響只是 modest，**而且它對 KC 輸入的效應在 KC 輸出到 MBON 的層級上已經看不出來了** |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 以「任一時刻約 6% 的 KC 活化」（引 Campbell 2013、Turner 2008）換算 KC 與 DAN 對 MBON 的活化輸入 | 推論 DAN→MBON 雖只佔突觸數的 2–8%，活化時分量可能與 KC 相當（本庫換算：α3 大致成立、α1 的單顆 DAN 不成立）；另以卜瓦松分布顯示 KC→MBON 的連結看不出結構 |
 
 > 參數見 [[numbers]]。
 
@@ -75,4 +76,4 @@ confidence: medium
 - 概念：[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-neurotransmitter-prediction]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]

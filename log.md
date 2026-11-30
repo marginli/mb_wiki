@@ -2,6 +2,28 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-11-30] ingest | Takemura et al. 2017（成蟲蕈狀體 α 葉的電顯連結體）
+
+每日自動收錄（mb_daily_report）第 1/3 篇；使用者 2026-11-30 已下批次指示，skill 第 3 步的停點改為寫回報檔。依每日流程**不做冷讀**，跑驗收輪 2 輪（第 2 輪為定點驗收）。`papers/` 該份 PDF 由 `處理中` 改 `已收錄`。
+
+**新增 2 頁。** 來源頁 [[s-takemura-2017-alpha-lobe-connectome]]（主圖 10 張全收，另收 3 份圖補充）；實體頁 [[e-mb043c]]（PAM-α1 品系，Aso 2016、Takemura 2017、Aso 2023、Yamada 2023 四篇使用，過門檻）。`assets/` 新增 13 張圖。三份 figure supplement 不在本機 PDF 內，本次自 PMC 取得圖檔、自 Europe PMC XML 取得圖說。
+
+**這篇說了什麼（本庫關心的部分）。** 一隻 5 日齡雄蠅一側 α 葉（α1、α2、α3）以 FIBSEM 8 nm 體素重建 983 顆神經元在 α 葉內的部分（949 KC、20 DAN、8 MBON、6 跨區室細胞），約 8 人年校對；89,406 個突觸前、224,697 個突觸後位點。每顆 KC 在每格都接到該格 MBON（α2 依子區分工：MBON-α2p3p 75–84% 來自只佔 8% 的後層 KC）；KC→MBON 突觸數近似卜瓦松。DAN→KC 只有 KC→MBON 的 10.5%，只有 6% 的 KC→MBON 突觸在 300 nm 內有 DAN 末梢，作者推論體積傳遞；區室間無膠質邊界。新突觸類型：KC→DAN（比反向多 1.5 倍）、DAN→MBON（佔 KC 輸入 1.7–7.9%）；後者在 α1 經光遺傳＋全細胞記錄證明為慢速、單突觸、主要經 D1 受體的興奮。測試時活化 PAM-α1 或 PPL1-α3 壓低記憶表現。新型 MBON-α2sp。
+
+**稽核。** 單篇自身不一致 6 項（61,486 vs 表 2 加總 61,301；α2 KC→DAN 1,699 vs 表 7 的 1,600；52.3%／49.6% 與表 4 無共同分母；「28 ± 8 onto each」實為兩顆合計；卜瓦松「α1、α3 每顆都符合」與補充表 MBON-α1-B 兩格 p < 0.05 不符，且表格顏色是漸層、不符圖說三級門檻；「PPL1-05-A」與圖 1C「PPL1-α2′α2」筆誤）。本頁換算：「DAN 與 KC 的活化輸入可能相當」對 α3 大致成立、對 α1 單顆 PAM 不成立；圖 7B 的「幅度變大」建立在未標準化、基線下降的螢光上；2.5 µm 時鄰格比例依 MBON 為 1–9%，不是一律 1%；PPL1-α3 活化引起趨近，與 Aso 2014b 直接活化 MBON-α3 無趨避效果不一致。
+
+**新矛盾 1 條、新空缺 1 條。** **1.17 MBON-α2p3p 的樹突有沒有伸進 α3｜未裁決**（Aso 2014a 光學：α2p 與 α3p；本篇電顯：只在 α2）。**3.30** 解剖上 MBON-α2sc 接到主區每顆 KC、本篇引述的 Hige 2015b 電生理只測到約 30%（Hige 2015b 已在 `papers/` 待收錄）。
+
+**驗收輪抓到 14 項事實錯誤、3 項頁內矛盾、5 項看不懂，逐條回查原文全部成立、全部已改；定點驗收再抓到 3 處（其中 1 處是第一輪更正時新寫錯的 Riemensperger 2005 出處），也已改**（已登記 [[syn-changelog]] 甲 1、乙 3、丁 3、戊 8、壬 2 條）。另有主持者自查 1 項（[[t-mbon-dan-feedback]] 前饋 MBON 接 DAN 的突觸數寫錯）。
+
+**既有頁更新 30 頁。** 主題 4：[[t-dopamine-to-plasticity]]（第三環加「沒有牆、靠距離」，第四環加 DAN→MBON）、[[t-mbon-dan-feedback]]（新節「KC 直接接到 DAN」）、[[t-memory-updating]]（前饋 MBON 的解剖標的、測試時活化 DAN）、[[t-stereotypy-to-individualization]]（輸出端的卜瓦松，「隨機」的問法由三個變四個）。實體 18、概念 6 的「庫內的用法」表各加一列（[[e-kenyon-cell]]、[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha2sc]]、[[e-mbon-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-pam-alpha1]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-dopaminergic-neuron]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-mushroom-body]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[e-dopamine-receptor]]；[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-performance-index]]、[[c-whole-cell-patch-clamp]]、[[c-ex-vivo-explant]]）。另 [[syn-contradictions]]、[[syn-changelog]]（新階段十三）、`index.md`、`numbers.md`、`intake.md`、`STATE.md`。
+
+**順手修掉的既有缺陷。** [[c-performance-index]] 的「庫內的用法」表中間有一行空行，把表切成兩半、第二半沒有表頭（Ofstad 2011、Vogt 2014 兩列實際上不在表裡）；已刪空行，並重數為 19 列。[[syn-contradictions]] 第一節標題停在「14 條、編號到 1.15」、4.3 停在「二十七篇、三個問題群」，都已重數（庚類第 8、9 條）。
+
+**沒開的候選。** `e-larval-l1-connectome`（Eichler 2017；本篇只引用其比例做比較，另兩頁的待開清單已列，先前未開，留給使用者判斷）、`c-volume-transmission`、`c-kc-kc-synapse`、`e-mbon-alpha2sp`、`e-mbon-beta1-alpha`、`e-fibsem`、`e-mb630b` 等，全部只有本篇一篇實際使用。
+
+**收工檢查：** 見本次回報；`scan.py` 異常 0、`links.py` 壞連結 0／反引號誤用 0／孤兒頁 0，`build_site.py` 完整版重建（有新圖）。
+
 ## [2026-11-24] ingest | Li et al. 2020（成年果蠅蕈狀體的連結體）
 
 使用者指示「從 2020 年那篇蕈狀體連結體開始」。**本批不做冷讀**（延續 11-21 的決定）。`papers/` 該份 PDF 由 `處理中` 改 `已收錄`。

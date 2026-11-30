@@ -46,6 +46,7 @@ confidence: medium
 | [[s-yamada-2023-second-order-conditioning]] | hemibrain 找它到 DAN 的兩跳路徑；活體全細胞記錄 | 主路是 MBON-α1 →（SMP353／SMP354）→ SMP108 → 多型獎賞 DAN。正文報告光活化 PAM-α1 配氣味後，它對該氣味的反應被壓低（資料在未取得的補充圖 3-2）；機制假設它的麩胺酸對下游是抑制，未直接測 |
 | [[s-aso-2023-upwind-neurons]] | hemibrain 連結數；MB310C 驅動 Chrimson88 光活化，全細胞記錄 UpWiN；離體鈣成像；單獨活化看迎風 | 2 顆 → SMP354 共 268 個突觸、→ SMP353 共 67 個；活化它讓 17 顆 UpWiN 中 4 顆（12 隻）被抑制；鈣成像看不到下降；單獨活化不引起迎風 |
 | [[s-li-2020-mb-connectome]] | hemibrain v1.1 右半腦：把全部 34 型 MBON 到 DAN 的直接連結畫成三種迴路基序（圖 26）；在 α1 區室內把 PAM-α1 分成三個亞型，看它們各接哪些 KC 與 MBON（圖 30） | **α1 是 15 個區室裡唯一「只有自我回饋」的區室**（原句主詞是區室，見上）；**α1 區室只有 MBON-α1 一型 MBON，兩顆細胞各自填滿整個區室，所以三個 PAM-α1 亞型全部接到它**——α1 的亞型分化只體現在 KC 側（PAM11-nc 優先接視覺流的 KCα/βp、避開 KCα/βc 與 KCα/βm），輸出側分不開（對照 γ5 是兩側都分化）；圖 26D「只收同區室」那一列的 3 顆 PAM `※ 推論`正是 PAM11-aad 那三顆（圖 28C 三顆全帶星號），論文沒有把這兩處接起來 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建兩顆的樹突輸入；光遺傳活化 PAM-α1 時以 GCaMP6s（52G04-LexA）與活體全細胞記錄量反應 | 每顆收 949 顆 KC 約 9,300 個突觸、PAM-α1 約 730 個（KC 輸入的 7.8–7.9%，α 葉最高）、DPM 134／111 個、APL 29／34 個；MBON-β1>α 的突觸集中在樹突根部。PAM-α1 光刺激 2 ms 即引起慢速去極化（數秒到峰、數十秒回落），阻斷放電與膽鹼傳遞後仍在，D1 拮抗劑使之大幅縮小（n＝4–7） |
 
 Aso 2016 與 Kaldun 2025 只在討論或引言引用 Ichinose 2015 的迴圈，沒有操作它，不列入表。
 
@@ -64,5 +65,5 @@ Aso 2016 與 Kaldun 2025 只在討論或引言引用 Ichinose 2015 的迴圈，�
 - 品系與工具：[[e-split-gal4]]、[[e-shibire-ts]]、`e-dtrpa1`、[[e-cschrimson]]、[[e-grasp]]、[[e-hemibrain]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-valence-coding]]、[[c-kc-mbon-plasticity]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]；矛盾與未解：[[syn-contradictions]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-li-2020-mb-connectome]]（「唯一」的正確措辭與 α1 區室的亞型結構）
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-li-2020-mb-connectome]]（「唯一」的正確措辭與 α1 區室的亞型結構）、[[s-takemura-2017-alpha-lobe-connectome]]
 - 待開頁面：`e-mb310c`、`e-upwin`

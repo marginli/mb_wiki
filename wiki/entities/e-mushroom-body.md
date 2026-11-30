@@ -59,6 +59,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-ofstad-2011-visual-place-learning]] | **不量蕈狀體，而是整個關掉它**：三條內在神經元 GAL4 品系（R9A11、R10B08、R67B04）加 [[e-ok107-gal4]] 以 [[e-kir2-1]] 靜音，另以羥基脲在幼蟲期化學剝除整個蕈狀體（補充圖 4，本庫未取得） | 無（全腦低倍 GFP 影像，圖 4a–c）；功能上只到「整個蕈狀體」這一層，沒有分葉、沒有分區室 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 不量活性。以 [[e-shibire-ts]] 阻斷輸出的方式問「哪一條葉是**顏色**記憶所需」：α/β、α′/β′、γ 三條葉各有專一品系；另有 [[e-r58e02]]（PAM）與 [[e-mb504b]]（PPL1 四型）的表現樣式影像（圖 3A/B，比例尺 50 µm）與四條 split-GAL4 的部分投影（圖 7A，比例尺 100 µm） | **到「葉」為止，沒有分區室**；且圖 7A 為部分投影，無法用來評估蕈狀體外的表現 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 不量活性。在 FlyWire 全腦連結體裡數蕈狀體**輸入端**的接線：視覺 Kenyon 細胞（KCγ-d、KCαβ-p）在背側與腹側副萼的樹突收到哪些上游、各幾個突觸 | 單一突觸（電顯重建）；只涵蓋萼部與副萼，不處理葉與區室 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | α 葉三個區室（α1、α2、α3）全部細胞 | 電顯 8 nm 體素，逐突觸（一隻雄蠅） |
 
 ## 已知的問題
 
@@ -74,4 +75,4 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 - 細胞：[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-ellipsoid-body]]（庫內唯一一個「不經過蕈狀體的學習」的腦區）
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]

@@ -35,7 +35,7 @@ confidence: medium
 | MB043B、MB299B（split-GAL4） | Aso 2014a 表 1 | 表 1 列為這一型的品系 |
 | MB299B（split-GAL4） | Ichinose 2015（引 Aso 2014a、Yamagata 2015） | 阻斷（shi）、降低 NMDA 受體（RNAi） |
 | R72D01-LexA | Ichinose 2015 | 與 MBON-α1 雙標記、GRASP 解剖 |
-| MB043C（split-GAL4） | Aso 2016；Yamada 2023 | 驅動 CsChrimson，以光代替糖；Yamada 另以它表現 TNT 阻斷。**與表 1 的 MB043B 是同一對增強子、AD 插在不同位置的兩個品系，不能當成同一個品系引用**（Aso 2014a） |
+| MB043C（split-GAL4；見 [[e-mb043c]]） | Aso 2016；Yamada 2023；Takemura 2017；Aso 2023 | 驅動 CsChrimson，以光代替糖；Yamada 另以它表現 TNT 阻斷。**與表 1 的 MB043B 是同一對增強子、AD 插在不同位置的兩個品系，不能當成同一個品系引用**（Aso 2014a） |
 | MB043-split-LexA | Yamada 2023（新做） | 只在它表現 ChrimsonR，用於電生理實驗 |
 | R58E02-GAL4／-LexA | Aso 2016、Felsenberg 2017 | 涵蓋它在內的大範圍 PAM（見 [[e-r58e02]]） |
 
@@ -46,6 +46,7 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 命名與形態的原始出處（表 1、圖 14O） | 每半腦 6 顆以上；表 1 品系 MB043B、MB299B；末梢略超出 [[e-mbon-alpha1]] 樹突的範圍，延伸到柄的遠端（「DAN 與 MBON 完全對齊」的例外）。PA-GFP 追蹤所用的 NSyb-QF 在它表現很低，所以 split-GAL4 有沒有把它標齊，該篇無法判斷 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 訓練時、訓練後 1 小時、測試時分別以 shi 阻斷；在 PAM-α1 降低 NMDA 受體次單元 dNR-1 或 dNR-2 | 訓練時阻斷：24 h 記憶剩約 18%，5 分鐘記憶不顯著；訓練後立刻阻斷 1 h 也傷 24 h 記憶，22 h 後阻斷不傷；測試時阻斷不顯著（n 小）；降低 NMDA 受體傷 24 h 記憶（皆 ※ 從圖判讀，見該頁 3.3–3.9） |
 | [[s-aso-2016-dan-cell-type-rules]] | MB043C 以光代替糖訓練，比較學習與更新規則；與 PPL1-γ1pedc 同時活化 | 學得比 γ1pedc 慢；未配對 DAN 活化幾乎不削弱記憶（比值約 0.9，五組中的例外）；反轉配對後淨偏好約 0.1；能同時記住兩組配對；與 γ1pedc 合併時即時嫌惡、1 天後喜好約 +0.27 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 16 顆（每腦）在 α1 的末梢；MB043C 驅動 CsChrimson（行為）、ChrimsonR（電生理），R58E02-p65ADZp／R32D11-ZpGAL4DBD 驅動 Chrimson（鈣成像） | 每顆的範圍比整格小，對 KC 的突觸 43–182 個，其中兩顆（N、P）以後層 KC 為主；**直接接到 MBON-α1**（16 顆合計約 730 個／顆 MBON），光刺激引起 MBON-α1 慢速興奮；測試時活化它使獎賞記憶的表現變弱（p < 0.05，N＝8） |
 
 | [[s-yamada-2023-second-order-conditioning]] | MB043C 以光代替糖寫入一階（S1）記憶，再測它能否教出二階制約（[[c-second-order-conditioning]]）；MB043-split-LexA 在電生理實驗中只活化它；MB043C ＋ TNT 阻斷；比較各品系寫下的記憶動態（圖 8） | 一天後才做二階制約時，兩組受測的獎賞 DAN 中只有它仍能教出二階記憶（約 0.46，p ＝ 0.0046；PAM-γ5＋β′2a 約 0.14，不顯著）；阻斷後一天後的 S1 偏好（約 0.50 對 0.81）與二階記憶（約 0.19 對 0.43）都下降；與 SMP108、SMP353/354 相比，它寫下的記憶學得最慢、記得最久、最抗「只活化 DAN」的削弱（皆 ※ 從圖判讀）。**注意**：圖 6 中 MB043C 活化時 β1 也有明顯的多巴胺釋放（約 α1 峰值的四成，※ 從圖判讀），論文沒有討論 |
 
@@ -66,4 +67,4 @@ confidence: medium
 - 品系：[[e-split-gal4]]、[[e-r58e02]]；工具：[[e-shibire-ts]]、[[e-cschrimson]]、`e-tnt`
 - 概念：[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-yamada-2023-second-order-conditioning]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]

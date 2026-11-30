@@ -85,6 +85,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | MB504B、MB010B、MB009B、MB008B、MB186B | 以 [[e-shibire-ts]] 阻斷（或 [[e-dtrpa1]] 活化）逐葉、逐 DAN 群測**顏色**記憶的必要性與充分性。**本篇給出這五條品系的完整構築式**（見上表），正文稱其製作與評估方法「將另文發表（Aso et al., in preparation）」＝ [[s-aso-2014-mb-architecture]] |
 | [[s-ofstad-2011-visual-place-learning]] | **不是 split-GAL4，是一般 GAL4**：七條 Janelia 系列品系（R9A11、R10B08、R67B04、R15B07、R28D01、R38H02，對照 attP2），依 Pfeiffer 2008 製作、Gerry Rubin 提供，PDF 未給品系編號 | 配 tubP-GAL80<sup>ts</sup>;UAS-Kir2.1（[[e-kir2-1]]）做成蟲期靜音。**本篇沒有做任何交集限制，所以「小群細胞」的程度完全由單一調控片段決定；圖 4d–f 顯示三條橢球體品系都有橢球體以外的表現**（見該來源頁對圖 4 的解讀） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | MB504B、MB502B、MB065B、MB304B、MB085C、MB093C、MB080C、MB077B、MB542B（皆來自 Janelia，與 w1118 回交五代） | 在五型 PPL1 與六型 MBON 表現電壓指示劑 pAce；MB085C 驅動 TnT 或 CsChrimson 阻斷或活化 MBON-γ1pedc>α/β；MB093C 驅動 TnT 阻斷 MBON-α3；MB065B 驅動 jGCaMP7b 做 PPL1-α3 的鈣成像對照 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | MB043C、MB630B、MB065B、MB504B、MB058B、MB008D；R58E02-p65ADZp／R32D11-ZpGAL4DBD；對照為 empty split | 光遺傳活化 DAN 與 α/β KC |
 
 ## 已知的問題（解讀實驗的陷阱）
 
@@ -107,4 +108,4 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 - 品系：[[e-mb099c]]、[[e-mb504b]]、[[e-r58e02]]、[[e-th-gal4]]、[[e-c739-gal4]]、[[e-238y-gal4]]、[[e-mb008b]]、[[e-mb247-gal4]]、[[e-c305a-gal4]]、[[e-ok107-gal4]]
 - 概念：[[c-us-substitution]]、[[c-mb-compartment]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]

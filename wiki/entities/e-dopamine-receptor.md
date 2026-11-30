@@ -50,6 +50,7 @@ confidence: medium
 | [[s-burke-2012-octopamine-dopamine-reward]] | 在 *dumb¹*（DopR 突變，全身）中以 dTrpA1 活化章魚胺神經元，看能不能造出人工的糖記憶 | 帶 *dumb¹* 的各組都形不成記憶（全部 p > 0.05），同圖非突變的 Tdc2-GAL4;uas-dTrpA1 對照 p < 0.001（n ≥ 8）。作者據此主張多巴胺系統在章魚胺的下游；本篇沒有做細胞專一的救援，「DopR 要在 KC 上」是引 Kim et al. 2007 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | **顏色**制約的欲求與嫌惡記憶（立即測） | *dumb²* 兩種顏色記憶皆近零（+0.22／−0.21 → −0.01／−0.01）；KC 中補回 DopR⁺ 後，**嫌惡回復到約 97%、欲求只回到約 58%**（本庫計算；論文只寫 restores both forms，且只檢定「突變 vs 救援」）。關鍵對照：*dumb²* 與救援組的天生電擊迴避**都**異常（表 1），但救援組記憶回復，因此記憶缺陷不是感覺缺陷 |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 嫌惡（電擊）與獎賞（糖）制約後 0、2、24 小時的學習指數，四種剔除範圍 | 剔除 Dop1R2（即 DopR2）**不影響當場測的記憶**（八格全部 ns）；2 與 24 小時的記憶在 α/β 與 α′/β′ 葉受損、γ 葉不受影響。剔除組相對於三組對照平均的殘存比例：2 小時嫌惡 15–21%、2 小時獎賞 53–59%、24 小時兩種訓練 12–25%（※ 從圖判讀，本庫計算） |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 在 TTX＋MEC 下灌入 D1 型拮抗劑 SCH 23390（100 µM），看 PAM-α1→MBON-α1 的慢速去極化 | 反應大幅但不完全縮小（約降到三成，※ 從圖判讀）；作者據此說 DAN→MBON 主要經多巴胺受體，並引 Crocker 2016 的 MBON 受體表現 |
 
 數值見 [[numbers]]。
 
@@ -70,4 +71,4 @@ confidence: medium
 - 概念：[[c-camp-signaling]]、[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-presynaptic-calcium]]、[[c-memory-consolidation]]
 - 品系：[[e-c739-gal4]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
-- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（見 [[e-dumb2]]）
+- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（見 [[e-dumb2]]）、[[s-takemura-2017-alpha-lobe-connectome]]

@@ -56,6 +56,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 離體腦鈣成像：TH 突變背景（不能合成多巴胺）下光活化 PPL1-γ1pedc（5 次、間隔 30 秒、最高 1.2 mW/mm²），餵或不餵 NOS 抑制劑 L-NNA；RNA 定序的預試細胞型 | 它的鈣**長時間上升**，且被 L-NNA 壓制 → 一氧化氮作用到這顆 MBON（該篇唯一的生理量測，細節在圖 5 補充圖 2，本庫未取得）。RNA 定序先拿它試水溫：三個重複、每個約 350 顆細胞，平均 5.3 µg cDNA |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量放電（寫作 MBON-γ1pedc>α/β）；TnT 阻斷後量 PPL1-α3；訓練時以 CsChrimson 持續活化（30 下 0.5 s 紅光）；模型中的 Mγ1 | 自發約 38 次／s，六型 MBON 中最高（※ 從圖判讀）；6 回合電擊訓練後對 CS+ 的反應下降、約 1 小時內恢復；它對 PPL1-α3 與 PPL1-α′2α2 有抑制性回饋，阻斷後 PPL1-α3 訓練後不再對 CS+ 增加放電；訓練時活化它 → 5 分鐘記憶正常、3 小時記憶消失（每組 12 隻）。模型拿掉這條回饋，MBON-α3 在 3 小時的改變少 36–63% |
 | [[s-minnick-2026-untrained-connectome]] | BANC 全腦模擬中寫作 MBON11（γ1pedc>α/β），列在嫌惡區室的可塑名單，價性讀法中算「推靠近」 | BANC 2 顆；傳遞物質 GABA（連結體表「已驗證」欄，補充表 5）；模型中對下游為 −1（抑制），但價性只數它的放電次數 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的軸突（同側與對側各一顆；α1 未能指認） | 主要標的是 α2、α3 的 MBON 樹突（每顆 MBON 數十個突觸），對 KC 很少；與 MBON-β1>α 互相接觸但不對稱（β1>α→γ1pedc>α/β 22 個、反向 6 個）；幾乎沒有緻密核心小泡 |
 
 > [[s-aso-2016-dan-cell-type-rules]] 只在圖 5B 示意圖畫出它的 GABA 前饋連結，用來解釋同時活化兩型 DAN 時的結果，沒有操作或量它，所以不列入表。
 
@@ -76,4 +77,4 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-feedforward-inhibition]]、[[c-valence-coding]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]

@@ -50,6 +50,7 @@ confidence: medium
 | [[s-felsenberg-2017-re-evaluation]] | MB308B 驅動 shi^ts1，在糖獎賞記憶再聞 CS+ 時阻斷 | 消退不受影響（延伸圖 3e）；正文推測 CS+ 會優先活化 MB-MP1、「或許還有 MB-MV1 與 PPL1-α3」，但該篇的成像沒有指認型別，這個推測沒有資料支持 |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | TH 突變（不能合成多巴胺）背景下以光活化（圖 2）；在它裡面異位表現 NOS（圖 4D、4E）；10×1 分鐘間隔訓練測長期記憶的時間歷程（圖 9A） | 幾乎沒有內生 NOS（NOS1 約 2 TPM）。TH 突變下**什麼都學不到**；異位表現 NOS 後，3×1 分鐘訓練就造出正價性記憶（約 +0.18）。正常果蠅 10 次間隔訓練的記憶，0 與 1 小時測不到（約 −0.03）、3 小時才顯著（約 −0.14），維持到 96 小時（約 −0.18）（皆 ※ 從圖判讀） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量單次放電；RNAi 降低它的 GABA-A 受體 RDL 與麩胺酸門控氯通道 GluCl-α；阻斷上游 MBON-γ1pedc>α/β 後量它；模型中的 Dα3 | 自發約 14 次／s；單下電擊（20 V、0.2 s）約 15 → 27；吃糖約 18 → 11；10 秒內 5 下電擊 +11、ACV −4、兩者同時 +6，OCT +4、OCT 加電擊 +14（16 隻，與分別給的相加無顯著差）（皆 ※ 從圖判讀）。6 回合訓練後，它對吸引氣味 CS+ 的反應由下降轉為上升（Mid、5 分鐘時偏差顯著），1 小時回到下降。RNAi 後對五種氣味的雙向編碼被破壞；以 TnT 阻斷 MBON-γ1pedc>α/β 後，訓練不再讓它對 CS+ 上升 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 2 顆（每腦，一同側一對側）；MB630B、MB065B、MB504B 驅動 CsChrimson | 每顆鋪滿 α3，對 706／786 顆 KC 有突觸；收到的 KC 突觸多於送出（2,822＋2,215 對 1,336＋1,646）；緻密核心小泡直徑約 108 nm，α 葉 DAN 中最大；測試時活化使 1 天嫌惡記憶表現變弱（N＝12）；未訓練果蠅偏好活化它的光象限 |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -73,4 +74,4 @@ confidence: medium
 - 概念：[[c-mb-compartment]]、[[c-spaced-training]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-us-substitution]]
 - 下游：[[s-aso-2023-upwind-neurons]]（α3 格輸出 MBON-α3 興奮迎風神經元 UpWiN，是 α3 長期改變走向行為的一條路；該篇沒有量 PPL1-α3）
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]

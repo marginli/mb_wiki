@@ -57,6 +57,7 @@ Hige 2015 的行為參數（光強、流程、PI 公式）都在補充資料：�
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 七組品系：PPL1 四型合一、PPL1-γ1pedc（MB320C）、γ2α′1、α3、PAM 群、PAM-γ5／β′2a、β′1；另以 Gr66a-GAL4 活化苦味神經元 | PI（取最後 30 s、互換氣味取平均）；四種訓練協定（1×10 s、1×1 min、3×1 min、10×1 min 間隔，每循環 18 min ※ 從圖 6A 判讀）；**並在同一裝置內連續做三種更新測驗**（逆轉配對、只聞兩個氣味、只活化 DAN；測驗 1–5） |
 | [[s-aso-2023-upwind-neurons]] | 四組獎賞 DAN（MB043C、MB213B、MB312C、MB109B＋MB315C）與糖受器神經元（Gr64f split-GAL4）；另有約 63 條品系的活化篩選 | PI 之外，追蹤每隻果蠅的軌跡，量**迎風位移**（離中心的面積正規化距離，即 (r/50 mm)² 相對氣味開始時的變化）、朝向與上風夾角的 cos、累積轉向角、步行速度、返回機率；另改變風速與風向（含反向 −400 mL/min）、切除觸角芒 |
 | [[s-yamada-2023-second-order-conditioning]] | PAM 各型（MB043C、MB109B＋MB315C、MB213B、MB312C、MB032B、MB196B）、SMP353/354（SS33917）、SMP108（SS67221、SS45234）；糖味覺神經元 Gr64f-GAL4 | 一階與二階記憶的 PI、學習曲線（9 次訓練）、消退（連測 6 或 12 次）、反轉與再反轉，以及「只照光不給氣味」的抹除；糖制約本身在管中做，再把果蠅放進競技場測驗 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | PAM-α1（MB043C）、PPL1-α3（MB630B）等 | 訓練後在**測試時**活化 DAN 對記憶表現（PI）的影響；未訓練果蠅對照光象限的偏好 |
 
 ## 已知的問題
 
@@ -79,4 +80,4 @@ Hige 2015 的行為參數（光強、流程、PI 公式）都在補充資料：�
 - 工具：[[e-cschrimson]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-color-conditioning-arena]]、[[e-shibire-ts]]
 - 概念：[[c-performance-index]]、[[c-us-substitution]]、[[c-cs-us-timing]]、[[c-odor-generalization]]、[[c-memory-extinction]]、[[c-mb-compartment]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]

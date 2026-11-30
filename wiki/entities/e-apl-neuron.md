@@ -44,6 +44,7 @@ confidence: medium
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | [[e-hemibrain]] v1.2.1 分析：KC 每個釋放點的突觸後夥伴 | APL 是與 M4、M6、α′3 MBON 共用 KC 釋放點的對象之一（圖 10h） |
 | [[s-li-2020-mb-connectome]] | [[e-hemibrain]] v1.1 右半腦：逐個萼數 KC 樹突的輸入組成，APL 是其中一個扇形；另把 APL 與 [[e-dpm-neuron]]、KC、其他 DAN 一起**排除**在 DAN 上游分析之外（以免葉內輸入主導相似度） | 四個萼的 APL 佔比 9.5%（主萼）／9.1%（腹側副萼）／10.9%（背側副萼）／**0.9%（側副萼）**——**lACA 低一個數量級，而論文只定性說少、沒有並列這四個數**（並列是本庫的加值）。側副萼 KC 彼此之間的突觸也只佔 0.2%（其餘三個萼為 10.8–13.3%），**整個 lACA 的局部迴路都比其他萼弱** |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 中數 APL 對**視覺** Kenyon 細胞的突觸 | APL 平均對每顆 KCγ-d 做 **16 個（左）、10 個（右）**突觸，作者說「與對每顆 KCγ-m 的平均相當」。注意該篇把 APL 排除在「視覺輸入」的分母之外，所以它的那幾張比例圖不含 APL |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的部分 | 從 KC 收 9,128 個突觸，輸出主要回給 KC；不接任何 DAN，除 MBON-α1（29／34 個）外不接 MBON；在 α 葉以一系列彼此不相連的分支穿過，作者推測各為獨立的局部回饋單位 |
 
 Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DPM、嗅葉等並列，引 Yu et al. 2003–2006、Wang et al. 2008、Liu & Davis 2009 一組文獻），Tomchik 2009 自己沒有量 APL，不列入表。
 
@@ -60,5 +61,5 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - 同類：[[e-dpm-neuron]]；蕈狀體：[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 概念：[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 資料：[[e-hemibrain]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]
 - 待開頁面：`e-banc`、`e-pa-gfp`、`c-connectome-model`

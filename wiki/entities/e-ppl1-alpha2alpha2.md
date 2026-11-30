@@ -49,6 +49,7 @@ confidence: medium
 | [[s-felsenberg-2017-re-evaluation]] | MB058B 驅動 shi^ts1，在糖獎賞記憶再聞 CS+ 時阻斷；活體鈣成像它對 CS+、CS− 的反應 | 單獨阻斷不影響消退（延伸圖 3）；糖獎賞訓練後 3 小時，它對 CS+、CS− 的反應與假訓練組無差異（延伸圖 4f） |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 只在「PPL1 四型合一」的品系裡被一起活化（圖 1、圖 4C），從未單獨測試 | NOS1 約 8 TPM（受檢細胞型中第三高，僅次於 PPL1-γ1pedc 22 與 PAM-γ5 16）。**它會不會也有價性反轉，該篇沒有測** |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量單次放電；模型中的 Dα2 | 自發約 10 次／s；單下電擊（20 V、0.2 s）的實驗中基線約 7、電擊時無顯著變化；吃糖約 11 → 8（皆 ※ 從圖判讀）。6 回合電擊訓練後，它對吸引氣味 CS+ 的反應由下降轉為上升（Mid、5 分鐘時偏差顯著），1 小時回到下降；作者把它與 PPL1-α3 並列為受 MBON-γ1pedc>α/β 抑制、回饋減弱後才編碼淨價值的兩型 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 2 顆在 α2 的末梢；MB058B 只標它（圖 8D） | 兩顆各接約一半的 KC，彼此獨立（Fisher p＝0.7）；同一對 DAN 同時接到 α2 的三型 MBON（MBON-α2sc 246、α2sp 91、α2p3p 26／12 個突觸）；只活化它（MB058B）時未訓練果蠅沒有顯著的光偏好 |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -68,4 +69,4 @@ confidence: medium
 - 品系：[[e-split-gal4]]、[[e-mb099c]]、[[e-mb504b]]；工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-gcamp]]
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-dopamine-to-plasticity]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]

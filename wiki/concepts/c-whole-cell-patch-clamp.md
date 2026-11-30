@@ -34,6 +34,7 @@ confidence: high
 | [[s-cohn-2015-coordinated-neuromodulation]] | 離體腦；γ4 MBON 電壓箝制（名義上 −70 mV），刺激為乙醯膽鹼離子導入萼部；另記錄 KC 檢查其電位與放電 | 活化 58E02 DAN 後 γ4 MBON 誘發電流約 1.5 → 16 pA（n＝5，從圖判讀）；EPSC 潛時 3.8 ± 0.1 ms，作者據此判為單突觸；KC 的基礎膜電位與放電不變（補充圖 S6B，？待查） |
 | [[s-yamada-2023-second-order-conditioning]] | 活體、頭部固定，沿用 Hige 2015 的裝置；記錄 MBON-α1、MBON-γ5β′2a 與中間神經元 SMP108；電極 4–6 MΩ，注入超極化電流維持約 −60 mV（通常 < 100 pA），5 kHz 低通、10 kHz 取樣；光活化 PAM 群（R58E02-LexA>ChrimsonR）配氣味 | SMP108 對配對氣味（OCT）的放電由約 2 下升到約 10 下，對調配對後退回約 3.5 下、MCH 升到約 7 下（n ＝ 6 顆，※ 從圖判讀）。MBON-γ5β′2a 的放電與突觸電位分不開，只能量次閾值去極化 |
 | [[s-aso-2023-upwind-neurons]] | 活體記錄 UpWiN（R64A11-LexA 標記、隨機挑細胞），電極 6–7 MΩ，注入小於約 10 pA 的超極化電流維持約 −60 mV；光活化 MBON-α3 或 MBON-α1；另以獎賞 DAN 光活化配氣味後再記錄 | 活化 MBON-α3 時 11 顆中 3 顆被興奮（有的放電），活化 MBON-α1 時 17 顆中 4 顆被抑制；訓練後 CS+（OCT）的去極化由約 0.6 升到約 3.7 mV（約 6 倍，※ 從圖判讀），MCH 不變（n ＝ 6） |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 活體記錄 MBON-α1（沿用 Hige 2015a 製備），光刺激 PAM-α1 或 α/β KC，加 TTX、MEC、SCH 23390 | DAN→MBON 為慢速、單突觸、可引發放電的興奮；KC→MBON 為快速、可被 MEC 擋住的膽鹼傳遞（n＝4–6） |
 
 > 數值見 [[numbers]] 與 [[c-kc-mbon-plasticity]]。
 
@@ -52,4 +53,4 @@ confidence: high
 - 概念：[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-presynaptic-calcium]]、[[c-mb-compartment]]
 - 實體：[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-p2x2]]、[[e-cschrimson]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]

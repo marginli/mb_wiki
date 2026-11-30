@@ -44,6 +44,7 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 | [[s-aso-2014-mbon-valence]] | MB082C、MB093C 驅動 CsChrimson 活化；驅動 shi 阻斷，量四種記憶 | 活化：兩條都不顯著。2 小時氣味—糖：兩條都受損，但單獨阻斷 MBON-α′2（MB018B）也顯著，無法排除效果來自 α′2。24 小時電擊長期記憶（只在測驗時阻斷）：MB082C 受損，MB093C 與 G0239 沒有，作者不把它歸給 MBON-α3。酒精記憶：兩條結果不一致 |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量放電；MB093C 驅動 TnT 阻斷；模型中的 Mα3 | 自發約 16 次／s（※ 從圖判讀）。吸引氣味對訓練後，它對 CS+ 的下降持續超過 1 小時，24 小時 bias 仍為負但不顯著；嫌惡氣味對時 CS+、CS− 起初一起降，24 小時 CS− 回升約 +9、CS+ 約 −4，bias 才顯著（※ 從圖判讀）。訓練後自發放電上升。阻斷後 5 分鐘記憶正常、3 小時記憶消失（每組 10 隻）。模型中拿掉 MBON-γ1pedc>α/β 的回饋，3 小時的 α3 改變少 36–63%；它到 PPL1-α3 的興奮性連線擬合出來近乎 0 |
 | [[s-aso-2023-upwind-neurons]] | hemibrain 連結數；MB082C 光活化、全細胞記錄 UpWiN；G0239 光活化、離體鈣成像；單獨活化看迎風 | 2 顆 → SMP354 共 319 個突觸、→ SMP353 共 9 個；活化它讓 11 顆 UpWiN 中 3 顆（7 隻）被興奮，有的強到放電；鈣成像峰值約 0.43（n＝5），與 MBON-α1 同時活化時約 0.04（n＝7），沒有統計檢定（※ 從圖判讀）；MB082C 引發迎風只有未經多重比較校正的星號 |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建兩顆的樹突輸入；光遺傳活化同格 DAN（MB630B）看記憶表現與偏好 | 每顆收 948 顆 KC 約 12,800–13,100 個突觸、PPL1-α3 約 450 個（3.4–3.6%）、兩型前饋 MBON 合計約 160 個（MBON-β1>α 約 100、MBON-γ1pedc>α/β 約 60）；測試時活化 PPL1-α3 使 1 天嫌惡記憶的表現變弱，未訓練果蠅偏好活化 PPL1-α3 的光（與 Aso 2014b 直接活化它沒有趨避效果並不一致，見該來源頁第五節第 11 條） |
 
 數值見各來源頁與 [[numbers]]。Ichinose 2015（引 Plaçais 2013：它參與獎賞長期記憶的提取）與 Aso 2019（引 Pai 2013、Wu 2017：訓練後 3 小時它需要蛋白質合成）只轉述前人結果，不列入表。[[s-pribbenow-2022-postsynaptic-plasticity]] 研究的是 α′3 的 MBON（MB027B），不是本頁的細胞；它的 α3 指的是受體次單元 nAChR α3，也與本頁無關。
 
@@ -62,5 +63,5 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 - 品系與工具：[[e-split-gal4]]、`e-tnt`、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-hemibrain]]
 - 概念：[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-valence-coding]]、[[c-memory-extinction]]
 - 主題：[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-innate-learned-integration]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2023-upwind-neurons]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]
 - 待開頁面：`e-mb082c`、`e-mb093c`、`e-upwin`

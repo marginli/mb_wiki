@@ -38,6 +38,7 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 解剖普查：PA-GFP 反查蕈狀體葉的輸入、圖 12 的分區矩陣 | 列為兩型內在神經元之一（血清素性），廣泛支配蕈狀體、不分區室；PA-GFP 照整條葉時找到的 8 顆單獨細胞之一 |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 手挑或 FACS 分選 DPM 細胞做 RNA 定序，作為各型細胞表現譜的一部分 | 每重複 56 ± 18 顆；來源頁沒有記錄 DPM 的個別表現結果：？待查 |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | [[e-hemibrain]] v1.2.1 分析：KC 每個釋放點的突觸後夥伴 | DPM 是與 M4、M6、α′3 MBON 共用 KC 釋放點的對象之一（圖 10h） |
+| [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的部分 | 軸突在葉外分成三大支（一支管 α1、兩支管 α2 與 α3）；從 KC 收 7,224 個突觸；輸出到 KC、三格的 MBON 與 DAN，對 MBON-α1 特別多（134／111 個）。DCV 直徑約 81 nm |
 
 只提及、未使用的：Hige 2015（作者保留「DPM 等 KC 以外的元件也可能貢獻 MBON 上的突觸變化」的可能）、Gervasi 2010（討論中列舉 DPM 垂直分支的記憶痕跡，支持 α 葉的角色）。
 
@@ -53,5 +54,5 @@ confidence: medium
 - 同類：[[e-apl-neuron]]；蕈狀體：[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 概念與工具：[[c-camp-signaling]]、[[e-epac-camp-sensor]]、[[e-rutabaga]]
 - 資料：[[e-hemibrain]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-hige-2015-heterosynaptic-plasticity]]（只提及）、[[s-gervasi-2010-pka-dynamics]]（只提及）
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-hige-2015-heterosynaptic-plasticity]]（只提及）、[[s-gervasi-2010-pka-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]
 - 待開頁面：`e-c316-gal4`、`e-pa-gfp`

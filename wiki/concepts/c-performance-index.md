@@ -41,6 +41,7 @@ confidence: medium
 | Pribbenow 2022 | T 迷宮 | 原文未列式，寫「如 Owald et al. 2015」；選對邊比例減選錯邊比例 | 偏向配過糖的 CS+；**嫌惡記憶畫成負值** |
 | Ofstad 2011 | 自製熱—視覺競技場（[[e-kir2-1]] 那組的位置學習）；高架 T 迷宮（嗅覺對照） | **不是二選一的 PI／LI，而是五個自訂指數。** 方向指數＝（第一個進入目標象限的果蠅數 − 進入相對象限者）÷ 總數；探測學習指數＝離開起點後**前 60 秒**（在 Q2 的時間 − 在 Q4 的時間）÷（Q2 ＋ Q4 時間）；熱躲避指數＝（25 °C 時間 − 36 °C 時間）÷ 總時間；方位指數＝（朝向直條紋時間 − 朝向橫條紋時間）÷ 總時間。**第五個「嗅覺學習指數」沒有定義公式**（方法只寫「以兩組平均」）：？待查 | 正值＝跑向正確象限／躲開熱／朝向直條紋。四個有公式的指數範圍都是 −1 到 +1 |
 | Vogt 2014 | 四象限顏色場地（視覺，[[e-color-conditioning-arena]]）；T 迷宮（嗅覺） | 稱學習指數（learning index, LI）。**兩種模態的公式都沒有寫**：視覺只寫「綠+／藍− 與 藍+／綠− 兩組之間視覺刺激偏好的差，用來算出每一影格的學習指數」並引 Schnaitmann et al. 2010；嗅覺只寫「標準嗅覺制約」並引 Tully & Quinn 1985、Schwaerzel et al. 2002。**同一篇裡另有一個有公式的量**：表 1 的偏好指數 ＝（對照半邊隻數 − US 半邊隻數）÷ 總隻數，但那只用來量沒受訓果蠅對糖或電擊本身的反應 | 偏向 CS+。所以糖的實驗為正（對照約 +0.10 到 +0.22）、電擊的實驗為負（視覺對照約 −0.10 到 −0.19，嗅覺對照約 −0.63） |
+| Takemura 2017 | 四象限競技場 | ［（氣味 A 象限隻數）−（氣味 B 象限隻數）］÷ 總隻數，正反兩組平均（圖 8 圖說） | 偏向氣味 A（配光者）；嫌惡記憶為負 |
 | Kaldun 2025 | T 迷宮（0、2 h 與 24 h 獎賞）；Y 迷宮（24 h 嫌惡） | **同一篇兩個公式。** T 迷宮：PREF＝(一臂隻數 − 另一臂隻數) × 100 ÷ 總數（原文沒有指明哪一臂當被減數），LI＝兩次互換氣味制約的 PREF 平均；Y 迷宮：LI＝(未受訓氣味隻數 − 受訓氣味隻數) × 100 ÷ 總數，只做一次、不互換。兩者刻度都是 −100 到 +100 | 兩者都是正值＝學到了（躲開配過電擊的氣味、趨向配過糖的氣味）；LI＝0＝沒有偏好（※ 推論，依據是互換設計） |
 
 ## 庫內的用法
@@ -63,7 +64,7 @@ confidence: medium
 | [[s-yamada-2023-second-order-conditioning]] | 以 PI 量一階記憶（S1 對空氣）與二階記憶（S2+ 對 S2−），並據此算出「記憶持久度」等比值 | 二階記憶：一階訓練 5 分鐘約 0.47、2 分鐘約 0.25、不配對約 0.12（N＝14–16；0 對 2 分鐘 p＝0.152，0 對 5 分鐘 p<0.0001）。省略獎賞時一階記憶在 9 次訓練中升到約 0.68，二階在第 3 次達約 0.46 後降到約 0.29（N＝8）（皆 ※ 從圖判讀） |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 以 T 迷宮 PI 量 MBON 中的受體 RNAi 與 KC 阻斷對獎賞、嫌惡記憶的影響；以「立即 vs 3 小時」兩個時間點分辨誘發與表現 | 訓練時阻斷 KC：獎賞 PI 由約 0.29／0.26 降到約 −0.03（顯著），嫌惡約 −0.55 對 −0.65／−0.68（不顯著，且 23 °C 對照也有同幅下降）。在 M4/6 降低 α5：立即獎賞 PI 約 −0.04、對照約 0.25（皆 ※ 從圖判讀） |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 以 LI 量四種剔除範圍（全蕈狀體、γ、α/β、α′/β′）在 0、2、24 小時的嫌惡與獎賞記憶；一個 N ＝ 一次獨立實驗（50–100 隻）算出的一個 LI | 短期記憶八張圖全部 ns（殘存約 88–106%）。2 小時：α/β 葉嫌惡由對照均值約 40.5 降到約 6（15%）、α′/β′ 由約 33.5 降到約 7（21%），γ 葉無影響。24 小時嫌惡（Y 迷宮）的對照約 48–74，高於 2 小時（約 32–45），**這是裝置與公式的差別，不是記憶變強**（殘存比例為來源頁計算、柱高 ※ 從圖判讀） |
-
+| [[s-takemura-2017-alpha-lobe-connectome]] | 四象限競技場，PI ＝ ［（A 象限果蠅數）−（B 象限果蠅數）］÷ 總數，正反兩組平均 | 比較測試時是否活化 DAN；以最後 30 s 的平均 PI 做 Mann–Whitney 檢定 |
 | [[s-ofstad-2011-visual-place-learning]] | **五個自訂指數，沒有一個是二選一的 PI** | 耦合訓練的探測學習指數中位數約 0.51、非耦合約 0.06、黑暗約 0.02（對零單尾 t 檢定 P < 0.0001／0.28／0.39）。**本頁推算：探測學習指數只涵蓋 53% 的探測時間**（Q2 42% ＋ Q4 11%），丟掉 Q1 的 25% 與 Q3 的 18.5%；若改用 Q3 當分母的另一半，同一組平均值給出的指數由 0.585 掉到 0.39。嗅覺學習指數：對照約 0.17，三條蕈狀體品系約 0（P < 0.05） |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 以 LI 做完整的必要性／充分性篩檢：電壓劑量曲線、三條胺類品系、兩條 DAN 品系、受體突變與救援、八條 KC 品系、訓練／測驗時段拆分；並在同一篇裡並排視覺與嗅覺兩種模態 | 視覺 LI 的高原約 −0.19（圖 1F），實際各圖的對照落在 +0.09–0.22（糖）與 −0.10 到 −0.24（電）；嗅覺對照約 −0.63。**同一篇內兩個模態的基準相差約 6 倍**，而本篇所有跨模態的結論都建立在視覺側的陰性結果上 |
 
@@ -106,5 +107,5 @@ confidence: medium
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 18 列（一列一篇）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
+- 來源：本頁的「庫內的用法」表共 19 列（一列一篇）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]
