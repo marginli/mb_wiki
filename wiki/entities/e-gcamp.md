@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -26,6 +26,7 @@ confidence: high
 | GCaMP6m | Felsenberg 2017（PAM 成像）、Felsenberg 2018 | — |
 | sytGCaMP | Cohn 2015 **自製**：GCaMP6s 接在突觸小泡蛋白 synaptotagmin 1 上 | 只待在突觸前末梢，量的是末梢的鈣，不是整個細胞質的鈣（見 [[c-presynaptic-calcium]]） |
 | ER-GCaMP6-210 | Handler 2019 **自製**的轉基因果蠅（感測器設計引 de Juan-Sanz et al. 2017） | 低親和力版本（對鈣結合較弱，依來源頁說法適合內質網內的高鈣濃度），前端接一段把蛋白送進內質網的訊號序列、尾端接留在內質網的序列，所以量的是**內質網（細胞內儲存鈣的小倉庫）裡面**的鈣。**變暗＝內質網放出鈣**，方向與一般 GCaMP 相反 |
+| jGCaMP7f | Basnak 2025（引 Dana et al. 2019） | 庫內唯一用在中央複合體（EPG 頭向細胞）的版本；成像位置是原腦橋 |
 
 ## 庫內誰用了它
 
@@ -48,6 +49,7 @@ confidence: high
 | [[s-takemura-2017-alpha-lobe-connectome]] | GCaMP6s（opGCaMP6s，密碼子最佳化） | MBON-α1（52G04-LexA） | 離體腦，雙光子量 α1 區的樹突螢光；**原始螢光、未標準化** | PAM-α1 光刺激後的慢速鈣上升（數秒到峰、約 20 s 回落），n＝7 |
 | [[s-frances-2026-sugar-sensor-ltm]] | GCaMP3（主要）、GCaMP6s（較靈敏的重現）、GCaMP6f（dFB） | 腦內 Gr43a 神經元（Gr43a^GAL4^）；dFB 神經元（70H05-GAL4） | 活體雙光子；ROI 手畫，以加糖前 30 s 為基線；反應值＝注入到紀錄結束的平均 | 飽食果蠅對果糖無反應、間隔訓練後恢復（約 +65%）。**作者寫明 GCaMP6f 的基線螢光太暗、找不到 Gr43a 神經元，所以才用 GCaMP3**——這是庫內少見、明講選版本理由的一篇 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | GCaMP6f | DPM 神經元（VT064246-GAL4 或 VT064246-LexA） | 離體腦（P2X2 ＋ 2.5 mM ATP 灌流 90 s）與活體（CsChrimson、30 s 2 Hz 627 nm）；ΔF/F ＝ (Fn − F0)/F0 × 100%，取 0–30 s 與 31–120 s 兩段平均；**n 的單位是記錄到的細胞體數，不是果蠅隻數** | 活化 PAM 或 PAM-α1 都使 DPM 的鈣下降（離體約 −40%、活體約 −20%，※ 從圖判讀）；抑制在光刺激結束後仍持續加深 |
+| [[s-basnak-2025-head-direction-cue-learning]] | jGCaMP7f | EPG 頭向細胞（R60D05-Gal4 > 20XUAS-IVS-jGCaMP7f，VK00005） | 頭固定、走在浮球上的活果蠅（[[e-trackball-assay]]），雙光子成像原腦橋；切 25–40 個 ROI，ΔF/F 的基線 F ＝ 該 ROI 整段試驗的第 10 百分位；每個時間點擬合 von Mises 求活動峰位置、寬度、高度 | 活動峰寬度約 99°–119°、高度約 1.1–1.7 ΔF/F（※ 從圖判讀）隨線索亮度與熟悉度改變；**本庫第一筆用 GCaMP 量中央複合體的來源** |
 
 各篇的參數與數值見 [[numbers]]。
 

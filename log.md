@@ -2,6 +2,19 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-01] ingest | Basnak et al. 2025（*Nature Neuroscience*）：頭向系統的多模態線索整合與學習
+
+每日自動收錄（mb_daily_report）2026-12-01 第 1/3 篇；使用者 2026-11-30 已下批次指示，skill 第 3 步的停點改為寫回報檔。依每日流程**不做冷讀**，跑驗收輪 2 輪（第 2 輪為定點驗收）。
+
+- 新開來源頁 [[s-basnak-2025-head-direction-cue-learning]]（CC BY 4.0，PMC12321575）；主圖 7 張全收（300 dpi 重繪後裁切），延伸資料圖 1–8 逐張看過、寫進正文未放圖。
+- 新開實體頁 [[e-ring-neuron]]（Ofstad 2011 靜音、本篇入模型，過門檻）與 [[e-trackball-assay]]（Huang 2024、Handler 2019、本篇三篇使用；Handler 2019 原列的 `e-closed-loop-olfactory-ball` 併入此頁）；五頁的反引號改為內部連結。
+- 改寫主題頁 [[t-visual-learning-circuits]]：新增一節「把活動量出來：羅盤細胞在幾分鐘內重新對準」，導語與「這條線卡在哪」同步。
+- 更新 [[e-ellipsoid-body]]（新增一列；「本庫沒有任何橢球體的活動量測」改為「沒有任何環狀神經元的活動量測」，留改寫註記）與 [[e-gcamp]]（版本表與逐篇表各加 jGCaMP7f 一列）。
+- [[syn-contradictions]]：空缺 3.28 記「部分填補，未解決」；第二節新增本篇 2 項單篇自身不一致（圖 4c 的負 R²；飢餓時間 0–24 h 與 18–27 h）。無新的跨來源矛盾。
+- `numbers.md` 新增一節共 35 列；`index.md`（規模句、視覺問題群、全部來源、實驗工具）、`README.md`、`intake.md`、[[syn-changelog]]（規模表、現在的狀態、更正 13 條）。
+- **驗收輪抓到 8 項事實錯誤（2 項可疑）、1 項否定句錯誤、1 項頁內矛盾（實為原文自身不一致）、3 項推論邏輯問題、5 項看不懂；定點驗收再抓到 2 項錯誤、1 項漏列、2 處看不懂。全部回查原文後成立並已改。**
+- 順手修掉：`index.md` 對 e-gcamp 的「六種版本」過期；[[syn-changelog]] 庚類條目編號重複（12、14、13、14…），已重排。
+
 ## [2026-11-30] ingest | Yan et al. 2026（*eLife*）：PAM-α1–DPM 微迴路、睡眠與趨向長期記憶
 
 - 新開來源頁 [[s-yan-2026-pam-dpm-sleep-ltm]]；12 張主圖全收，`assets/` 新增 12 張（CC BY，整張重製）

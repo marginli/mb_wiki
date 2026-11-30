@@ -641,7 +641,7 @@ flowchart TD
 - 實體：[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon]]、[[e-mb504b]]、[[e-split-gal4]]、[[e-th-gal4]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-mushroom-body]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-alpha2sc]]
 - 矛盾：[[syn-contradictions]] 1.9（γ1pedc 在多巴胺先到時突觸變不變）；與 1.1 相關
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tully-1985-classical-conditioning]]；本批新開、本篇用到的實體頁：[[e-tnt]]（破傷風毒素輕鏈，本篇寫作 TnT）；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
-- 待開頁面：[[e-mbon-alpha3]]、`c-voltage-imaging`（電壓成像）、`e-pace`（電壓指示劑）、`e-trackball-assay`（頭固定的小球行為裝置）、`c-anti-hebbian-plasticity`
+- 待開頁面：[[e-mbon-alpha3]]、`c-voltage-imaging`（電壓成像）、`e-pace`（電壓指示劑）、[[e-trackball-assay]]（頭固定的小球行為裝置）、`c-anti-hebbian-plasticity`
 
 ## 出處
 

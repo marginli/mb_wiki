@@ -516,7 +516,7 @@ R15B07（圖說標為投射到 R1 與 R4）與 R28D01（標為只到 R1）靜音
 - [[e-split-gal4]] — 本篇七條 GAL4 品系的系統性背景（本篇用的是一般 GAL4，不是 split-GAL4）
 - [[c-performance-index]] — 本篇的五個行為指數，其中嗅覺學習指數沒有定義
 - [[e-shibire-ts]] — 本篇沒有用的分時段阻斷工具，對照出 Kir2.1 的限制
-- 待開頁面（[[e-ellipsoid-body]] 與 [[e-kir2-1]] 已於 2026-11-21 開頁，其餘仍未過門檻）：[[e-ellipsoid-body]]、[[e-kir2-1]]、`e-ring-neuron`、`c-visual-place-learning`、`c-probe-trial`、`c-double-dissociation`、`e-ctrax`、`e-thermal-visual-arena`、`e-r15b07`、`e-r28d01`、`e-r38h02`、`e-r9a11`、`e-r10b08`、`e-r67b04`、`e-dl-wild-type`、`c-hydroxyurea-ablation`、`c-idiothetic-cue`
+- 待開頁面（[[e-ellipsoid-body]] 與 [[e-kir2-1]] 已於 2026-11-21 開頁，其餘仍未過門檻）：[[e-ellipsoid-body]]、[[e-kir2-1]]、[[e-ring-neuron]]、`c-visual-place-learning`、`c-probe-trial`、`c-double-dissociation`、`e-ctrax`、`e-thermal-visual-arena`、`e-r15b07`、`e-r28d01`、`e-r38h02`、`e-r9a11`、`e-r10b08`、`e-r67b04`、`e-dl-wild-type`、`c-hydroxyurea-ablation`、`c-idiothetic-cue`
 
 ## 出處
 

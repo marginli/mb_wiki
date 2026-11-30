@@ -68,6 +68,7 @@
 - [s-ganguly-2024-visual-inputs-to-kc](wiki/sources/s-ganguly-2024-visual-inputs-to-kc.md)：Ganguly, Heckman et al. 2024, *Nature Communications*
 - [s-huang-2024-dopamine-memory-dynamics](wiki/sources/s-huang-2024-dopamine-memory-dynamics.md)：Huang 2024, *Nature*
 - [s-kaldun-2025-dop1r2-memory-phases](wiki/sources/s-kaldun-2025-dop1r2-memory-phases.md)：Kaldun 2025, *eLife*
+- [s-basnak-2025-head-direction-cue-learning](wiki/sources/s-basnak-2025-head-direction-cue-learning.md)：Basnak 2025, *Nature Neuroscience*
 - [s-tumkaya-2025-synthetic-memory-inception](wiki/sources/s-tumkaya-2025-synthetic-memory-inception.md)：Tumkaya 2025, *iScience*
 - [s-minnick-2026-untrained-connectome](wiki/sources/s-minnick-2026-untrained-connectome.md)：Minnick 2026, *arXiv:*
 - [s-takemura-2017-alpha-lobe-connectome](wiki/sources/s-takemura-2017-alpha-lobe-connectome.md)：Takemura 2017, *eLife*
@@ -163,6 +164,8 @@
 - [e-flywire](wiki/entities/e-flywire.md)：FlyWire 全腦連結體與平台（FlyWire）
 - [e-c316-gal4](wiki/entities/e-c316-gal4.md)：c316-GAL4 驅動品系（c316-GAL4）
 - [e-mb310c](wiki/entities/e-mb310c.md)：MB310C 驅動品系（MB310C split-GAL4）
+- [e-ring-neuron](wiki/entities/e-ring-neuron.md)：環狀神經元（ring neuron, ER neuron）
+- [e-trackball-assay](wiki/entities/e-trackball-assay.md)：頭固定的浮球行為裝置（trackball／spherical treadmill）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

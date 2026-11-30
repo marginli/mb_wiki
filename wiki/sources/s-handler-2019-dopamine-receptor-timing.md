@@ -505,7 +505,7 @@ flowchart TD
 - 主題：[[t-timing-rules]]、[[t-dopamine-to-plasticity]]；矛盾與空缺：[[syn-contradictions]]
 - 本批（2026-10-25 第二批）已開頁、與本篇相關：[[e-dopamine-receptor]]、[[e-mbon-gamma4]]、[[e-p2x2]]、[[e-r58e02]]
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-gervasi-2010-pka-dynamics]]；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）
-- 待開頁面：`e-grab-da`、`e-closed-loop-olfactory-ball`
+- 待開頁面：`e-grab-da`、[[e-trackball-assay]]（原列 `e-closed-loop-olfactory-ball`，2026-12-01 併入浮球裝置頁）
 
 ## 出處
 
