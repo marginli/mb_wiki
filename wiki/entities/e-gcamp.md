@@ -47,6 +47,7 @@ confidence: high
 | [[s-aso-2023-upwind-neurons]] | GCaMP6s | UpWiN（R64A11-LexA） | 離體腦，雙光子；ROI 取**樹突與軸突徑的交界**；光活化 MBON 1 秒、9 次、間隔 30 秒後平均 | 活化 MBON-α3 時 UpWiN 的峰值約 0.43 ΔF/F（n＝5）、同時活化 MBON-α1 時約 0.04（n＝7）；**單獨活化 MBON-α1 在鈣訊號上看不到可偵測的抑制**（n＝11），但它有效抵消了 MBON-α3 的興奮。圖說沒有報告任何統計檢定，「effectively canceled」是目視判斷 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | GCaMP6s（opGCaMP6s，密碼子最佳化） | MBON-α1（52G04-LexA） | 離體腦，雙光子量 α1 區的樹突螢光；**原始螢光、未標準化** | PAM-α1 光刺激後的慢速鈣上升（數秒到峰、約 20 s 回落），n＝7 |
 | [[s-frances-2026-sugar-sensor-ltm]] | GCaMP3（主要）、GCaMP6s（較靈敏的重現）、GCaMP6f（dFB） | 腦內 Gr43a 神經元（Gr43a^GAL4^）；dFB 神經元（70H05-GAL4） | 活體雙光子；ROI 手畫，以加糖前 30 s 為基線；反應值＝注入到紀錄結束的平均 | 飽食果蠅對果糖無反應、間隔訓練後恢復（約 +65%）。**作者寫明 GCaMP6f 的基線螢光太暗、找不到 Gr43a 神經元，所以才用 GCaMP3**——這是庫內少見、明講選版本理由的一篇 |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | GCaMP6f | DPM 神經元（VT064246-GAL4 或 VT064246-LexA） | 離體腦（P2X2 ＋ 2.5 mM ATP 灌流 90 s）與活體（CsChrimson、30 s 2 Hz 627 nm）；ΔF/F ＝ (Fn − F0)/F0 × 100%，取 0–30 s 與 31–120 s 兩段平均；**n 的單位是記錄到的細胞體數，不是果蠅隻數** | 活化 PAM 或 PAM-α1 都使 DPM 的鈣下降（離體約 −40%、活體約 −20%，※ 從圖判讀）；抑制在光刺激結束後仍持續加深 |
 
 各篇的參數與數值見 [[numbers]]。
 
@@ -74,4 +75,4 @@ confidence: high
 - 製備：[[c-ex-vivo-explant]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[c-presynaptic-calcium]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

@@ -1,7 +1,7 @@
 ---
 title: DPM 神經元（dorsal paired medial neuron, MB-DPM）
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -39,6 +39,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 手挑或 FACS 分選 DPM 細胞做 RNA 定序，作為各型細胞表現譜的一部分 | 每重複 56 ± 18 顆；來源頁沒有記錄 DPM 的個別表現結果：？待查 |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | [[e-hemibrain]] v1.2.1 分析：KC 每個釋放點的突觸後夥伴 | DPM 是與 M4、M6、α′3 MBON 共用 KC 釋放點的對象之一（圖 10h） |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的部分 | 軸突在葉外分成三大支（一支管 α1、兩支管 α2 與 α3）；從 KC 收 7,224 個突觸；輸出到 KC、三格的 MBON 與 DAN，對 MBON-α1 特別多（134／111 個）。DCV 直徑約 81 nm |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 以 c316-GAL4 與 VT064246-GAL4／-LexA 操作：shi^ts1^ 在訓練後阻斷 2.5 h（記憶）、量睡眠；GCaMP6f 量它對 PAM 活化的反應；EPAC 量 cAMP；Tric-LUC 連錄訓練後 3 h 的活動 | **PAM 群與 PAM-α1 都直接抑制它**（離體 ATP 約 −40%、活體紅光約 −20%，※ 從圖判讀）；訓練後阻斷 2.5 h 傷 24 h 記憶，訓練前與訓練中阻斷不傷；飢餓時阻斷使暗期睡眠減少、段數增加（c316 的 P(wake) 也上升，VT064246 的圖說則寫幾乎不變）；活化它增加睡眠但不影響記憶；它表現 Dop1R1 與 Dop1R2（測不到 DopEcR、Dop2R），Dop1R1 管睡眠與記憶、Dop1R2 只管記憶；訓練**阻止了它在訓練後第 2–3 小時的活動上升**（本頁依圖 8F 的更精確說法） |
 
 只提及、未使用的：Hige 2015（作者保留「DPM 等 KC 以外的元件也可能貢獻 MBON 上的突觸變化」的可能）、Gervasi 2010（討論中列舉 DPM 垂直分支的記憶痕跡，支持 α 葉的角色）。
 
@@ -54,5 +55,5 @@ confidence: medium
 - 同類：[[e-apl-neuron]]；蕈狀體：[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 概念與工具：[[c-camp-signaling]]、[[e-epac-camp-sensor]]、[[e-rutabaga]]
 - 資料：[[e-hemibrain]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-hige-2015-heterosynaptic-plasticity]]（只提及）、[[s-gervasi-2010-pka-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]
-- 待開頁面：`e-c316-gal4`、`e-pa-gfp`
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-hige-2015-heterosynaptic-plasticity]]（只提及）、[[s-gervasi-2010-pka-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 待開頁面：[[e-c316-gal4]]、`e-pa-gfp`

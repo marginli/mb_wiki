@@ -54,6 +54,7 @@ confidence: high
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 胺類：TDC2、TH、DDC；DAN：R58E02（PAM）、MB504B（PPL1 四型）；KC：201y、MB247、17D、c305a、MB010B、MB009B、MB008B、MB186B | **顏色**記憶的必要性地圖：獎賞走 PAM、懲罰走 PPL1，兩者都只在訓練時必要；KC 的 γ 葉兩種顏色記憶都必要，α′/β′ 完全不必要，α/β 剩約 55%（n.s.）。**MB247-GAL80 把 201y 的損害完全救回**（圖 5A），是庫內少見的「可以失敗而沒有失敗」的對照 |
 | [[s-yamada-2023-second-order-conditioning]] | 想關掉 SMP108（SS67221），**但做不成** | 32 °C 下連對照基因型的果蠅都迅速消退掉一階記憶、無法完成二階制約（正文寫 data not shown）。這是本庫第一次記錄到 shibire^ts 的限制溫度本身干擾了行為協定；該篇因此只能用從發育期就作用的 TNT |
 | [[s-frances-2026-sugar-sensor-ltm]] | 腦內 Gr43a 果糖感測神經元（brain Gr43a^GAL4^、Gr43a-GAL4）；dFB 神經元（70H05-GAL4 等四條品系）；FB.5/6（SS01491） | 33 °C。Gr43a 阻斷 0–3 h 毀掉 24 h 嫌惡記憶、3–6 h 與 6–9 h 無影響；**同一段時間若不給食物則記憶正常**，顯示關鍵是「開始進食時感測器能不能工作」。阻斷 dFB 3 h 反而**促進** 2× 間隔訓練的記憶（全庫少見的增益效果） |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-GAL4）、PAM-α1（MB299B、MB043B）、DPM（c316-GAL4、VT064246-GAL4）、MBON-α1（MB310C）；睡眠實驗另有 PAM-α1 與 DPM 的雙重阻斷 | 32 °C、2.5 小時，一律在訓練後。傷 24 h 記憶的是：DPM（兩條品系）、PAM-α1（MB299B）、MBON-α1。不傷的是：PAM 群（R58E02）、PAM-α1（MB043B）。睡眠上，**MB299B 阻斷幾乎無影響而 MB043B 阻斷強烈片段化**，與記憶結果正好相反（見該來源頁的對照表） |
 
 品系見 [[e-r58e02]]、[[e-mb504b]]、[[e-th-gal4]]、[[e-c739-gal4]]。
 
@@ -76,4 +77,4 @@ confidence: high
 - 概念：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-performance-index]]、[[c-spaced-training]]、[[c-acquisition-vs-retrieval]]
 - 工具：[[e-split-gal4]]、[[e-cschrimson]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-gal80ts]]、[[e-kir2-1]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-visual-learning-circuits]]
-- 來源：[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]
+- 來源：[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

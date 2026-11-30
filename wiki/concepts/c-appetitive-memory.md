@@ -1,7 +1,7 @@
 ---
 title: 獎賞記憶（appetitive memory）
 created: 2026-11-13
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -42,6 +42,7 @@ confidence: medium
 | [[s-tumkaya-2025-synthetic-memory-inception]] | 紅光活化嗅覺受體神經元當氣味，藍光活化 PAM（R58E02-LexA）當獎賞 | 全人工獎賞記憶在兩台裝置都成立：ΔPI +0.50（MOT）、+0.38（WALISAR） |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 把 CS 換成**顏色**（不是氣味），用同樣的 2 M 蔗糖獎賞；以 [[e-shibire-ts]] 阻斷、[[e-dtrpa1]] 活化，並測 DopR 突變與救援（[[e-dumb2]]） | 欲求**顏色**記憶需要 PAM 群（殘存約 44%）、KC 的 γ 葉（MB009B 殘存約 34%）、KC 中的 DopR；熱活化 PAM 足以造出它。章魚胺／酪胺神經元（TDC2）無影響——**但本篇用的是有熱量的蔗糖**，依 [[s-burke-2012-octopamine-dopamine-reward]] 章魚胺只傳遞甜味那一份，所以這個陰性結果不能推廣到無熱量的糖 |
 | [[s-frances-2026-sugar-sensor-ltm]] | 單次氣味配乾燥蔗糖的標準趨向制約（果蠅學習前後都禁食），檢驗腦內果糖感測器是否也參與：阻斷 Gr43a 神經元 1 h（STM）或 3 h（LTM），並敲低 Gr43a、Gpb5、Gpa2 或 α/β KC 的 Lgr1 | 五種操作都**只**損害 24 h 趨向長期記憶，2 h 短期記憶完好（延伸資料圖 8b–j）。作者據此主張 thyrostimulin 從果糖感測器送到蕈狀體是**嫌惡與趨向共用**的鞏固訊號。注意：趨向制約的果蠅本來就是飢餓的，所以感測器一直是開著的——**兩種作業共用的是下游，不是上游那段去抑制** |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 單次氣味配蔗糖 2 分鐘（Krashes & Waddell 2008 協定）、24 h 後測驗；2 分鐘記憶當學習對照；果蠅先餓 30–46 h（以死亡率 10–20% 為終點） | 趨向 24 h 記憶需要訓練後 0–2.5 h 內 DPM、PAM-α1（MB299B）與 MBON-α1 的正常活動。**本篇把「飢餓」從動機條件變成機制變數**：同一組操作在飽食果蠅身上幾乎不改變睡眠，而趨向記憶本來就要求果蠅飢餓，所以本篇的睡眠效果與記憶效果共用同一個狀態前提——這也使「狀態」成為兩者相關的替代解釋 |
 
 未列入：[[s-cohn-2015-coordinated-neuromodulation]] 與 [[s-huang-2024-dopamine-memory-dynamics]] 只拿糖當刺激，量 DAN 的反應，沒有做獎賞記憶；[[s-gervasi-2010-pka-dynamics]] 與 [[s-tomchik-2009-camp-dynamics]] 只把章魚胺當獎賞的代用品加在 KC 上（見 [[c-octopamine-reward-signal]]）。
 
@@ -63,5 +64,5 @@ confidence: medium
 - 概念：[[c-valence-coding]]、[[c-prediction-error]]、[[c-second-order-conditioning]]、[[c-us-substitution]]、[[c-octopamine-reward-signal]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-mb-compartment]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-alpha1]]、[[e-r58e02]]、[[e-dtrpa1]]、[[e-tnt]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-dopamine-receptor]]、[[e-dumb2]]
 - 綜述：[[syn-contradictions]]
-- 來源：見上方「庫內的用法」表；2026-11-30 新增 [[s-frances-2026-sugar-sensor-ltm]]（趨向長期記憶同樣需要腦內果糖感測器）
+- 來源：見上方「庫內的用法」表；2026-11-30 新增 [[s-frances-2026-sugar-sensor-ltm]]（趨向長期記憶同樣需要腦內果糖感測器）；2026-11-30 另新增 [[s-yan-2026-pam-dpm-sleep-ltm]]
 - 待開頁面：`e-pam-cluster`、`c-sweet-vs-nutrient`

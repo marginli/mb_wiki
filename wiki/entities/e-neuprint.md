@@ -19,7 +19,7 @@ confidence: medium
 
 ## 是什麼
 
-**neuPrint（<https://neuprint.janelia.org>）是查詢 hemibrain 的網頁介面，後端是一個 Neo4J 圖資料庫。** 庫內五篇的連結數字都是經它取得的，但五篇用的是三種不同的入口：網頁介面本身、R 的 `neuprintr`、Python 的 `neuprint-python`。
+**neuPrint（<https://neuprint.janelia.org>）是查詢 hemibrain 的網頁介面，後端是一個 Neo4J 圖資料庫。** 庫內六篇的連結數字都是經它取得的，但五篇用的是三種不同的入口：網頁介面本身、R 的 `neuprintr`、Python 的 `neuprint-python`。
 
 **這一頁只寫介面層，不寫資料集。** 資料集涵蓋哪半邊腦、哪些腦區沒重建、各篇用了哪個版本、重建完整度如何，全部寫在 [[e-hemibrain]]；這一頁寫的是「怎麼問」以及「問法本身強加了什麼」——欄位、門檻、版本標籤、命名的壽命。兩頁要查的是不同的問題：**一個數字對不對，先問資料集；兩個數字能不能比，先問介面。**
 
@@ -34,6 +34,7 @@ confidence: medium
 | [[s-yamada-2023-second-order-conditioning]] | 連結資料取自 neuPrint 的 hemibrain（另給資料集 DOI 10.25378/janelia.12818645.v1，**未寫版本號**），只用右半腦，理由是左半腦重建不完整 | MBON-α1 →（SMP353／SMP354）→ SMP108 → 多型獎賞 DAN 的兩跳路徑；並以 hemibrain 的型別細胞總數當品系涵蓋率的分母 |
 | [[s-aso-2023-upwind-neurons]] | 連結體取自 neuPrint 的 hemibrain（只用右半腦），**版本號未寫**；以 [[e-mcfo]] 單細胞影像比對找出品系標到的細胞 | SS33917 對到 11 顆、5 型；MBON-α1 → SMP354 共 268 個突觸 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | `neuprint-python` 0.4.25；neuPrint 只當**第二個入口**，主資料來自 FlyWire 的 Codex | 把 FlyWire 的 VPN／LVIN 以 NBLAST 對 hemibrain 全庫比對，檢查主要視覺輸入在第二隻腦裡是不是同一批（見 [[e-nblast]]） |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 以 NeuPrint 分析 PAM-α1–DPM 的連結並產圖（圖 8A 的 3D 視圖與桑基圖）；**未寫版本號、未寫查詢條件** | 得到 14 顆 PAM-α1 對 2 顆 DPM 的連結圖。桑基圖上**沒有標任何數字**，所以正文列出的突觸數無法從圖上驗算——這是「用 NeuPrint 產圖但不報查詢參數」的一個實例 |
 
 各篇引用的數字見 [[numbers]]。
 
@@ -51,5 +52,5 @@ confidence: medium
 - 另一份體積與它的追蹤平台：[[e-fafb]]、[[e-catmaid]]
 - 方法：[[e-nblast]]、[[c-neurotransmitter-prediction]]
 - 細胞：[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]
-- 來源：[[s-li-2020-mb-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-ganguly-2024-visual-inputs-to-kc]]
+- 來源：[[s-li-2020-mb-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
 - 待開頁面：[[e-flywire]]（2026-11-30 已開頁）、`e-codex`（FlyWire 的查詢介面，與 neuPrint 平行）、`e-natverse`（natverse／`neuprintr` 工具組）

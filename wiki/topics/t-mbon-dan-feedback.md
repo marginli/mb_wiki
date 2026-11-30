@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -93,6 +93,14 @@ MBON 不是唯一能回頭影響 DAN 的細胞。[[s-takemura-2017-alpha-lobe-co
 - 作者在討論中寫這個突觸連結「仍待生理學證明」，同一篇稍後又寫成確定的單突觸回饋；本庫的來源頁把這記為論文自身前後不一致。
 
 [[s-aso-2016-dan-cell-type-rules]] 提供了一個旁證。它讓氣味與「用光活化某一組 DAN」一起出現，分別用六組 DAN 寫入記憶。其中五組另做了一項測試：寫入之後，再「只活化 DAN、不給氣味」。作者的解讀是，多巴胺出現時氣味不在，代表先前學到的「氣味預告獎懲」不太可靠，所以記憶可能被削弱。每組在寫入後測一次、在「只活化 DAN」之後再測一次。結果五組中四組第二次測驗顯著變弱，只有 α1 那組幾乎不掉（第二次與第一次分數的比值約 0.9）。作者只是指出這個例外與 Ichinose 2015 的迴圈都發生在 α1，沒有說明迴圈如何讓記憶抵抗削弱，也沒有檢驗兩者的因果，所以這個旁證的份量輕。
+
+## 旁支：α1 的迴圈伸到迴圈之外
+
+**[[s-yan-2026-pam-dpm-sleep-ltm]] 在 α1 加了第三個成員，但它不是一條 MBON→DAN 的路。** 這一篇發現 PAM-α1 直接**抑制** DPM 神經元（[[e-dpm-neuron]]，每腦一對、分枝鋪滿整個蕈狀體、不分區室）：在取出的腦裡用 ATP 遙控 PAM-α1，DPM 的鈣下降；在活果蠅身上用紅光遙控整群 PAM，同樣下降。所以 α1 格的迴圈不只在自己這一格之內轉，它還有一個通往「整顆蕈狀體共用的內在神經元」的出口。這條出口的意義在於：DPM 是本庫既有的「記憶鞏固所需」細胞，而 Yan 2026 主張它也是睡眠的管理員——**α1 的多巴胺訊號因此可能透過它影響整隻果蠅的狀態，而不只是改寫同格的突觸。**
+
+**它和本頁的關係有兩層。** 第一層是補充：Ichinose 2015 要解釋「糖吃完之後誰繼續打分數」，答案是迴圈讓 PAM-α1 的活動延續；Yan 2026 則說這段延續的活動量**有一個上限也有一個下限**——活化過頭或關掉太多，24 小時記憶都壞。第二層是張力：Yan 2026 在模型圖（圖 12）裡畫了一條 PAM-α1 **抑制** MBON-α1 的虛線，依據只是「活化 PAM-α1 與關掉 MBON-α1 造成相同的睡眠與記憶後果」。而 [[s-takemura-2017-alpha-lobe-connectome]] 用光遺傳加全細胞記錄，在同一格直接量到 PAM-α1 對 MBON-α1 是**單突觸、慢速、興奮性**的連結，強到能讓 MBON-α1 放電。**一邊是電生理量測，一邊是行為表型的推論，方向相反**，登記為 [[syn-contradictions]] 1.19，本頁不裁決。
+
+**代價。** Yan 2026 的 DPM 那一端同樣沒有把兩頭接起來：沒有任何一組實驗在切斷 PAM-α1→DPM 這條突觸的同時活化 PAM-α1，看行為效果會不會消失。而且它的記憶實驗用混合性別的整群果蠅、睡眠實驗只用單隻雌蠅，**兩個後果從來不在同一隻果蠅身上被看到**。本頁引用它時，只能說「α1 的 DAN 有一條通往 DPM 的抑制性出口」，不能說「α1 的記憶效果是經由 DPM 與睡眠達成的」。
 
 ## 第二個難題：一群助教怎麼協調
 
@@ -274,9 +282,10 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-mao-2009-dopaminergic-neuron-types]]：早於 Huang 2024 就看到 PPL1 各段對電擊與氣味的偏好不同；單次配對後 10 分鐘沒有看到專屬於配對的改變
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]]：γ、β′ 葉多數格的 DAN 對受訓氣味相對變大，但作者推測來源是 KC→DAN 突觸而非 MBON 回饋（排除法推論，沒有阻斷任何 MBON）
 - [[s-aso-2016-dan-cell-type-rules]]：α1 的記憶不被「只活化 DAN」削弱，作者把它與 α1 迴圈並列，未檢驗因果
+- [[s-yan-2026-pam-dpm-sleep-ltm]]：α1 的迴圈之外還有一條出口——PAM-α1 直接抑制 DPM；鞏固期的活動量太高或太低都傷 24 h 記憶。另由行為表型推測 PAM-α1 **抑制** MBON-α1，與 Takemura 2017 的電生理相反（[[syn-contradictions]] 1.19）
 - 主題：[[t-memory-updating]]（消退與再鞏固的行為）、[[t-dopamine-to-plasticity]]（多巴胺怎麼變成突觸改變）、[[t-timing-rules]]（氣味與多巴胺的先後）
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
-- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、3.6、3.7）；數字：[[numbers]]
+- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7）；數字：[[numbers]]
 - 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、`e-lateral-horn`
 - 其他相關參考頁：[[e-mbon-gamma4]]、[[e-th-gal4]]、[[e-vt1211]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-appetitive-memory]]

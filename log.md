@@ -2,6 +2,15 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-11-30] ingest | Yan et al. 2026（*eLife*）：PAM-α1–DPM 微迴路、睡眠與趨向長期記憶
+
+- 新開來源頁 [[s-yan-2026-pam-dpm-sleep-ltm]]；12 張主圖全收，`assets/` 新增 12 張（CC BY，整張重製）
+- 新開實體頁 [[e-mb310c]]（MBON-α1 的 split-GAL4，庫內四篇用它）與 [[e-c316-gal4]]（DPM 的增強子陷阱品系，庫內兩篇用它）；庫內原本散在五處的反引號改為內部連結
+- 更新 15 個實體頁與 5 個概念頁的「庫內的用法」表；改寫主題頁 [[t-mbon-dan-feedback]]，新增一節「旁支：α1 的迴圈伸到迴圈之外」
+- 新增跨來源矛盾 1.18（hemibrain 的 PAM-α1 是 7 顆還是 14 顆）與 1.19（PAM-α1 對 MBON-α1 是興奮還是抑制）；新增空缺 3.32、3.33；單篇自身不一致登記 6 項
+- 本頁自製一張「睡眠與記憶兩個後果」的對照表（13 列），顯示論文自己的資料裡有 5 組操作讓兩者脫鉤
+- 更新 `index.md`、`numbers.md`、`intake.md`、`README.md`、[[syn-changelog]]、`STATE.md`
+
 ## [2026-11-30] ingest | Francés et al. 2026《Aversive learning hijacks a brain sugar sensor to consolidate memory》
 
 - 新開來源頁 `s-frances-2026-sugar-sensor-ltm`（*Nature* 654:476–484，CC BY-NC-ND 4.0）。主圖 1–5 與延伸資料圖 10 共 6 張整張重製進 `assets/`，逐圖加出處與授權行。

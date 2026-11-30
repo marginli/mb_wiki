@@ -138,4 +138,4 @@ confidence: medium
 - 概念：[[c-performance-index]]、[[c-valence-coding]]、[[c-second-order-conditioning]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-acquisition-vs-retrieval]]
 - 實體：[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma1pedc]]、[[e-hemibrain]]、[[e-tnt]]、[[e-cschrimson]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ellipsoid-body]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5）
-- 待開頁面：`c-upwind-locomotion`、`e-smp353-354`、`e-smp108`、`e-mb310c`、`e-mb112c`、`c-convergence-neuron`
+- 待開頁面：`c-upwind-locomotion`、`e-smp353-354`、`e-smp108`、[[e-mb310c]]、`e-mb112c`、`c-convergence-neuron`

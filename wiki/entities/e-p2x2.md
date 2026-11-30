@@ -1,7 +1,7 @@
 ---
 title: ATP 門控通道 P2X2（化學活化，chemogenetic activation）
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -43,6 +43,7 @@ P2X2 是一種遇到 ATP 就打開的離子通道。用驅動品系（見 [[e-sp
 |---|---|---|
 | [[s-cohn-2015-coordinated-neuromodulation]] | γ4/γ5 DAN、γ2 DAN；單一 γ MBON | 單獨活化 DAN（與 KC 刺激相隔 > 45 s）讓本格 KC→MBON 突觸增強（例：γ4 MBON EPSC 約 1.5 → 16 pA，圖判讀）；與 KC 刺激相隔 < 500 ms 則減弱；活化任一 γ MBON 都改變各格 DAN 的活動（見 [[t-mbon-dan-feedback]]） |
 | [[s-handler-2019-dopamine-receptor-timing]] | PAM（γ4/γ5）、γ2 DAN | 改變 DAN 與 KC 刺激的時間差（−6 到 +6 s），量 γ4 MBON 突觸、KC 軸突 cAMP、內質網鈣與多巴胺釋放（見 [[c-cs-us-timing]]） |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-LexA）、PAM-α1（MB299B-GAL4）；讀數在 DPM 的細胞體 | 2.5 mM ATP 灌流 90 s（離體）。兩種上游都讓 DPM 的 GCaMP6f 訊號下降，是本篇「PAM 抑制 DPM」的主要功能證據。同基因型只給 AHL 的對照也有約 −15% 的基線下漂，所以效果量必須相對於該對照讀 |
 
 ## 已知的問題
 
@@ -57,4 +58,4 @@ P2X2 是一種遇到 ATP 就打開的離子通道。用驅動品系（見 [[e-sp
 - 概念：[[c-us-substitution]]、[[c-ex-vivo-explant]]、[[c-kc-mbon-plasticity]]、[[c-cs-us-timing]]
 - 細胞：[[e-dopaminergic-neuron]]、[[e-mbon-gamma4]]
 - 主題：[[t-timing-rules]]、[[t-mbon-dan-feedback]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]
+- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

@@ -1,7 +1,7 @@
 ---
 title: 離體全腦製備（ex vivo brain explant）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [concept, active, cross-domain]
 confidence: high
 ---
@@ -40,6 +40,7 @@ confidence: high
 | [[s-aso-2023-upwind-neurons]] | 離體腦雙光子鈣成像 UpWiN（GCaMP6s），光活化 MBON 1 s、9 次平均 | 活化 MBON-α3 時峰值約 0.43、MBON-α1 看不到下降、兩者同時約 0.04（三組不同果蠅，無統計檢定）；UpWiN 之間有興奮性互連（圖 4 補充圖 1，未取得，依正文） |
 | [[s-yamada-2023-second-order-conditioning]] | 取出的腦；KC 表現多巴胺感測器 DA2m，660 nm 光 1 s、12 µW/mm² 活化帶 Chrimson88 的 DAN、SMP353/354 或 SMP108；雙光子掃描含蕈狀體葉的體積（231 × 231 × 42 µm，約 1.07 Hz），重複 10 次 | 活化 SMP108 使 β′2、γ4 釋放最多多巴胺（約 0.8、0.6，※ 從圖判讀），α1 不亮。沒有氣味、沒有 KC 配對活動，只說明「這條路能走通」 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 離體腦置於 20 °C 生理液，雙光子鈣成像 MBON-α1、光刺激 PAM-α1 | 慢速鈣上升；加 TTX＋MEC 後仍在（原始螢光的基線同時下降，比較幅度時要注意） |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 離體腦置於 AHL 生理液，以 P2X2 ＋ 2.5 mM ATP 活化 PAM／PAM-α1，量 DPM 細胞體的 GCaMP6f；另有 EPAC 的 cAMP 實驗（全程 TTX） | 同基因型只給 AHL 的對照組也有約 −15% 的基線下漂（※ 從圖 2A 判讀），**所以效果量必須相對於該對照讀，而不是相對於零**；論文的措辭（strong decrease）沒有扣掉基線。這是庫內離體製備基線漂移被看得最清楚的一次 |
 
 > 參數見 [[numbers]]。
 
@@ -60,4 +61,4 @@ confidence: high
 - 概念：[[c-whole-cell-patch-clamp]]、[[c-presynaptic-calcium]]、[[c-us-substitution]]、[[c-kc-mbon-plasticity]]
 - 實體：[[e-p2x2]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-epac-camp-sensor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

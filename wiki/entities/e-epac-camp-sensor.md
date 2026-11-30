@@ -1,7 +1,7 @@
 ---
 title: Epac 系 cAMP 感測器（Epac-based cAMP sensor）
 created: 2026-10-25
-updated: 2026-11-12
+updated: 2026-11-30
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -29,6 +29,7 @@ confidence: medium
 |---|---|---|---|---|
 | [[s-tomchik-2009-camp-dynamics]] | KC：238Y、c739（這一組同時改用另一個感測器轉基因品系，插在第 3 號染色體，用來排除插入位置造成的假象）、c305a、1471；另有 DPM 神經元（c316）、投射神經元（GH146） | 離體腦，共軛焦顯微鏡 | 「反 FRET 比」（CFP 放分子、YFP 放分母，cAMP 升高時比值上升）的變化 ΔR/R0，以百分比表示 | 多巴胺、章魚胺（昆蟲腦中類似腎上腺素的物質）的劑量反應；乙醯膽鹼與多巴胺配對時的協同（配對比兩者單獨相加還大）及其時間窗 |
 | [[s-handler-2019-dopamine-receptor-timing]] | KC：OK107-Gal4；在 γ4/γ5 區室量軸突 | 離體腦，雙光子，激發波長 850 nm（其他感測器用 920 nm） | DAN 活化後 4 s 內的 CFP/YFP 比平均，除以刺激前 2–4 s 的比值，寫成 ΔR/R（小數） | 不同時間差（ISI）下的 cAMP；DopR1、DopR2 突變後 cAMP 的變化 |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | **DPM 神經元**（VT046004-GAL4 ＋ UAS-dcr2） | 離體腦，全程有 TTX（方法節寫 1 µM、圖 10B 圖說寫 2.0 mM，⚠️ 單篇自身不一致）；先照光 5 min 減少光漂白 | CFP/YFP 比值相對前 20 張的變化；取 31–150 s（給藥）與 151–240 s（沖洗）的最大變化 | 多巴胺（1 mM）使 DPM 的 cAMP 上升；敲低 Dop1R1 使上升變小（`*`），敲低 Dop1R2 只有相反趨勢。**縱軸下降＝cAMP 上升**，右方「Maximum (%)」數字越大代表 cAMP 升得越少 |
 
 **Tomchik 2009 的驗證**：用 forskolin（直接活化製造 cAMP 的酵素）確認感測器有濃度依賴的反應，最高可達約 40%（從圖判讀，見 [[numbers]]），而多巴胺即使加到最高劑量（10 mM），ΔR/R0 也只升到約 12%（見 [[numbers]]），可見多巴胺停在約 12% 不是感測器到頂；若 YFP 自己因褪色等原因變暗，CFP/YFP 比值也會上升、像是 cAMP 升高；作者用 514 nm 的光只激發 YFP，看到 YFP 沒有變暗，排除了這種假訊號；另一種結構相近的訊號分子 cGMP 也可能讓感測器反應，這項干擾的檢查在補充圖 2：？待查。Handler 2019 的正文與方法沒有提到這類驗證（已搜 forskolin、validat、bleach；補充圖未取得，裡面有沒有：？待查），作者在討論中自陳感測器的靈敏度與動態範圍有限。
 
@@ -47,4 +48,4 @@ confidence: medium
 - 概念：[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-cs-us-timing]]
 - 細胞：[[e-kenyon-cell]]；其他感測器：[[e-gcamp]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

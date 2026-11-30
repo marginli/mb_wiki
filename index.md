@@ -3,7 +3,7 @@
 **[[syn-changelog|更新履歷]]**：這座知識庫怎麼長成現在的樣子，以及它更正過自己幾次
 **[[syn-contradictions|矛盾與空缺]]**：論文之間說法不同、等人裁決的地方，以及沒有人做過的實驗
 
-範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。目前 **30 篇來源**、8 條主題、24 個概念、60 個實體、2 個綜述，分屬四個研究問題群。
+範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。目前 **31 篇來源**、8 條主題、24 個概念、62 個實體、2 個綜述，分屬四個研究問題群。
 
 **怎麼讀這份索引。** 第一層是**研究問題群**，第二層是**主題**。主題頁（`t-`）回答「這批論文對這件事說了什麼、彼此怎麼對話」，用白話寫成，是讀者的入口。概念頁（`c-`）與實體頁（`e-`）掛在主題底下，供查詞。來源頁（`s-`）是一篇論文一頁，含科普文、專業文與每張主圖的解讀。完整的來源清單在文末。
 
@@ -53,7 +53,7 @@
 
 ## 記憶寫入之後：鞏固、更新與迴路回饋
 
-記憶寫下之後並沒有定案。它要經過一段時間才穩定（鞏固）；再遇到同一個氣味卻沒有獎賞或懲罰時，它會被改寫（消退、再鞏固）。上一節的圖像是單向的：氣味從 KC 流到 MBON，DAN 從旁改寫兩者之間的接點。這些過程卻需要反方向的路：MBON 回頭改變 DAN 的活動。2026-10-25 第二批收錄的五篇（Cohn 2015、Ichinose 2015、Aso 2016、Felsenberg 2017、Felsenberg 2018）大多落在這裡。2026-11-30 收錄的 Francés 2026 從完全不同的方向切進這一節：嫌惡制約的果蠅整場都吃得飽飽的，但牠的長期記憶要成形，**必須在訓練後幾小時內吃東西**，而且腦中一組偵測果糖的神經元必須正在「感覺得到」的狀態——間隔訓練本身會把這組感測器從「吃飽」切回「飢餓」。這是本庫第一個把鞏固的必要條件放在蕈狀體以外的來源。2026-10-26 收錄的 Tully 1985 提供了最早的行為資料：學會之後只聞氣味、不再挨電（消退），要 20 輪（約 1 小時）才讓分數減半；先學「甲是壞的」再學「乙是壞的」，學習分數（0＝沒學到、1＝全部躲開被電的氣味）只有 0.26（單學一次約 0.89），果蠅只略偏向較近的那一次。
+記憶寫下之後並沒有定案。它要經過一段時間才穩定（鞏固）；再遇到同一個氣味卻沒有獎賞或懲罰時，它會被改寫（消退、再鞏固）。上一節的圖像是單向的：氣味從 KC 流到 MBON，DAN 從旁改寫兩者之間的接點。這些過程卻需要反方向的路：MBON 回頭改變 DAN 的活動。2026-10-25 第二批收錄的五篇（Cohn 2015、Ichinose 2015、Aso 2016、Felsenberg 2017、Felsenberg 2018）大多落在這裡。2026-11-30 收錄的 Francés 2026 從完全不同的方向切進這一節：嫌惡制約的果蠅整場都吃得飽飽的，但牠的長期記憶要成形，**必須在訓練後幾小時內吃東西**，而且腦中一組偵測果糖的神經元必須正在「感覺得到」的狀態——間隔訓練本身會把這組感測器從「吃飽」切回「飢餓」。這是本庫第一個把鞏固的必要條件放在蕈狀體以外的來源。同一天收錄的 Yan 2026 從另一個方向補上這一節：訓練後那幾個小時裡，α1 格的獎賞多巴胺神經元**活動量太高或太低都會讓隔天的記憶壞掉**，而它影響記憶的途徑據作者主張是先影響睡眠——這是本庫第一篇以睡眠為核心變數的來源（Aso 2014b 曾在篩選中量過睡眠，但那只是該篇八種作業之一），也是第一次有來源測出 α1 的多巴胺神經元對 DPM 是**抑制**。2026-10-26 收錄的 Tully 1985 提供了最早的行為資料：學會之後只聞氣味、不再挨電（消退），要 20 輪（約 1 小時）才讓分數減半；先學「甲是壞的」再學「乙是壞的」，學習分數（0＝沒學到、1＝全部躲開被電的氣味）只有 0.26（單學一次約 0.89），果蠅只略偏向較近的那一次。
 
 ### [[t-memory-updating]]｜記憶怎麼被改寫：消退、再鞏固與新舊記憶並存
 
@@ -76,7 +76,7 @@
 
 - 概念：[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-p2x2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-alpha2sc]]
-- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-li-2020-mb-connectome]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-li-2020-mb-connectome]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
 
 
 ### [[t-mbon-to-action]]｜學到的價值怎麼變成動作：MBON 下游的讀出
@@ -136,6 +136,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-kir2-1]]：讓神經元難以放電的鉀通道，用來長期靜音一群細胞；它關的是放電，不是傳遞物質的釋放
 - [[e-dumb2]]：多巴胺受體 DopR 的無效突變，插入片段帶 UAS，所以同一個等位基因既是突變、又能被叫回來表現
 - [[e-shibire-ts]]：升溫時暫時阻斷神經元輸出的工具，用來問「哪段時間需要哪群神經元」
+- [[e-mb310c]]、[[e-c316-gal4]]：兩條分別用來只操作 MBON-α1 與 DPM 的品系。c316 本身還會標到蕈狀體本體與眼睛，所以實際使用常要再加兩個 GAL80 把那些細胞扣掉
 - [[e-t-maze]]、[[e-olfactory-arena]]：兩種量果蠅氣味偏好的行為裝置；T 迷宮的古典制約版本來自 Tully 1985
 - [[e-color-conditioning-arena]]：四象限顏色制約場地，地板同時是螢幕與透明的電擊格柵，讓顏色制約能用與氣味制約相同的懲罰
 - [[c-ex-vivo-explant]]、[[c-whole-cell-patch-clamp]]：取出整顆腦做實驗、以電極記錄單顆神經元的兩種方法
@@ -184,6 +185,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-kaldun-2025-dop1r2-memory-phases]] — Kaldun et al., *eLife*：細胞專一剔除多巴胺受體 Dop1R2，較晚的記憶在 α/β、α′/β′ 葉需要它 · 2026-11-13
 - [[s-minnick-2026-untrained-connectome]] — Minnick et al., *arXiv* 預印本：把整份果蠅連結體原樣跑成脈衝網路並放進模擬身體；蕈狀體的學習讓趨近變成躲避，但原樣網路的 Kenyon 細胞不依賴氣味，那個學習並非聯結式 · 2026-11-12
 - [[s-frances-2026-sugar-sensor-ltm]] — Francés et al., *Nature*：嫌惡學習的長期記憶要靠「吃」來授權——間隔訓練把腦內果糖感測神經元騙回飢餓狀態，訓練後進食才放出糖蛋白激素 Gpa2–Gpb5，由蕈狀體 α/β 葉的 Lgr1 接住；同一條路也讓吃飽的果蠅變得愛吃糖 · 2026-11-30
+- [[s-yan-2026-pam-dpm-sleep-ltm]] — Yan et al., *eLife*：訓練後那幾小時裡，α1 格的獎賞多巴胺神經元直接抑制一對遍布蕈狀體的 DPM 神經元；活動量太高或太低都讓隔天的記憶壞掉，作者主張途徑是睡眠被切碎，並以促眠藥救回記憶。本庫第一篇以睡眠為核心變數的來源，但它的記憶與睡眠量在不同果蠅上（連性別都不同），而且自己的資料裡有五組操作讓兩者脫鉤 · 2026-11-30
 
 ---
 

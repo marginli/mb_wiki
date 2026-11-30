@@ -20,7 +20,7 @@ confidence: medium
 
 ## 是什麼
 
-**hemibrain 是一份以電顯重建的成年果蠅半腦連結體（Scheffer et al. 2020），經 neuPrint 網站查詢。** 庫內七篇用它：兩篇模型拿它定接線或分區，三篇拿它找實驗中的細胞彼此怎麼接，一篇**只拿它當第二隻腦的對照**，還有一篇**以這份資料集本身為研究對象**（[[s-li-2020-mb-connectome]]，見下表）。它只涵蓋半邊中央腦（Minnick 2026 的說明），而且庫內兩篇（Aso 2023、Yamada 2023）只用右半腦，Yamada 2023 的理由是左半腦重建不完整。Aso 2014a 寫成時它還不存在，該篇來源頁只在限制中提到「要到 2020 年的 hemibrain 才能回答哪些重疊是真突觸」，沒有使用。
+**hemibrain 是一份以電顯重建的成年果蠅半腦連結體（Scheffer et al. 2020），經 neuPrint 網站查詢。** 庫內八篇用它：兩篇模型拿它定接線或分區，四篇拿它找實驗中的細胞彼此怎麼接，一篇**只拿它當第二隻腦的對照**，還有一篇**以這份資料集本身為研究對象**（[[s-li-2020-mb-connectome]]，見下表）。它只涵蓋半邊中央腦（Minnick 2026 的說明），而且庫內兩篇（Aso 2023、Yamada 2023）只用右半腦，Yamada 2023 的理由是左半腦重建不完整。Aso 2014a 寫成時它還不存在，該篇來源頁只在限制中提到「要到 2020 年的 hemibrain 才能回答哪些重疊是真突觸」，沒有使用。
 
 ## 版本與規模
 
@@ -47,6 +47,7 @@ confidence: medium
 | [[s-minnick-2026-untrained-connectome]] | 借用 hemibrain 的區室圖，決定 BANC 模型中哪些 KC→MBON 連結可塑 | 可塑的是嫌惡區室的 8,377 條（MBON11–14、16–20、23、25、28、30、32–35，共 50 顆） |
 | [[s-li-2020-mb-connectome]] | **本庫唯一一篇以這份資料集本身為研究對象的來源**（其餘六篇都是拿它當工具查某條線在不在）。把 hemibrain:v1.1 裡與蕈狀體有關的那一整塊撈出來重新分型、數連結，並自陳資料的缺陷 | 整份資料集約 22,500 顆神經元；KC 重分成 14 個亞型共 1,927 顆（[[e-kenyon-cell]]）；MBON 從 22 型改成 34 型（[[e-mbon]]）；15 個區室底下有 40 個 DAN 亞型／功能群（[[c-mb-compartment]]）；MBON 下游約 1,550 顆、其中約 600 顆收兩型以上 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 本庫**第一篇把 hemibrain 當對照、而非主資料集**的來源。主資料是 FlyWire 全腦；hemibrain 用來檢查「主要視覺輸入在第二隻腦裡是不是同一批」 | 66% 的 VPN／LVIN 找到 NBLAST > 0.5 的對應（⚠️ 此比例與該篇圖 7A 的直方圖對不上，見該頁問題與限制第 8 條）；兩份資料的突觸數「高度相關」但**論文沒給相關係數或 p 值**；hemibrain 的 KCγ-d 只有 99 顆，FlyWire 右半腦有 148 顆 |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 只當工具：查 PAM-α1 與 DPM 之間的突觸連結，並以 NeuPrint 產生 3D 圖與桑基圖（圖 8A）；**版本號未寫** | 右半腦 **14 顆** PAM-α1 接到右側 DPM，逐顆突觸數正文列出 11、12、13、12、16、16、12、17、21、17（⚠️ 只有 10 個數字對 14 顆）；5 顆對左側 DPM 只有 1 個突觸、1 顆有 4 個。**14 這個數字與本庫既有的 7（Yamada 2023 讀自 hemibrain）牴觸**，見 [[syn-contradictions]] 1.18 |
 
 ## 已知的問題
 
@@ -67,5 +68,5 @@ confidence: medium
 - 細胞：[[e-mbon-alpha1]]、[[e-mbon-gamma1pedc]]、[[e-kenyon-cell]]、[[e-apl-neuron]]、[[e-dpm-neuron]]
 - 概念：[[c-second-order-conditioning]]、[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-li-2020-mb-connectome]]（**以這份資料集本身為研究對象**）、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]（當對照資料集）、[[s-aso-2014-mb-architecture]]（只提及）
+- 來源：[[s-li-2020-mb-connectome]]（**以這份資料集本身為研究對象**）、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]（當對照資料集）、[[s-aso-2014-mb-architecture]]（只提及）、[[s-yan-2026-pam-dpm-sleep-ltm]]
 - 待開頁面：`e-banc`、[[e-flywire]]（[[e-fafb]]、[[e-neuprint]]、[[c-neurotransmitter-prediction]] 已開頁，移到上面各列）

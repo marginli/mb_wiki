@@ -503,7 +503,7 @@ hemibrain 的版本號本篇沒寫（？待查）；方法只說取自 neuPrint 
 - 來源：[[s-aso-2014-mbon-valence]]（價值平衡、MBON 活化的相加效應）、[[s-aso-2016-dan-cell-type-rules]]（同一競技場、α1 學得慢）、[[s-ichinose-2015-reward-recurrent-circuit]]（MBON-α1 的另一個下游）、[[s-huang-2024-dopamine-memory-dynamics]]（MBON-α3 的長期改變）、[[s-handler-2019-dopamine-receptor-timing]]（同樣以迎風位移讀記憶）
 - 矛盾：[[syn-contradictions]] 1.5（R58E02-LexA 標到的範圍；本篇提供新的一筆描述）
 - 2026-11-13 第一批整合時補上的連結 — 新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
-- 待開頁面：[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、`e-mb310c`、[[e-mcfo]]、[[e-hemibrain]]、`e-upwind-neurons`（UpWiN；目前與本篇一對一，不另開）、`c-valence-balance-model`（價值平衡模型）、`c-upwind-locomotion`（迎風移動／循風趨性的行為讀數）、`e-lateral-horn`、`e-smp108`、[[c-appetitive-memory]]
+- 待開頁面：[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mb310c]]、[[e-mcfo]]、[[e-hemibrain]]、`e-upwind-neurons`（UpWiN；目前與本篇一對一，不另開）、`c-valence-balance-model`（價值平衡模型）、`c-upwind-locomotion`（迎風移動／循風趨性的行為讀數）、`e-lateral-horn`、`e-smp108`、[[c-appetitive-memory]]
 
 ## 出處
 

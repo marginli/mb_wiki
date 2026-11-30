@@ -1,7 +1,7 @@
 ---
 title: 記憶鞏固與再鞏固（memory consolidation and reconsolidation）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像追蹤 MBON 放電改變的持續時間（5 分鐘到 24 小時）；問短期區室（γ1pedc）與長期區室（α3）怎麼互動 | MBON-γ1pedc>α/β 對 CS+ 的改變不到 1 小時消失，MBON-α3 的改變持續 24 小時以上；訓練時讓 γ1pedc 的 MBON 持續放電 → 5 分鐘記憶正常、3 小時記憶消失。作者主張記憶**不是從短期區「轉移」到長期區**，而是短期區的改變減弱了對 PPL1-α3 的抑制，打開長期區在訓練期間的寫入閘門。※ 推論：這為 Aso 2016「各區室平行、獨立進行」的說法加了一個條件——區室之間經由 MBON→DAN 回饋相連（Huang 摘要的用語是「共享回饋連結的平行學習單元」） |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 以 CRISPR 條件式剔除 Dop1R2，分別在全蕈狀體、γ、α/β、α′/β′ 葉，測 0、2、24 小時記憶；嫌惡 24 小時用六循環間隔訓練（引 Tully et al. 1994），獎賞用一次訓練（引 Krashes & Waddell 2008） | α/β 與 α′/β′ 葉的 Dop1R2 為 2 與 24 小時記憶所必需，γ 葉不需要。「LTM」只由時間點（24 小時）定義，沒有做蛋白質合成抑制或冷休克的檢驗 |
 | [[s-frances-2026-sugar-sensor-ltm]] | 以 Shi^ts^ 在訓練後 0–3、3–6、6–9 h 阻斷腦內 Gr43a 果糖感測神經元，並交叉操控「這段時間有沒有食物」；另單純禁食（無基因操作）、或以 TrpA1 強迫感測器活動 | 鞏固的時間窗是訓練後約 0–3 h，**但真正的變數是「果蠅開始進食時感測器能不能工作」**：同樣阻斷 3 h，期間禁食則記憶正常，期間有食物則記憶全毀。單純持續禁食也毀掉間隔訓練的 24 h 記憶（集中訓練的不受影響）。**這是庫內第一個把鞏固的必要條件放在蕈狀體以外、而且是感覺／內分泌性質的來源** |
+| [[s-yan-2026-pam-dpm-sleep-ltm]] | 以 dTrpA1 活化 1 h 或 shi^ts1^ 阻斷 2.5 h，在訓練後操作 PAM 群、PAM-α1、DPM、MBON-α1；另以藥物（THIP）在同一時間窗補回睡眠 | 鞏固期需要的是**基礎活動量的維持**：同一群 PAM-α1 活化與阻斷都傷 24 h 記憶。作者主張鞏固的中介是睡眠，而**本庫整理論文自己的 13 組操作後發現有 5 組睡眠與記憶脫鉤**（見該來源頁的對照表）。訓練前與訓練中阻斷 DPM 不傷記憶，訓練後阻斷才傷，是乾淨的「鞏固期專一」證據 |
 
 > 數值見 [[numbers]]；鞏固、再鞏固與消退在記憶更新中的關係見 [[t-memory-updating]]，迴路回饋見 [[t-mbon-dan-feedback]]。
 
@@ -67,4 +68,4 @@ confidence: medium
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]
 - 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-pam-alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-dopamine-receptor]]
-- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]
+- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
