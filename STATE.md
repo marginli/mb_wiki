@@ -21,7 +21,7 @@
 - 規模 127 頁（來源 31、主題 8、概念 24、實體 62、綜述 2）。收工檢查全綠：`scan.py` 異常 0、`links.py` 壞連結 0／孤兒頁 0、git 內無 PDF。
 
 ## 下一步
-- **剩 12 篇未收錄（2026-11-30 三篇收完時）**，由每日排程每天收 3 篇。依排程規則（登記日期早的先，同日則發表年份新的先），明天的第一篇是 2026-11-13 登記的 *Forgotten memory storage and retrieval in Drosophila*（*Nat Commun* 2023）或同批的 2023 年論文；2026-11-30 登記的四篇（PLOS Biology 的老化記憶泛化、Neuron 2015 的 MBON 活性、Hige 2015b、Caron 2013）排在其後。*Creating true and false memories from forgotten information* **卡在「處理中」**（見「等你決定」第 7 項），排程不會自動再挑它。Hige 2015b（*Plasticity-driven individualization…*）收錄後可直接對照矛盾頁 3.30；Haynes 2015（*A single pair of neurons links sleep to memory consolidation*）收錄後可直接對照本次 Yan 2026 的 DPM 睡眠結果。
+- **剩 12 篇未收錄（2026-11-30 三篇收完時）**，由每日排程每天收 3 篇。依排程規則（登記日期早的先，同日則發表年份新的先），明天的第一篇是 2026-11-13 登記的 *Forgotten memory storage and retrieval in Drosophila*（*Nat Commun* 2023）或同批的 2023 年論文；2026-11-30 登記的四篇（PLOS Biology 的老化記憶泛化、Neuron 2015 的 MBON 活性、Hige 2015b、Caron 2013）排在其後。*Creating true and false memories from forgotten information* 兩次被安全機制擋下，**11-30 使用者決定暫時擱置**（`intake.md` 標不收錄，重新考慮的條件寫在判定紀錄；草稿在 `.cache/yang2026_stage/`）。Hige 2015b（*Plasticity-driven individualization…*）收錄後可直接對照矛盾頁 3.30；Haynes 2015（*A single pair of neurons links sleep to memory consolidation*）收錄後可直接對照本次 Yan 2026 的 DPM 睡眠結果。
 - 可做但還沒開始的：(a) **主題頁（`t-`）還沒跑過冷讀**，這次的批次只做來源頁的兩節；最值得先跑的是 `t-visual-learning-circuits` 與 `t-stereotypy-to-individualization`；(b) 把全庫累積的 ⚠️ 與 `？待查` 整理成一份待查表。
 
 ## 等你決定
@@ -32,9 +32,6 @@
 5. **補充資料全面缺口，Li 2020 最嚴重**：53 處被正文引用的 figure supplement、33 支影片、兩個 Supplementary file 全部未取得（本機 PDF 只印標題）。影響最大的是矛盾 1.15 的一側（Figure 10—video 1）與 credit assignment 的唯一數據（Figure 27—figure supplement 4）。本篇是 CC BY，可以合法下載。要我去抓，還是你手動下載？
 6. **兩件小事，動不動由你決定**：Felsenberg 2017 表 1 的氣味呈現長度是 `？待查`，可以靠兩步推論補上，但本庫規則是「標了就不要填」，要不要破例？Tully 圖 9B 登記的 96 經重新量測更接近 93，差異已記在 `numbers.md`、登記值未動，要不要改？
 
-7. **2026-11-30 第 2 篇收錄時被安全機制擋下的那一篇要怎麼處理？**（由當天的排程回報轉入）
-   - 問題：*Creating true and false memories from forgotten information in Drosophila*（Yang et al. 2026, *Nat Neurosci*）在抽取、看圖、裁圖都完成之後，有一次回應被 Anthropic 的安全分類器中止。依規則不繞過、不重送，該篇停在 `處理中`，排程之後不會再自動挑它。裁好的圖仍在 `.cache/` 裡。
-   - 選項：(a) 由你在有人看著的對話裡叫 Claude 續做（從寫來源頁開始，中斷筆記一律當待驗證）；(b) 改回 `待處理` 讓排程再試一次；(c) 標 `不收錄`（暫時擱置）並寫明重新考慮的條件。
-   - 建議：(a)。該篇在範圍內、是 CC BY，而且直接接到 [[t-memory-updating]] 與兩個 MBON／DAN 實體頁。
+7. ~~被安全機制擋下的 Yang 2026~~ **已解決（11-30）**：使用者決定暫時擱置，`intake.md` 改標不收錄並寫明重新考慮的條件。
 
 ## 背景工作紀錄（自動寫入，保留最近 10 筆）

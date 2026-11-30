@@ -85,7 +85,7 @@ python3 tools/scan.py --todo   # 只印待處理的檔名，一行一個
 | `2023-Forgotten memory storage and retrieval in Drosophila.pdf` | 待處理 | — | — | 2026-11-13 | doi:10.1038/s41467-023-42753-x。2026-11-13 由 Claude 依使用者要求自 learning_memory_fly.docx 參考文獻下載（合法免費全文）；第二批，待使用者排定 |
 | `2023-Hierarchical architecture of dopaminergic circuits enables second-order conditioning in Drosophila.pdf` | 已收錄 | [[s-yamada-2023-second-order-conditioning]] | 學習的訊號機制；記憶寫入之後 | 2026-11-13 | doi:10.7554/eLife.79042。依使用者要求自 learning_memory_fly.docx 參考文獻下載。補充資料（figure supplement、補充檔、Source Data）未取得。**冷讀未做**：使用者 2026-11-13 決定本批跳過冷讀（先前冷讀被安全機制中斷）；Dylla、Mao、Kaldun 三篇已併入中斷前完成的部分改寫 |
 | `2026-Brief disruption of activity in a subset of dopaminergic neurons during consolidation impairs long-term memory by fragmenting sleep.pdf` | 已收錄 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 記憶寫入之後（`mb-memory-dynamics`） | 2026-11-13 | doi:10.7554/eLife.104862；*eLife* 14:RP104862，正式版 2026-09-23；授權 CC BY；PMC13600697。2026-11-13 由 Claude 依使用者要求自 learning_memory_fly.docx 參考文獻下載（合法免費全文）；第二批。**補充資料（Supplementary files 1–4 與三張 figure supplement）未取得**；Dryad 資料集 doi:10.5061/dryad.ghx3ffc50 未下載。2026-11-30 收錄（每日自動）。冷讀未做；驗收輪 2 輪（每日自動 2026-11-30） |
-| `2026-Creating true and false memories from forgotten information in Drosophila.pdf` | 處理中 | — | — | 2026-11-13 | doi:10.1038/s41593-026-02381-2。**被擋（2026-11-30）：停在抽取與看圖完成、裁圖完成（`.cache/` 內），尚未寫來源頁；回應被 Anthropic 安全分類器中止，依規則不重送，等使用者處理。** 2026-11-13 由 Claude 依使用者要求自 learning_memory_fly.docx 參考文獻下載（合法免費全文）；第二批，待使用者排定 |
+| `2026-Creating true and false memories from forgotten information in Drosophila.pdf` | 不收錄 | — | — | 2026-11-13 | doi:10.1038/s41593-026-02381-2。**暫時擱置（2026-11-30 使用者決定）**：收錄時兩次被 Anthropic 安全分類器中止（2026-11-30 早上排程檢查裁圖時、中午續做寫來源頁時），依規則不繞過、不重送。未驗收的來源頁草稿與筆記在 `.cache/yang2026_stage/`（經過見其中 `STATUS.txt`）。理由與重新考慮的條件見下方「不收錄的判定紀錄」。2026-11-13 由 Claude 依使用者要求自 learning_memory_fly.docx 參考文獻下載（合法免費全文） |
 | `2026-Aberrant dopaminergic activity during consolidation causes age-related memory generalization in Drosophila.pdf` | 待處理 | — | — | 2026-11-30 | 2026-11-30 每日找文自動下載（mb_daily_report）；doi:10.1371/journal.pbio.3003752；授權：CC BY（© 2026 Matsuno et al.，PDF 首頁版權聲明）；全文來源：PLOS Biology 出版社 PDF（https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003752）；PLoS Biol 24(4): e3003752，2026-04-01 發表，PDF 23 頁；補充資料未下載 |
 | `2015-Activity of Defined Mushroom Body Output Neurons Underlies Learned Olfactory Behavior in Drosophila.pdf` | 待處理 | — | — | 2026-11-30 | 2026-11-30 每日找文自動下載（mb_daily_report）；doi:10.1016/j.neuron.2015.03.025；授權：CC BY 4.0（PDF 首頁「open access article under the CC BY license」）；全文來源：牛津大學典藏庫 ORA 出版社版（https://ora.ox.ac.uk/objects/uuid:230535e1-6c8a-4aff-ad31-de389e006335），另有 PMC4416108；Neuron 86:417–427，PDF 12 頁；**補充資料（8 張補充圖、3 部影片）未下載** |
 | `2015-Plasticity-driven individualization of olfactory coding in mushroom body output neurons.pdf` | 待處理 | — | — | 2026-11-30 | Hige, Aso, Rubin & Turner 2015, *Nature* 526:258–262, doi:10.1038/nature15396。NIH PMC 作者稿（PMC4860018），29 頁，© Springer Nature。2026-11-30 使用者手動自 PMC 下載（自動下載被反機器人驗證擋下）。mb_wiki STATE「等你決定」第 4 項點名的一手來源（個體化）。注意：與已收錄的 Hige 2015 *Neuron*（異突觸可塑性）是不同篇 |
@@ -104,6 +104,12 @@ bioRxiv 10.1101/2025.10.09.680999（v2026-10-30 版，CC BY 4.0，84 頁）。�
 使用者 2026-11-12 放入，來源是 Hige 2015 在 PMC 的補充檔（PMC4674068）。`mmc2.pdf`（26 頁）＝正文 15 頁＋補充資料，`mmc1.pdf`（11 頁）＝只有補充資料，全部頁面都落在 `mmc2.pdf` 裡。兩者都和已收錄的 `2015-Heterosynaptic Plasticity…pdf` 同一篇，不另開來源頁。登記時正在收錄 Huang 2024，為了不擴大那次工作的範圍，先登記為不收錄。
 
 **重新考慮的條件**：補寫 [[s-hige-2015-heterosynaptic-plasticity]] 的補充資料（該頁多處「？待查」指向圖 S1–S7）時，改以 `mmc2.pdf` 為本機 PDF，原檔改標不收錄。
+
+### Yang 等 2026，*Nat Neurosci*《Creating true and false memories from forgotten information》（2026-11-30，暫時擱置）
+
+主題在範圍內（遺忘的記憶再被喚起、偽記憶）。2026-11-30 每日排程收錄時，在檢查裁圖的步驟被 Anthropic 安全分類器中止；同日中午依使用者要求續做，寫來源頁到一半再次被中止。兩次都沒有繞過、沒有換寫法重送。留下的東西：`.cache/yang2026_stage/`（morning_notes.md 筆記、274 行未驗收的來源頁草稿、STATUS.txt 經過），不在 git 裡。排程不會再自動挑這篇。
+
+**重新考慮的條件**：使用者自己讀過這篇並提供重點，由 Claude 依重點寫；或使用者明確要求再試一次（改用較新的模型或不同的處理範圍）。
 
 ### learning_memory_fly.docx 參考文獻中範圍外的 7 篇（2026-11-13，使用者決定不收錄，未放入 papers/）
 
