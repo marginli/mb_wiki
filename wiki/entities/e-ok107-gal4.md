@@ -62,4 +62,4 @@ confidence: medium
 - 工具：[[e-gcamp]]、[[e-epac-camp-sensor]]、[[e-dopamine-receptor]]、[[e-kir2-1]]、[[e-gal80ts]]
 - 概念：[[c-mb-compartment]]、[[c-cs-us-timing]]、[[c-coincidence-detection]]
 - 來源：[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]
-- 待開頁面：`e-r13f02`、`e-mb247-dsred`、`e-5htr1b-gal4`、`e-grab-da`
+- 待開頁面：[[e-r13f02]]、`e-mb247-dsred`、`e-5htr1b-gal4`、`e-grab-da`

@@ -34,6 +34,7 @@ confidence: medium
 | [[s-aso-2014-mbon-valence]] | 逐型 MBON 篩檢；**三種不同時程混在同一張總表上** | 2 小時氣味記憶與顏色記憶是**全程阻斷**，作者明說「預期會偵測到任何記憶處理階段的損害」；酒精記憶在訓練與測驗時阻斷（24 小時保留期放在 22–23 °C，低於限制溫度）；**只有 24 小時長期記憶是只在測驗時阻斷**，所以 V2 群（MB052B）那一條是該篇唯一乾淨的「提取」結論。作者在討論承認「仍待證明這些 MBON 的輸出是在提取時短暫需要」 |
 | [[s-felsenberg-2017-re-evaluation]] | 把拆分當**對照**用：主實驗阻斷的是「再暴露」那一段，再另做訓練時與提取時各一組 | 只在 3 小時測驗時阻斷 MB-MV1，偏好照樣表現（PI 約 0.18，對照 0.155／0.16），所以再暴露期阻斷造成的記憶喪失不是讀不出來；訓練時阻斷 MB-MV1，3 小時記憶照樣形成。**這是本庫把時段拆分用得最精準的一次——用它排除替代解釋，而不是用它下主結論** |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 把 PAM-α1（MB299B）的操作分成三段：訓練後 1 h／2.5 h（鞏固）、測驗前 1 h（標為「遺忘」）、測驗當下（提取） | 鞏固期活化或阻斷都傷 24 h 記憶；測驗前 1 h 活化也傷（`*`）；**測驗當下活化（n = 18–23）或阻斷 30 分鐘（n = 9–10）都不影響**。作者據此說 PAM-α1 可能參與主動遺忘、但不是提取所需。本頁提醒：測驗前那一組同時改變了時長與時點，兩者沒有拆開 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | 四段：只在 90 V 訓練時、訓練時加訓練後 3 小時、只在提取階段（輕度再訓練＋測驗），**再把提取階段拆成「再訓練段」與「測驗段」**（兩段相隔約 15 分鐘） | KCαβ 四段都必要；KCγ 只在訓練與早期必要、提取時不必要；MBON-α3 早期與提取兩段都必要；**PPL1-α3 在早期是必要的（阻斷會毀掉記憶），在再訓練段阻斷反而使分數由約 17 升到約 27（p ＝ 0.0269），在測驗段阻斷則無效**。這是庫內把提取拆得最細的一次——同一型神經元在相隔十五分鐘的兩段裡一段有作用、一段沒有 |
 
 數值見 [[numbers]]。
 
@@ -52,5 +53,6 @@ confidence: medium
 - 概念：[[c-memory-consolidation]]、[[c-performance-index]]、[[c-kc-mbon-plasticity]]
 - 細胞與品系：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mb247-gal4]]、[[e-mb008b]]
 - 主題：[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2014-mbon-valence]]、[[s-felsenberg-2017-re-evaluation]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2014-mbon-valence]]、[[s-felsenberg-2017-re-evaluation]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]
 - 待開頁面：`c-reconsolidation-window`
+

@@ -77,6 +77,7 @@ confidence: medium
 > **[[s-ofstad-2011-visual-place-learning]] 列進了表，但它的指數一個都不是二選一的 PI／LI。** 把它放進來的理由是本頁要處理的正是「同一個詞在不同論文裡的實際用法」，而它提供了一組完全不同的行為讀數（時間佔比、首次進入的象限、綁飛時的朝向）；拿它的數值和其他各篇的 PI 比大小沒有意義。
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 二選一的 PI ＝（CS+ 管隻數 − CS− 管隻數）÷ 總數，但**同一篇裡兩種意義的指數並用**：圖 1–2、4a、4b 是記憶分數（CS+ 對 CS−），圖 3d、3e 是電擊偏好（通電管對不通電管），圖 4c 是蔗糖偏好（糖管對空白管）。前者每個資料點是兩種氣味互換的兩組平均，後三者每次實驗就是一個點，只在組間交替哪一管通電或放糖 | 同一條 y 軸在同一篇裡代表三件事，**圖 3d 的「−0.4」是天真電擊迴避、圖 1b 的「0」是一半果蠅往通電的獎賞氣味跑**。引用本篇任何一個數字時必須連讀數的定義一起寫 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | **one-half PI** ＝（選 CS− 隻數 − 選 CS+ 隻數）÷ 總隻數，最終值為兩個互補實驗（兩種氣味各當一次 CS+）的平均；圖上以 0–60 的百分點尺度呈現 | 嫌惡為正。本篇全部行為結論的讀數。**與本庫多數來源的 0–1 尺度差 100 倍**，引用時要先換算：本篇的「PI ＝ 23」相當於別篇的 0.23 |
 
 ## 引用時的陷阱
 
@@ -112,4 +113,5 @@ confidence: medium
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
 - 來源：本頁的「庫內的用法」表共 22 列（一列一篇）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]
+

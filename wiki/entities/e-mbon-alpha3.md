@@ -46,6 +46,8 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 | [[s-aso-2023-upwind-neurons]] | hemibrain 連結數；MB082C 光活化、全細胞記錄 UpWiN；G0239 光活化、離體鈣成像；單獨活化看迎風 | 2 顆 → SMP354 共 319 個突觸、→ SMP353 共 9 個；活化它讓 11 顆 UpWiN 中 3 顆（7 隻）被興奮，有的強到放電；鈣成像峰值約 0.43（n＝5），與 MBON-α1 同時活化時約 0.04（n＝7），沒有統計檢定（※ 從圖判讀）；MB082C 引發迎風只有未經多重比較校正的星號 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建兩顆的樹突輸入；光遺傳活化同格 DAN（MB630B）看記憶表現與偏好 | 每顆收 948 顆 KC 約 12,800–13,100 個突觸、PPL1-α3 約 450 個（3.4–3.6%）、兩型前饋 MBON 合計約 160 個（MBON-β1>α 約 100、MBON-γ1pedc>α/β 約 60）；測試時活化 PPL1-α3 使 1 天嫌惡記憶的表現變弱，未訓練果蠅偏好活化 PPL1-α3 的光（與 Aso 2014b 直接活化它沒有趨避效果並不一致，見該來源頁第五節第 11 條） |
 
+| [[s-wang-2023-forgotten-memory-retrieval]] | G0239 與 MB082C 驅動 shi^ts^ 分段阻斷；MB082C 驅動 Ricin^CS^ 阻斷蛋白質合成、驅動兩條 *orb* RNAi；G0239 驅動 GCaMP7f 做鈣成像 | 行為：訓練後 3 小時內阻斷（p ＝ 0.0006、<0.0001）、輕度再訓練時阻斷（p ＝ 0.0264）、測驗時阻斷（p ＝ 0.0423）都毀掉「忘掉的記憶」；只在 90 V 訓練時阻斷則不會。分子：在它裡面阻斷蛋白質合成或剔除 *orb* 都毀掉記憶，剔除 *crebB* 不會（對比 KCαβ 相反）。成像：一次 90 V 訓練後 3–4 小時對 CS+ 的鈣訊號高於 CS−（N ＝ 16，p ＝ 0.0036），24 小時與 8 天後都量不到；**輕度再訓練後立刻又出現**（N ＝ 10，p ＝ 0.0005），而 90 V 訓練後不會立刻出現 |
+
 數值見各來源頁與 [[numbers]]。Ichinose 2015（引 Plaçais 2013：它參與獎賞長期記憶的提取）與 Aso 2019（引 Pai 2013、Wu 2017：訓練後 3 小時它需要蛋白質合成）只轉述前人結果，不列入表。[[s-pribbenow-2022-postsynaptic-plasticity]] 研究的是 α′3 的 MBON（MB027B），不是本頁的細胞；它的 α3 指的是受體次單元 nAChR α3，也與本頁無關。
 
 ## 已知的問題
@@ -54,6 +56,7 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 - **「長期改變」裡混有非聯結的成分。** Huang 2024 用嫌惡氣味對訓練時，沒配電擊的 CS− 也一起大幅下降，bias 會低估 CS+ 本身的改變；吸引氣味對在 24 小時已不顯著；48 小時只量了 2 隻。
 - **Huang 2024 的「長期」只到 24 小時、行為只測到 3 小時**，不是蛋白質合成依賴的長期記憶的直接證據。
 - **它與 MBON-α1 在 UpWiN 上「相抵」的證據較弱。** 離體、三組不同基因型的果蠅、無統計；Aso 2023 圖 4A（MB082C）與 4C（G0239）用不同品系活化它。
+- ⚠️ **訓練後它對 CS+ 的反應是變強還是變弱，兩篇相反。** Wang 2023 以鈣成像在一次 90 V 訓練後 3–4 小時量到 CS+ **高於** CS−；Huang 2024 以電壓成像在六回合嫌惡訓練後量到 CS+ 與 CS− 一起**下降**、24 小時才出現負向的 bias。讀數（鈣對放電）、訓練量（一次對六回合）與時間點都不同，本庫不裁決，見 [[syn-contradictions]] 1.21。Wang 2023 自己也引述了文獻中同樣的分歧（Plaçais 2013 等為增強、Jacob & Waddell 2020 為減弱）。
 - **α3 與 α′3 容易混。** Huang 2024 也量了 MBON-α′3m，且該篇正文與圖對 α′3、α′3m 的寫法不一致（⚠️ 單篇自身不一致）；Aso 2014a 圖 16D 曾把「MBON-α′3ap」誤植為「MBON-α3′ap」。引用前先確認是哪一條葉。
 
 ## 相關
@@ -63,5 +66,6 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 - 品系與工具：[[e-split-gal4]]、`e-tnt`、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-hemibrain]]
 - 概念：[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-valence-coding]]、[[c-memory-extinction]]
 - 主題：[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-innate-learned-integration]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]
 - 待開頁面：`e-mb082c`、`e-mb093c`、`e-upwin`
+

@@ -55,9 +55,10 @@ confidence: medium
 | [[s-felsenberg-2017-re-evaluation]] | shi^ts1 | 糖獎賞記憶再聞 CS+ 時阻斷：消退被部分擋住（PI 約 0.13，見該來源頁 3.1 節）；再聞 CS− 時阻斷：記憶喪失 |
 | [[s-felsenberg-2018-memory-extinction]] | Shi^ts1 | 嫌惡記憶再暴露期間阻斷：消退照常（圖 1D） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | pAce（電壓指示劑） | 電壓成像量 PPL1 各型的單次放電；三型在影像中分得開，是因為它們支配不同區室（圖 1b）。各型實際用哪個品系量，在延伸表 1，未印出（？待查） |
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光連續抑制） | **測驗期間**抑制 PPL1，量天真的電擊迴避（沒有訓練、沒有氣味）：偏好指數由約 −0.41 升到約 −0.26（n ＝ 16，※ 從圖 3e 判讀）。⚠️ **與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 牴觸**：該篇以 shibire^ts1^ 阻斷同一條品系時，天生電擊迴避完全正常（表 1：−0.382 對 −0.385／−0.429），見 [[syn-contradictions]] 1.20 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | shi^ts^ | 在 90 V 訓練時加訓練後 3 小時阻斷這四型 PPL1，八天後叫不回「忘掉的記憶」（p ＝ 0.0468，補充圖 2b）；同一組實驗阻斷 PAM 群（[[e-r58e02]]）則無影響。該篇另以單型品系 MB630B 指認出其中的 PPL1-α3（見 [[e-ppl1-alpha3]]） |
 
 數值見各來源頁與 [[numbers]]。
-| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光連續抑制） | **測驗期間**抑制 PPL1，量天真的電擊迴避（沒有訓練、沒有氣味）：偏好指數由約 −0.41 升到約 −0.26（n ＝ 16，※ 從圖 3e 判讀）。⚠️ **與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 牴觸**：該篇以 shibire^ts1^ 阻斷同一條品系時，天生電擊迴避完全正常（表 1：−0.382 對 −0.385／−0.429），見 [[syn-contradictions]] 1.20 |
 
 ## 已知的問題
 
@@ -74,4 +75,5 @@ confidence: medium
 - 細胞：[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]
 - 工具：[[e-shibire-ts]]、[[e-cschrimson]]、[[e-dtrpa1]]
 - 概念與主題：[[c-memory-extinction]]、[[c-us-substitution]]、[[t-memory-updating]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]（原始發表）、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]（原始發表）、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]
+

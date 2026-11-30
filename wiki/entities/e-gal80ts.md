@@ -43,6 +43,7 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 把 Dop1R2 的條件式剔除（[[e-dopamine-receptor]]）推遲到羽化之後，只做全蕈狀體（[[e-ok107-gal4]]）這一組 | 嫌惡 STM 仍正常、嫌惡 LTM 仍顯著受損（Figure 4—figure supplement 3）。**該圖在本庫未取得的補充資料裡，來源頁只能轉述、標 ？待查** |
 | [[s-ofstad-2011-visual-place-learning]] | 把 [[e-kir2-1]] 的表現推遲到成蟲期，避開發育期；七條 GAL4 品系（3 條蕈狀體、3 條橢球體、1 條對照） | 兩條橢球體品系（R15B07、R28D01）的探測學習指數中位數由 0.485／0.46 掉到 0.065／0.05，蕈狀體品系不受影響（※ 從圖 4g 判讀）。**本篇同時留下一個本庫其他篇沒有的對照資訊：單純把對照組移到 30 °C，指數本身就由 0.51 掉到 0.375（降 26%），所以「30 °C 的灰盒」不是乾淨基線**（論文未討論） |
 | [[s-frances-2026-sugar-sensor-ltm]] | 把多數 RNAi（Gr43a、Gpb5、Gpa2、Lgr1、mAchR-B、TkR99D 等）限制在成蟲期：0–2 日齡成蟲 30.5 °C 三天後才制約 | 排除發育期的影響；這些組都附「不誘發」對照，全部無缺陷。**例外是 FB.5/6 的 ChAT RNAi 與 Shi^ts^（圖 2h、2i），圖上的基因型沒有 Inducible 字樣，※ 推論：那兩組沒有走 TARGET 系統，因此沒有發育期的對照。****敲低幅度以 RT–qPCR 驗證，但那張表（Supplementary Table 5）不在本機 PDF** |
+| [[s-wang-2023-forgotten-memory-retrieval]] | 配 [[e-r13f02]]（全蕈狀體神經元）或泛神經元 Elav，把 *amnesiac*、*radish*、*octβ2R*、*crebA*／*crebB*、*orb* 的 RNAi 與 Rac1^V12^／cdc42^V12^ 的過表現限制在成蟲期；各組的 30 °C 時長不同（訓練前 4 天、8 天，或訓練前 8 天至訓練後 4 天） | **時長本身就是變項，而論文沒有解釋為什麼各組不同**：Rac1^V12^ 表現 8 天、cdc42^V12^ 表現 4 天，兩者的結論卻被並列比較（圖 4e、4f） |
 
 數值見 [[numbers]]。
 
@@ -60,5 +61,6 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 - 品系與工具：[[e-split-gal4]]、[[e-vt1211]]、[[e-ok107-gal4]]、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-kir2-1]]
 - 受體與基因：[[e-dopamine-receptor]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-performance-index]]
-- 來源：[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]；只用非溫度型 GAL80 者：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2014-mb-architecture]]
+- 來源：[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]；只用非溫度型 GAL80 者：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2014-mb-architecture]]、[[s-wang-2023-forgotten-memory-retrieval]]
 - 待開頁面：`c-conditional-knockout`、`e-mb011b`、`e-nachr`、`e-dlg`
+

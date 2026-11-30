@@ -74,6 +74,7 @@ confidence: high
 
 Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小室能反覆訓練與測驗；它的裝置與指標見 [[c-performance-index]]。
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | **本庫第一篇在測驗臂裡放進競爭刺激的來源**：一臂是受訓氣味＋90 V 電擊（銅線圈），另一臂是對照氣味；或一臂是受訓氣味＋空白濾紙，另一臂是對照氣味＋乾燥蔗糖紙 | 訓練：CS− 2 min → 空氣 30 s → CS+ 2 min ＋ US，單一回合。測驗：電擊版在黑暗中 15／30／60 s，食物版在白光下 120 s。電擊 90 V、1.5 s、0.2 Hz。**測驗時長本身是自變數**（迴避隨時間累積），這在庫內其他來源都是固定值 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | 「忘掉的記憶」協定：一次 90 V 訓練（12×1.5 s 直流脈衝、CS+ 60 s、45 s 空氣、再 CS−），八天後以 30 V 做同樣流程的輕度再訓練，接著測驗 2 分鐘 | 每組約 60–100 隻、羽化後 2 日齡；22 °C、70% 相對濕度、暗紅光。**本庫第一篇把同一套 T 迷宮協定用兩種電壓分成「訓練」與「提醒」的來源** |
 
 ## 已知的問題
 
@@ -92,4 +93,5 @@ Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小�
 - 概念：[[c-performance-index]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-cs-us-timing]]、[[c-odor-generalization]]
 - 工具：[[e-shibire-ts]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-kir2-1]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]
+

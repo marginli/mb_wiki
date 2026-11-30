@@ -2,6 +2,20 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-01] ingest | Wang et al. 2023（*Nat Commun*）：「忘掉的記憶」的儲存與提取
+
+每日自動收錄（mb_daily_report）2026-12-01 第 3/3 篇。依每日流程**不做冷讀**，跑驗收輪。
+
+- 新開來源頁 [[s-wang-2023-forgotten-memory-retrieval]]（CC BY 4.0，PMC10630420）；主圖 8 張全收（圖 1–7 取自 PDF 內嵌 300 dpi 原圖，圖 8 為整頁渲染後裁切），補充圖 1–7 已自出版社下載並逐張看過、寫進正文但不放圖。
+- 新開實體頁 [[e-r13f02]]（Vogt 2014、Pribbenow 2022、Yamada 2023、本篇四篇使用，過門檻；同一段增強子以 GAL4、LexA、split-GAL4 的一半三種形式出現）。
+- 改寫主題頁 [[t-memory-updating]]：新增一節「淡掉之後還在不在：一筆『忘掉的記憶』被叫回來」，並在開頭段、「證據有多硬」與「這條線卡在哪」各加一條。
+- 改寫主題頁 [[t-mbon-dan-feedback]]：第四個難題末段新增「同一格的 DAN 也管讀不讀得出來」，並說明為什麼本篇不算進「六種回饋」那張清單。
+- 加列的參考頁共 12 頁：[[e-ppl1-alpha3]]、[[e-mbon-alpha3]]、[[e-mb504b]]、[[e-shibire-ts]]、[[e-gal80ts]]、[[e-gcamp]]、[[e-t-maze]]、[[e-kenyon-cell]]、[[e-dopamine-receptor]]、[[e-mbon-gamma1pedc]]、[[e-r58e02]]、[[c-performance-index]]；另改寫 [[c-memory-consolidation]] 與 [[c-acquisition-vs-retrieval]] 各一列。
+- [[syn-contradictions]]：新增跨來源矛盾 1.21（嫌惡訓練後 MBON-α3 對 CS+ 的反應，本篇的鈣訊號為增強、Huang 2024 的電壓訊號為減弱）、空缺 3.35（「PPL1-α3 壓住提取」的中間步驟沒有人量過），並在單篇自身不一致表加入本篇一列（共 7 項）。
+- [[syn-changelog]]：規模表與「現在的狀態」更新為 34 篇／66 實體／134 頁；戊類更正新增第 156 條（[[e-mb504b]] 的表格列位置錯誤，已修正）。
+- 驗收輪 1 輪：抓到 8 項事實錯誤（含一項否定句錯、一項指稱錯成相反意思）與 2 項我漏掉的論文自身不一致，全部回查原文後改正；更新履歷新增乙類 1 條、戊類 6 條、辛類 1 條。
+- `numbers.md` 新增一節共 38 列；`index.md` 更新規模句、兩條主題的來源行、全部來源與實驗工具清單；`intake.md` 該列改為已收錄。
+
 ## [2026-12-01] ingest | Jovanoski et al. 2023（*Nature*）：不顧電擊與飢餓的獎賞追求
 
 每日自動收錄（mb_daily_report）2026-12-01 第 2/3 篇。依每日流程**不做冷讀**，跑驗收輪。

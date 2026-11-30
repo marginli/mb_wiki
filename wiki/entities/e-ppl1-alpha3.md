@@ -51,6 +51,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | TH 突變（不能合成多巴胺）背景下以光活化（圖 2）；在它裡面異位表現 NOS（圖 4D、4E）；10×1 分鐘間隔訓練測長期記憶的時間歷程（圖 9A） | 幾乎沒有內生 NOS（NOS1 約 2 TPM）。TH 突變下**什麼都學不到**；異位表現 NOS 後，3×1 分鐘訓練就造出正價性記憶（約 +0.18）。正常果蠅 10 次間隔訓練的記憶，0 與 1 小時測不到（約 −0.03）、3 小時才顯著（約 −0.14），維持到 96 小時（約 −0.18）（皆 ※ 從圖判讀） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量單次放電；RNAi 降低它的 GABA-A 受體 RDL 與麩胺酸門控氯通道 GluCl-α；阻斷上游 MBON-γ1pedc>α/β 後量它；模型中的 Dα3 | 自發約 14 次／s；單下電擊（20 V、0.2 s）約 15 → 27；吃糖約 18 → 11；10 秒內 5 下電擊 +11、ACV −4、兩者同時 +6，OCT +4、OCT 加電擊 +14（16 隻，與分別給的相加無顯著差）（皆 ※ 從圖判讀）。6 回合訓練後，它對吸引氣味 CS+ 的反應由下降轉為上升（Mid、5 分鐘時偏差顯著），1 小時回到下降。RNAi 後對五種氣味的雙向編碼被破壞；以 TnT 阻斷 MBON-γ1pedc>α/β 後，訓練不再讓它對 CS+ 上升 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 2 顆（每腦，一同側一對側）；MB630B、MB065B、MB504B 驅動 CsChrimson | 每顆鋪滿 α3，對 706／786 顆 KC 有突觸；收到的 KC 突觸多於送出（2,822＋2,215 對 1,336＋1,646）；緻密核心小泡直徑約 108 nm，α 葉 DAN 中最大；測試時活化使 1 天嫌惡記憶表現變弱（N＝12）；未訓練果蠅偏好活化它的光象限 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | MB630B（另以 MB060B 重現）驅動 shi^ts^，在三個時段分別阻斷：90 V 訓練時、訓練時加訓練後 3 小時、以及八天後輕度再訓練時 | **提取端是負向的**：輕度再訓練時阻斷它，PI 由兩個對照的約 34、31 升到約 50（p ＝ 0.001、0.0001；MB060B 重現，p ＝ 0.0095、0.0040）；把提取階段再拆開後，只有「再訓練段」有效（p ＝ 0.0269），「測驗段」無效。**形成端是正向的**：訓練後 3 小時內阻斷會毀掉這筆記憶（p ＝ 0.0386），單純在訓練時阻斷則不會。全篇沒有記錄過它的活動 |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -64,6 +65,7 @@ confidence: medium
 - **名稱對應是推論。** Mao 2009 稱它「α 葉尖端」型、沒有給舊名；本庫依位置、Huang 2024 的五型名單與 Aso 2014a 表 1 的文獻欄（引 Mao）對到 PPL1-α3。Mao 2009 的單次配對後也沒有看到 Huang 2024 那種對 CS+「由降轉升」。
 - **懲罰是否把它與 γ1pedc、γ2α′1 活化到相近程度，來源說法不一。** Aso 2019 圖 9C 的概念模型引 Mao 2009 的鈣成像，假設懲罰把三型活化到相近程度；Huang 2024 的電壓成像中三型的電擊反應幅度不同（見 [[syn-contradictions]]）。
 - **它沒有能單獨寫入記憶的第二種傳遞物。** Aso 2019：沒有多巴胺時它什麼都寫不進去，與會反轉的 γ1pedc、不反轉的 γ2α′1 都不同；「學得慢」能不能歸因於缺少 NO，該篇沒有直接檢驗。
+- **「它在提取時踩煞車」有兩份方向相合的證據，但沒有任何活動資料。** Takemura 2017 在測驗時**活化**它，一天的嫌惡記憶表現變弱；Wang 2023 在輕度再訓練時**阻斷**它，分數反而超過對照（約 50 對 34）。一加一減指向同一個方向。**但兩篇都只操作、沒有記錄**——它在提取或遺忘期間實際的放電或鈣訊號，本庫沒有任何來源量過（見 [[syn-contradictions]] 3.35）。Wang 2023 的方法節甚至列出了 MB630B > GCaMP7f 的成像參數，全篇卻沒有一張它的成像圖。
 - **MB099C 的組成未定。** 若 Hige 2015 的「四型（含 α3）」對，Aso 2016 圖 2C 中 MB099C 的 4 日記憶可能部分來自它（[[syn-contradictions]] 1.4）。
 
 ## 相關
@@ -74,4 +76,5 @@ confidence: medium
 - 概念：[[c-mb-compartment]]、[[c-spaced-training]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-us-substitution]]
 - 下游：[[s-aso-2023-upwind-neurons]]（α3 格輸出 MBON-α3 興奮迎風神經元 UpWiN，是 α3 長期改變走向行為的一條路；該篇沒有量 PPL1-α3）
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]
+
