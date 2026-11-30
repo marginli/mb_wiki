@@ -1,7 +1,7 @@
 ---
 title: CsChrimson（紅光活化通道）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -60,6 +60,7 @@ confidence: high
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲，而且活化的不是 DAN**：Basin（GMR72F11，當人工懲罰）、各型 MBON（18 型）、CN-33、全部 KC（GMR14H06-LexA）、ORN42b | 以人工懲罰配天生喜歡的氣味做訓練；逐型活化 MBON 判定它推動靠近還是走開；看匯聚神經元活化後的行為效果，以及 KC→匯聚神經元的功能連結（離體加 PTX／MCA 拆開興奮與抑制） |
 | [[s-takemura-2017-alpha-lobe-connectome]] | PAM-α1（MB043C）、PPL1-α3（MB630B）、PPL1-α3＋其他 PPL1（MB065B、MB504B）、PPL1-α′2α2（MB058B）；生理另用 Chrimson-tdTomato 與 ChrimsonR | 行為：以光代替糖寫入獎賞記憶，再於**測試時**給光看記憶表現；未訓練果蠅的光偏好。627 nm、34.9 µW/mm²、1 s 開 1 s 關 × 30 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-GAL4），讀數在 DPM（VT064246-LexA 驅動 GCaMP6f） | 活體鈣成像，630 nm LED、1–2 mW、30 s 2 Hz 脈衝。活化 PAM 使 DPM 鈣下降約 20%（※ 從圖判讀），而且**光熄掉之後還繼續加深**（61–120 s 的統計比 31–60 s 更顯著） |
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 0273-GAL4、R48B04-GAL4、R15A04-GAL80; R48B04-GAL4、R58E02-GAL4、VT006202-GAL4、TH-GAL4 與五條 split-GAL4（MB056B、MB109B、MB312C、MB042B、MB316B） | 代替糖當獎賞：三顆 630 nm LED（700 mA、最大 3 W）、500 Hz、1 ms 脈衝、1.25 V，與 CS+ 氣味同時給 2 分鐘。**另有一個不配氣味的用法**：在無氣味管中只給 120 秒（或 30 秒）光，用來測它對隨後的天真電擊迴避與蔗糖趨近的影響。果蠅在黑暗中餵 1 mM all-trans-retinal 3 天 |
 
 ## 已知的問題
 
@@ -81,4 +82,4 @@ confidence: high
 - 其他操作工具：[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-tnt]]、[[e-p2x2]]
 - 概念：[[c-us-substitution]]、[[c-cs-us-timing]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-ex-vivo-explant]]
 - 主題：[[t-timing-rules]]、[[t-mbon-dan-feedback]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]

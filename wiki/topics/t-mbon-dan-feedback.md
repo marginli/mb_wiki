@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -63,6 +63,8 @@ confidence: medium
 **跨格比同格多得多。** 兩欄裡「只收同格」都是個位數（PPL1 是 0、PAM 是 3），而「只收別格」與「兩者皆有」合計佔了絕大多數。這支持本頁第二、第三、第五個難題的共同形狀（一格的讀者去改別格的助教），而和第一個難題的純同格迴圈恰好相反——**純粹的自我回饋在 15 個區室裡只有一個，就是 α1。**
 
 **這份普查的分寸。** 第一，它是解剖，不是功能：連線存在不等於正常學習時被用上。第二，它只有一隻果蠅、只用右半腦（該篇說左半腦重建不完整）。第三，**DAN 的輸入所在的腦區正是該篇自陳「重建常常遠不完整」的地方**（見 [[e-hemibrain]]），所以這些計數是下限而不是定值。第四，門檻的影響很大：該篇自己報告，上游→DAN 的門檻由 5 個突觸提高到 10，每顆 DAN 的中位上游神經元數就從 **31 掉到 6**。**引用上面任何一個計數，都要連門檻一起引。**
+
+**一個獨立的旁證（2026-12-01）。** [[s-jovanoski-2023-reward-seeking-despite-punishment]] 為了別的目的做了同一份連結體的另一次查詢：它要找出支配 β′2、γ4、γ5 的 86 顆 DAN 的全部**樹突**上游，因此必須先把「在蕈狀體神經氈內以軸突對軸突方式輸入」的神經元排除掉。被排除的 MBON 只有三型：MBON05（γ4>γ1γ2）、MBON11（γ1pedc>α/β）、MBON09（γ3β′1）。**這等於從反面確認了 Li 2020 的普查**——在這三格的範圍內，以軸突—軸突形式回頭的 MBON 是少數而且叫得出名字，其餘的 MBON 回饋走的是樹突那一端。要注意兩件事：這是為了排除而做的清單，不是為了普查，論文沒有報告門檻；而 MBON11（也就是 MVP2／MBON-γ1pedc>α/β）正是第四個難題裡那顆回頭抑制 PPL1-α3 的細胞，它同時也接到獎賞那一群 DAN 的軸突上。
 
 ## 另一條回頭的路：KC 直接接到 DAN
 
@@ -282,10 +284,11 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-mao-2009-dopaminergic-neuron-types]]：早於 Huang 2024 就看到 PPL1 各段對電擊與氣味的偏好不同；單次配對後 10 分鐘沒有看到專屬於配對的改變
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]]：γ、β′ 葉多數格的 DAN 對受訓氣味相對變大，但作者推測來源是 KC→DAN 突觸而非 MBON 回饋（排除法推論，沒有阻斷任何 MBON）
 - [[s-aso-2016-dan-cell-type-rules]]：α1 的記憶不被「只活化 DAN」削弱，作者把它與 α1 迴圈並列，未檢驗因果
+- [[s-jovanoski-2023-reward-seeking-despite-punishment]]：旁證——hemibrain 裡以軸突對軸突方式輸入 β′2／γ4／γ5 DAN 的 MBON 只有三型（MBON05、MBON11、MBON09），是該篇在做上游普查時「排除掉」的清單；另主張 PAM 與 PPL1 之間有行為層次的拮抗，但全篇沒有量過 PPL1 的活動（[[syn-contradictions]] 3.34）
 - [[s-yan-2026-pam-dpm-sleep-ltm]]：α1 的迴圈之外還有一條出口——PAM-α1 直接抑制 DPM；鞏固期的活動量太高或太低都傷 24 h 記憶。另由行為表型推測 PAM-α1 **抑制** MBON-α1，與 Takemura 2017 的電生理相反（[[syn-contradictions]] 1.19）
 - 主題：[[t-memory-updating]]（消退與再鞏固的行為）、[[t-dopamine-to-plasticity]]（多巴胺怎麼變成突觸改變）、[[t-timing-rules]]（氣味與多巴胺的先後）
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
-- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7）；數字：[[numbers]]
+- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34）；數字：[[numbers]]
 - 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、`e-lateral-horn`
 - 其他相關參考頁：[[e-mbon-gamma4]]、[[e-th-gal4]]、[[e-vt1211]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-appetitive-memory]]

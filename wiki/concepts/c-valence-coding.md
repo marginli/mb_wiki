@@ -1,7 +1,7 @@
 ---
 title: 價值編碼（valence coding）
 created: 2026-11-13
-updated: 2026-11-21
+updated: 2026-12-01
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -47,6 +47,8 @@ confidence: medium
 > 參數見 [[numbers]]。
 
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 在**顏色**這個條件刺激上，把獎賞與懲罰的通路分開：阻斷與熱活化兩面各做一次 | PAM 群寫入正價值、PPL1 四型寫入負價值，與嗅覺的分工相同；而且兩者所需的 KC 子集「驚人地相似」（圖 7B 的 γ 葉對兩種價值都必要）。作者據此主張**同一群代表視覺訊息的 KC，其輸出被獎賞或懲罰以不同方向調製**——這是推論，本篇沒有量過任何突觸或 MBON |
+
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 不量神經活動，以行為競爭測價值：讓習得的正價值與先天的負價值（電擊）、先天的需求（飢餓）在 T 迷宮裡直接對打 | 人工活化獎賞 DAN 造出的正價值壓過 90 V 電擊與現成蔗糖；**而且同一個操作還會直接削弱先天的電擊迴避**（無氣味、無學習，只給 120 秒光），所以「價值」在這裡不只是被加總，負價值那一側的處理本身被改變了 |
 
 ## 引用時的陷阱
 

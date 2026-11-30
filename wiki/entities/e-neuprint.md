@@ -1,7 +1,7 @@
 ---
 title: neuPrint 連結體查詢介面（neuPrint）
 created: 2026-11-24
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -38,6 +38,8 @@ confidence: medium
 
 各篇引用的數字見 [[numbers]]。
 
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | hemibrain **v1.2.1**（庫內少數寫出版本號的一篇），以 Python 的 NAVis 1.3.0 查詢；分群用 natverse，網路圖用 Cytoscape 3.9.1，熱圖用 ComplexHeatmap 1.10.2 | 撈出 β′2、γ4、γ5 共 86 顆 DAN 的全部樹突上游（1,996 顆），並以 0.4% 樹突輸入為門檻畫出網路圖。**門檻是掃過 0.1–5%、每 0.1% 一格之後以輪廓法選的**，而集群數目會隨門檻改變 |
+
 ## 引用時的陷阱
 
 1. **「取自 neuPrint」不是出處，版本才是。** 五篇裡只有兩篇寫出版本（v1.1、v1.2.1），兩篇完全沒寫、一篇只給資料集 DOI。**版本是 neuPrint 這一側的標籤，論文不寫就追不回去**，不同版本的突觸數是否可比，庫內沒有來源說過：`？待查`。
@@ -52,5 +54,5 @@ confidence: medium
 - 另一份體積與它的追蹤平台：[[e-fafb]]、[[e-catmaid]]
 - 方法：[[e-nblast]]、[[c-neurotransmitter-prediction]]
 - 細胞：[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]
-- 來源：[[s-li-2020-mb-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-li-2020-mb-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
 - 待開頁面：[[e-flywire]]（2026-11-30 已開頁）、`e-codex`（FlyWire 的查詢介面，與 neuPrint 平行）、`e-natverse`（natverse／`neuprintr` 工具組）

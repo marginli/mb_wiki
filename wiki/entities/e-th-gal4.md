@@ -1,7 +1,7 @@
 ---
 title: TH-GAL4 與 TH＋DDC 驅動（TH-GAL4 and TH/DDC drivers）
 created: 2026-10-25
-updated: 2026-11-21
+updated: 2026-12-01
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -59,6 +59,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | CsChrimson（經 R52H03∩TH 這個 split-GAL4 組合） | 在 TH 突變與正常背景下活化四型 PPL1，比較記憶的價性是否反轉（正常約 −0.4、TH 突變約 +0.45）；TH 本身的突變則用來造出「沒有多巴胺」的背景 |
 
 數值見 [[numbers]]。
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光抑制）與 CsChrimson（紅光活化）；另有 TH-GAL80（扣除版） | 當成 PPL1 的代表：抑制 TH 神經元本身不寫下任何記憶，但與 0273 神經元同時抑制，會抹掉單獨抑制 0273 所寫下的嫌惡記憶（圖 3b）；活化 TH 神經元不影響天真電擊迴避（延伸資料圖 5a）。TH-GAL80 則同時減少 0273-GAL4 在 PAM 與 PAL 群的標記，並削弱獎賞追求（延伸資料圖 2b、2c） |
 
 ## 已知的問題
 
@@ -77,4 +78,4 @@ confidence: medium
 - 品系：[[e-split-gal4]]、[[e-mb504b]]、[[e-r58e02]]
 - 細胞：[[e-dopaminergic-neuron]]
 - 工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-gcamp]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]

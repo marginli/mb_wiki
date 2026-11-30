@@ -1,7 +1,7 @@
 ---
 title: T 迷宮（T-maze）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -73,6 +73,7 @@ confidence: high
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | **※ 推論：本篇從頭到尾沒有命名訓練與測驗的裝置**（`grep -i maze` 全文零命中），只寫了單一回合、蔗糖配氣味 2 分鐘（沿用 Krashes & Waddell 2008）與分數公式；依協定判斷應為 T 迷宮，但本庫不當成事實 | 全篇的記憶讀數只有這一種。分數 ＝ 兩組互換氣味的 PI 平均 × 100。**各張圖之間的遺傳對照基線差到 2–3 倍（約 20 到約 60）**，所以跨圖比較效果量在本篇做不到（本庫稽核） |
 
 Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小室能反覆訓練與測驗；它的裝置與指標見 [[c-performance-index]]。
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | **本庫第一篇在測驗臂裡放進競爭刺激的來源**：一臂是受訓氣味＋90 V 電擊（銅線圈），另一臂是對照氣味；或一臂是受訓氣味＋空白濾紙，另一臂是對照氣味＋乾燥蔗糖紙 | 訓練：CS− 2 min → 空氣 30 s → CS+ 2 min ＋ US，單一回合。測驗：電擊版在黑暗中 15／30／60 s，食物版在白光下 120 s。電擊 90 V、1.5 s、0.2 Hz。**測驗時長本身是自變數**（迴避隨時間累積），這在庫內其他來源都是固定值 |
 
 ## 已知的問題
 
@@ -91,4 +92,4 @@ Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小�
 - 概念：[[c-performance-index]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-cs-us-timing]]、[[c-odor-generalization]]
 - 工具：[[e-shibire-ts]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-kir2-1]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]

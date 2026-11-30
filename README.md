@@ -65,6 +65,7 @@
 - [s-pribbenow-2022-postsynaptic-plasticity](wiki/sources/s-pribbenow-2022-postsynaptic-plasticity.md)：Pribbenow 2022, *eLife*
 - [s-aso-2023-upwind-neurons](wiki/sources/s-aso-2023-upwind-neurons.md)：Aso 2023, *eLife*
 - [s-yamada-2023-second-order-conditioning](wiki/sources/s-yamada-2023-second-order-conditioning.md)：Yamada 2023, *eLife*
+- [s-jovanoski-2023-reward-seeking-despite-punishment](wiki/sources/s-jovanoski-2023-reward-seeking-despite-punishment.md)：Jovanoski et al. 2023, *Nature*
 - [s-ganguly-2024-visual-inputs-to-kc](wiki/sources/s-ganguly-2024-visual-inputs-to-kc.md)：Ganguly, Heckman et al. 2024, *Nature Communications*
 - [s-huang-2024-dopamine-memory-dynamics](wiki/sources/s-huang-2024-dopamine-memory-dynamics.md)：Huang 2024, *Nature*
 - [s-kaldun-2025-dop1r2-memory-phases](wiki/sources/s-kaldun-2025-dop1r2-memory-phases.md)：Kaldun 2025, *eLife*
@@ -122,6 +123,7 @@
 - [e-pam-alpha1](wiki/entities/e-pam-alpha1.md)：PAM-α1 多巴胺神經元（PAM-α1）
 - [e-ppl1-gamma1pedc](wiki/entities/e-ppl1-gamma1pedc.md)：PPL1-γ1pedc 多巴胺神經元（PPL1-γ1pedc, MB-MP1）
 - [e-ppl1-gamma2alpha1](wiki/entities/e-ppl1-gamma2alpha1.md)：PPL1-γ2α′1 多巴胺神經元（PPL1-γ2α′1, MB-MV1）
+- [e-r48b04-gal4](wiki/entities/e-r48b04-gal4.md)：R48B04 驅動品系（R48B04 driver lines）
 - [e-r58e02](wiki/entities/e-r58e02.md)：R58E02 驅動品系（R58E02 driver lines）
 - [e-rutabaga](wiki/entities/e-rutabaga.md)：*rutabaga* 基因與突變株（rutabaga）
 - [e-shibire-ts](wiki/entities/e-shibire-ts.md)：溫度敏感型阻斷工具（shibire^ts1）

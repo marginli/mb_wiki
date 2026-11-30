@@ -2,6 +2,20 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-01] ingest | Jovanoski et al. 2023（*Nature*）：不顧電擊與飢餓的獎賞追求
+
+每日自動收錄（mb_daily_report）2026-12-01 第 2/3 篇。依每日流程**不做冷讀**，跑驗收輪。
+
+- 新開來源頁 [[s-jovanoski-2023-reward-seeking-despite-punishment]]（CC BY 4.0，PMC10632144）；主圖 6 張全收（300 dpi 重繪後裁切），延伸資料圖 1–10 逐張看過、寫進正文未放圖。
+- 新開實體頁 [[e-r48b04-gal4]]（Felsenberg 2018、Yan 2026、本篇三篇使用，過門檻）。
+- 改寫主題頁 [[t-innate-learned-integration]]：新增一節「第二個位置的另一側：獎賞那一群 DAN，以及它對先天行為的作用」，摘要、證據表與「這條線卡在哪」同步（四篇→五篇）。
+- [[t-mbon-dan-feedback]] 的「普查」一節新增旁證：hemibrain 裡以軸突對軸突輸入 β′2／γ4／γ5 DAN 的 MBON 只有三型（MBON05、MBON11、MBON09）。
+- 加列的參考頁共 14 頁：[[e-r58e02]]、[[e-dopaminergic-neuron]]、[[e-cschrimson]]、[[e-gcamp]]（版本表與逐篇表各一列）、[[e-t-maze]]、[[e-th-gal4]]、[[e-mb504b]]、[[e-hemibrain]]、[[e-neuprint]]、[[e-split-gal4]]、[[c-performance-index]]、[[c-appetitive-memory]]、[[c-us-substitution]]、[[c-valence-coding]]。
+- [[syn-contradictions]]：矛盾 1.5 加「2026-12-01 的進展」（本篇給出庫內第一組量化描述：R58E02-GAL4 約 90 顆／約 70%，但量的是 GAL4 版、爭點在 LexA 版，維持未裁決）；新增空缺 **3.34**（獎賞 DAN 壓低 PPL1 的中間那一步沒有人量過）；空缺 3.33 加一行說明本篇未填上它；第二節新增本篇 4 項單篇自身不一致。**新增跨來源矛盾 1.20**（關掉 MB504B 標到的四型 PPL1，天生電擊迴避會不會變弱：本篇以 GtACR1 抑制後變弱，[[s-vogt-2014-shared-visual-olfactory-circuits]] 以 shibire 阻斷同一條品系卻完全正常，而那正是該篇排除混淆的支點）；[[s-vogt-2014-shared-visual-olfactory-circuits]] 的表 1 解讀同步加註。
+- `numbers.md` 新增一節共 34 列；`index.md`（規模句 32→33 篇、64→65 個實體、兩條主題的來源行、全部來源、實驗工具的品系清單）、`README.md`、`intake.md`（改為已收錄）、mb_wiki `STATE.md`、[[syn-changelog]]。
+- **驗收輪 1 輪（新代理讀整頁＋逐張看原圖）抓到 7 項從圖判讀偏掉 0.05–0.11 的數值、1 項過度宣稱（ED 4d 不是個體層級）、1 項否定句範圍過寬（進食指標）、1 項全稱斷言（「跨區室互動全部經過 MBON」）、1 項書目頁碼（356–363 應為 356–365），以及 8 處外行讀者看不懂。全部回查原文（含 300 dpi 放大逐根核對柱高）後成立、已改。** 連帶改寫了一個推論的強度：更正後只有 R48B04 那一組的間接效果是直接抑制 PPL1 的兩倍，另兩組其實相近。更正登記進 [[syn-changelog]]：乙類 1 條、丙類 1 條、丁類 1 條、戊類 1 條、辛類 1 條。
+
+
 ## [2026-12-01] ingest | Basnak et al. 2025（*Nature Neuroscience*）：頭向系統的多模態線索整合與學習
 
 每日自動收錄（mb_daily_report）2026-12-01 第 1/3 篇；使用者 2026-11-30 已下批次指示，skill 第 3 步的停點改為寫回報檔。依每日流程**不做冷讀**，跑驗收輪 2 輪（第 2 輪為定點驗收）。

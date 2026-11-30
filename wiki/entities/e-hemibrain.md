@@ -1,7 +1,7 @@
 ---
 title: hemibrain 連結體資料集（hemibrain）
 created: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -48,6 +48,7 @@ confidence: medium
 | [[s-li-2020-mb-connectome]] | **本庫唯一一篇以這份資料集本身為研究對象的來源**（其餘六篇都是拿它當工具查某條線在不在）。把 hemibrain:v1.1 裡與蕈狀體有關的那一整塊撈出來重新分型、數連結，並自陳資料的缺陷 | 整份資料集約 22,500 顆神經元；KC 重分成 14 個亞型共 1,927 顆（[[e-kenyon-cell]]）；MBON 從 22 型改成 34 型（[[e-mbon]]）；15 個區室底下有 40 個 DAN 亞型／功能群（[[c-mb-compartment]]）；MBON 下游約 1,550 顆、其中約 600 顆收兩型以上 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 本庫**第一篇把 hemibrain 當對照、而非主資料集**的來源。主資料是 FlyWire 全腦；hemibrain 用來檢查「主要視覺輸入在第二隻腦裡是不是同一批」 | 66% 的 VPN／LVIN 找到 NBLAST > 0.5 的對應（⚠️ 此比例與該篇圖 7A 的直方圖對不上，見該頁問題與限制第 8 條）；兩份資料的突觸數「高度相關」但**論文沒給相關係數或 p 值**；hemibrain 的 KCγ-d 只有 99 顆，FlyWire 右半腦有 148 顆 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 只當工具：查 PAM-α1 與 DPM 之間的突觸連結，並以 NeuPrint 產生 3D 圖與桑基圖（圖 8A）；**版本號未寫** | 右半腦 **14 顆** PAM-α1 接到右側 DPM，逐顆突觸數正文列出 11、12、13、12、16、16、12、17、21、17（⚠️ 只有 10 個數字對 14 顆）；5 顆對左側 DPM 只有 1 個突觸、1 顆有 4 個。**14 這個數字與本庫既有的 7（Yamada 2023 讀自 hemibrain）牴觸**，見 [[syn-contradictions]] 1.18 |
+| [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 只當工具，但**版本號寫得最清楚的一篇**（v1.2.1）：撈出 β′2（PAM02、PAM05、PAM06）、γ4（PAM08）、γ4<γ1γ2（PAM07）、γ5（PAM01）、γ5β′2a（PAM15）共 86 顆 DAN 的全部樹突上游 | 1,996 顆上游神經元（已排除 KC、其他 PAM、PPL、APL、DPM 與三型提供軸突對軸突輸入的 MBON：MBON05、MBON11、MBON09），其中 1,718 顆連到 β′2 或 γ4。上游集群只連一格的占多數（40 群只連 β′2、8 群只連 γ4、33 群只連 γ5），同時連 β′2 與 γ4 的只有 24 群、其中只有 2 群是 SEZ 輸出神經元。**全部落在葉外，屬於本頁下一節所說要打折的那一類** |
 
 ## 已知的問題
 
@@ -68,5 +69,5 @@ confidence: medium
 - 細胞：[[e-mbon-alpha1]]、[[e-mbon-gamma1pedc]]、[[e-kenyon-cell]]、[[e-apl-neuron]]、[[e-dpm-neuron]]
 - 概念：[[c-second-order-conditioning]]、[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-li-2020-mb-connectome]]（**以這份資料集本身為研究對象**）、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]（當對照資料集）、[[s-aso-2014-mb-architecture]]（只提及）、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-li-2020-mb-connectome]]（**以這份資料集本身為研究對象**）、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]（當對照資料集）、[[s-aso-2014-mb-architecture]]（只提及）、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
 - 待開頁面：`e-banc`、[[e-flywire]]（[[e-fafb]]、[[e-neuprint]]、[[c-neurotransmitter-prediction]] 已開頁，移到上面各列）
