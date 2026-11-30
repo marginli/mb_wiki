@@ -1,7 +1,7 @@
 ---
 title: FAFB 全腦電顯影像體積（FAFB）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -19,7 +19,7 @@ confidence: medium
 
 ## 是什麼
 
-**FAFB 是一份影像，不是一份連結體。** 它涵蓋一整顆成年雌果蠅的腦（含兩側視葉），但影像本身不告訴你哪一團像素是哪顆神經元——要用就得先追蹤。庫內四篇用到它，而**四篇用的是三個完全不同的層次**：直接在原始影像上人工追蹤幾顆神經元（[[s-felsenberg-2018-memory-extinction]]）、拿它當 [[e-hemibrain]] 查不到的東西的跨資料集對照（[[s-li-2020-mb-connectome]]）、以及把它當成某個演算法的訓練或套用體積（[[s-yamada-2023-second-order-conditioning]]、[[s-ganguly-2024-visual-inputs-to-kc]]）。
+**FAFB 是一份影像，不是一份連結體。** 它涵蓋一整顆成年雌果蠅的腦（含兩側視葉），但影像本身不告訴你哪一團像素是哪顆神經元——要用就得先追蹤。庫內五篇用到它，而**五篇用的是四個完全不同的層次**：直接在原始影像上人工追蹤幾顆神經元（[[s-felsenberg-2018-memory-extinction]]）、拿它當 [[e-hemibrain]] 查不到的東西的跨資料集對照（[[s-li-2020-mb-connectome]]）、把它當成某個演算法的訓練或套用體積（[[s-yamada-2023-second-order-conditioning]]、[[s-ganguly-2024-visual-inputs-to-kc]]），以及經 [[e-flywire]] 當成現成的查詢資料庫、只為了確認某兩型細胞之間有沒有突觸（[[s-frances-2026-sugar-sensor-ltm]]）。
 
 **對本庫而言，FAFB 最重要的身分是「hemibrain 的補丁」。** hemibrain 只有半邊中央腦，沒有重建視葉的髓質，食道下區（SEZ）也不在體積內；這兩塊的缺口都由 FAFB 補（見下表 [[s-li-2020-mb-connectome]] 一列）。
 
@@ -33,6 +33,7 @@ FAFB 的體素大小、影像張數與全腦神經元數，庫內沒有任何來
 | [[s-li-2020-mb-connectome]] | 三處：(1) **傳遞物質預測在 FAFB 上跑，不是 hemibrain**——先把每一型典型與非典型 MBON 在 FAFB 裡跨資料集認出來，依 T-bar 形態取 **≥100 個**突觸位置，丟給 Eckstein et al. 2020 的模型；(2) 髓質（ME）不在 hemibrain 體積內，髓質視覺投射神經元的身分靠 FAFB 或光學影像比對確定；(3) SEZ 輸出神經元的樹突形態去 FAFB 補（該篇圖 35E）。比對工具是 Fiji 的 `ColorMIP_Mask_Search` | 34 型 MBON 的傳遞物質標註（圖 7、圖 8 以虛線外框表示預測、實線表示實測）；髓質 VPN 的來源腦區標註 |
 | [[s-yamada-2023-second-order-conditioning]] | 沿用 Eckstein et al. 2020 **在 FAFB 上訓練**的 3D VGG 網路，因兩份體積解析度不同而改成等向性（四層降採樣、池化一律 2 × 2 × 2、輸入為以突觸為中心邊長 80 體素的小塊），再套到 hemibrain | 396 型中間神經元的傳遞物質預測；SMP108 的 2,753 個突觸前位點中 2,416 個被判為乙醯膽鹼 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | FAFB 是本篇主資料集 FlyWire 所依據的原始影像；該篇直接採用 Codex 中已列出的 Eckstein 等人預測結果 | 傳遞物質預測的逐突觸準確率：**FAFB 88%、hemibrain 79%** |
+| [[s-frances-2026-sugar-sensor-ltm]] | 經 [[e-flywire]] 查詢，找出接到 dFB 神經元的上游；**本篇自己不做任何重建或校對**，只取現成的分段結果與預測的傳遞物質（細節在該篇未公開於本機 PDF 的 Supplementary Note） | FB.5/6 → dFB 共 **89 個突觸**，位於不對稱體後部；未報告 FlyWire 版本，也未報告分母 |
 
 各篇引用的數字見 [[numbers]]。
 
@@ -50,5 +51,5 @@ FAFB 的體素大小、影像張數與全腦神經元數，庫內沒有任何來
 - 追蹤與比對工具：[[e-catmaid]]、[[e-nblast]]、[[e-mcfo]]
 - 方法：[[c-neurotransmitter-prediction]]
 - 細胞與構造：[[e-visual-projection-neuron]]、[[e-accessory-calyx]]、[[e-mbon]]
-- 來源：[[s-felsenberg-2018-memory-extinction]]、[[s-li-2020-mb-connectome]]、[[s-yamada-2023-second-order-conditioning]]、[[s-ganguly-2024-visual-inputs-to-kc]]
-- 待開頁面：`e-flywire`（以 FAFB 為底的全腦連結體）、`e-codex`（FlyWire 的查詢介面）、`e-optic-lobe`（視葉四神經氈）
+- 來源：[[s-felsenberg-2018-memory-extinction]]、[[s-li-2020-mb-connectome]]、[[s-yamada-2023-second-order-conditioning]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-frances-2026-sugar-sensor-ltm]]
+- 待開頁面：[[e-flywire]]（2026-11-30 已開頁）、`e-codex`（FlyWire 的查詢介面）、`e-optic-lobe`（視葉四神經氈）

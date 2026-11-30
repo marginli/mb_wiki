@@ -1,7 +1,7 @@
 ---
 title: 果蠅用哪一塊腦記住看到的東西
 created: 2026-11-21
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [topic, active, visual-learning]
 confidence: medium
 ---
@@ -102,4 +102,4 @@ confidence: medium
 - 概念：[[c-sparse-coding]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-acquisition-vs-retrieval]]、[[c-valence-coding]]、[[c-neurotransmitter-prediction]]、[[c-nonassociative-learning]]
 - 實體：[[e-visual-projection-neuron]]（VPN）、[[e-lvin]]（LVIN，名詞首見於 Li 2020）、[[e-accessory-calyx]]（三個副萼）、[[e-ellipsoid-body]]、[[e-color-conditioning-arena]]、[[e-kir2-1]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-hemibrain]]、[[e-mb504b]]、[[e-r58e02]]、[[e-dumb2]]、[[e-mb247-gal4]]、[[e-mb008b]]、[[e-c305a-gal4]]
 - 矛盾與空缺：[[syn-contradictions]]（1.13、1.14 與相關空缺條目）
-- 待開頁面：`e-ring-neuron`、`c-visual-place-learning`、`c-probe-trial`、`c-double-dissociation`、`e-flywire`、`e-optic-lobe`、`c-cross-modal-memory`（[[e-visual-projection-neuron]]、[[e-lvin]]、[[e-accessory-calyx]] 已開頁，移到「實體」一列）
+- 待開頁面：`e-ring-neuron`、`c-visual-place-learning`、`c-probe-trial`、`c-double-dissociation`、[[e-flywire]]、`e-optic-lobe`、`c-cross-modal-memory`（[[e-visual-projection-neuron]]、[[e-lvin]]、[[e-accessory-calyx]] 已開頁，移到「實體」一列）

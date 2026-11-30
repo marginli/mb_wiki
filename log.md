@@ -2,6 +2,18 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-11-30] ingest | Francés et al. 2026《Aversive learning hijacks a brain sugar sensor to consolidate memory》
+
+- 新開來源頁 `s-frances-2026-sugar-sensor-ltm`（*Nature* 654:476–484，CC BY-NC-ND 4.0）。主圖 1–5 與延伸資料圖 10 共 6 張整張重製進 `assets/`，逐圖加出處與授權行。
+- 新開實體頁 `e-flywire`（FlyWire 連結體與平台）：Ganguly 2024、Minnick 2026、本篇三篇用到，過開頁門檻；庫內十一處的反引號 `e-flywire` 改為內部連結。
+- `numbers.md` 新增一節共 26 列。
+- 概念 4 頁加列：c-spaced-training（並把「本庫六篇」改為七篇、新增陷阱第 9 條）、c-memory-consolidation（新增判定方式與陷阱第 11 條）、c-appetitive-memory、c-performance-index。
+- 實體 10 頁加列：e-shibire-ts、e-dtrpa1、e-gal80ts、e-t-maze、e-gcamp、e-c739-gal4、e-split-gal4、e-kenyon-cell、e-mushroom-body、e-fafb。
+- `syn-contradictions` 第二節新增本篇 3 項單篇自身不一致；第三節新增空缺 3.31（激素那條路沒有人在同一隻果蠅身上看過）。
+- 順手修掉的既有缺陷：`c-appetitive-memory` 的 Vogt 2014 一列掉在表格外（被「> 參數見」那行切斷，網頁上不會顯示在表裡），已移回表內；`index.md` 的規模句停在「27 篇來源、7 條主題、52 個實體、三個研究問題群」，實際為 30／8／60／四個；`e-fafb` 的「庫內四篇、三個層次」與 `e-gal80ts` 的「庫內三篇」都沒跟著表格長大。
+- **驗收輪 1 輪，抓到 5 項事實錯誤、4 項漏記的單篇自身不一致、1 項庫內前後不一致、5 項看不懂，全部回查原文後成立並已改。** 最重的一項：圖 3g 的丙酮酸成像用的是 VT30559-GAL4（圖說寫 in MB neurons），不是行為實驗的 c739-GAL4（α/β）——而原文正文自己也寫成 α/β，本頁照抄；更正後「代謝效果定位在 α/β」的空間解析度跟著降低。另一項是書目的期號「654(7971)」憑印象補寫，PDF 上根本沒有印期號，已刪除並同步改 `intake.md`、`numbers.md`。更正清單登記在 [[syn-changelog]] 甲（2）、乙（1）、丙（1）、辛（2）、壬（1）各類。
+- 詳見本日 `mb_daily_report/work/20261130/ingest_2.md`。
+
 ## [2026-11-30] ingest | Takemura et al. 2017（成蟲蕈狀體 α 葉的電顯連結體）
 
 每日自動收錄（mb_daily_report）第 1/3 篇；使用者 2026-11-30 已下批次指示，skill 第 3 步的停點改為寫回報檔。依每日流程**不做冷讀**，跑驗收輪 2 輪（第 2 輪為定點驗收）。`papers/` 該份 PDF 由 `處理中` 改 `已收錄`。

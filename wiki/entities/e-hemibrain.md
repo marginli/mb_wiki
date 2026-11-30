@@ -1,7 +1,7 @@
 ---
 title: hemibrain 連結體資料集（hemibrain）
 created: 2026-11-13
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -68,4 +68,4 @@ confidence: medium
 - 概念：[[c-second-order-conditioning]]、[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
 - 來源：[[s-li-2020-mb-connectome]]（**以這份資料集本身為研究對象**）、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]（當對照資料集）、[[s-aso-2014-mb-architecture]]（只提及）
-- 待開頁面：`e-banc`、`e-flywire`（[[e-fafb]]、[[e-neuprint]]、[[c-neurotransmitter-prediction]] 已開頁，移到上面各列）
+- 待開頁面：`e-banc`、[[e-flywire]]（[[e-fafb]]、[[e-neuprint]]、[[c-neurotransmitter-prediction]] 已開頁，移到上面各列）

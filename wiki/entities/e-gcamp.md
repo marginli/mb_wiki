@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -46,6 +46,7 @@ confidence: high
 | [[s-eschbach-2021-learned-innate-valence-integration]] | GCaMP6f | **幼蟲** MBON-m1（SS02163）與 CN-33（SS02108） | 一齡幼蟲夾在微流道晶片（通道寬 300 µm），雙光子 925 nm、25× 水鏡、每秒 35 張、6 層層距 2 µm；量神經突；以 tdTomato 校正，ΔF/F₀ 的基線取刺激前 5 秒 | 氣味經側角活化兩型細胞（KC 以 TNTe 阻斷後仍上升）；光活化全部 KC 時反應雙向，加 PTX（拿掉抑制）後變強烈興奮、加 MCA（拿掉興奮）後消失；嫌惡訓練後 MBON-m1 對 CS+ 的反應降到約三成（9 隻，※ 從圖判讀） |
 | [[s-aso-2023-upwind-neurons]] | GCaMP6s | UpWiN（R64A11-LexA） | 離體腦，雙光子；ROI 取**樹突與軸突徑的交界**；光活化 MBON 1 秒、9 次、間隔 30 秒後平均 | 活化 MBON-α3 時 UpWiN 的峰值約 0.43 ΔF/F（n＝5）、同時活化 MBON-α1 時約 0.04（n＝7）；**單獨活化 MBON-α1 在鈣訊號上看不到可偵測的抑制**（n＝11），但它有效抵消了 MBON-α3 的興奮。圖說沒有報告任何統計檢定，「effectively canceled」是目視判斷 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | GCaMP6s（opGCaMP6s，密碼子最佳化） | MBON-α1（52G04-LexA） | 離體腦，雙光子量 α1 區的樹突螢光；**原始螢光、未標準化** | PAM-α1 光刺激後的慢速鈣上升（數秒到峰、約 20 s 回落），n＝7 |
+| [[s-frances-2026-sugar-sensor-ltm]] | GCaMP3（主要）、GCaMP6s（較靈敏的重現）、GCaMP6f（dFB） | 腦內 Gr43a 神經元（Gr43a^GAL4^）；dFB 神經元（70H05-GAL4） | 活體雙光子；ROI 手畫，以加糖前 30 s 為基線；反應值＝注入到紀錄結束的平均 | 飽食果蠅對果糖無反應、間隔訓練後恢復（約 +65%）。**作者寫明 GCaMP6f 的基線螢光太暗、找不到 Gr43a 神經元，所以才用 GCaMP3**——這是庫內少見、明講選版本理由的一篇 |
 
 各篇的參數與數值見 [[numbers]]。
 

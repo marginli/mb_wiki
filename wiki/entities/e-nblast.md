@@ -1,7 +1,7 @@
 ---
 title: NBLAST 形態比對演算法（NBLAST）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -51,4 +51,4 @@ confidence: medium
 - 被它分出來的對象：[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-visual-projection-neuron]]、[[e-lvin]]
 - 方法：[[c-neurotransmitter-prediction]]（同樣是「演算法輸出被當成事實引用」的一類）
 - 來源：[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-aso-2023-upwind-neurons]]（只在本頁用語定義，未記錄實際參數）
-- 待開頁面：`e-natverse`（natverse／`nat`／`fafbseg` 工具組）、`e-flywire`、`c-cblast`（連結度版本的相似度）
+- 待開頁面：`e-natverse`（natverse／`nat`／`fafbseg` 工具組）、[[e-flywire]]、`c-cblast`（連結度版本的相似度）

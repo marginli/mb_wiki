@@ -1,7 +1,7 @@
 ---
 title: neuPrint 連結體查詢介面（neuPrint）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -52,4 +52,4 @@ confidence: medium
 - 方法：[[e-nblast]]、[[c-neurotransmitter-prediction]]
 - 細胞：[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]
 - 來源：[[s-li-2020-mb-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-ganguly-2024-visual-inputs-to-kc]]
-- 待開頁面：`e-flywire`（FlyWire 全腦連結體）、`e-codex`（FlyWire 的查詢介面，與 neuPrint 平行）、`e-natverse`（natverse／`neuprintr` 工具組）
+- 待開頁面：[[e-flywire]]（2026-11-30 已開頁）、`e-codex`（FlyWire 的查詢介面，與 neuPrint 平行）、`e-natverse`（natverse／`neuprintr` 工具組）

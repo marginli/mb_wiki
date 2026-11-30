@@ -1,7 +1,7 @@
 ---
 title: 副萼（accessory calyx）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, visual-learning]
 confidence: medium
 ---
@@ -60,4 +60,4 @@ confidence: medium
 - 主題：[[t-visual-learning-circuits]]
 - 綜述：[[syn-contradictions]]（1.14 視覺 KC 有幾顆、1.15 突觸有沒有爪）
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]
-- 待開頁面：`e-flywire`、`e-optic-lobe`、`e-accessory-medulla`（副髓質；aMe12 是 KCγ-d 以型別計突觸總數最高的輸入）
+- 待開頁面：[[e-flywire]]、`e-optic-lobe`、`e-accessory-medulla`（副髓質；aMe12 是 KCγ-d 以型別計突觸總數最高的輸入）

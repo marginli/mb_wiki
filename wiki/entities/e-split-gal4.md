@@ -1,7 +1,7 @@
 ---
 title: split-GAL4 驅動品系（split-GAL4 driver lines）
 created: 2026-10-25
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -86,6 +86,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-ofstad-2011-visual-place-learning]] | **不是 split-GAL4，是一般 GAL4**：七條 Janelia 系列品系（R9A11、R10B08、R67B04、R15B07、R28D01、R38H02，對照 attP2），依 Pfeiffer 2008 製作、Gerry Rubin 提供，PDF 未給品系編號 | 配 tubP-GAL80<sup>ts</sup>;UAS-Kir2.1（[[e-kir2-1]]）做成蟲期靜音。**本篇沒有做任何交集限制，所以「小群細胞」的程度完全由單一調控片段決定；圖 4d–f 顯示三條橢球體品系都有橢球體以外的表現**（見該來源頁對圖 4 的解讀） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | MB504B、MB502B、MB065B、MB304B、MB085C、MB093C、MB080C、MB077B、MB542B（皆來自 Janelia，與 w1118 回交五代） | 在五型 PPL1 與六型 MBON 表現電壓指示劑 pAce；MB085C 驅動 TnT 或 CsChrimson 阻斷或活化 MBON-γ1pedc>α/β；MB093C 驅動 TnT 阻斷 MBON-α3；MB065B 驅動 jGCaMP7b 做 PPL1-α3 的鈣成像對照 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | MB043C、MB630B、MB065B、MB504B、MB058B、MB008D；R58E02-p65ADZp／R32D11-ZpGAL4DBD；對照為 empty split | 光遺傳活化 DAN 與 α/β KC |
+| [[s-frances-2026-sugar-sensor-ltm]] | SS01491（FB.5/6）、SS00266 與自製 dFB split-GAL4（dFB 神經元） | 敲低 ChAT 或以 Shi^ts^ 阻斷 FB.5/6；活化或阻斷 dFB。**SS01491 另標三對雌性專一的 PC1 神經元，作者以雌雄分開分析處理這個脫靶** |
 
 ## 已知的問題（解讀實驗的陷阱）
 

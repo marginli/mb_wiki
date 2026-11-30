@@ -1,7 +1,7 @@
 ---
 title: 傳遞物質預測（neurotransmitter prediction）
 created: 2026-11-21
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -50,4 +50,4 @@ confidence: medium
 - 細胞：[[e-apl-neuron]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
 - 概念：[[c-sparse-coding]]、[[c-valence-coding]]
 - 來源：[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-li-2020-mb-connectome]]（預測在 FAFB 上跑）
-- 待開頁面：`e-flywire`、`e-codex`（[[e-fafb]]、[[e-neuprint]] 已開頁，移到上面）
+- 待開頁面：[[e-flywire]]、`e-codex`（[[e-fafb]]、[[e-neuprint]] 已開頁，移到上面）

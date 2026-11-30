@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -56,6 +56,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-ganguly-2024-visual-inputs-to-kc]] | **無驅動品系**：在 FlyWire v630 的 Codex 中以 `hemibrain_type = KCg-d` 與 `KCab-p` 搜出細胞 | **樹突（副萼）的突觸前夥伴**，逐顆數輸入的身分與突觸數；不量活動 | **不刺激**，純連結體解剖 |
 | [[s-li-2020-mb-connectome]] | **無驅動品系**：[[e-hemibrain]] v1.1 右半腦全部 1,927 顆 KC，以軸突形態分群（NBLAST，prune_twigs=2）分成 14 個亞型 | **樹突（四個萼）的輸入組成**逐顆數；**軸突側**數每顆 KC 接到哪些 MBON、收哪些 DAN；另以主成分分析與空間洗牌檢驗取樣是否隨機（見 [[c-sparse-coding]]）；不量活動 | **不刺激**，純連結體解剖 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | **無驅動品系**：一隻雄蠅一側 α 葉的電顯重建，949 顆 α/β KC（480 表層＋132 外核心＋259 內核心＋78 後層）；功能對照另以 MB008D 讓全部 α/β KC 表現 ChrimsonR | **軸突側**：逐顆數 KC 對 MBON、DAN、APL、DPM 與其他 KC 的突觸；每顆 KC 在每個區室都接到該格 MBON；KC→MBON 突觸數呈卜瓦松分布；KC 有 48% 的突觸接到其他 KC（形態判定） | 光遺傳 100 ms（只在圖 7—圖補充 1 當對照） |
+| [[s-frances-2026-sugar-sensor-ltm]] | c739-GAL4（α/β）、VT30559-GAL4 與 13F02-LexA（全 KC） | 軸突（垂直葉）的丙酮酸消耗速率、細胞體的葡萄糖消耗；另以 Lgr1–HA 敲入看受體分布 | 不刺激 KC；比較間隔訓練與未配對協定之後的代謝差異 |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 

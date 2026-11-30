@@ -27,6 +27,7 @@ confidence: medium
 - **鞏固**：在訓練後的某個時間窗阻斷某群神經元（或給冷休克），隔天測記憶；早期阻斷傷記憶、晚期阻斷不傷，就判定該時間窗屬於鞏固期、該神經元在鞏固期必要。
 - **再鞏固**：訓練、等記憶穩定後再暴露氣味，接著在不同時間點給冷休克或阻斷；再暴露後不久干擾會讓記憶消失、晚一點干擾就不會，即判定為再鞏固。
 - **記憶保留**：比較即時、1 日、4 日的分數，看記憶撐多久（Aso 2016 的用法；它量的是保留，不是鞏固過程本身）。
+- **把環境條件當成干擾手段**：訓練後不給食物，隔天測記憶（Francés 2026 的用法）。這一種完全不動基因，但也最難定位——「禁食」會同時改變許多事。
 - **保留曲線的形狀**：在訓練後多個時間點測分數，若突變株的曲線「先快後慢」、轉折時間又與冷休克抗性出現的時間相合，就推論突變只傷早期記憶期（Tully 1985 的用法；目視判斷，沒有擬合或檢定）。
 
 ## 庫內的用法
@@ -41,6 +42,7 @@ confidence: medium
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 以「立即」與「3 小時」兩個時間點分辨記憶的誘發與表現；在 M4/6 MBON 以 RNAi 降低乙醯膽鹼受體 α 次單元與 Dlg，並以 Gal80ts 把 RNAi 限制在成蟲期最後 3–5 天 | 糖獎賞：α5 影響立即與 3 小時記憶，α1／α2／Dlg 只影響 3 小時；嫌惡記憶不受影響。作者據此提出受體依序作用的時間線（圖 9），但那條線是五組不同實驗的時間點拼起來的，沒有一組實驗掃過全程 |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像追蹤 MBON 放電改變的持續時間（5 分鐘到 24 小時）；問短期區室（γ1pedc）與長期區室（α3）怎麼互動 | MBON-γ1pedc>α/β 對 CS+ 的改變不到 1 小時消失，MBON-α3 的改變持續 24 小時以上；訓練時讓 γ1pedc 的 MBON 持續放電 → 5 分鐘記憶正常、3 小時記憶消失。作者主張記憶**不是從短期區「轉移」到長期區**，而是短期區的改變減弱了對 PPL1-α3 的抑制，打開長期區在訓練期間的寫入閘門。※ 推論：這為 Aso 2016「各區室平行、獨立進行」的說法加了一個條件——區室之間經由 MBON→DAN 回饋相連（Huang 摘要的用語是「共享回饋連結的平行學習單元」） |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 以 CRISPR 條件式剔除 Dop1R2，分別在全蕈狀體、γ、α/β、α′/β′ 葉，測 0、2、24 小時記憶；嫌惡 24 小時用六循環間隔訓練（引 Tully et al. 1994），獎賞用一次訓練（引 Krashes & Waddell 2008） | α/β 與 α′/β′ 葉的 Dop1R2 為 2 與 24 小時記憶所必需，γ 葉不需要。「LTM」只由時間點（24 小時）定義，沒有做蛋白質合成抑制或冷休克的檢驗 |
+| [[s-frances-2026-sugar-sensor-ltm]] | 以 Shi^ts^ 在訓練後 0–3、3–6、6–9 h 阻斷腦內 Gr43a 果糖感測神經元，並交叉操控「這段時間有沒有食物」；另單純禁食（無基因操作）、或以 TrpA1 強迫感測器活動 | 鞏固的時間窗是訓練後約 0–3 h，**但真正的變數是「果蠅開始進食時感測器能不能工作」**：同樣阻斷 3 h，期間禁食則記憶正常，期間有食物則記憶全毀。單純持續禁食也毀掉間隔訓練的 24 h 記憶（集中訓練的不受影響）。**這是庫內第一個把鞏固的必要條件放在蕈狀體以外、而且是感覺／內分泌性質的來源** |
 
 > 數值見 [[numbers]]；鞏固、再鞏固與消退在記憶更新中的關係見 [[t-memory-updating]]，迴路回饋見 [[t-mbon-dan-feedback]]。
 
@@ -58,10 +60,11 @@ confidence: medium
 
 9. **以時間點定義的「LTM」不等於需要蛋白質合成的長期記憶。** Kaldun 2025 的 24 小時記憶與 Aso 2014b、Aso 2019 引用的蛋白質合成結果，都沒有在各篇自己檢驗；穩定記憶至少還有一種不需新蛋白質的抗麻醉記憶（Kaldun 2025 第五節）。Kaldun 2025 的 24 小時與 2 小時用了不同裝置、電壓與飢餓處理，分數不能並排比較。
 10. **Pribbenow 2022 的「誘發在前、表現在後」時間線是拼出來的**（見上表）；「3 小時才需要 α1／α2／Dlg」是 RNAi 的結果，RNAi 效率未驗證。
+11. **Francés 2026 的時間窗不是「蕈狀體的鞏固期」。** 它阻斷的是蕈狀體以外的糖感測神經元，而且該篇自己證明了時鐘不是關鍵變數（進食時機才是）。引用「鞏固發生在訓練後 0–3 小時」時要寫清楚是哪一個環節：該篇只定位了**授權訊號**的時間窗，沒有量過蕈狀體內的痕跡何時變穩定。
 
 ## 相關
 
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]
 - 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-pam-alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-dopamine-receptor]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]
+- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]

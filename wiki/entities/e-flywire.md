@@ -1,0 +1,57 @@
+---
+title: FlyWire 全腦連結體與平台（FlyWire）
+created: 2026-11-30
+updated: 2026-11-30
+tags: [entity, active, cross-domain]
+confidence: medium
+---
+
+# FlyWire 全腦連結體與平台（FlyWire）
+
+**本頁用語**（每頁可單獨查閱，故重複列出）：
+
+- **FlyWire**：這個名字同時指兩件事——(1) 以 [[e-fafb]] 影像體積為底、經自動分段加社群校對而成的**成年雌果蠅全腦連結體**；(2) 一個**協作校對與發布平台**，別份連結體（例如 BANC）也在上面校對與發布。本頁把兩者分開寫，因為庫內三篇用的不是同一件。
+- **Codex**：FlyWire 連結體的網頁查詢介面（<https://codex.flywire.ai/>），可依型別、神經氈、突觸數檢索。
+- **版本（v630 等）**：FlyWire 的校對持續進行，資料以版本快照發布；**不同版本的突觸數會變**，引用時要寫版本。
+- **自動分段**：由機器把電顯影像切成一顆一顆神經元，再由人校對。與逐顆人工追蹤（見 [[e-catmaid]]）的錯誤來源完全不同。
+- **標記**：`※ 推論`＝本庫推得、原文沒明說；`？待查`＝要靠其他資料確認。
+
+## 是什麼
+
+FlyWire 把 [[e-fafb]] 這份「只有影像、還沒標出誰是誰」的體積，變成一份可以逐顆查詢、逐突觸計數的全腦接線圖，**而且兩邊視葉都在裡面**——這正是 [[e-hemibrain]] 缺的部分（hemibrain 只有半邊中央腦，視葉神經氈未完整重建）。
+
+**對本庫而言，FlyWire 的用途有三個層次，而三者的可信度不同：**
+
+1. **當主資料集**，自己跑全腦範圍的統計（[[s-ganguly-2024-visual-inputs-to-kc]]）。
+2. **當查詢工具**，去確認「某兩型細胞之間有沒有突觸、有幾個」（[[s-frances-2026-sugar-sensor-ltm]]）。
+3. **當發布平台**，資料其實是別份連結體（[[s-minnick-2026-untrained-connectome]] 的 BANC）。
+
+第三種**不是 FlyWire 連結體的資料**。把三者混寫成「用 FlyWire 做的」，等於把一隻腦的接線圖和另一隻腦的接線圖算成同一份。
+
+FlyWire 的體素大小、神經元總數與校對人時，庫內沒有任何來源頁寫出：`？待查`。
+
+## 庫內的用法
+
+| 來源 | 怎麼用 | 得到什麼 |
+|---|---|---|
+| [[s-ganguly-2024-visual-inputs-to-kc]] | **主資料集**，用 v630 版本，經 Codex 取得逐顆神經元與突觸清單；傳遞物質直接採用 Codex 中已列的預測值 | 全腦 7,851 顆視覺投射神經元中，469 顆是兩側 KCγ-d 的直接或間接輸入；左半腦 3,933 顆 VPN 中 49 顆直接接到 KCγ-d；KCγ-d 左 147／右 148 顆 |
+| [[s-minnick-2026-untrained-connectome]] | **只用平台**：資料是 BANC（雌果蠅的腦與腹神經索重建），經 FlyWire 平台發布、由 BANC-FlyWire Consortium 校對與標註 | 整份腦與腹神經索的脈衝網路模擬；**與 FlyWire 連結體不是同一隻果蠅** |
+| [[s-frances-2026-sugar-sensor-ltm]] | **當查詢工具**：在 FAFB／FlyWire 中找出接到 dFB 神經元的上游，鎖定一對預測為膽鹼性的 FB.5／FB.6 神經元（細節在該篇的 Supplementary Note 與 Supplementary Tables 7、8，本庫未取得） | FB.5/6 → dFB 共 **89 個突觸**，位於不對稱體後部；圖上另畫了 7 顆 dFB 的取樣。**未報告版本、未報告 FB.5/6 的總突觸數** |
+
+各篇引用的數字見 [[numbers]]。
+
+## 引用時的陷阱
+
+1. **「用 FlyWire」有三種意思**（見上）。寫這句話時要同時寫出是哪一種，否則讀者無從判斷錯誤來源。
+2. **沒寫版本的突觸數不可直接並排比較。** FlyWire 的校對持續進行；[[s-ganguly-2024-visual-inputs-to-kc]] 寫了 v630，[[s-frances-2026-sugar-sensor-ltm]] **沒有寫版本**（`？待查`），所以後者的 89 個突觸對應哪一次快照無法確定。
+3. **連結體給的是「有沒有接、接幾個」，不是「傳的是什麼」。** FlyWire 中的傳遞物質是機器預測（逐突觸準確率 FAFB 88%、hemibrain 79%，見 [[c-neurotransmitter-prediction]]）。[[s-frances-2026-sugar-sensor-ltm]] 的 FB.5/6「預測為膽鹼性」就是這種預測；該篇另外以 ChAT 敲低的行為結果支持它，**但沒有直接量過傳遞物質**。
+4. **突觸數要有分母才有意義。** 89 這個數字在 FB.5/6 的全部輸出裡佔多少、在 dFB 收到的全部輸入裡佔多少，[[s-frances-2026-sugar-sensor-ltm]] 都沒有報告。沒有分母時，它只能支持「兩者相連」，不能支持「這是主要輸入」。
+5. **FlyWire 與 hemibrain 的數值不可互換。** 兩份是不同的果蠅、不同的重建流程；[[numbers]] 已經登記過一次「兩個 49 條 VPN 不是同一群」的巧合。
+
+## 相關
+
+- 底下的影像體積：[[e-fafb]]；另一份連結體與它的介面：[[e-hemibrain]]、[[e-neuprint]]
+- 追蹤與比對工具：[[e-catmaid]]、[[e-nblast]]
+- 方法：[[c-neurotransmitter-prediction]]
+- 來源：[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-minnick-2026-untrained-connectome]]、[[s-frances-2026-sugar-sensor-ltm]]
+- 待開頁面：`e-codex`（FlyWire 的查詢介面）、`e-banc`（腦與腹神經索連結體）

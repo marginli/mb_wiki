@@ -1,7 +1,7 @@
 ---
 title: 視覺投射神經元（visual projection neuron, VPN）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, visual-learning]
 confidence: medium
 ---
@@ -56,4 +56,4 @@ confidence: medium
 - 方法：[[e-nblast]]（跨連結體配對）、[[c-neurotransmitter-prediction]]（直接 VPN 全部被預測為膽鹼性）
 - 主題：[[t-visual-learning-circuits]]
 - 來源：[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]
-- 待開頁面：`e-flywire`、`e-codex`、`e-optic-lobe`（視葉四神經氈）、`e-accessory-medulla`（副髓質與 aMe12）、`e-lc-neuron`（小葉柱狀神經元 LC15、LC24 等）、`c-receptive-field`（感受野與眼圖法）
+- 待開頁面：[[e-flywire]]、`e-codex`、`e-optic-lobe`（視葉四神經氈）、`e-accessory-medulla`（副髓質與 aMe12）、`e-lc-neuron`（小葉柱狀神經元 LC15、LC24 等）、`c-receptive-field`（感受野與眼圖法）

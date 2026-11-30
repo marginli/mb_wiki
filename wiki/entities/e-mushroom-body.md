@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體（mushroom body）
 created: 2026-10-25
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -60,6 +60,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 不量活性。以 [[e-shibire-ts]] 阻斷輸出的方式問「哪一條葉是**顏色**記憶所需」：α/β、α′/β′、γ 三條葉各有專一品系；另有 [[e-r58e02]]（PAM）與 [[e-mb504b]]（PPL1 四型）的表現樣式影像（圖 3A/B，比例尺 50 µm）與四條 split-GAL4 的部分投影（圖 7A，比例尺 100 µm） | **到「葉」為止，沒有分區室**；且圖 7A 為部分投影，無法用來評估蕈狀體外的表現 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 不量活性。在 FlyWire 全腦連結體裡數蕈狀體**輸入端**的接線：視覺 Kenyon 細胞（KCγ-d、KCαβ-p）在背側與腹側副萼的樹突收到哪些上游、各幾個突觸 | 單一突觸（電顯重建）；只涵蓋萼部與副萼，不處理葉與區室 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | α 葉三個區室（α1、α2、α3）全部細胞 | 電顯 8 nm 體素，逐突觸（一隻雄蠅） |
+| [[s-frances-2026-sugar-sensor-ltm]] | 垂直葉的軸突（丙酮酸）與細胞體（葡萄糖）；α 與 β 葉的 Lgr1 受體分布 | 葉的層級（未分辨 α1／α2／α3 等區室） |
 
 ## 已知的問題
 

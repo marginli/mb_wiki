@@ -2,7 +2,7 @@
 title: "Diversity of visual inputs to Kenyon cells of the Drosophila mushroom body"
 citation: "Nature Communications 15, 5698 (2024)（文章編號制，無期號與起迄頁；PDF 共 18 頁）. doi: 10.1038/s41467-024-49616-z [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC11228034/)"
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-11-30
 tags: [source, active, visual-learning]
 confidence: high
 ---
@@ -554,10 +554,10 @@ VPN 到 LVIN 的連結**不是隨機的**。LC15 的每一顆只接到 PVLP.SCL.
 - ⚠️ **矛盾 1.14｜視覺 Kenyon 細胞有幾顆｜未裁決**：[[s-aso-2014-mb-architecture]] 的 γd 約 75 顆（光學標核計數）對本篇 FlyWire 的 147 顆（連結體逐顆計數），差近一倍；兩者的量法與分型依據都不同，所以先查定義。另見 1.13（視覺記憶需不需要蕈狀體，本篇引用的兩篇正是對立的兩側）。詳見 [[syn-contradictions]]
 - 概念：[[c-sparse-coding]]（本篇提供的是解剖層的稀疏——每顆 KC 只收 1–7 個輸入、中位數 3——與該頁現有的活動層稀疏不是同一個量）
 - 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-hemibrain]]（本篇只拿它當第二隻腦的對照，並說明它因視葉未被完整重建而無法辨識 VPN 身分）、[[e-apl-neuron]]（APL 對每顆 KCγ-d 平均 16／10 個突觸）、[[e-mbon]]（只提及 MBON19、MBON27、MBON33 以視覺 KC 輸入為主）
-- 來源：[[s-aso-2014-mb-architecture]]（KC 七型計數，其中 γd 約 75 顆，與本篇 FlyWire 的 147 顆已登記為 [[syn-contradictions]] 1.14）、[[s-minnick-2026-untrained-connectome]]（另一篇以連結體原樣建模的來源，其「待開頁面」亦列有 `e-flywire`）、[[s-pribbenow-2022-postsynaptic-plasticity]]（同樣用連結體數 KC 的突觸後夥伴）
+- 來源：[[s-aso-2014-mb-architecture]]（KC 七型計數，其中 γd 約 75 顆，與本篇 FlyWire 的 147 顆已登記為 [[syn-contradictions]] 1.14）、[[s-minnick-2026-untrained-connectome]]（另一篇以連結體原樣建模的來源，兩篇都用到 [[e-flywire]]）、[[s-pribbenow-2022-postsynaptic-plasticity]]（同樣用連結體數 KC 的突觸後夥伴）
 - **本篇直接引用、且同一批一起收錄的兩篇**：[[s-vogt-2014-shared-visual-olfactory-circuits]]（本篇文獻 36，*eLife* 3, e02395，視覺與嗅覺記憶共用蕈狀體迴路——本篇引它來支持「藍綠顏色學習需要蕈狀體」）、[[s-ofstad-2011-visual-place-learning]]（本篇文獻 38，*Nature* 474, 204–207，視覺位置學習——本篇引它來說明**位置學習靠的是中央複合體而不是蕈狀體**，是本篇用來界定蕈狀體視覺功能邊界的對照）
 - [[numbers]] — 本篇貢獻 FlyWire 視覺 KC 的細胞與突觸計數、三個視葉神經氈的分配、感受野大小與 t 檢定、參與比 9.1 vs 15.4，以及跨半腦與跨連結體的配對數
-- 待開頁面：`e-flywire`（FlyWire 全腦連結體，本篇的主資料集）、`e-codex`（FlyWire 的查詢介面）、[[e-fafb]]（FlyWire 所依據的電顯影像體積）、[[c-neurotransmitter-prediction]]（2026-11-21 已開頁；由電顯影像預測傳遞物質，本篇與 [[s-yamada-2023-second-order-conditioning]]、[[s-minnick-2026-untrained-connectome]] 都用到）、[[e-nblast]]（形態相似度演算法）、`e-natverse`（natverse／fafbseg 工具組）、`c-receptive-field`（感受野與眼圖法）、`e-optic-lobe`（視葉四神經氈）、`e-accessory-medulla`（副髓質與 aMe12）、[[e-visual-projection-neuron]]（VPN）、[[e-lvin]]（LVIN）、[[e-accessory-calyx]]（背側與腹側副萼）、`c-expansion-layer`（擴張層編碼）、`c-participation-ratio`（參與比）、`e-lc-neuron`（小葉柱狀神經元 LC15、LC24 等）、`e-mbon19`、`c-translational-invariance`（平移不變性）
+- 待開頁面：[[e-flywire]]（2026-11-30 已開頁；FlyWire 全腦連結體，本篇的主資料集）、`e-codex`（FlyWire 的查詢介面）、[[e-fafb]]（FlyWire 所依據的電顯影像體積）、[[c-neurotransmitter-prediction]]（2026-11-21 已開頁；由電顯影像預測傳遞物質，本篇與 [[s-yamada-2023-second-order-conditioning]]、[[s-minnick-2026-untrained-connectome]] 都用到）、[[e-nblast]]（形態相似度演算法）、`e-natverse`（natverse／fafbseg 工具組）、`c-receptive-field`（感受野與眼圖法）、`e-optic-lobe`（視葉四神經氈）、`e-accessory-medulla`（副髓質與 aMe12）、[[e-visual-projection-neuron]]（VPN）、[[e-lvin]]（LVIN）、[[e-accessory-calyx]]（背側與腹側副萼）、`c-expansion-layer`（擴張層編碼）、`c-participation-ratio`（參與比）、`e-lc-neuron`（小葉柱狀神經元 LC15、LC24 等）、`e-mbon19`、`c-translational-invariance`（平移不變性）
 
 ## 出處
 

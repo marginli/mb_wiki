@@ -1,7 +1,7 @@
 ---
 title: c739-GAL4 驅動品系（c739-GAL4）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 | [[s-mao-2009-dopaminergic-neuron-types]] | 標出 β 葉的位置，與抗 TH 染色疊圖（圖 4B） | β 葉有相當廣泛的多巴胺突起支配，β 葉背側有一條強的水平帶狀訊號 |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 只在 α/β KC 切除多巴胺受體 Dop1R2（[[e-dopamine-receptor]]） | 訓練後立刻測不受影響；2 小時記憶嫌惡由三組對照均值約 40.5 降到約 6、獎賞由約 47.3 降到約 25；24 小時嫌惡約 61.0 → 12、獎賞約 46.8 → 9（皆 ※ 從圖判讀，各組 N＝12，24 小時嫌惡組 N＝14） |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 訓練時、訓練後 1 h 關掉 α/β KC 的輸出；在 α/β KC 降低多巴胺受體 DopR1（[[e-dopamine-receptor]]） | 訓練時阻斷：24 小時記憶約 0.15，對照約 0.42、0.44（n＝7）；訓練後 1 h 阻斷剩約 15%；降低 DopR1 後 LTM 約 0.13，對照約 0.43–0.53（皆圖判讀；見 [[c-memory-consolidation]]） |
+| [[s-frances-2026-sugar-sensor-ltm]] | 只在 α/β KC 敲低 Gpa2–Gpb5 的受體 Lgr1（兩個不重疊的 RNAi），並以 Lgr1–HA 敲入品系確認染色下降 | 24 h 嫌惡與趨向長期記憶都垮，立即與集中訓練的記憶不受影響；訓練後蕈狀體的丙酮酸與葡萄糖消耗上升也消失。Lgr1–HA 的訊號只見於 α 與 β 葉 |
 
 數值見 [[numbers]]。
 

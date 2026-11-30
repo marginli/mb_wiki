@@ -1,7 +1,7 @@
 ---
 title: 溫度敏感型阻斷工具（shibire^ts1）
 created: 2026-10-25
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [entity, active, mb-memory-dynamics]
 confidence: high
 ---
@@ -53,6 +53,7 @@ confidence: high
 | [[s-aso-2023-upwind-neurons]] | UpWiN（SS33917，含 AD、DBD 兩半各自的對照） | 只在測驗時升溫，1 天獎賞記憶的 PI 約 0.12，三組對照約 0.32–0.43；允許溫度下四組無差異（約 0.23–0.35）。**作者無法用這組實驗檢驗迎風移動，因為對照組在限制溫度下根本不迎風**（資料未示） |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 胺類：TDC2、TH、DDC；DAN：R58E02（PAM）、MB504B（PPL1 四型）；KC：201y、MB247、17D、c305a、MB010B、MB009B、MB008B、MB186B | **顏色**記憶的必要性地圖：獎賞走 PAM、懲罰走 PPL1，兩者都只在訓練時必要；KC 的 γ 葉兩種顏色記憶都必要，α′/β′ 完全不必要，α/β 剩約 55%（n.s.）。**MB247-GAL80 把 201y 的損害完全救回**（圖 5A），是庫內少見的「可以失敗而沒有失敗」的對照 |
 | [[s-yamada-2023-second-order-conditioning]] | 想關掉 SMP108（SS67221），**但做不成** | 32 °C 下連對照基因型的果蠅都迅速消退掉一階記憶、無法完成二階制約（正文寫 data not shown）。這是本庫第一次記錄到 shibire^ts 的限制溫度本身干擾了行為協定；該篇因此只能用從發育期就作用的 TNT |
+| [[s-frances-2026-sugar-sensor-ltm]] | 腦內 Gr43a 果糖感測神經元（brain Gr43a^GAL4^、Gr43a-GAL4）；dFB 神經元（70H05-GAL4 等四條品系）；FB.5/6（SS01491） | 33 °C。Gr43a 阻斷 0–3 h 毀掉 24 h 嫌惡記憶、3–6 h 與 6–9 h 無影響；**同一段時間若不給食物則記憶正常**，顯示關鍵是「開始進食時感測器能不能工作」。阻斷 dFB 3 h 反而**促進** 2× 間隔訓練的記憶（全庫少見的增益效果） |
 
 品系見 [[e-r58e02]]、[[e-mb504b]]、[[e-th-gal4]]、[[e-c739-gal4]]。
 

@@ -1,7 +1,7 @@
 ---
 title: 熱活化通道（dTrpA1）
 created: 2026-11-13
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 | [[s-aso-2014-mbon-valence]] | 各型 MBON 連續活化兩天，量睡眠 | 初篩 12 條陽性（5 條減少睡眠、7 條增加）；換插入位置複篩，圖 12D 的 8 條都重現。減少的約 −20% 到 −30%、增加的約 +23% 到 +28%，對照約 +5%（※ 從圖判讀）。促醒的大致是「走開」那群（麩胺酸），促眠的大致是「靠近」那群 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | PAM 群（[[e-r58e02]]）、PPL1 四型（[[e-mb504b]]） | 以熱取代糖或電擊，造出**顏色**記憶：PAM 組 LI ≈ +0.12（兩對照 −0.02、−0.01），PPL1 組 ≈ −0.085（+0.02、−0.02），n = 6–18。兩者都約為真增強訊號的六成（本庫計算）。**溫度與顏色在訓練期完全共變**，靠只帶 GAL4／只帶 UAS 的對照分離 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | MBON-α1（MB310C） | 不給糖，只在聞氣味那 1 分鐘活化 MBON-α1，隔天仍偏好該氣味。作者據此說 MBON-α1 的活動本身足以觸發長期記憶，並推論它是經由迴圈帶動 PAM-α1（見 [[t-mbon-dan-feedback]]） |
+| [[s-frances-2026-sugar-sensor-ltm]] | 腦內 Gr43a 神經元；dFB 神經元（70H05-GAL4、70H05-LexA）；Janus 神經元（72A10-GAL4） | 31 °C、1 小時。活化 Gr43a 救回禁食果蠅的長期記憶；活化 dFB 毀掉長期記憶並使訓練後的果糖反應消失；活化 Janus 神經元**無影響**（這個陰性結果排除了已知的飽足路徑，逼出後面的膽鹼路徑） |
 
 數值見 [[numbers]]。
 

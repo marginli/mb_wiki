@@ -1,7 +1,7 @@
 ---
 title: T 迷宮（T-maze）
 created: 2026-10-25
-updated: 2026-11-21
+updated: 2026-11-30
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -69,6 +69,7 @@ confidence: high
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 把多巴胺受體 Dop1R2 從全蕈狀體或單條葉條件式剔除後，0／2／24 小時的學習指數（24 h 嫌惡改用 Y 迷宮） | 0 小時八格全部不顯著；2 與 24 小時在 α/β 與 α′/β′ 葉垮掉、γ 葉不受影響（見 [[e-dopamine-receptor]]） |
 | [[s-ofstad-2011-visual-place-learning]] | **跨作業的特異性對照**：檢查以 [[e-kir2-1]] 靜音蕈狀體或橢球體（[[e-ellipsoid-body]]）的果蠅還學不學得到氣味 | 三條蕈狀體品系的學習指數由對照的約 0.17 掉到約 0（三者皆顯著，P < 0.05），三條橢球體品系與對照無異（※ 從圖 4m 判讀，n ＝ 8，平均 ± s.d.）。**這一格是該篇雙重分離的另一半，也證明 Kir2.1 在那三條蕈狀體品系裡確實有效**。熱當 US 的天花板遠低於電擊——本庫 [[s-tully-1985-classical-conditioning]] 以電擊單次訓練可達 Λ ＝ 0.89 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 只用來做**跨模態對照**：同三條 KC 品系在 T 迷宮的嫌惡氣味記憶，與在顏色場地（[[e-color-conditioning-arena]]）的嫌惡顏色記憶並排（圖 6） | 201y（α/β＋γ）兩種模態都受損（殘存 14%／6%）；[[e-c305a-gal4]]（α′/β′）只有氣味受損（22%）、顏色完全不受影響；17D（α/β）兩種都無影響。**兩個作業的基準 LI 差約 6 倍（−0.63 對 −0.10）**，而兩個學習指數的公式本篇都沒有寫 |
+| [[s-frances-2026-sugar-sensor-ltm]] | 嫌惡與趨向記憶的分數（CS− 臂減 CS+ 臂除以總數），是全篇幾乎唯一的行為讀數；另用來測先天氣味、電擊與糖的反應 | 1× 訓練後 3 h、間隔／集中訓練後 24 h；每個資料點是兩種氣味互當 CS+ 的兩組平均。電擊 60 V、12 下 × 5 s，與 [[s-tully-1985-classical-conditioning]] 的下數相同但脈衝長度不同 |
 
 Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小室能反覆訓練與測驗；它的裝置與指標見 [[c-performance-index]]。
 

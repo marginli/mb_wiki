@@ -1,7 +1,7 @@
 ---
 title: 記憶怎麼被改寫：消退、再鞏固與新舊記憶並存
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-11-30
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -268,6 +268,7 @@ Yamada 2023 做的是二階制約（[[c-second-order-conditioning]]）：先讓�
 - [[s-aso-2019-nitric-oxide-cotransmitter]] — γ1pedc 的 DAN 同時放一氧化氮，作用與多巴胺相反、慢而久；關掉 NOS 不影響學得多好，只讓 3 與 6 小時的記憶變強，十次間隔訓練甚至留下一天的記憶。提出「相抵」這第三種讀法
 - [[s-yamada-2023-second-order-conditioning]] — 二階制約：反覆經驗「說好的糖沒來」會把記憶壓下去，補上獎賞就不會；改寫的觸發點不是再聞到受訓氣味
 - [[s-kaldun-2025-dop1r2-memory-phases]] — 多巴胺受體 Dop1R2 是 2 與 24 小時記憶所需、剛學會時不需要，而且只在 α/β 與 α′/β′ 葉；「剛學會」與「撐過兩小時」零件不同
+- [[s-frances-2026-sugar-sensor-ltm]] — **不談改寫，談鞏固的前提**：間隔訓練後的 24 小時記憶要果蠅在訓練後幾小時內吃東西才成形；本頁其餘各篇都假設鞏固會自己發生，這一篇指出它需要一個外來的授權訊號
 - 主題：[[t-mbon-dan-feedback]]（教學訊號從哪條迴路來）、[[t-timing-rules]]、[[t-dopamine-to-plasticity]]
 - 概念：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-prediction-error]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-r58e02]]、[[e-mb504b]]、[[e-t-maze]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-olfactory-arena]]、[[e-dopamine-receptor]]、[[e-ppl1-gamma1pedc]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-c739-gal4]]

@@ -1,7 +1,7 @@
 ---
 title: 局部視覺中間神經元（local visual interneuron, LVIN）
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 tags: [entity, active, visual-learning]
 confidence: medium
 ---
@@ -54,4 +54,4 @@ confidence: medium
 - 方法：[[c-neurotransmitter-prediction]]、[[e-nblast]]
 - 主題：[[t-visual-learning-circuits]]
 - 來源：[[s-li-2020-mb-connectome]]（首創此名詞）、[[s-ganguly-2024-visual-inputs-to-kc]]（沿用並計數）
-- 待開頁面：`e-flywire`、`e-codex`、`e-lc-neuron`（LC15 只接 1–2 個 LVIN，是「間接路帶特定特徵」的主要例子）
+- 待開頁面：[[e-flywire]]、`e-codex`、`e-lc-neuron`（LC15 只接 1–2 個 LVIN，是「間接路帶特定特徵」的主要例子）
