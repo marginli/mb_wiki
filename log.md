@@ -2,6 +2,14 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-01] query | hemibrain v1.2 查 PAM-α1 顆數（矛盾 1.18）
+
+使用者 2026-12-01 同意查一次 hemibrain 公開資料。用本機保存的官方匯出表 `exported-traced-adjacencies-v1.2`（neuPrint hemibrain v1.2，另以 v1.2.1 彙整表核對）：PAM11(a1) 共 14 顆（後綴 `_R`、`_L` 各 7），全部接到右側 DPM（突觸 7–21、合計 200），左側 DPM 6 顆（1、1、1、1、1、4）。Yan 2026 的 14 與逐顆數字屬實；Yamada 2023 的 7 最可能只算 `_R` 一半。
+
+- [[syn-contradictions]] 1.18 改為「✅ 已查證｜不算矛盾」，待裁決 20 → 19 條；[[e-hemibrain]]、[[e-pam-alpha1]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、`numbers.md`、[[syn-changelog]] 跟著改。
+- 同日使用者另決定：CC BY-NC-ND 論文的圖只整張原樣重製；只引用數字比較、沒用到資料的不算開實體頁的「引用」（Eichler 2017 暫不開頁）。兩條寫進 `CLAUDE.md`。
+- 同日下載 Takemura 2017、Francés 2026、Yan 2026 的補充資料到 `.cache/supp/`（不進 repo），尚未用來回填各頁的「？待查」。
+
 ## [2026-12-01] ingest | Wang et al. 2023（*Nat Commun*）：「忘掉的記憶」的儲存與提取
 
 每日自動收錄（mb_daily_report）2026-12-01 第 3/3 篇。依每日流程**不做冷讀**，跑驗收輪。
