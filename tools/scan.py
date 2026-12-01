@@ -91,8 +91,23 @@ def intake_rows():
 # 下面三個指紋都不看檔名。
 
 CACHE = os.path.join(ROOT, '.cache', 'fingerprints.json')
-FP_VERSION = 'v3'          # 指紋格式版本。改了要一併改，否則會讀到舊快取
+FP_VERSION = 'v4'          # 指紋格式版本。改了要一併改，否則會讀到舊快取
 DOI_RE = re.compile(r'10\.\d{4,9}/[-._;()/:A-Za-z0-9]+')
+
+
+def _clean_dois(text):
+    """抽 DOI，並丟掉被換行截斷的殘段。
+
+    PNAS 等期刊會把 `https://doi.org/10.1073/pnas.` 與編號印成兩行，
+    pdftotext 於是多吐一個 `10.1073/pnas` 這種「只有出版社前綴」的殘段。
+    兩篇不同的 PNAS 論文都會產生同一個殘段，於是被誤判為重複
+    （2026-12-02 實際發生：pnas.2514875123 與 pnas.2517403123）。
+    兩道規則擋掉它：斜線後必須含數字；且不得是同一份檔案裡另一個 DOI 的前綴。
+    """
+    found = {d.rstrip('.,;)').lower() for d in DOI_RE.findall(text)}
+    found = {d for d in found if re.search(r'\d', d.split('/', 1)[1])}
+    return sorted(d for d in found
+                  if not any(o != d and o.startswith(d) for o in found))
 
 # 逐頁雜湊的兩個門檻
 PAGE_MIN_WORDS = 120       # 少於這麼多詞的頁（純圖、扉頁）不列入比對
@@ -180,7 +195,7 @@ def _fingerprint(path):
         for chunk in iter(lambda: f.read(1 << 20), b''):
             h.update(chunk)
 
-    dois = sorted({d.rstrip('.,;)').lower() for d in DOI_RE.findall(_pdf_text(path, 2))})
+    dois = _clean_dois(_pdf_text(path, 2))
 
     # 首頁正文：去掉期刊／預印本頁首橫幅那幾行，再壓成 1500 字供相似度比對。
     lines = [l for l in _pdf_text(path, 1).splitlines()
