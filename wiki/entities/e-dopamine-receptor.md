@@ -53,6 +53,7 @@ confidence: medium
 | [[s-takemura-2017-alpha-lobe-connectome]] | 在 TTX＋MEC 下灌入 D1 型拮抗劑 SCH 23390（100 µM），看 PAM-α1→MBON-α1 的慢速去極化 | 反應大幅但不完全縮小（約降到三成，※ 從圖判讀）；作者據此說 DAN→MBON 主要經多巴胺受體，並引 Crocker 2016 的 MBON 受體表現 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 在 **DPM 神經元**（不是 KC）上做：Dop1R1-GAL4／Dop1R2-GAL4／DopEcR-GAL4／Dop2R-GAL4 雙標記；以 RNAi 分別敲低 Dop1R1、Dop1R2，量 EPAC（cAMP）、GCaMP（鈣）、睡眠與記憶 | DPM 表現 Dop1R1 與 Dop1R2，測不到 DopEcR 與 Dop2R。敲低 Dop1R1 使多巴胺引起的 cAMP 上升變小（`*`），敲低 Dop1R2 只有相反趨勢（與對照之間未標比較）。**敲低任一個都沒有消除多巴胺引起的鈣下降**。行為：Dop1R1 敲低使白天睡眠減少、P(wake) 上升（段數不變）且 24 h 記憶受損；Dop1R2 敲低對睡眠毫無影響、24 h 記憶同樣受損。兩者的 2 分鐘記憶都正常。**但要注意：cAMP 成像由 `VT046004-GAL4` 驅動、睡眠與記憶由 `VT064246` 驅動，論文沒有說明 VT046004 標到的是不是 DPM；鈣成像那一組的品系論文沒有寫（皆 `？待查`）。****這是本庫第一筆指認蕈狀體內在神經元（而非 KC）上多巴胺受體型別的資料**——[[s-tomchik-2009-camp-dynamics]] 早就量過 DPM 對多巴胺的 cAMP 反應，但沒有指認是哪一種受體 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | **只做 Dop1R1**：泛神經元與 KCγ 專一的 RNAi（配 [[e-gal80ts]]） | 泛神經元剔除降低 3 分鐘記憶（p ＝ 0.0408）；在 KCγ 於提取前 4 天剔除**不影響**「忘掉的記憶」的提取——這是該篇用來論證「輕度再訓練沒有建立新聯結」的對照之一。**Dop1R2 在該篇的機制主張裡是核心，卻一次也沒有被操作過**（見 [[syn-contradictions]] 3.35） |
+| [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。把 Handler 2019 的 DopR1／DopR2 改寫成兩條時間常數不同的多巴胺成分 D_▽（壓低）與 D_△（抬高），兩者相減即多巴胺因子 δ | 在壓低型 DAN 末梢，D_▽ 峰值高、約 0.5 秒走完，D_△ 低而慢、約 1 秒；兩條交叉的時間點就是順向／逆向制約的分界。作者註明兩者「假定」對應 DopR1 與 DopR2，也可能涉及一氧化氮等共同傳遞物（引 Aso 2019）。**這個對應是模型假設，本篇沒有操作任何受體** |
 
 數值見 [[numbers]]。
 
@@ -73,5 +74,5 @@ confidence: medium
 - 概念：[[c-camp-signaling]]、[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-presynaptic-calcium]]、[[c-memory-consolidation]]
 - 品系：[[e-c739-gal4]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
-- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（見 [[e-dumb2]]）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]
+- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（見 [[e-dumb2]]）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]
 

@@ -55,6 +55,7 @@ confidence: medium
 | [[s-cohn-2015-coordinated-neuromodulation]] | 「γ2 MBON」：離體活化 γ2 DAN、活化 58E02 DAN；活體氣味成像；P2X2 活化它本身 | 活化 γ2 DAN 時 ΔF/F0 約 0.5 → 4.8；活化 58E02 DAN 時約 0.8 → 0.6（不顯著）；活體對氣味的反應約 0.9，遠大於 γ4 的約 0.2；活化它會改變各格 DAN（見 [[t-mbon-dan-feedback]]） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量放電；不在九神經元模型內 | 自發約 22 次／s（※ 從圖判讀）；6 回合電擊訓練（CS+ 與 CS− 都是吸引氣味）後對 CS+ 的反應下降、1 小時後接近恢復，與 MBON-γ1pedc>α/β 同屬短期改變 |
 | [[s-minnick-2026-untrained-connectome]] | BANC 全腦模擬中寫作 MBON12（γ2α′1），列在嫌惡區室的可塑名單，價性讀法中算「推靠近」 | BANC 4 顆；傳遞物質乙醯膽鹼（連結體表「已驗證」欄，補充表 5）；模型中對下游為 +1（興奮） |
+| [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動吸引的受抑型 MBON」（r_at）：被 MBON-γ4>γ1γ2 抑制、被 PPL1-γ2α′1 的兩個終端分別壓低突觸、並興奮 PAM-β′2a；品系對照 MB077B（每半腦 2 顆） | 模型預測它儲存**短期**記憶。**「被 MBON-γ4>γ1γ2 抑制」這條是推測的**：後者是麩胺酸型，作者假設它經麩胺酸門控氯離子通道達成抑制（引 Liu & Wilson 2013）。本篇附的鈣成像 n ＝ 12（全篇最大一組），acquisition 期間看不出變化，論文說是因為它已被對側易變型 MBON 強力抑制 |
 
 > **傳遞物質在兩份連結體中一致（2026-11-16 查核）。** BANC：乙醯膽鹼（已驗證，見 Minnick 2026 補充表 5）。MaleCNS v1.0（另一份雄果蠅腦＋腹神經索連結體）的傳遞物質表（`body-neurotransmitters-male-cns-v1.0`，本庫未收錄為來源頁，屬資料集查核）：4 顆（左右各 2），自動預測乙醯膽鹼（信心約 0.92–0.94），ground_truth 欄（依實驗註記，作用相當於 BANC 的「已驗證」欄）亦為乙醯膽鹼。與 [[s-aso-2014-mb-architecture]] 的推定乙醯膽鹼相符。
 
@@ -73,4 +74,4 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-dopaminergic-neuron]]
 - 概念：[[c-mb-compartment]]、[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-gkanias-2022-incentive-circuit]]

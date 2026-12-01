@@ -473,7 +473,7 @@ y w 是沒有帶 HA 標籤的對照品系。HA 抗體染色在 y w 對照腦中�
 
 - [[numbers]] — 本篇貢獻了四張主圖的 LI 柱高與本庫換算的殘存比例、兩套行為協定的參數（電壓、循環、飢餓時間、氣味濃度）、以及基因操作與染色的參數
 - 主題：[[t-dopamine-to-plasticity]]（多巴胺受體的分工，從突觸層延伸到 KC 類別與記憶階段）
-- 概念：[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-camp-signaling]]
+- 概念：[[c-active-forgetting]]、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-camp-signaling]]
 - 實體：[[e-dopamine-receptor]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-c739-gal4]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-mbon-gamma1pedc]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-gal80ts]]
 - 與 [[s-handler-2019-dopamine-receptor-timing]] 的關係：同一個受體（本篇寫 Dop1R2、該篇寫 DopR2）、不同的層次與讀數；γ 葉的角色在兩篇之間形成張力（本篇：γ 葉不需要它；該篇：在 γ4／γ5 量到它的作用），見專業文第四節主張二
 - 2026-11-26 補上的連結 — 本次改寫在「為什麼重要」新引用、相關節原本漏列的來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]

@@ -51,6 +51,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | **沒有量突觸。** 以行為 PI 反推，並以一個雙路徑模型描述：多巴胺造成抑制、一氧化氮造成增強 | 模型取 w ∝ (1 − D)(1 + N)（相乘）而非 w ∝ N − D（相加），因為相加模型預測重複配對後記憶反而變弱、與資料不符；時間常數 τ_D ＝ 30 秒、τ_N ＝ 10 分鐘，速率 A_DA ＝ 4.3 min⁻¹、A_NO ＝ 0.96 min⁻¹。**「一氧化氮使突觸增強」是模型假設**，作者自承需要生理實驗檢驗（可直接接上 Hige 2015 在 γ1pedc 的作法） |
 | [[s-aso-2014-mbon-valence]] | **沒有量突觸**，也沒有量任何 MBON 對氣味的反應；由「活化某型 MBON 的行為方向」與「同格 DAN 寫入的記憶方向」相反推論 | 作者寫「多巴胺壓低該格 KC→MBON 的突觸傳遞」是**最容易解釋**的假設（圖 14 圖說），並另列兩種替代機制。本篇常被引為「突觸變弱」的依據，但它是推論；直接量測是 [[s-hige-2015-heterosynaptic-plasticity]] |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 數 KC→MBON 突觸與附近的 DAN 末梢 | 只有 6% 的 KC→MBON 突觸在 300 nm 內有 DAN 末梢，作者推論可塑性所需的多巴胺以體積傳遞到達；另發現 DAN 直接接 MBON，提供突觸後作用的解剖基礎 |
+| [[s-gkanias-2022-incentive-circuit]] | **沒有量突觸。** 提出一條更新公式（式 1：ΔW ＝ δ·[k ＋ W − w_rest]），其中 δ 是多巴胺因子（可正可負，依 Handler 2019 的 DopR1／DopR2 時程推得），k 是 KC 活動，w_rest ＝ 1 固定 | 四種效果：KC 活躍時依 δ 正負而變弱或變強，**KC 安靜時仍會改變**——δ 為負則回到 w_rest（遺忘）、為正則往原本偏的方向繼續走（鞏固）。記憶強度定義為 ‖W − w_rest‖。括號內第三項（偏離靜息權重）**沒有生物物理機制**，作者只猜測可能與 synapsin 有關（引 Michels 2011），未檢驗；迴路權重手調 |
 
 > 數值見 [[numbers]]；γ4 與 Tomchik 的倍數為從圖判讀。
 
@@ -82,7 +83,7 @@ confidence: medium
 ## 相關
 
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-memory-updating]]
-- 概念：[[c-mb-compartment]]、[[c-camp-signaling]]、[[c-cs-us-timing]]、[[c-presynaptic-calcium]]、[[c-whole-cell-patch-clamp]]
+- 概念：[[c-prediction-error]]、[[c-connectome-model]]、[[c-active-forgetting]]、[[c-mb-compartment]]、[[c-camp-signaling]]、[[c-cs-us-timing]]、[[c-presynaptic-calcium]]、[[c-whole-cell-patch-clamp]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-gcamp]]、[[e-mbon-gamma4]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-dopamine-receptor]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2014-mbon-valence]]；另見 [[s-eschbach-2021-learned-innate-valence-integration]]（幼蟲，未列表）、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2014-mbon-valence]]、[[s-gkanias-2022-incentive-circuit]]；另見 [[s-eschbach-2021-learned-innate-valence-integration]]（幼蟲，未列表）、[[s-takemura-2017-alpha-lobe-connectome]]

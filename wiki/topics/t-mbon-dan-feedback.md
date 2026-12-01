@@ -257,6 +257,24 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - **3.7：** Felsenberg 2017 的再鞏固靠 γ2α′1 MBON 對 CS− 的反應變大，而 CS− 從未與糖配對；本庫整理的突觸規則（與多巴胺配對的氣味，該格突觸變弱或變強）只處理與 DAN 配對的氣味，涵蓋不了這個變化。
 - **1.5：** Felsenberg 2017 用來看 PAM 反應的 R58E02-LexA 品系（用 R58E02 同一段 DNA 序列做成、改用另一套 LexA 開關系統的版本），該篇說它標 13 型 PAM，Handler 2019（本庫另一篇來源，研究時序規則）的基因型表則寫只標 γ4–5 的 DAN（見 [[e-r58e02]]）。這影響「γ2α′1 MBON 叫醒了哪些 PAM」的解讀；Felsenberg 2017 只在 γ5 格量了 PAM 的反應。
 
+## 第六個難題：正負號為什麼不一致——一個模型把它當成答案而不是問題
+
+上一節列的四個面向裡，最麻煩的是正負號。同一個解剖形狀（MBON 回頭接 DAN）在庫內有時是同價值的放大、有時是反價值的修正，有時一顆 MBON 同時做兩件事。**這對任何想用一句話描述這條迴路的人都是壞消息，而對一個特定的理論來說是致命的。**
+
+那個理論是**獎賞預測誤差**（見 [[c-prediction-error]]）。要用迴路實作它，最自然的接法是：讓 MBON 以**相反**的方向回饋 DAN——會壓低突觸的 DAN 收到抑制、會增強突觸的 DAN 收到興奮。這樣 DAN 的輸出自動等於「實際增強減去預測」。本頁第三、四個難題裡的幾條消退回饋，形狀上正好符合。
+
+[[s-gkanias-2022-incentive-circuit]]（2022，**不計入上一節那六篇**，因為它不做任何干預實驗——它自己附帶的鈣成像只用來跟模型輸出並排，不用來論證誰連到誰）指出這個接法在果蠅身上不普遍成立，而且它舉的兩個反例都在本頁：Pavlowsky 等人量到的 γ1pedc 迴路裡，**會壓低突觸的 DAN 收到的是抑制性回饋**；[[s-ichinose-2015-reward-recurrent-circuit]] 的 α1 迴圈裡，**會增強突觸的 DAN 收到的是興奮性回饋**。兩者的正負號組合都與 RPE 所需的相反。
+
+**該篇的回應不是去修正號，而是把不一致本身當成功能。** 在它的模型裡，正負號的組合決定一顆神經元扮演什麼角色：收到抑制性回饋的壓低型 DAN 形成正回饋（DAN 壓低 MBON → 抑制鬆開 → DAN 更強 → 壓得更低），結果是一筆學得極快、也忘得極快的記憶；收到興奮性回饋的增強型 DAN 也形成正回饋，但方向相反（DAN 增強 MBON → MBON 更興奮 DAN → 繼續增強），結果是一筆越記越牢的長期記憶。**同一個「正回饋」的形狀，因為正負號不同而長出兩種相反的記憶性質。** 該篇再加一層：讓兩側價值的長期記憶各自驅動一顆只接受 MBON 輸入、不接受任何增強訊號的「遺忘型」DAN，去壓低對側的長期記憶，於是遺忘變成兩側的長期競爭而不是時間上的衰減（見 [[c-active-forgetting]]）。
+
+**但這個答案要付三個代價，而其中兩個就落在本頁已經記下的缺口上。**
+
+第一，**它需要的連結有一大半只有解剖證據。** 該篇把 20 條連結標成兩級：解剖已知，或功能也已知。本庫逐列數過，只有 7 條有功能證據，而且全部集中在前三個微迴路；撐起長期記憶與遺忘的那 10 條連結，**沒有一條有功能證據**。這正是本頁「直接連結沒有被生理確認」那一條的另一種說法。
+
+第二，**每條連線的強度是手調的**，論文自陳。所以「這個迴路產生了觀察到的反應」只證明存在一組參數使它如此。
+
+第三，也是最該記的一點：**該篇唯一一次把它的核心機制（易變記憶的正回饋）拿去對真果蠅的量測，結果是反的。** 鈣成像顯示 PPL1-γ1pedc 對電擊的反應在五個訓練回合裡一路下降（約 0.75 降到 0.30），模型預測一路上升（約 0.52 升到 0.90）。論文把資料那一側歸因於「對電擊的感覺適應，我們沒有納入模型」——但模型那一側的上升**正是這條正回饋的直接輸出**，不是「少放了適應」的結果。本頁第四個難題裡 Huang 2024 量到的則是另一回事（那是抑制被學習拿掉，不是 DAN 自己對電擊的反應變強），兩者不能互相支援。
+
 ## 這條線卡在哪
 
 **最容易被誤讀的一點：「活化 MBON 之後 DAN 的鈣上升」與「關掉 MBON 之後記憶受損」都不等於「MBON 在正常學習時推動了 DAN」。** 前者是在取出的腦裡、沒有氣味時的人工活化，分不出直接或間接連結；後者關掉的是 MBON 的全部輸出，包括送往行為迴路的那一部分。Felsenberg 2017 的 γ2α′1 MBON 甚至是果蠅表現記憶本身所需的，關掉它時，果蠅可能根本叫不出記憶，再鞏固也就無從開始。幾篇論文的措辭也比資料強：Felsenberg 2017 的摘要說 V2「驅動」懲罰型 DAN，Ichinose 2015 的討論說 MBON-α1 介導「單突觸回饋」，Cohn 2015 的正文說 MBON 活化引出的樣式「類似真實的獎懲經驗」，Yamada 2023 的標題與摘要說 SMP108「不可或缺」而阻斷後二階記憶還剩約六到七成，Aso 2023 的摘要把「抑制性的突觸前 MBON 被壓低」寫得像是自己的觀察、其實是引用 Yamada 2023。引用時要回到上一節的表。
@@ -292,9 +310,10 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]]：γ、β′ 葉多數格的 DAN 對受訓氣味相對變大，但作者推測來源是 KC→DAN 突觸而非 MBON 回饋（排除法推論，沒有阻斷任何 MBON）
 - [[s-aso-2016-dan-cell-type-rules]]：α1 的記憶不被「只活化 DAN」削弱，作者把它與 α1 迴圈並列，未檢驗因果
 - [[s-jovanoski-2023-reward-seeking-despite-punishment]]：旁證——hemibrain 裡以軸突對軸突方式輸入 β′2／γ4／γ5 DAN 的 MBON 只有三型（MBON05、MBON11、MBON09），是該篇在做上游普查時「排除掉」的清單；另主張 PAM 與 PPL1 之間有行為層次的拮抗，但全篇沒有量過 PPL1 的活動（[[syn-contradictions]] 3.34）
+- [[s-gkanias-2022-incentive-circuit]]：不做干預實驗的模型（自己附的鈣成像只用來與模型輸出並排），但它把本頁最麻煩的「正負號不一致」當成角色分化的來源；20 條連結只有 7 條有功能證據，撐起長期記憶與遺忘的 10 條一條都沒有；核心機制唯一一次對上鈣成像，方向相反（見第六個難題）
 - [[s-yan-2026-pam-dpm-sleep-ltm]]：α1 的迴圈之外還有一條出口——PAM-α1 直接抑制 DPM；鞏固期的活動量太高或太低都傷 24 h 記憶。另由行為表型推測 PAM-α1 **抑制** MBON-α1，與 Takemura 2017 的電生理相反（[[syn-contradictions]] 1.19）
 - 主題：[[t-memory-updating]]（消退與再鞏固的行為）、[[t-dopamine-to-plasticity]]（多巴胺怎麼變成突觸改變）、[[t-timing-rules]]（氣味與多巴胺的先後）
-- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
+- 概念：[[c-connectome-model]]、[[c-active-forgetting]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34）；數字：[[numbers]]
 - 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、`e-lateral-horn`

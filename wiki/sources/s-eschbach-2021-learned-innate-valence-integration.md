@@ -631,7 +631,7 @@ CN-33 的品系 SS02108 每側標兩顆形態相似的神經元（CN-33 與 MB2O
 
 - [[numbers]] — 本篇貢獻了 MBON 價值分類的型數、MB2ON／LHN／CN 的數目與組成、側向抑制的處數、鈣成像與行為的樣本數與從圖判讀的反應值、電顯偽陽性率與可靠連結門檻
 - 主題：[[t-mbon-dan-feedback]]（CN 中有 18 型直接回饋到調控神經元；CN-33 即回饋神經元 FAN-7；回饋發生在 MBON 下游一層）、[[t-memory-updating]]（只是旁及：學習結果怎麼被讀出）
-- 概念：[[c-mb-compartment]]（幼蟲的區室系統與成蟲不同）、[[c-ex-vivo-explant]]（幼蟲中樞神經系統離體加 PTX／MCA）、[[c-kc-mbon-plasticity]]（本篇假設嫌惡學習壓低 KC→正價值 MBON，未在幼蟲直接量突觸）、[[c-performance-index]]（本篇用導航指數，不是 PI）
+- 概念：[[c-connectome-model]]、[[c-mb-compartment]]（幼蟲的區室系統與成蟲不同）、[[c-ex-vivo-explant]]（幼蟲中樞神經系統離體加 PTX／MCA）、[[c-kc-mbon-plasticity]]（本篇假設嫌惡學習壓低 KC→正價值 MBON，未在幼蟲直接量突觸）、[[c-performance-index]]（本篇用導航指數，不是 PI）
 - 實體：[[e-mbon]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mushroom-body]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-tnt]]
 - 相關來源：[[s-aso-2014-mbon-valence]]（成蟲 MBON 價值與傳遞物質的通則、匯聚區的推測）、[[s-huang-2024-dopamine-memory-dynamics]]（成蟲：先天與習得價值在 DAN 上相加）、[[s-felsenberg-2018-memory-extinction]]（成蟲 MBON 之間的抑制）、[[s-hige-2015-heterosynaptic-plasticity]]（本篇引為 KC→MBON 壓低的依據）
 - 矛盾：無跨來源矛盾；與 Aso 2014 的「傳遞物質決定價值方向」在幼蟲不成立，屬發育階段不同，列為引用陷阱（見整合建議）

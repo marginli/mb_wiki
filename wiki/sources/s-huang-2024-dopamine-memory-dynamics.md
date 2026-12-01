@@ -637,7 +637,7 @@ flowchart TD
 
 - [[numbers]] — 本篇貢獻了 PPL1 五型與 MBON 六型的自發放電率、PPL1 對電擊與糖的放電率、模型的可塑性時間常數、回饋移除效應、間隔與消退實驗的數值
 - 主題：[[t-mbon-dan-feedback]]（MBON-γ1pedc>α/β → PPL1-α3 的抑制性回饋閘控長期記憶）、[[t-timing-rules]]（模型的雙向規則與 Hige 2015 的牴觸）、[[t-dopamine-to-plasticity]]（DAN 被抑制時是否讓突觸變強）、[[t-memory-updating]]（消退的時機依先天價值而定）
-- 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-odor-generalization]]、[[c-us-substitution]]
+- 概念：[[c-connectome-model]]、[[c-memory-extinction]]、[[c-spaced-training]]、[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-odor-generalization]]、[[c-us-substitution]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon]]、[[e-mb504b]]、[[e-split-gal4]]、[[e-th-gal4]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-mushroom-body]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-alpha2sc]]
 - 矛盾：[[syn-contradictions]] 1.9（γ1pedc 在多巴胺先到時突觸變不變）；與 1.1 相關
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tully-1985-classical-conditioning]]；本批新開、本篇用到的實體頁：[[e-tnt]]（破傷風毒素輕鏈，本篇寫作 TnT）；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）

@@ -173,6 +173,28 @@ Pribbenow 2022 也讓本庫第一次看到突觸後的「痕跡」。作者在�
 
 所以本環的答案不是「突觸前」或「突觸後」二選一，而是**依記憶種類而不同**：糖記憶與熟悉度記憶需要輸出神經元那一側；電擊記憶在 Pribbenow 2022 找不到這種需求，仍落在突觸前的解釋上，但嫌惡可塑性量得最多的兩篇（Hige 2015 的 γ1pedc、Handler 2019 的 γ4）都沒有動過突觸後。作者自己也說，突觸前的機制沒有被排除，兩側可能同時改變。
 
+## 第五環：把前四環寫成一條公式，以及它和「預測誤差」的分歧
+
+前面四環拆的都是同一個問題的零件：多巴胺送到哪裡、哪種受體接、訊號走多遠、改變發生在突觸的哪一側。**但零件湊齊之後還有一個問題沒人回答：那條更新突觸的公式到底長什麼樣。**
+
+這件事不是學究式的細節。學界的主流答案叫**獎賞預測誤差**（reward prediction error, RPE，見 [[c-prediction-error]]）：把輸出神經元的活動當成「對增強的預測」，拿它和實際收到的多巴胺相減，差距驅動改變。這個答案在哺乳類有大量證據，而且很漂亮——它自動解釋了「已經學會的東西不再更新」。問題是它帶著一個前提：**更新的量要乘上 Kenyon 細胞當下的活動**。氣味不在，Kenyon 細胞不放電，整個乘積就是零，突觸一動也不動。
+
+而本頁的量測說果蠅不是這樣。第三環的離體記錄顯示，單獨給多巴胺就能讓本格突觸變強；第二環的受體實驗顯示，內質網放鈣那條路徑在多巴胺先到時就啟動，**也就是在氣味到達之前**。
+
+**但這裡要先把兩件事分開，因為本節最後一層代價正好卡在這個分界上。** 上面兩筆講的是「氣味還沒來」或「這一輪沒有配對氣味」，不是「Kenyon 細胞被確實靜默」——離體給藥的實驗裡，Kenyon 細胞仍可能有自發活動。**「氣味不在場」與「Kenyon 細胞不放電」是兩個不同的條件**，而那條規則要求的是後者。
+
+[[s-gkanias-2022-incentive-circuit]]（2022）把這個觀察寫成了一條公式。它的形狀只有一個乘法：突觸的改變量等於多巴胺的正負，乘上「Kenyon 細胞當下的活動，加上這條突觸目前偏離預設強度多少」。關鍵在括號裡的第二項——**那一項讓括號在 Kenyon 細胞安靜時仍然不為零**。於是同一條公式長出四種行為：氣味在場時，多巴胺為負則突觸變弱、為正則變強（這兩種就是前四環一直在講的）；氣味不在場時，多巴胺為負則突觸慢慢**回到預設值**（這是遺忘），為正則**往它原本偏的方向繼續走**（已經強的更強、已經弱的更弱，這是鞏固）。
+
+**把 RPE 換進同一個迴路，結果會垮。** 該篇做了這個對照：易變型輸出神經元失去易變性（每次單獨聞氣味時權重就恢復，所以學不到東西），長期型失去繼續強化的動量，而且消退與非配對兩種條件下所有神經元的反應完全一樣——因為把關的變成 Kenyon 細胞而不是多巴胺，而那兩種條件下 Kenyon 細胞的活動序列相同。
+
+**代價有三層，而且一層比一層重。**
+
+第一層，那條公式裡最關鍵的第三項——「突觸偏離預設強度多少」——**沒有任何生物物理機制。** 作者自己寫：沒有它就得不到好結果，但背後的機制未知；他們猜測可能與 synapsin 有關（它調節儲備與釋放小泡池的平衡，而蕈狀體的聯結學習需要它），沒有檢驗。**本頁前四環講的每一個零件都有量測，只有這一項完全是為了讓公式work而加的。**
+
+第二層，**迴路裡每條連線的強度是手調的**，論文明說「符號固定，大小調到得出想要的結果為止」。所以「這條規則重現了觀察到的反應」只成立到「存在一組參數使它重現」；而 RPE 那一組對照用的是為前者調出來的同一組參數，沒有為 RPE 重調。**兩套規則的比較因此不對等。**
+
+第三層，也是最該記住的一層：**「Kenyon 細胞安靜時突觸也會改變」這件事，果蠅身上沒有人直接量過。** 本頁第二、三環的證據是離體給藥與受體時程，它們顯示多巴胺可以在氣味之外作用，但沒有在「Kenyon 細胞被確實靜默」的條件下量過 KC→MBON 的強度。這條分界線撐起了整個 RPE 對 DPR 的勝負，而它目前靠的是推論（見 [[syn-contradictions]] 3.37）。該篇自己開出了那個實驗的設計：活化遺忘型多巴胺神經元、同時靜默 Kenyon 細胞，若公式成立，那顆輸出神經元的活動應該**上升**。庫內沒有任何一篇做過。
+
 ## 這條線卡在哪
 
 **從另一個方向逼問同一條線：如果只有接線呢？** 本頁各篇量的都是真果蠅身上的分子、突觸或行為。[[s-minnick-2026-untrained-connectome]]（2026）換了一個作法：把一整份果蠅的接線圖（腦加腹神經索，17 萬餘顆神經元）直接當程式跑，神經元與突觸的參數全部沿用別人發表的值、沒有為這篇重新調整（網路與身體之間的介面和學習規則是作者事先訂好的固定規則），然後在裡面執行本頁講的那個機制——讓嫌惡區室的 KC→MBON 突觸在增強訊號下變弱。
@@ -218,6 +240,7 @@ Huang 2024 的模型進一步假設：KC 活動時，同格多巴胺神經元低
 - [[s-tumkaya-2025-synthetic-memory-inception]]：只同時活化 ORN 與多巴胺神經元就造出記憶；作者自陳沒有直接操作突觸，不能據此論證突觸可塑性假說
 - [[s-takemura-2017-alpha-lobe-connectome]]：α 葉三格的電顯連結體；區室之間沒有實體邊界，多巴胺神經元的末梢只貼近 6% 的 KC→MBON 突觸，作者推論體積傳遞；多巴胺神經元直接接到輸出神經元，在 α1 為慢速興奮、主要經 D1 型受體
 - [[s-minnick-2026-untrained-connectome]]：在未調參的全腦連結體模擬中執行本頁的機制；行為翻轉成功，但原樣網路的 Kenyon 細胞不依賴氣味，學習因此不是聯結式的
+- [[s-gkanias-2022-incentive-circuit]]：把前四環寫成一條公式（多巴胺可塑性規則），核心是「Kenyon 細胞安靜時突觸也會動」；把預測誤差換進同一個迴路會垮，但權重是手調的，而且那條分界線沒有人直接量過（[[syn-contradictions]] 3.37）
 - [[s-mao-2009-dopaminergic-neuron-types]]：單細胞標記把 PPL1 群拆成五型、各占垂直葉一段；「一格一型多巴胺神經元」的早期證據
 - [[s-burke-2012-octopamine-dopamine-reward]]：章魚胺在多巴胺的上游，受體在 PAM（OAMB）與 PPL1-γ1pedc（Octβ2R）上、不在 KC 上；沒有測 KC
 - [[s-aso-2014-mb-architecture]]：15 個區室的出處；同一條葉的格與格之間沒有膠細胞屏障
@@ -228,7 +251,7 @@ Huang 2024 的模型進一步假設：KC 活動時，同格多巴胺神經元低
 - [[s-yamada-2023-second-order-conditioning]]：教學訊號可來自別格已寫好的記憶；被改的仍是 KC→MBON（γ5β′2a 的活體記錄）
 - [[s-kaldun-2025-dop1r2-memory-phases]]：條件式剔除 DopR2（Dop1R2）：當場記憶不需要，2 與 24 小時需要 α/β、α′/β′ 類 KC 上的它，γ 類不需要；只有行為
 - [[s-vogt-2014-shared-visual-olfactory-circuits]]：把 DopR 的作用點定在 KC 上，條件刺激是顏色不是氣味；只到「葉」這一層，沒有第二傳訊者的資料
-- 概念：[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-sparse-coding]]、[[c-ex-vivo-explant]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-octopamine-reward-signal]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-feedforward-inhibition]]
+- 概念：[[c-prediction-error]]、[[c-connectome-model]]、[[c-active-forgetting]]、[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-sparse-coding]]、[[c-ex-vivo-explant]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-octopamine-reward-signal]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-feedforward-inhibition]]
 - 實體：[[e-rutabaga]]、[[e-dunce]]、[[e-238y-gal4]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-epac-camp-sensor]]、[[e-gcamp]]、[[e-dopamine-receptor]]、[[e-p2x2]]、[[e-r58e02]]、[[e-t-maze]]、[[e-th-gal4]]、[[e-ppl1-gamma1pedc]]、[[e-mbon-gamma5beta2a]]
 - 其他主題：[[t-timing-rules]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 矛盾與空缺：[[syn-contradictions]]

@@ -2,6 +2,18 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-02] ingest | Gkanias et al. 2022（動機迴路與多巴胺可塑性規則，*eLife* 11:e75611）
+
+- 新增來源頁 [[s-gkanias-2022-incentive-circuit]]（CC BY，PMC8975552）。**本庫第三篇以模型為主要論證的來源**（前兩篇為 Minnick 2026、Huang 2024），附帶 357 隻果蠅、43 型神經元的鈣成像資料。
+- 收 6 張主圖（圖 2、3、5、10、11、16），重製 2 張表（表 1 的 20 條連結、附錄 2 表 1 的 12 列細胞），`assets/gkanias2022-fig{2,3,5,10,11,16}.jpg`。
+- 新開 2 個概念頁：[[c-connectome-model]]（五篇使用，已過門檻）、[[c-active-forgetting]]（五篇使用，已過門檻）。兩者在本篇之前就已達門檻，是先前的遺漏。
+- 改寫 4 條主題：[[t-dopamine-to-plasticity]]（新增「第五環」）、[[t-mbon-dan-feedback]]（新增「第六個難題」）、[[t-memory-updating]]（新增遺忘即競爭一節）、[[t-timing-rules]]（新增兩條曲線時間差一節）。
+- 既有頁加列：概念 2 頁（[[c-prediction-error]] 大幅改寫、[[c-kc-mbon-plasticity]]）、實體 6 頁（[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-dopamine-receptor]]、[[e-apl-neuron]]）；另 5 個來源頁的概念清單補上新概念頁。
+- 新增空缺 **3.36**（同一顆 PPL1-γ2α′1 的兩個軸突終端是不是兩個獨立功能單位）與 **3.37**（「KC 安靜時突觸也會改變」沒有被直接量過，而 DPR 與 RPE 的分界完全靠它）。**無新的跨來源矛盾。**
+- 單篇自身不一致 6 項（討論節與表 1／圖 6C／圖 8D 對 MB296B1／B2 的角色相反；δ 的上標三種寫法；圖 5–8 的圖說把模型範式與色階套到實驗資料上；圖 9 圖說有兩個 (B)；圖 7 圖說的 PAM-β2a；方法的 W⁺_k2dm）。
+- `numbers.md` 新增一節（模型參數、鈣成像參數、從圖判讀值三類）。
+- 驗收輪 2 輪。冷讀未做（依每日自動流程）。
+
 ## [2026-12-01] query | hemibrain v1.2 查 PAM-α1 顆數（矛盾 1.18）
 
 使用者 2026-12-01 同意查一次 hemibrain 公開資料。用本機保存的官方匯出表 `exported-traced-adjacencies-v1.2`（neuPrint hemibrain v1.2，另以 v1.2.1 彙整表核對）：PAM11(a1) 共 14 顆（後綴 `_R`、`_L` 各 7），全部接到右側 DPM（突觸 7–21、合計 200），左側 DPM 6 顆（1、1、1、1、1、4）。Yan 2026 的 14 與逐顆數字屬實；Yamada 2023 的 7 最可能只算 `_R` 一半。

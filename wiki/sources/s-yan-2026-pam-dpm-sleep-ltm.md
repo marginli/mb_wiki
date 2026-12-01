@@ -497,7 +497,7 @@ A 格有一個細節：在 DP1 期間，活化組（藍）的睡眠量看起來�
 ## 相關
 
 - 主題：[[t-mbon-dan-feedback]]（PAM-α1↔MBON-α1 迴圈的第三個成員）、[[t-memory-updating]]
-- 概念：[[c-memory-consolidation]]、[[c-appetitive-memory]]、[[c-performance-index]]、[[c-acquisition-vs-retrieval]]、[[c-ex-vivo-explant]]
+- 概念：[[c-active-forgetting]]、[[c-memory-consolidation]]、[[c-appetitive-memory]]、[[c-performance-index]]、[[c-acquisition-vs-retrieval]]、[[c-ex-vivo-explant]]
 - 細胞與迴路：[[e-dpm-neuron]]、[[e-pam-alpha1]]、[[e-mbon-alpha1]]、[[e-dopaminergic-neuron]]、[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 受體：[[e-dopamine-receptor]]
 - 品系：[[e-r58e02]]、[[e-mb310c]]、[[e-c316-gal4]]、[[e-split-gal4]]

@@ -54,6 +54,7 @@ confidence: medium
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 離體腦（加 TTX）中把乙醯膽鹼噴在 M6 樹突、紅光活化 PAM（R58E02-LexA），以 GCaMP6f 量 M6；在 M4/6 中以 RNAi 降低菸鹼型乙醯膽鹼受體的 α 次單元與 Dlg 後測 T 迷宮記憶 | 乙醯膽鹼與 PAM 活化配對後，M6 對乙醯膽鹼的反應增強約 5–6%（選 M6 是因為技術上最容易接近，原文「for technical reasons」）；降低 α5 損害立即獎賞記憶，降低 α1、α2、α5 或 Dlg 損害 3 小時獎賞記憶，立即嫌惡記憶都不受影響 |
 | [[s-yamada-2023-second-order-conditioning]] | SS01308 標記，活體全細胞記錄；二階制約（[[c-second-order-conditioning]]）期間量它對 S2+ 與 S2− 的次閾值反應 | 二階制約第 1 回合之後，對 S2+ 的反應下降（約 5.1 → 2.4–3.6 mV），對 S2− 不變（n ＝ 14）；**本庫第一次看到這一型 MBON 的突觸被「另一格（α1）的記憶」改變**。連結體上它是 SMP108 的輸入之一（圖 4C） |
 | [[s-cohn-2015-coordinated-neuromodulation]] | 以 [[e-p2x2]] 活化它本身、看各格 DAN；活體與離體鈣成像 | 活化後 γ2–γ4 DAN 下降、γ5 DAN 小幅上升；活體氣味反應約 0.05，遠小於 γ3 的約 1.05，離體時兩者無差異 |
+| [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動迴避的受抑型 MBON」（r_av）：平常被 MBON-γ1pedc>α/β 抑制，並興奮 PPL1-γ2α′1、被 PAM-β′2a 與 PAM-β2β′2a 壓低 KC 突觸；品系對照 MB011B | 模型預測它儲存**短期**記憶，且在反轉條件下被放出來（模型反應升到約 1.4，消退與非配對只到約 0.3）。本篇附的鈣成像 n ＝ 8，只做過反轉一種條件 |
 
 ## 已知的問題
 
@@ -70,4 +71,4 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-pam-alpha1]]；品系：[[e-split-gal4]]、`e-vt1211`
 - 概念：[[c-memory-extinction]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-second-order-conditioning]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]

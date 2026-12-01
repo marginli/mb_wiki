@@ -468,7 +468,7 @@ MBON-β1>α（麩胺酸；來自獎賞記憶的 β1）與 MBON-γ1pedc>α/β（G
 
 - [[numbers]] — 本篇貢獻 α 葉的細胞數（983、949、78）、突觸總數（89,406／224,697）、KC→MBON、DAN→KC、KC→DAN、DAN→MBON 各表的加總與比例、DCV 直徑、生理與行為的 n 與參數
 - 主題：[[t-dopamine-to-plasticity]]（體積傳遞、DAN 直接接 MBON）、[[t-mbon-dan-feedback]]（KC→DAN、前饋 MBON）、[[t-memory-updating]]（前饋 MBON 協調平行記憶、測試時活化 DAN 壓低記憶表現）、[[t-stereotypy-to-individualization]]（KC→MBON 連結呈卜瓦松、看不出結構）
-- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-performance-index]]、[[c-whole-cell-patch-clamp]]、[[c-ex-vivo-explant]]、[[c-valence-coding]]、[[c-memory-consolidation]]
+- 概念：[[c-connectome-model]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-performance-index]]、[[c-whole-cell-patch-clamp]]、[[c-ex-vivo-explant]]、[[c-valence-coding]]、[[c-memory-consolidation]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha2sc]]、[[e-mbon-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-pam-alpha1]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-dopaminergic-neuron]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-mushroom-body]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[e-dopamine-receptor]]、[[e-hemibrain]]
 - 來源：[[s-li-2020-mb-connectome]]（同一套分析擴到整個蕈狀體）、[[s-aso-2014-mb-architecture]]（細胞型名稱與光學解剖）、[[s-aso-2014-mbon-valence]]（MBON 活化的價性，與本篇圖 8D 對照）、[[s-aso-2016-dan-cell-type-rules]]（同一組光遺傳品系與協定）、[[s-hige-2015-heterosynaptic-plasticity]]（DAN 削弱 KC→MBON 的電生理）、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-tully-1985-classical-conditioning]]
 - 矛盾與空缺：[[syn-contradictions]] 1.17（MBON-α2p3p 的樹突是否伸進 α3）、3.30（解剖上全部 KC 都接 MBON、電生理只測到約三成）

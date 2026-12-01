@@ -248,6 +248,20 @@ Yamada 2023 做的是二階制約（[[c-second-order-conditioning]]）：先讓�
 
 **這一節與本頁其餘部分的接法：** 消退與再鞏固是「新經驗把舊記錄改掉」，這一節是「沒有新經驗，舊記錄自己讀不出來」。兩者共用同一個教訓——**行為分數掉下來，不等於腦裡的那筆記錄不見了**。差別在於前面幾節的證據來自新舊痕跡寫在不同格，這一節的證據來自同一格的痕跡撐得比行為久。
 
+## 遺忘如果不是衰減，而是兩側記憶在搶位子
+
+上一節的「可逆窗口」把遺忘分成兩層：痕跡還在不在，與讀不讀得出來。但那一篇沒有回答另一個問題——**痕跡為什麼會淡？** 它的答案預設時間本身是原因（第 20 天兩種讀數同時轉陰），而壓著記憶不讓它出來的是同一格的多巴胺神經元。
+
+[[s-gkanias-2022-incentive-circuit]]（2022）提出一個完全不同的形狀，而且它不做任何干預實驗——結論全由模型承擔（它自己附的鈣成像只用來與模型輸出並排），所以本頁對它的評價標準不是準不準，而是「哪些假設一旦鬆開，結論就垮」。
+
+在那個模型裡，**遺忘是競爭。** 兩側價值（吸引與迴避）各有一組長期記憶，各自驅動一顆專門的「遺忘型」多巴胺神經元，去壓低**對側**的長期記憶。這顆神經元有一個關鍵性質：**它完全不接受增強訊號**，不管電擊或糖都不理，只由同側的長期記憶輸出神經元驅動。所以一筆長期記憶要淡掉，唯一的途徑是相反價值的經驗持續累積，把它壓下去。**若環境一直不給相反的訊息，那筆記憶原則上不會自己消失。**
+
+同一顆遺忘型神經元還做第二件事，而這件事正好對上本頁最前面的問題（新記憶寫在哪裡）。它同時壓低**同側**的短期記憶，把短期記憶的內容「同化」進長期記憶，並空出短期那一側的容量。該篇把這叫記憶同化機制。**於是短期與長期不是兩個獨立的倉庫，而是一條輸送帶：短期記下的東西會被搬走，搬走之後位子讓給新的經驗。**
+
+**這個形狀與本頁其餘各節的關係要講清楚，因為它既不支持也不反駁它們。** 消退與再鞏固（新經驗改寫舊記錄）在這個模型裡對應的是易變型與受抑型輸出神經元那一層，時間尺度是幾個回合；競爭式的遺忘發生在長期記憶那一層，要十個回合左右才看得出來（該篇的整場模擬也只有 24 個回合）。Wang 2023 的可逆窗口則是第三件事——那篇講的是「痕跡在、讀不出來」，而這個模型裡沒有「讀不出來」這個狀態，權重偏離預設值就等於記憶存在。**三者講的是三件事，不要併成「遺忘的機制」一句話。**
+
+**代價有三個，前兩個與這篇在本庫其他主題頁上的代價相同。** 支撐長期記憶與遺忘的那 10 條連結**沒有一條有功能證據**（該篇自己把 20 條連結分成兩級，只有 7 條兼具解剖與功能證據，而且全部落在短期那幾個微迴路）；每條連線的強度是手調的，論文自陳。第三個代價是本節特有的：**「遺忘型神經元不接受增強訊號」這個假設，與本庫既有的量測有張力。** 該篇指認的兩顆遺忘型細胞之一是 PAM-β2β′2a，屬於 PAM 群，而 [[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-jovanoski-2023-reward-seeking-despite-punishment]] 都顯示 PAM 次群對增強有廣泛反應。要讓兩邊同時成立，需要「PAM-β2β′2a 在嫌惡情境下確實不被電擊驅動」這筆資料——**庫內沒有。**
+
 ## 證據有多硬
 
 三篇主要論文的資料都支持一個定性的結論：**記憶被改寫時，蕈狀體不只動一處，而是在不同格、由不同群 DAN 各自記一筆。** 但每一篇的措辭都比資料強一些，引用時要附條件：
@@ -292,8 +306,9 @@ Yamada 2023 做的是二階制約（[[c-second-order-conditioning]]）：先讓�
 - [[s-kaldun-2025-dop1r2-memory-phases]] — 多巴胺受體 Dop1R2 是 2 與 24 小時記憶所需、剛學會時不需要，而且只在 α/β 與 α′/β′ 葉；「剛學會」與「撐過兩小時」零件不同
 - [[s-frances-2026-sugar-sensor-ltm]] — **不談改寫，談鞏固的前提**：間隔訓練後的 24 小時記憶要果蠅在訓練後幾小時內吃東西才成形；本頁其餘各篇都假設鞏固會自己發生，這一篇指出它需要一個外來的授權訊號
 - [[s-wang-2023-forgotten-memory-retrieval]] — 不靠新經驗的遺忘：一次訓練的記憶在行為上消失後仍存在 α/β KC，第 8 天可被 30 V 輕度再訓練叫回、第 20 天不行；PPL1-α3 在提取端踩煞車（關掉它分數反而更高）
+- [[s-gkanias-2022-incentive-circuit]] — 不做實驗的模型：把遺忘寫成兩側長期記憶的競爭（遺忘型多巴胺神經元只由同側長期記憶驅動、不接受增強訊號），並提出短期記憶會被「同化」進長期記憶以空出容量；支撐這一層的 10 條連結沒有一條有功能證據，權重是手調的
 - 主題：[[t-mbon-dan-feedback]]（教學訊號從哪條迴路來）、[[t-timing-rules]]、[[t-dopamine-to-plasticity]]
-- 概念：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-prediction-error]]
+- 概念：[[c-active-forgetting]]、[[c-connectome-model]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-prediction-error]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-r58e02]]、[[e-mb504b]]、[[e-t-maze]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-olfactory-arena]]、[[e-dopamine-receptor]]、[[e-ppl1-gamma1pedc]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-c739-gal4]]
 - 矛盾與空缺：[[syn-contradictions]] 1.3（未配對的多巴胺）、1.5（R58E02 的標記範圍）、3.7（CS− 反應變大）
 - 待開頁面：`c-cold-shock-anaesthesia`、`c-parallel-memories`、`c-spontaneous-recovery`、`e-pam-cluster`、`e-ppl1-cluster`、`e-nitric-oxide-synthase`

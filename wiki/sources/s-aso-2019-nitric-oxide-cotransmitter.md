@@ -554,7 +554,7 @@ flowchart TD
 - 實體：[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-olfactory-arena]]、[[e-th-gal4]]、[[e-r58e02]]、[[e-rutabaga]]、[[e-dopamine-receptor]]
 - 矛盾：與 [[syn-contradictions]] 1.9 相關——本篇的模型只定義「KC 與 DAN 同時活動」與「DAN 活動、KC 不活動」兩種情形，沒有「DAN 低於基線」這一項，而 Huang 2024 的模型把後者當成讓突觸變強的主要條件。兩篇對同一格（γ1pedc）提出不同的變強機制（Huang：DAN 放電低於平常；Aso 2019：DAN 活化時同時釋放的 NO），列為矛盾候選
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-tomchik-2009-camp-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-aso-2014-mb-architecture]]、[[s-felsenberg-2018-memory-extinction]]、[[s-mao-2009-dopaminergic-neuron-types]]
-- 待開頁面：`c-cgmp-signaling`（NO／sGC／cGMP 路徑）、`e-nos`（*Nos* 基因與 NOS1）、`e-gyc-beta-100b`（sGC 次單元）、`e-th-mutant`（做不出多巴胺的突變背景）、`e-pam-gamma5`、`e-mb247-switch`（RU-486 可誘發的 KC 驅動品系）、`c-cotransmitter`（共同傳遞物）、`c-active-forgetting`（主動遺忘與 *scribble*）、`e-expansion-microscopy`、`e-rnaseq-cell-sorting`
+- 待開頁面：`c-cgmp-signaling`（NO／sGC／cGMP 路徑）、`e-nos`（*Nos* 基因與 NOS1）、`e-gyc-beta-100b`（sGC 次單元）、`e-th-mutant`（做不出多巴胺的突變背景）、`e-pam-gamma5`、`e-mb247-switch`（RU-486 可誘發的 KC 驅動品系）、`c-cotransmitter`（共同傳遞物）、[[c-active-forgetting]]、`e-expansion-microscopy`、`e-rnaseq-cell-sorting`
 
 ## 出處
 
