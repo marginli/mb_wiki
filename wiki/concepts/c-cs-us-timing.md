@@ -1,7 +1,7 @@
 ---
 title: 制約刺激與非制約刺激的時序（CS–US timing）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [concept, active, mb-learning]
 confidence: high
 ---
@@ -51,6 +51,7 @@ confidence: high
 | [[s-handler-2019-dopamine-receptor-timing]] | 同一套 ISI 並排量行為、γ4 突觸、cAMP 與內質網鈣 | 離體 −1.2 s 時 KC→MBON 突觸增強，0 與 +0.5 s 減弱，±6 s 幾乎不變；行為也隨順序在吸引與迴避之間翻轉 |
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | 活果蠅頭部固定，痕跡制約（空白 5 s），以鈣成像比較配對與不配對組在九個蕈狀體區室的 DAN 與 KC 反應 | 配對組 DAN 對 CS 的反應比不配對組大（9 區中 8 區）；β′ 葉兩格與 junction 的 KC 較小；電擊來時 KC 的氣味鈣反應已接近基線（※ 從圖 2D 判讀）。無行為讀數，未掃時間差 |
 | [[s-tumkaya-2025-synthetic-memory-inception]] | **沒有掃時間差**：CS 與 US 完全同時給。改為檢驗 CS **自身內部**的時間結構能不能被學——連續光 vs 20 Hz 脈衝光，哪一種被罰過 | 果蠅分不出來（六組中五組的實驗組 ΔPI 在 −0.14 到 +0.14；唯一例外是 Or42b 靜態光 −0.54）。作者結論：ORN 活動的精確時間編碼不是聯結學習的關鍵決定因素 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **不掃時間差，而是把時間差的效果整條內建進可塑性規則**（式 4 的兩個適任痕跡相減 → 圖 1B 的雙相曲線）。刺激時序另由作業決定：CS 與 US 各 2 秒，在 30 秒區間內的第 5–15 秒隨機出現 | 本篇的時序規則與 [[s-handler-2019-dopamine-receptor-timing]] 的慣例一致（ΔT 須讀成 t~DAN~ − t~KC~ 才與圖 1C 相容，而圖說沒寫是誰減誰）。**但它是實測曲線的理想化版本，不是重繪**：圖 1B 在 ΔT ＝ 0 處不連續、兩個方向的峰值都緊貼 0，而實測的增強峰值在 −1.2 秒、−0.6 秒只有約 +0.25 且不顯著。**圖上的 ±10 秒時間窗由兩個適任痕跡的時間常數決定，而論文從未給出這兩個值** |
 
 > 各點數值見 [[numbers]]。
 

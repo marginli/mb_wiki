@@ -306,7 +306,7 @@ flowchart TD
 
 1. **單一目標的假設。** 作者明說「蕈狀體只有最小化 RPE 這一個目標」是全篇的核心假設，而真實的動物必須滿足多個可能互相衝突的目標；γ 葉裡解剖上分開的 DAN 分別編碼水、糖與運動活動（引 refs 8、13、14、27），顯示果蠅確實在學習滿足多個目標。多目標最佳化超出本篇範圍。
 2. **一個回合內的事件被壓縮成同一個時間點**，因此本篇無法處理任何與時間有關的學習現象：在氣味之前或之後活化 DAN 會寫下價性相反的記憶（引 refs 28、62、63，其中 ref 63 ＝ [[s-handler-2019-dopamine-receptor-timing]]）；蝗蟲身上 KC 與 MBON 放電的相對時序重要（refs 64、65），果蠅則未必（ref 9）。
-3. **沒有處理功勞分派（credit assignment）問題**——氣味與增強不同時出現時要怎麼關聯起來。作者列出兩個候選解法（TD 學習、資格痕跡 eligibility trace），並說「蕈狀體要怎麼實作 TD 學習目前還不清楚」。
+3. **沒有處理功勞分派（credit assignment）問題**——氣味與增強不同時出現時要怎麼關聯起來。作者列出兩個候選解法（TD 學習、適任痕跡 eligibility trace，見 [[c-eligibility-trace]]），並說「蕈狀體要怎麼實作 TD 學習目前還不清楚」。
 4. **只處理記憶的獲得，不處理鞏固。** 作者指出鞏固由蕈狀體內不同的迴路支撐（引 ref 67），並說加入記憶穩定機制可能讓基因干預的模擬與真果蠅行為對得更好。
 5. **VSλ 模型的 λ 是自由參數**，沒有生理對應；預測 2 的可否證性因此取決於 λ 會不會調適（作者自陳）。
 6. **MV 模型需要的抑制性中介神經元沒有被明確建模**，只以 *w*~M~ ＝ 1 的符號代替；它在解剖上應該落在哪裡只有一句提議（MBON 軸突與 DAN 樹突共同支配的區域，引 ref 21）。
@@ -330,7 +330,7 @@ flowchart TD
 
 ### 六、未來
 
-**論文自陳的方向：** 五項預測（見 3.8），其中作者特別點出兩個最容易做的——用更專一的 DAN 品系配合快速指示劑或電生理，重測 DAN 對 CS 與 US 的反應變化（補充討論）；以及用跨感覺模態的成分刺激重做阻斷實驗（討論）。作者並把 TD 學習與資格痕跡列為處理功勞分派的下一步，但明說「蕈狀體要怎麼實作 TD 學習目前還不清楚」，並推測可能經由 MBON 與 DAN 之間的多條回饋路徑（引**補充**參考文獻 [12] ＝ Eschbach et al. 2020；正文的 ref 12 是 Mao & Davis 2009，兩套編號不要混用）。
+**論文自陳的方向：** 五項預測（見 3.8），其中作者特別點出兩個最容易做的——用更專一的 DAN 品系配合快速指示劑或電生理，重測 DAN 對 CS 與 US 的反應變化（補充討論）；以及用跨感覺模態的成分刺激重做阻斷實驗（討論）。作者並把 TD 學習與適任痕跡（見 [[c-eligibility-trace]]）列為處理功勞分派的下一步，但明說「蕈狀體要怎麼實作 TD 學習目前還不清楚」，並推測可能經由 MBON 與 DAN 之間的多條回饋路徑（引**補充**參考文獻 [12] ＝ Eschbach et al. 2020；正文的 ref 12 是 Mao & Davis 2009，兩套編號不要混用）。
 
 **本庫關注的後續：** 本篇留下的開口，庫內有三處可以直接接手。
 
@@ -485,6 +485,7 @@ flowchart TD
 - 主題：[[t-mbon-dan-feedback]]（本篇整個提案的前提——MBON 回頭改變 DAN；本篇為該頁新增「第七個難題」）、[[t-dopamine-to-plasticity]]（可塑性規則的形式；本篇的式 (8) 與 Gkanias 2022 的式 1 是庫內僅有的兩條完整規則）、[[t-memory-updating]]（消退與再評估，本篇用補充圖 8 擬合）、[[t-timing-rules]]（本篇明說無法處理時序，是它最大的限制）
 - 概念：[[c-prediction-error]]（**本篇是庫內第一篇主張果蠅 DAN 計算 RPE 的來源**）、[[c-blocking]]（阻斷；本篇讓這一頁達到開頁門檻）、[[c-kc-mbon-plasticity]]、[[c-valence-coding]]、[[c-us-substitution]]（以人工活化 DAN 代替增強，是本篇篩掉式 (7) 的判準）、[[c-sparse-coding]]（補充圖 6 的 2,000 顆 KC、5% 版本）、[[c-performance-index]]（Δ*f* 建立在 PI 之上）、[[c-mb-compartment]]（本篇把 15 格簡化為 2 格）、[[c-memory-extinction]]、[[c-appetitive-memory]]、[[c-connectome-model]]（對照：本篇是**不**使用連結體的簡化模型）
 - 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]（干預模擬為放電率乘 0.1）、[[e-dtrpa1]]（干預模擬為放電率加 5）、[[e-th-gal4]]（補充討論用它的異質性解釋為什麼實驗看不到 RPE）、[[e-t-maze]]（圖 5a 模擬的就是這個裝置的協定）、[[e-hemibrain]]、[[e-flywire]]
+- 來源（對照模型，2026-12-02 新增一篇）：[[s-jiang-2021-heterogeneous-dopamine-model]]（**本篇的第三種對照**：同為 2021 年、比本篇晚三個月，兩篇互不引用。它不預設 DAN 報告什麼，只規定網路要會做哪些作業，事後發現誤差浮現為族群的第一主成分——**與本篇的「誤差只存在於兩顆 DAN 的差」其實同屬族群層次，不是對立**；差別在本篇把誤差寫進規則、該篇讓它浮現。該篇的持續學習版本另有一項 KC 無關的增強，與本篇式 (2)／式 (8)「KC 安靜時不動」的性質不同，見 [[c-prediction-error]] 陷阱 14）
 - 來源（對照模型）：[[s-gkanias-2022-incentive-circuit]]（**同一批 92 個干預實驗、相反的結論**）
 - 來源（本篇引用且庫內已收）：[[s-aso-2014-mbon-valence]]（MBON 價性判定，ref 15）、[[s-aso-2014-mb-architecture]]（ref 21）、[[s-cohn-2015-coordinated-neuromodulation]]（ref 8）、[[s-hige-2015-heterosynaptic-plasticity]]（ref 9）、[[s-ichinose-2015-reward-recurrent-circuit]]（ref 17）、[[s-felsenberg-2017-re-evaluation]]（ref 18）、[[s-felsenberg-2018-memory-extinction]]（ref 19）、[[s-aso-2016-dan-cell-type-rules]]（ref 28）、[[s-burke-2012-octopamine-dopamine-reward]]（ref 13）、[[s-mao-2009-dopaminergic-neuron-types]]（ref 12）、[[s-dylla-2017-trace-conditioning-dan-plasticity]]（ref 50，本篇唯一正面衝突的實驗）、[[s-handler-2019-dopamine-receptor-timing]]（ref 63）、[[s-takemura-2017-alpha-lobe-connectome]]（ref 58）
 - 來源（本頁用來評價本篇的庫內資料）：[[s-huang-2024-dopamine-memory-dynamics]]（第二筆與模型預測方向相反的 DAN 量測）、[[s-li-2020-mb-connectome]]（MBON→DAN 的普查）、[[s-yamada-2023-second-order-conditioning]]（兩層興奮性中介回饋）、[[s-eschbach-2021-learned-innate-valence-integration]]（幼蟲的繞路回饋）

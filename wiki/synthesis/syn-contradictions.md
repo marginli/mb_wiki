@@ -1,7 +1,7 @@
 ---
 title: 矛盾、未解問題與本庫自身的不確定性
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [synthesis, active]
 confidence: medium
 ---
@@ -49,7 +49,7 @@ confidence: medium
 
 ---
 
-## 一、待裁決的跨來源矛盾（19 條待裁決；編號到 1.21，其中 1.12 已裁決、1.18 已查證，都不算矛盾，編號保留不重排）
+## 一、待裁決的跨來源矛盾（20 條待裁決；編號到 1.22，其中 1.12 已裁決、1.18 已查證，都不算矛盾，編號保留不重排）
 
 ### 1.1 多巴胺比氣味先到時，突觸與行為是「不變」還是「往反方向改」　⚠️ 矛盾｜未裁決
 
@@ -391,6 +391,19 @@ Aso 2016 讓這一條更難直接裁決，而不是更容易。它用的 DAN 與
 
 **什麼條件下算解決：** 有來源在同一套訓練協定下，於同一個時間點同時以鈣與電壓兩種讀數量 MBON-α3；或任一篇以另一種讀數重現自己的方向。
 
+### 1.22 Huang 2024 對 Jiang 2021 的分類：只處理趨向學習、且不計算預測誤差　⚠️ 矛盾｜未裁決（**本庫建議比照 1.12 判為「轉述時的過度簡化」，不列入待裁決清單**）
+
+| 來源 | 怎麼說 | 依據 |
+|---|---|---|
+| [[s-huang-2024-dopamine-memory-dynamics]] | 在盤點既有蕈狀體模型時，把 Jiang & Litwin-Kumar 2021（該篇 ref 33）歸為**只處理趨向（appetitive）學習**的那一組，而且**不列入**「有預測誤差訊號」的那一組 | 討論節原文：「…but differ over whether they treat appetitive^33^ or aversive^30,35^ learning (or both^15,31,32,34^), signalling of prediction errors^15,30–32^, interactions between appetitive and aversive learning units…」。ref 33 ＝ Jiang & Litwin-Kumar 2021；預測誤差那一串是 15、30–32，不含 33 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **兩者都做。** 外在輸入明確定義兩種價性（正價 US ＝ (1,0)^T^、負價 US ＝ (0,1)^T^），圖 3、圖 5、圖 7 全都同時跑正價與負價；而摘要的招牌句就是「**reward prediction error emerges as a mode of population activity distributed across these neurons**」 | 該篇結果節「Models of associative conditioning」與方法節「Conditioning tasks」；摘要末三句；圖 5A 同時畫 Positive valence 與 Negative valence 兩欄 |
+
+**為什麼記下來。** 本庫的規則是「不把一篇對他篇的描述當定論」（[[syn-changelog]] 癸類），而這一條是該規則的第二個實例（第一個是 1.12）。**兩個分類各有一個可能的來源：** 「只處理趨向」可能來自 Jiang 2021 圖 3 的標題寫成 "reward conditioning paradigms"（雖然內容含兩種價性）；「不計算預測誤差」可能來自 Huang 2024 把那一組限定在「把誤差當成模型的輸入量」的模型，而 Jiang 2021 的誤差是事後從族群活動裡分析出來的、不是寫進模型的。**後者如果成立，Huang 2024 的分類在它自己的定義下沒有錯，錯的是讀者會以為 Jiang 2021 與預測誤差無關。**
+
+**為什麼建議不列入待裁決清單。** 這不是兩組資料牴觸，而是一篇對另一篇的描述與那一篇自己的內容不同——與 1.12 同型，而 1.12 已由使用者（2026-11-21）裁決為「轉述時的過度簡化，不算跨來源矛盾」。**處理方式也建議比照：在 [[s-huang-2024-dopamine-memory-dynamics]] 的對應段落就地加註**（已於 2026-12-02 加註），引用該句時要連這個差別一起引。
+
+**什麼條件下算解決：** 使用者裁決；或 Huang 2024 的作者在後續論文中改寫這個分類。**若裁決為「算矛盾」**，則需要一個更細的分類表：把「模型是否把誤差當輸入」與「模型是否產生誤差樣的訊號」分成兩欄，而庫內四篇模型在這兩欄上的落點各不相同。
+
 ## 二、單篇自身不一致（已記錄，不需裁決）
 
 這些是同一篇論文的摘要、正文、圖之間對不上，各自在來源頁就地標 ⚠️。此處只列索引。
@@ -459,8 +472,13 @@ Aso 2016 讓這一條更難直接裁決，而不是更容易。它用的 DAN 與
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 狀態調控的總結句與它前一段的結果不一致：前段寫「飢餓提高**三型** DAN 對初次糖與水後糖的反應」，總結卻寫成「β′2 專由飢餓調控、γ4 由脫水調控、γ5n 兩者皆是」，把 γ4 的飢餓效果漏掉了 | 來源頁圖 6 解讀第 4 點 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | 摘要說 KCαβ 的痕跡「約 20 天」、MBON-α3 的痕跡「約一天」，但圖 7f 在第 20 天量到的是**沒有痕跡**（p ＝ 0.8426）、補充圖 5c 在 24 小時量到的也是**沒有痕跡**（p ＝ 0.1621）——兩處都把「消失的時間點」寫成「持續的長度」；討論節寫被動遺忘可提取到「12 天」，但本篇測過的間隔是 2、3、4、5、6、8、20 天，沒有 12 天；圖 5 圖說寫放線菌素 D 在再訓練前「abolished forgotten memory」，同句的 p ＝ 0.0007 與正文都顯示沒有破壞；圖 3 圖說品系誤植 VT29246（應為 VT49246）；補充圖 3c 圖說把 CrebB RNAi 寫成 ricin^cs^、「but CrebA」應為「but not CrebA」；圖 5 圖說把 actinomycin D 註為「actin」；圖 2c 的格內標題寫 GCaMP6s，方法節與其餘成像都是 jGCaMP7f；方法節寫兩組比較用未配對 t 檢定，圖 5f 與補充圖 1b–1h 多格卻把獨立兩組的比較寫成 paired t-test；正文「Overexpression of Rac1 V12 was observed during 90V-training but not after inhibition…」語意殘缺；圖 1a 把訓練畫在羽化後第 1 天，方法節寫 2 日齡；共 11 項 | 來源頁「五、問題與限制」第 7 條與圖 1、圖 3、圖 5 的解讀 |
 | [[s-bennett-2021-rpe-model]] | 正文寫「Up to ten cues, the trial averaged obtained reinforcement (TAR) becomes more positive with the number of cues」，補充圖 6a 的圖說卻寫「The TAR for the VSλ and MV models peaks when there are six cues to choose」——**十與六對不上**；補充表 1 的圖說寫「Columns G-I determine whether or not each of three criteria」，接著只列出 i)、ii) 兩條，**第三條（I 欄，學習必須包含突觸增強）在圖說裡漏掉**，正文有完整三條；補充討論出現雙重否定的筆誤「did not observe a statistically **insignificant** increase in DAN responses to the CS+」，依上下文應為 significant，否則整句意思相反；參考文獻 28（Aso & Rubin 2016）與 58（Takemura et al. 2017）**印成同一個 eLife 文章編號 e16135**（依 [[s-takemura-2017-alpha-lobe-connectome]]，後者應為 *eLife* 6:e26975）；參考文獻 2（Rescorla & Wagner 1972）書名把 variations 拼成 variantions，同一個錯也出現在補充參考文獻 [6]；圖 2a 圖說寫「Dashed lines correspond to m̂max」，但圖上標示上限的是與預測曲線同色的深藍細實線、灰色虛線其實是 γ 標註的引線；共 6 項 | 來源頁「五、問題與限制」第 14 條 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | 圖 5C 的圖說寫正價 US 是「green」，面板上畫的是**藍色**（綠色是圖 5A 正價 US 色帶的顏色） | 來源頁圖 5 解讀與「五、問題與限制」第 7 條 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | 圖 9C 的縱軸寫「Position error (**m**)」，圖說寫 **mean-squared** distance（平方距離的單位應為 m²；式 7 確實是平方） | 同上 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | 正文寫 CS+ 與中性 CS 的反應差「decreases to zero」，圖 4C 最後一點是**約 0.11** | 同上與圖 4 解讀 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | S3 Fig 圖說以「不會**定性**地改變結果」帶過一個量上不小的差異：無回饋條件的**消退**誤差由 0.572 降到 0.453 再降到 0.344，誤差棒 0.50–0.64 對 0.25–0.43 完全不重疊，而論文沒有為這三組之間的比較報告 p 值（嚴格說圖說沒被推翻，是 hedge 掩蓋了未經檢定的差異）；二階制約那一格才真的三組都是 1.00 | 同上 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | 方法節寫「To order dopamine neurons based on their response similarity (**Fig 5A**)」，而依反應相似度排序的 DAN 反應畫在 **Fig 5B**（5A 畫的是制約試驗示意）；正文與圖說都寫 5B | 同上 |
 
-## 三、沒有人處理的空缺（38 條；編號到 3.39，其中 3.5 已於 2026-11-12 轉為矛盾 1.8，編號保留不重排。**2026-12-02 起與第一節採同一種算法：報「仍然成立的條數」，已轉出或已查證的不計入**）
+## 三、沒有人處理的空缺（40 條；編號到 3.41，其中 3.5 已於 2026-11-12 轉為矛盾 1.8，編號保留不重排。**2026-12-02 起與第一節採同一種算法：報「仍然成立的條數」，已轉出或已查證的不計入**）
 
 ### 3.1 KC 內部的訊號與 KC 的輸出，從未在同一隻果蠅裡同時量
 
@@ -796,6 +814,26 @@ Hige 2015 發現，α2 格要 1 分鐘氣味、120 下光才讓突觸變弱，γ
 **公開同儕審查報告（本庫已取得）顯示這個辯解在審查時就被駁回過。** Reviewer #2 在第一輪就指出：依兩個模型的式子，*w*~+~ 在訓練中下降，所以 DAN 對 CS+ 的反應都應該下降，「**所以這實際上是在反對 DAN 進行 RPE 編碼**」。**第三輪**他進一步指出作者的辯解混淆了「概念上的 CS／US 之分」與「式子裡的 *r* 項與 *w* 項」——那個「對被省略 US 的負向反應」在式子裡就是來自 *w*~+~ 的下降，而 *w*~+~ 是來自 KC 的突觸、KC 不對 US 反應，所以沒有理由預期它造成對 US 反應的下降，卻完全有理由預期它造成對 CS+ 單獨呈現的反應下降。他建議作者「公開承認這個衝突、承認無法解釋」並刪掉討論 TD 學習的那一段，**而發表版保留了那一段**。引用這一條時應連同審查意見一起引。
 
 **算填上：** 有來源以能解析回合內時間的模型（例如把 TD 學習放進蕈狀體迴路）重現 Dylla 2017 與 Huang 2024 的方向；或有實驗以能分辨「對 CS 的反應」與「對省略的 US 的反應」的設計（例如把 CS 與 US 在時間上拉開並分別取窗）重測同一型 DAN。
+
+### 3.40 多巴胺神經元族群活動的主成分結構，沒有人在果蠅身上報告過
+
+[[s-jiang-2021-heterogeneous-dopamine-model]] 最核心的預測是「增強預測誤差浮現為 DAN 族群活動的主要模式」：誤差不在任何一顆 DAN 身上，只在把整群一起看時才存在（該篇圖 5C 的第一主成分）。**要檢驗它，必須同時記錄多型 DAN、做主成分分析，並報告各成分解釋了多少變異。庫內零筆。**
+
+**庫內最接近的是 [[s-cohn-2015-coordinated-neuromodulation]]。** 該篇以 sytGCaMP 同時量 γ 葉四到五格的 DAN 末梢，看到吃糖讓 γ4/γ5 興奮、γ2/γ3 被抑制，電擊相反，拴繫果蠅掙扎與靜止時也出現相對應的兩種樣式；另有兩組只在補充圖裡的結果顯示走路與給氣味會改變 DAN 之間的相關。**但它報告的是「哪幾格同向、哪幾格反向」與兩兩相關，不是族群模式，也沒有任何變異解釋量。** 格數也只有四到五格，而本庫的 [[s-huang-2024-dopamine-memory-dynamics]] 雖然量了 PPL1 群五型的放電，是逐型分別量、不是同時。**另外庫內有做過主成分分析的只有 [[s-hige-2015-heterosynaptic-plasticity]]（KC 細胞體，前兩個成分解釋 54% 與 22%）與連結體研究（[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]，對連結矩陣做），都不是 DAN 的活動。**
+
+**還有一層，連 Jiang 2021 自己都沒做到：該篇從未報告任何主成分的變異解釋量**（本庫已 grep 全文的 `varian`、`explain`、`fraction`）。**所以「主要模式」這個宣稱在模型側與實驗側都沒有數字。**
+
+**算填上：** 有來源在同一隻果蠅身上同時記錄五型以上的 DAN（鈣或電壓），對族群反應做主成分分析，並報告各成分的變異解釋量；或 Jiang 2021 的後續工作補上模型側的變異解釋量，使兩邊可以對照。
+
+### 3.41 果蠅在氣味羽流中導航時，KC→MBON 的可塑性是不是持續在作用，沒有人量過
+
+[[s-jiang-2021-heterogeneous-dopamine-model]] 的導航模擬做出一個明確的預測：**遇到獎賞氣味的羽流時，DAN 活動與多巴胺閘控的可塑性會上升**，而這會促進尋找氣味（該篇圖 9，並引 Sayin et al. 2019 說已有實驗支持；該篇不在本庫）。**庫內零筆。**
+
+**庫內最接近的是 [[s-handler-2019-dopamine-receptor-timing]] 的閉迴路實驗**：頭固定的活果蠅踩氣浮球，送氣管隨牠想轉的方向轉動，同一隻身上同時量逆風位移與 γ4 MBON 的反應。**但它量的是制約回合（氣味與光配對）前後的變化，不是自由導航途中的可塑性**，而且沒有氣味羽流這個空間結構。[[s-aso-2023-upwind-neurons]] 量的是學得的價值怎麼轉成迎風移動，沒有量導航途中的突觸變化。[[s-jovanoski-2023-reward-seeking-despite-punishment]] 量了飢餓與脫水對 PAM 次群的調控，但不在導航作業裡。
+
+**這一條與 Jiang 2021 自己的保留要一起讀**：該篇的 S6 Fig 顯示，如果從最佳化一開始就讓導航期沒有可塑性，表現與對照分不出來（約 0.15 對約 0.16，n.s.）。**所以模型沒有主張導航期的可塑性是必要的，只主張不受限的最佳化會把它用上。** 要檢驗的是「果蠅實際上有沒有在用」，不是「用不用得著」。
+
+**算填上：** 有來源在自由移動（或閉迴路虛擬）的果蠅進入獎賞氣味羽流時，同時量 DAN 活動與 KC→MBON 的傳遞強度；或以藥理／光遺傳在導航期（而非制約期）選擇性阻斷可塑性，看導航表現是否變差。
 
 ---
 

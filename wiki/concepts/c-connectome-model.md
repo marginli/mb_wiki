@@ -51,10 +51,13 @@ confidence: medium
 5. **幼蟲與成蟲的連結體不能混用。** Eschbach 2021 用的是一齡幼蟲、MBON 以字母編號（MBON-a1 等，共 24 型）；其餘四篇是成蟲、MBON 以區室命名。兩套命名沒有被對應過。Gkanias 2022 在討論裡轉引 Eichler 2017 的「KC 輸入有 60% 來自其他 KC」時，講的是幼蟲的數字，而它用來推論成蟲 KC 的局部競爭：**這一步是跨發育階段的外推，論文沒有標明。**
 6. **「只有這幾類連結是必要的」是模型的結論，不是解剖的結論。** Gkanias 2022 主張只需要 KC→MBON、MBON⊣DAN、MBON→DAN、DAN⊸MBON 四類，並逐一列出被省略的 KC→APL、APL⊣KC、DAN→MBON、KC→KC、KC→DAN。**那些連結在連結體上都存在**（DAN→MBON 見 [[s-takemura-2017-alpha-lobe-connectome]]，而且有電生理驗證）；被省略不代表不重要，只代表這個模型不需要它們就能產生它想產生的輸出。
 
+7. **「沒有用連結體」也是一種選擇，而且是有理由的選擇。** [[s-jiang-2021-heterogeneous-dopamine-model]]（2021）**刻意不用**當時已經可用的那幾份接線圖（它自己引了 refs 49–53，包含 [[s-takemura-2017-alpha-lobe-connectome]] 與 [[s-li-2020-mb-connectome]]），只保留三項架構特徵：KC→MBON 的連接、MBON 與 DAN 的區室化、輸出迴路有遞迴。理由寫在討論節：**回饋路徑在解剖上還沒有被定位**，所以該篇的 60 顆回饋神經元代表「任何參與蕈狀體迴圈的路徑」；而且作者明說「光靠解剖資訊、即使到突觸層級，也不太可能足以推斷蕈狀體怎麼運作」（引 Bargmann & Marder 2013）。**這一列不進上表（本篇沒有用任何一份連結體），但它是本頁最該並排的一個對照**：上表五篇把接線當資料，本篇把接線當待定參數，由作業要求去決定。兩種做法在「可被資料推翻的程度」上剛好相反——上表的模型可以被新的連結體推翻，本篇的模型只能被行為作業推翻。
+8. **這一行還有一個本庫沒有填的空缺：「演化與發育決定的連線」該用什麼約束。** [[s-jiang-2021-heterogeneous-dopamine-model]] 用梯度下降，而梯度下降不是生物過程；連結體給的是一隻特定果蠅的實際接線，不是「演化調出來的參數」。**上表五篇與本篇各自選了不同的折衷，而本庫還沒有把這些選擇並排比較過。**
+
 ## 相關
 
 - 主題：[[t-mbon-dan-feedback]]、[[t-dopamine-to-plasticity]]、[[t-memory-updating]]
-- 概念：[[c-neurotransmitter-prediction]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-mb-compartment]]
+- 概念：[[c-neurotransmitter-prediction]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-mb-compartment]]、[[c-eligibility-trace]]
 - 實體：[[e-hemibrain]]、[[e-fafb]]、[[e-flywire]]、[[e-neuprint]]、[[e-catmaid]]
-- 來源：[[s-li-2020-mb-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-minnick-2026-untrained-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-li-2020-mb-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-minnick-2026-untrained-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-jiang-2021-heterogeneous-dopamine-model]]（刻意不用連結體，見陷阱 7）
 - 綜述：[[syn-contradictions]]

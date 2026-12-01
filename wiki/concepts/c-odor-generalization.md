@@ -1,7 +1,7 @@
 ---
 title: 氣味類化（odor generalization）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -34,6 +34,7 @@ confidence: medium
 | [[s-hige-2015-heterosynaptic-plasticity]] | 生理：PA 或 EL 與 PPL1-γ1pedc 活化配對，記錄 MBON-γ1pedc 對四種氣味的反應；行為：以光代替電擊訓練 PA，測 PA、BA、HP 各對 EL | 生理：PA 配對後 BA、HP（與 PA 的 KC 重疊高）被抑制約為 PA 的八成上下，EL 的下降不顯著；重疊與抑制比例的相關 r＝0.90（本庫去掉兩個必然點後重算約 0.85）。行為：PI 約 PA 67、BA 42、HP 38（從圖判讀），即約 PA 的 55–65% |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 4-MCH 配糖；測驗為空氣 vs 4-MCH 與 2-MCH 的不同比例混合，比較 STM 與 LTM | 測驗只有 2-MCH 時，STM 剩約 27%、LTM 剩約 74%（本庫由圖判讀值計算）；作者歸因於訓練後延長的多巴胺釋放（假說，未檢驗） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量 MBON-α3 對 CS+ 與 CS− 的放電；比較兩種都被喜歡的氣味（ACV、1% EtA）與兩種都被討厭的氣味（OCT、0.3% BEN）互換當 CS+／CS− | 吸引氣味對：訓練後只有 CS+ 的反應下降。嫌惡氣味對：訓練三回合後 CS+ **與 CS−** 都大幅下降（延伸圖 8a、圖 4d），所以 3 小時前的偏差不顯著——不是 α3 沒學，是兩種氣味一起變了 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | 以「報告 CS+ 的價值、但不報告中性 CS 的價值」當成最佳化目標的一部分（最佳化時有 1/2 機率隨機省略 CS 或 US），並比較可塑與非可塑網路在環境氣味數 2 到 20 之間的表現 | **過度類化在本篇是容量不足的症狀，不是學習規則的性質**：非可塑網路（記憶只能靠持續活動維持）的 CS+／中性 CS 反應差從 2 種氣味的 0.93 掉到 20 種的約 0.11，而可塑網路維持在約 0.88。正文寫「降到零」，圖上是約 0.11；而且下降幾乎全發生在 2 → 6 之間（0.93 → 0.32）。※ 推論：這個形狀暗示非可塑網路只能撐住約四到六個可區辨的吸引子（論文未估容量） |
 
 > [[s-aso-2016-dan-cell-type-rules]] 圖 3F 把「未受訓的那一對氣味」放進測驗（接近 0），用來**排除**類化對「記住兩組配對」的解釋；它沒有量類化本身，故不列入表。[[s-yamada-2023-second-order-conditioning]] 同理不列入表：二階制約實驗每組有一半把 PA 與 EL 的角色對調、圖上報兩半平均，作者說這樣可抵銷位置偏差、先天偏好與 S1（MCH）類化到 PA 或 EL 的成分；它沒有量類化的大小。其不配對對照組 PI 約 0.12 而非 0，作者在方法中歸因於餓過的果蠅對 MCH 的先天偏好，不是類化。數值見 [[numbers]]。
 

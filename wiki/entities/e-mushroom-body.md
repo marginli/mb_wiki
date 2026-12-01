@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體（mushroom body）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -61,6 +61,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 不量活性。在 FlyWire 全腦連結體裡數蕈狀體**輸入端**的接線：視覺 Kenyon 細胞（KCγ-d、KCαβ-p）在背側與腹側副萼的樹突收到哪些上游、各幾個突觸 | 單一突觸（電顯重建）；只涵蓋萼部與副萼，不處理葉與區室 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | α 葉三個區室（α1、α2、α3）全部細胞 | 電顯 8 nm 體素，逐突觸（一隻雄蠅） |
 | [[s-frances-2026-sugar-sensor-ltm]] | 垂直葉的軸突（丙酮酸）與細胞體（葡萄糖）；α 與 β 葉的 Lgr1 受體分布 | 葉的層級（未分辨 α1／α2／α3 等區室） |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **不量測任何部位——純模型。** 只保留三項架構特徵：KC→MBON 的連接、MBON 與 DAN 的區室化（20 格）、輸出迴路有遞迴（MBON、DAN 與 60 顆回饋神經元共 100 顆全連接） | 無空間解析度。**本篇刻意不使用任何連結體**（見 [[c-connectome-model]] 陷阱 7）；區室數在 S5 Fig 中被當成自變數掃過 1、2、4、10、20 |
 
 ## 已知的問題
 

@@ -1,7 +1,7 @@
 ---
 title: 多巴胺神經元（dopaminergic neuron, DAN）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -47,6 +47,7 @@ confidence: medium
 | [[s-yamada-2023-second-order-conditioning]] | 光遺傳（CsChrimson／ChrimsonR／Chrimson88，627 或 660 nm）活化各型 PAM 代替糖；TNT 阻斷；另以 DA2m 在離體腦量各區室實際收到的多巴胺 | **只做 PAM 群**：MB043C（PAM-α1，標到 5 顆／該型共 7 顆）、MB109B＋MB315C（γ5、β′2a，16／30）、MB213B（β1、β2，12／22）、MB312C（γ4，11／23）、MB032B（β′2m）、MB196B（γ4、γ4<γ1γ2、γ5、β′2a，約 27 顆）、R58E02-LexA。PPL1 完全沒有量 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 光遺傳（CsChrimson、Chrimson、ChrimsonR） | PAM-α1（MB043C；R58E02/R32D11 split）、PPL1-α3（MB630B）、PPL1-α3＋其他 PPL1（MB065B、MB504B）、PPL1-α′2α2（MB058B）。另以電顯數出三型 DAN 在 α 葉的全部突觸：DAN→KC 只有 KC→MBON 的約 10%，DAN 也接 MBON、也收 KC 輸入 |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 光遺傳活化（CsChrimson）或抑制（GtACR1）；不量 DAN 活動，但另以 GCaMP6f 量 β′2、γ4、γ5n 對氣味與糖的鈣反應 | 0273-GAL4（約 130 顆 PAM，只有 16.7% 是 DAN）、R48B04-GAL4（約 55 顆）、R15A04-GAL80; R48B04-GAL4（β′2&γ4）、R58E02-GAL4、VT006202（γ5）、TH-GAL4（PPL1）、MB504B（PPL1）。**本庫第一次看到「活化獎賞 DAN 直接削弱先天的電擊迴避」**（無氣味、無學習，120 秒光即可，1 小時後恢復），以及「抑制獎賞 DAN 寫下的嫌惡記憶需要 PPL1 有輸出」 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **不讓多巴胺出現——純模型。** 20 顆模擬 DAN，全部輸入都經 60 顆回饋神經元轉手（I~i~(t) ＝ 0），放電率由最佳化決定而非由實驗者設定 | **沒有任何具名的 DAN 或驅動品系。** 20 顆對應 20 個區室，各自閘控一格的 KC→MBON 可塑性；DAN→MBON 的直接連線被歸零（作者註明「but see [50]」，即 [[s-takemura-2017-alpha-lobe-connectome]] 在 α1 量到的慢速興奮）。基線放電率設為 0.1，並以正則項（λ ＝ 0.1）懲罰超過基線的活動 |
 
 品系的專一性問題見 [[e-split-gal4]]。
 

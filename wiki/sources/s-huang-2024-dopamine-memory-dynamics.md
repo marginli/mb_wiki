@@ -2,7 +2,7 @@
 title: "Dopamine-mediated interactions between short- and long-term memory dynamics"
 citation: "Nature 634(8036), 1141–1149 (2024). doi: 10.1038/s41586-024-07819-w [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC11525173/)"
 created: 2026-11-13
-updated: 2026-11-26
+updated: 2026-12-02
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: medium
 ---
@@ -299,6 +299,7 @@ ISI 指一個訓練回合內 CS+ 到 CS− 的間隔。**要先懂一件事，�
 - 區室規則：Aso & Rubin 2016 以光遺傳逐型比較學習速度與保留時間。
 - 回饋：Li et al. 2020 的蕈狀體連結體（見本頁用語，本庫已收錄為 [[s-li-2020-mb-connectome]]）列出大量 MBON→DAN 連線：150 顆 PAM 中有 99 顆、分析用的 5 顆 PPL1 全部都收到直接的 MBON 輸入，20 型典型 MBON 有 19 型、14 型非典型有 12 型會直接接到 DAN，回饋分成同格、異格、兩者三種模式。Eschbach et al. 2020 在幼蟲上做了回饋架構的模型。
 - 模型：已有十餘個蕈狀體模型（作者列了 refs 15、30–37）。差別在處理獎賞或懲罰、是否計算預測誤差（見本頁用語）、單一或多個區室。
+  **⚠️ 2026-12-02 補記（本篇對他篇的分類與那一篇自己的內容不同）：** 這一串裡的 **ref 33 ＝ Jiang & Litwin-Kumar 2021**，本庫已收為 [[s-jiang-2021-heterogeneous-dopamine-model]]。本篇把它歸為**只處理趨向學習**（原文 `differ over whether they treat appetitive^33^ or aversive^30,35^ learning (or both^15,31,32,34^)`），並**不列入**「有預測誤差訊號」那一組（原文 `signalling of prediction errors^15,30–32^`，不含 33）。**而該篇兩者都做**：外在輸入明確定義正價與負價兩種 US（(1,0)^T^ 與 (0,1)^T^），圖 3、圖 5、圖 7 都同時跑；摘要的招牌句就是「reward prediction error emerges as a mode of population activity」。可能的來源有二：該篇圖 3 的標題寫成 "reward conditioning paradigms"（內容仍含兩種價性）；以及本篇可能把「有預測誤差訊號」限定在「把誤差當成模型輸入」的模型，而該篇的誤差是事後從族群活動分析出來的。**引用本篇這句分類時要連這個差別一起引**（見 [[syn-contradictions]] 1.22；本庫建議比照 1.12 判為轉述時的過度簡化）。
 
 作者自稱獨到之處是同時具備五點：用連結體決定接線；用放電資料全域擬合參數（所有參數同時對全部 86 個放電量測一起擬合）；雙向可塑性；KC→DAN 輸入產生先天氣味價值；短期到長期模組（見本頁用語）的 MBON→DAN 回饋。第四點是指模型裡 KC 除了接 MBON，也直接輸入 DAN，所以 DAN 對氣味本身有天生的反應。
 

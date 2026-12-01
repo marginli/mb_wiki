@@ -2,7 +2,7 @@
 title: "Coordinated and Compartmentalized Neuromodulation Shapes Sensory Processing in Drosophila"
 citation: "Cell 163(7), 1742–1755 (2015). doi: 10.1016/j.cell.2015.11.019 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732734/)"
 created: 2026-10-25
-updated: 2026-11-26
+updated: 2026-12-02
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: high
 ---
@@ -583,6 +583,7 @@ flowchart TD
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-mbon-dan-feedback]]（活化一型 MBON 改變整排 DAN 的活動樣式）；矛盾與空缺：[[syn-contradictions]]
 - 本批（2026-10-25 第二批）已開頁、與本篇相關：[[e-p2x2]]、[[e-r58e02]]、[[e-dopamine-receptor]]、[[e-th-gal4]]、[[e-mbon-gamma4]]、[[e-mbon-gamma2alpha1]]、[[c-presynaptic-calcium]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-whole-cell-patch-clamp]]
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]
+- 引用本篇「KC 安靜時單獨活化 DAN 會使突觸增強」的模型（2026-12-02 新增）：[[s-jiang-2021-heterogeneous-dopamine-model]] 把它寫成式 (5) 的非專一增強項（β·r̄^DAN^），用來防止持續學習時權重被壓到下界；本庫指出它其實只是把飽和從下界搬到上界。本篇另是空缺 [[syn-contradictions]] 3.40（DAN 族群主成分結構）在庫內最接近的一筆
 - 待開頁面：`e-sytgcamp`、`e-dat`、`c-dan-network`、`c-behavioral-state`
 
 ## 出處

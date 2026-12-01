@@ -2,6 +2,22 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-02] ingest | Jiang & Litwin-Kumar 2021（異質多巴胺訊號的蕈狀體模型，*PLoS Comput Biol* 17(8):e1009205）
+
+- 新增來源頁 [[s-jiang-2021-heterogeneous-dopamine-model]]（CC BY，PMC8354444）。**庫內第五篇以模型為主要論證的來源，也是唯一一篇不預先規定 DAN 報告什麼的**：只規定網路要會做一階制約、消退、二階制約（外加新奇度、內在狀態、氣味導航），把 [[s-handler-2019-dopamine-receptor-timing]] 量到的雙相規則當成唯一能動的部分，用梯度下降調出輸出迴路後凍結。
+- 收 9 張主圖（全部）＋ 2 張補充圖（S5、S6）。自出版社下載 S1–S7 的 EPS 原檔到 `.cache/supp/jiang2021/` 並以 400 dpi 重繪逐張看過（CC BY，合法）。**本篇沒有補充表、補充文字或影片。**
+- 新開 1 個概念頁：[[c-eligibility-trace]]（適任痕跡；本篇與 [[s-minnick-2026-untrained-connectome]] 兩篇實際使用，已過門檻，原列在 Minnick 的待開清單）。**同時統一譯名**：[[s-bennett-2021-rpe-model]] 原寫「資格痕跡」，兩處已改為「適任痕跡」。
+- 改寫 4 條主題：[[t-dopamine-to-plasticity]]（新增「第七環：第三條公式，以及一個把問題倒過來問的作法」，來源數 26 → 27）、[[t-mbon-dan-feedback]]（新增「第八個難題：回饋到底是哪些作業的必要條件」，並在「KC 直接接到 DAN」一節補上 S3 Fig 的替代測試）、[[t-memory-updating]]（新增「一個模型把『改寫為什麼比學習難』量了出來」）、[[t-timing-rules]]（新增「另一個模型把同一條曲線當成前提」）。
+- 既有頁加列：概念 11 頁（[[c-prediction-error]] 大幅改寫、三篇改四篇、兩個陣營改三個立場、新增陷阱 13–15；[[c-connectome-model]] 新增陷阱 7–8「不用連結體也是一種選擇」；[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-second-order-conditioning]]、[[c-active-forgetting]]、[[c-sparse-coding]]、[[c-odor-generalization]]、[[c-valence-coding]]、[[c-cs-us-timing]]）、實體 4 頁（[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mushroom-body]]）、來源 5 頁（[[s-bennett-2021-rpe-model]]、[[s-gkanias-2022-incentive-circuit]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]] 各補互連；[[s-huang-2024-dopamine-memory-dynamics]] 就地加註，見下）。
+- **新增跨來源矛盾 1.22**：[[s-huang-2024-dopamine-memory-dynamics]] 把本篇（該篇 ref 33）歸類為「只處理趨向學習、且不計算預測誤差」，而本篇兩種價性都跑、摘要的招牌句就是 reward prediction error 浮現為族群模式。**與 1.12 同型（一篇對他篇的描述與那一篇自己的內容不同），本庫建議比照裁決為「轉述時的過度簡化」，已在 Huang 2024 頁就地加註。**
+- **新增空缺 3.40**（DAN 族群活動的主成分結構沒有人在果蠅身上報告過；庫內最接近的是 [[s-cohn-2015-coordinated-neuromodulation]]，但它報告兩兩相關而非族群模式）與 **3.41**（氣味羽流導航途中 KC→MBON 可塑性是否持續作用，庫內零筆）。
+- 單篇自身不一致 **5 項**：圖 5C 圖說寫正價 US 是 green 而面板畫藍色；圖 9C 縱軸寫 (m) 而圖說寫 mean-squared distance；正文寫反應差「decreases to zero」而圖 4C 最後一點約 0.11；S3 Fig 圖說以「不會定性改變」帶過一個未經檢定、誤差棒完全不重疊的差異；方法節寫 Fig 5A 而排序後的 DAN 反應在 Fig 5B。
+- `numbers.md` 新增一節（模型設定、五張主圖與六張補充圖的判讀值、統計單位）。**最值得記的三筆**：適任痕跡的兩個時間常數**論文從未給值**（已逐詞搜過），而它們決定圖 1B 標的 ±10 秒；**主成分的變異解釋量未報告**，所以「RPE 是主要模式」沒有數字支持；圖 7C 的直方圖**計數沒有分母**（4,000 權重／網路 × 18 個網路 ＝ 72,000，而單一長條就到 1.55×10⁵）。
+- **驗收輪 2 輪（兩個新代理並行）合計抓到 17 項事實錯誤或過度宣稱，另有 10 項「看不懂」。** 最嚴重的四條：(1) 資料表寫「與本庫有關的人：無」，而通訊作者 Litwin-Kumar 是本庫**四篇**來源的共同作者；(2) 把 Hattori 2017 算進「本庫既有的三筆相關觀察」，而該篇**不在本庫**（實為兩筆，新奇度那一類庫內零筆）；(3) 權重初始化變異數寫成 2/√N~X~，實為 **1/√(2N~X~)**（pdftotext 把式子打壞成 `pffi21N`，以 400 dpi 重繪原文確認）；(4) 圖 8C 的熱圖方向讀反了——最淡的一對是**狀態 2 對狀態 3**，不是「狀態 3 對另外兩者」。另有「本篇用 reinforcement prediction error」（實為 reward prediction error，全文 15／0 次）、「S2 Fig 沒寫 Example」（其實寫了）、「三張圖只畫 10 條」（實為五處）、「三件只在補充圖裡的設定」（第三件在方法節）、「全篇唯一一張有劑量關係的圖」（圖 4C 也是）等。
+- **第三輪定點驗收另查更正本身與各頁之間的同步**；誤差率數值已在主頁、`numbers.md` 與 4 條主題頁、3 個概念頁之間統一（一階 0.00、消退 0.54、二階 0.03／1.00；持續學習 0.30 對 0.49；導航 0.150 對 0.213）。
+- 驗收輪同時逼出兩條**本頁自己的新推論**：「無回饋」這個對照組**不可能是把 **W**^recur^ 整個歸零**（否則 DAN 放電恆為常數，連一階制約都學不起來），而論文從未定義它拿掉了哪些權重；以及「所有送進 DAN 的訊號都經回饋神經元」只是作者的解讀，模型裡 MBON→DAN 並未被禁止。
+- 冷讀未做（依每日自動流程）。
+
 ## [2026-12-02] ingest | Bennett et al. 2021（以增強預測誤差學習的蕈狀體模型，*Nat Commun* 12:2569）
 
 - 新增來源頁 [[s-bennett-2021-rpe-model]]（CC BY 4.0，PMC8105414）。**庫內第四篇以模型為主要論證的來源，也是第一篇主張果蠅 DAN 計算增強預測誤差的來源**；與同日稍早收錄的 [[s-gkanias-2022-incentive-circuit]] 構成庫內唯一一對正面理論對立（兩篇用同一批 92 個干預實驗）。

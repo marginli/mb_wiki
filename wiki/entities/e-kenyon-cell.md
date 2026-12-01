@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -58,6 +58,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-takemura-2017-alpha-lobe-connectome]] | **無驅動品系**：一隻雄蠅一側 α 葉的電顯重建，949 顆 α/β KC（480 表層＋132 外核心＋259 內核心＋78 後層）；功能對照另以 MB008D 讓全部 α/β KC 表現 ChrimsonR | **軸突側**：逐顆數 KC 對 MBON、DAN、APL、DPM 與其他 KC 的突觸；每顆 KC 在每個區室都接到該格 MBON；KC→MBON 突觸數呈卜瓦松分布；KC 有 48% 的突觸接到其他 KC（形態判定） | 光遺傳 100 ms（只在圖 7—圖補充 1 當對照） |
 | [[s-frances-2026-sugar-sensor-ltm]] | c739-GAL4（α/β）、VT30559-GAL4 與 13F02-LexA（全 KC） | 軸突（垂直葉）的丙酮酸消耗速率、細胞體的葡萄糖消耗；另以 Lgr1–HA 敲入看受體分布 | 不刺激 KC；比較間隔訓練與未配對協定之後的代謝差異 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | VT49246-GAL4（α/β）、VT30604-GAL4（α′/β′）、R16A06-GAL4（γ）、[[e-r13f02]]（全部 KC）；接 shi^ts^、Ricin^CS^、RNAi 或 jGCaMP7f | 三類 KC 的分工在同一篇裡被切得很乾淨：α/β 在獲得、儲存與提取三段都必要，γ 只在獲得與早期必要，α′/β′ **在本篇的任何一段都測不出必要性**（但沒有檢力分析）。α/β 的 α3 區在訓練後第 8 天仍有 CS+ 專一的鈣訊號，萼部沒有 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **不標記任何品系——純模型。** 200 顆模擬 KC，每個氣味隨機把其中 10%（20 顆）設為 1 | 不量任何部位。KC 在本篇只是輸入向量 r^KC^，沒有樹突、沒有軸突、沒有區室差異、KC 之間沒有連結 | 以設定值直接給定（氣味 ＝ 一個 0／1 的稀疏向量）；導航作業中另乘上氣味濃度 c(Δx~1~, Δx~2~)。**本篇不建模 KC 的輸入（投射神經元）**，作者把這列為後續工作 |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 

@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體輸出神經元（mushroom body output neuron, MBON）
 created: 2026-10-25
-updated: 2026-11-24
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -45,6 +45,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | **γ1pedc>α/β、γ2α′1、α2sc、α′2、α3、α′3m** 六型（split-GAL4；阻斷與活化 γ1pedc>α/β 用 MB085C、阻斷 α3 用 MB093C） | 未逐型說明；MBON 對五種氣味都是放電上升，幅度與氣味價值無關（延伸圖 4g） | 頭固定、腳踩小球的活果蠅，電壓成像（pAce）量單次放電；TnT 阻斷、CsChrimson 活化 | 自發約 11–38 次／s（※ 從圖判讀）；電擊訓練後 γ1pedc>α/β、γ2α′1 對 CS+ 下降、約 1 小時恢復，α3 下降持續 24 小時以上；阻斷 α3 → 3 小時記憶消失；γ1pedc>α/β 對 PPL1-α3 的抑制性回饋閘控 α3 的長期改變 |
 | [[s-li-2020-mb-connectome]] | **全部 34 型**（20 典型 ＋ 14 非典型），以 [[e-hemibrain]] v1.1 右半腦的形態與連結重新清點 | 本篇未測行為；傳遞物質 14 型非典型中只有 MBON10 是實測（GABA），其餘 13 型全是預測值（見 [[c-neurotransmitter-prediction]]） | 連結體：電顯重建的形態分群（NBLAST）＋ 逐一數突觸；傳遞物質在 **FAFB** 上用 Eckstein et al. 2020 的模型預測 | 清單從 22 型變 34 型（12 型首次描述、MBON08 不在這隻果蠅裡、MBON10 與 MBON20 由典型改判非典型）；下游以 10 突觸為門檻有約 1,550 顆神經元、其中約 600 顆收到**至少兩個 MBON 細胞型**的輸入（零模型預期 ~3,200 顆、只有 14% 收兩型以上）；20 型典型中 19 型、14 型非典型中 12 型直接接到 DAN（[[t-mbon-dan-feedback]]）；四型非典型 MBON 直接接到下行神經元 DNa03（[[t-mbon-to-action]]） |
 | [[s-takemura-2017-alpha-lobe-connectome]] | α 葉的 MBON-α1、α2sc、α2p3p、α2sp（新型）、α3；前饋 MBON-β1>α、MBON-γ1pedc>α/β | 本篇未測價性；圖 8D 活化 PPL1-α3 引起趨近，作者以 DAN→MBON 的興奮解釋 | 電顯連結數；MBON-α1 以 GCaMP6s 鈣成像（離體）與活體全細胞記錄 | 每顆 MBON 在主分枝區收每顆經過的 KC 的突觸；**DAN 直接接到 MBON**（佔 KC 輸入 1.7–7.9%），在 α1 為慢速興奮、可引發放電；MBON 在葉內只有樹突、無輸出位點 |
+| [[s-jiang-2021-heterogeneous-dopamine-model]] | **20 顆模擬 MBON，沒有型別、沒有名字**（純模型） | **由最佳化自行分派**：讀出權重 **W**^readout^ 正負不拘，正值對應趨近、負值對應迴避；分派結果見 S4 Fig | 不量測。MBON 的放電率由式 1 決定，價值是它們的一維線性讀出 | 一次聯結只改動少數幾顆（圖 3A 的十條範例中，測驗期約三條反應消失，其餘與制約時相當；※ 從圖判讀）。**S4 Fig 顯示 20 格裡有 5 格的 DAN 對正負 US 的反應差幾乎為 0**，而這 5 格的讀出權重從 −0.22 到 +0.40 都有 |
 
 數字（降幅、n、協定）見 [[numbers]] 與 [[c-kc-mbon-plasticity]]。
 
