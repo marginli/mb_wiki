@@ -24,7 +24,7 @@
 - 規模 127 頁（來源 31、主題 8、概念 24、實體 62、綜述 2）。收工檢查全綠：`scan.py` 異常 0、`links.py` 壞連結 0／孤兒頁 0、git 內無 PDF。
 
 ## 下一步
-- **12-01 使用者裁示的幾件已落實**：矛盾 1.18 以 hemibrain v1.2 查證為「不算矛盾」（14 顆屬實，7 是只算一半）；CC BY-NC-ND 的圖只整張重製、Eichler 2017 暫不開頁，兩條寫進 `CLAUDE.md`；Takemura 2017、Francés 2026、Yan 2026 的補充資料已下載到 `.cache/supp/`，**還沒用來回填三頁的「？待查」**，可排一次專門回填。
+- **12-01 使用者裁示的幾件已落實**：矛盾 1.18 以 hemibrain v1.2 查證為「不算矛盾」（14 顆屬實，7 是只算一半）；CC BY-NC-ND 的圖只整張重製、Eichler 2017 暫不開頁，兩條寫進 `CLAUDE.md`；Takemura 2017、Francés 2026、Yan 2026、Jovanoski 2023、Wang 2023 的補充資料已下載到 `.cache/supp/`，**還沒用來回填各頁的「？待查」**，可排一次專門回填。
 - **剩 10 篇未收錄（2026-12-01 三篇收完）**，由每日排程每天收 3 篇。依排程規則（登記日期早的先，同日則發表年份新的先），下一篇是 2026-11-13 登記的 *An incentive circuit for memory dynamics in the mushroom body*（*eLife* 2022）；其後是同批的 2021 兩篇與 2015 Haynes，再後是 11-30 登記的四篇（老化記憶泛化、Neuron 2015 的 MBON 活性、Hige 2015b、Caron 2013）與 12-01 登記的兩篇（PNAS 2026 章魚胺、Sci Adv 2026 幼蟲蕈狀體）。*Creating true and false memories from forgotten information* 11-30 使用者決定暫時擱置（`intake.md` 標不收錄）。Hige 2015b 收錄後可直接對照矛盾頁 3.30；Haynes 2015 收錄後可對照 Yan 2026 的 DPM 睡眠結果。
 - 可做但還沒開始的：(a) **主題頁（`t-`）還沒跑過冷讀**，這次的批次只做來源頁的兩節；最值得先跑的是 `t-visual-learning-circuits` 與 `t-stereotypy-to-individualization`；(b) 把全庫累積的 ⚠️ 與 `？待查` 整理成一份待查表。
 

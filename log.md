@@ -8,7 +8,7 @@
 
 - [[syn-contradictions]] 1.18 改為「✅ 已查證｜不算矛盾」，待裁決 20 → 19 條；[[e-hemibrain]]、[[e-pam-alpha1]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、`numbers.md`、[[syn-changelog]] 跟著改。
 - 同日使用者另決定：CC BY-NC-ND 論文的圖只整張原樣重製；只引用數字比較、沒用到資料的不算開實體頁的「引用」（Eichler 2017 暫不開頁）。兩條寫進 `CLAUDE.md`。
-- 同日下載 Takemura 2017、Francés 2026、Yan 2026 的補充資料到 `.cache/supp/`（不進 repo），尚未用來回填各頁的「？待查」。
+- 同日下載 Takemura 2017、Francés 2026、Yan 2026、Jovanoski 2023、Wang 2023 的補充資料到 `.cache/supp/`（不進 repo），尚未用來回填各頁的「？待查」。
 
 ## [2026-12-01] ingest | Wang et al. 2023（*Nat Commun*）：「忘掉的記憶」的儲存與提取
 
