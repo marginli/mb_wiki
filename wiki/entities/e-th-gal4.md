@@ -1,7 +1,7 @@
 ---
 title: TH-GAL4 與 TH＋DDC 驅動（TH-GAL4 and TH/DDC drivers）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -57,6 +57,7 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 只作為 split-GAL4 的半套（TH-p65ADZp 等）；表 1 中少數型別以「(TH-GAL4)」標示 | 把做不出 split-GAL4 的型別（PPL1-γ1、PPL2ab、OA-VPM5 等）留給 TH-GAL4 的隨機標記；本篇主要的細胞型清點靠 split-GAL4 與 PA-GFP，不靠 TH-GAL4 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | shi<sup>ts1</sup>（[[e-shibire-ts]]） | 阻斷後嫌惡**顏色**記憶由 −0.18 升到 −0.03（殘存約 18%），欲求顏色記憶不受影響（圖 2A）；只在訓練時必要（圖 2F/G）。**但 shi/TH 的天生電擊迴避本身就受損**（表 1：−0.189 對 −0.429／−0.386，校正後 p = 0.006／0.037，作者歸因於持續性過度活躍），所以這一組單獨不可解讀，撐住結論的是電擊迴避正常的 [[e-mb504b]] |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | CsChrimson（經 R52H03∩TH 這個 split-GAL4 組合） | 在 TH 突變與正常背景下活化四型 PPL1，比較記憶的價性是否反轉（正常約 −0.4、TH 突變約 +0.45）；TH 本身的突變則用來造出「沒有多巴胺」的背景 |
+| [[s-bennett-2021-rpe-model]] | **不使用它，而是用它的異質性解釋為什麼實驗上看不到預測誤差訊號。** 補充討論指出，幾篇**尋找**「訓練後 DAN 反應改變」的研究（Riemensperger 2005、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]）都用 TH-GAL4 標記 DAN。⚠️ **注意這三篇的結果不一樣**：Riemensperger 2005 沒看到顯著改變，而 Dylla 2017 **看到了** CS+ 反應增加（本篇補充討論自己也這麼寫），Mao 2009 在單次配對後 10 分鐘沒看到專屬配對的改變 | 三類理由：(1) TH-GAL4 標到的 DAN 同時編碼嫌惡與趨向刺激，兩群的反應變化方向相反會互相抵銷（引 Burke 2012、Liu 2012）；(2) 標到的 DAN 還有其他異質性來源——光遺傳活化 V2 MBON 會分別**抑制或興奮** PPL1 群裡不同的 DAN（引 Felsenberg 2017 圖 3），而 PPL1 群對氣味的反應本來就差異很大（引 Mao & Davis 2009）；(3) 鈣指示劑動力學慢，而 CS 與 US 的呈現長達數秒到數分鐘，暫態訊號會被抹平。**作者據此主張，以整群 TH-GAL4 成像找不到預測誤差訊號，不足以排除它存在**，並建議改用更專一的品系配合快速指示劑或電生理。這一條與本頁「已知的問題」記的範圍不確定性互相印證 |
 
 數值見 [[numbers]]。
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光抑制）與 CsChrimson（紅光活化）；另有 TH-GAL80（扣除版） | 當成 PPL1 的代表：抑制 TH 神經元本身不寫下任何記憶，但與 0273 神經元同時抑制，會抹掉單獨抑制 0273 所寫下的嫌惡記憶（圖 3b）；活化 TH 神經元不影響天真電擊迴避（延伸資料圖 5a）。TH-GAL80 則同時減少 0273-GAL4 在 PAM 與 PAL 群的標記，並削弱獎賞追求（延伸資料圖 2b、2c） |

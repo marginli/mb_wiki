@@ -2,6 +2,22 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-02] ingest | Bennett et al. 2021（以增強預測誤差學習的蕈狀體模型，*Nat Commun* 12:2569）
+
+- 新增來源頁 [[s-bennett-2021-rpe-model]]（CC BY 4.0，PMC8105414）。**庫內第四篇以模型為主要論證的來源，也是第一篇主張果蠅 DAN 計算增強預測誤差的來源**；與同日稍早收錄的 [[s-gkanias-2022-incentive-circuit]] 構成庫內唯一一對正面理論對立（兩篇用同一批 92 個干預實驗）。
+- 收 6 張主圖（圖 1–6，全部），重製補充表 1（32 列中通過三條判準的 4 列，另補論文沒給的化簡：D ＝ B、F ＝ −B、B × C × E ＝ −1）。
+- 自出版社下載補充資訊（23 頁）與公開同儕審查報告（29 頁）到 `.cache/supp/bennett2021/`（CC BY，合法）；兩份 Source data 試算表未取得。
+- 新開 1 個概念頁：[[c-blocking]]（阻斷效應；本篇與 [[s-yamada-2023-second-order-conditioning]] 兩篇實際使用，已過門檻，先前由 Yamada 2023 列在待開清單）。
+- 改寫 2 條主題：[[t-dopamine-to-plasticity]]（新增「第六環：另一條公式，以及它暴露出的一個算術難題」）、[[t-mbon-dan-feedback]]（新增「第七個難題：如果回饋的正負號是對的，少的是什麼」）。[[t-memory-updating]] 的「相關」加一行。
+- 既有頁加列：概念 7 頁（[[c-prediction-error]] 大幅改寫、新增三條陷阱；[[c-kc-mbon-plasticity]]、[[c-us-substitution]]、[[c-sparse-coding]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-valence-coding]]）、實體 4 頁（[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-th-gal4]]、[[e-t-maze]]）。
+- 新增空缺 **3.38**（「MBON 經抑制性中介神經元回饋到同價性 DAN」在庫內零筆，而它是 MV 模型的核心新預測）與 **3.39**（模型預測訓練後 DAN 對 CS+ 的反應下降，庫內兩筆量測都是上升）。**無新的跨來源矛盾。**
+- 單篇自身不一致 5 項（正文「ten cues」對補充圖 6a 圖說「six cues」；補充表 1 圖說三條判準只列出兩條；補充討論的雙重否定筆誤 insignificant；參考文獻 28 與 58 印成同一個 eLife 文章編號 e16135；Rescorla & Wagner 書名拼成 variantions）。
+- **更正兩處既有頁面**：(1) [[s-gkanias-2022-incentive-circuit]] 轉述 Bennett 2021 的 14 篇清單時只列四篇已收，漏掉 [[s-aso-2016-dan-cell-type-rules]]（＝ Aso & Rubin 2016）；(2) `index.md` 的 [[t-mbon-dan-feedback]] 段寫「五篇⋯四種」，而主題頁已是六篇，漏了第 5 種（Yamada 2023）。另把 [[t-dopamine-to-plasticity]] 頁首「本庫二十二篇論文」改寫為可驗算的說法（22 篇做過量測 ＋ 4 篇不量測這條鏈 ＝ 26）。
+- `numbers.md` 新增一節（模型參數、模擬輸出、統計量三類）。**最重要的一筆是圖 5d、5e 上的迴歸斜率 0.18／0.17，正文、方法、圖說全未提及**（已 grep `slope` 與 `0.18`／`0.17`，正文與補充資訊的文字層都是 0 筆）。
+- **驗收輪 2 輪（兩個新代理並行），合計抓到 33 項問題**，另有 4 項是發布前自查攔下的。最嚴重的兩條都是辛類（把「我沒找到」寫成「沒有」）：空缺 3.38 原寫「庫內一筆都沒有」並自稱「逐一核對」，而清單漏了 [[s-cohn-2015-coordinated-neuromodulation]]（已改寫為「現象有一筆、機制零筆」）；以及「論文從未把 10γ 寫出來」，而補充資訊的 Supplementary Note 印出了 **w**^T^~K~**k** ＝ 10。**另有兩條是「我的更正本身是錯的」**（己類由 1 次增為 3 次）：圖 6d 的 0.99 被我用腳本改成 0.95（散點覆蓋柱體導致偏低），圖 2e 的 ±1.09 被我改成 ±1.5（把裁切邊界當成峰值），後者還連帶下了一個錯誤結論。
+- 其他已改：七篇／六篇（預測 4 引用的研究數）、**把 Huang 2024（2024 年）算進 2021 年論文的引用清單**、補充參考文獻與正文參考文獻的編號混用、Bazhenov 在 Peer review information 欄而非致謝欄、審查報告是三輪而非兩輪、圖 3b 的 M~+~／M~−~ 下標指的是「連到哪一側突觸」而非「推動哪個行為」、Eschbach 2021 的「40 型直接 ＋ 58 型經一層」、[[e-th-gal4]] 把 Dylla 2017 列進「找不到改變」的名單（該篇其實看到了增加）、三處唯一性宣稱、五處計數（含 index 的「六種」與本頁庚類條目自己數錯）。
+- 冷讀未做（依每日自動流程）。
+
 ## [2026-12-02] ingest | Gkanias et al. 2022（動機迴路與多巴胺可塑性規則，*eLife* 11:e75611）
 
 - 新增來源頁 [[s-gkanias-2022-incentive-circuit]]（CC BY，PMC8975552）。**本庫第三篇以模型為主要論證的來源**（前兩篇為 Minnick 2026、Huang 2024），附帶 357 隻果蠅、43 型神經元的鈣成像資料。

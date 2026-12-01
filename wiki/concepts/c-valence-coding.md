@@ -1,7 +1,7 @@
 ---
 title: 價值編碼（valence coding）
 created: 2026-11-13
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 | [[s-aso-2023-upwind-neurons]] | 記錄 UpWiN 對兩型 MBON 的反應 | 單一神經元把獎賞區 MBON-α1 的抑制與嫌惡區 MBON-α3 的興奮加減起來 |
 | [[s-yamada-2023-second-order-conditioning]] | 由二階記憶跨多個區室反推 | 作者主張二階制約學到的是「廣義的正價值」，不是特定獎賞（迴路推論） |
 | [[s-minnick-2026-untrained-connectome]] | 在連結體模型中以上式算價值 | 只給增強、不給氣味，價值也掉到 −0.29：原樣版的學習不是聯結式的 |
+| [[s-bennett-2021-rpe-model]] | 把價性編碼當成模型的骨架：趨近與迴避 MBON 放電率的**差**就是模型對該氣味的增強預測（*m̂* ＝ *m*~+~ − *m*~−~），依據是「行為價性隨兩者放電率之差而變」（引 [[s-aso-2014-mbon-valence]]） | 由此推出的最強預測是**兩側 MBON 的突觸同時改變**（預測 4）：若一側被壓到底，另一側應代償。該篇列出六篇各自量到單側改變的研究，並指出**「同時改變」從未被觀察到**。另一個方向相反的預測（預測 5）則與價性編碼的通則衝突：兩種價性的 DAN 調控同一價性 MBON 上的突觸。作者對通則本身提了兩點保留——PAM 的 GAL4 品系常一次標到 20–30 顆細胞、彼此價性未必相同；而光遺傳活化 MBON 時，果蠅是「趨向光」還是「不走開」也分不清楚 |
 
 > 參數見 [[numbers]]。
 

@@ -1,7 +1,7 @@
 ---
 title: 表現指數（performance index, P.I.）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -69,6 +69,7 @@ confidence: medium
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 以 LI 做完整的必要性／充分性篩檢：電壓劑量曲線、三條胺類品系、兩條 DAN 品系、受體突變與救援、八條 KC 品系、訓練／測驗時段拆分；並在同一篇裡並排視覺與嗅覺兩種模態 | 視覺 LI 的高原約 −0.19（圖 1F），實際各圖的對照落在 +0.09–0.22（糖）與 −0.10 到 −0.24（電）；嗅覺對照約 −0.63。**同一篇內兩個模態的基準相差約 6 倍**，而本篇所有跨模態的結論都建立在視覺側的陰性結果上 |
 | [[s-frances-2026-sugar-sensor-ltm]] | 嫌惡與趨向記憶分數＝（CS− 臂隻數 − CS+ 臂隻數）÷ 總數，兩種氣味互當 CS+ 的兩組平均；**嫌惡為正值**。另有一個不同的指數：FlyPAD 的蔗糖偏好指數（單隻果蠅，（咬蔗糖 − 咬洋菜）÷ 兩者和） | 嫌惡 24 h 記憶的野生型基線約 34–41（0–100 尺度）；同一篇內不同批次的野生型 5× 間隔參照柱相差約三成（約 38 對約 24，※ 從圖 5c 判讀）。**蔗糖偏好指數的分布是雙峰的**（多數果蠅落在 +1 或 −1），作者因此改用無母數檢定——庫內唯一明講讀數不服從常態而換檢定的一篇 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 單次蔗糖—氣味訓練的記憶分數：PI ＝（選 CS+ 隻數 − 選另一氣味隻數）÷ 總數，兩組互換氣味後平均 **× 100**（圖上為 0–100 尺度） | 遺傳對照的 24 h 基線在不同圖之間相差 2–3 倍（圖 3A、3D 約 50–60；圖 3B、3C、3E、3G 約 20–30；圖 7 各格約 20–25，皆 ※ 從圖判讀）。差別對應「訓練前升溫」與「訓練後升溫」兩種協定。**所以本篇的跨圖效果量比較做不到**，論文也沒有做 |
+| [[s-bennett-2021-rpe-model]] | 把 PI 轉成「選 CS+ 的比例」*f* ＝ (PI ＋ 1)/2，再定義一個比較干預組與對照組的統計量 Δ*f*（式 25）：兩者之差除以一個二項分布的標準誤 | **Δ*f* 不是 PI，也不是常見的標準化效果量**，跨論文引用時不能直接和 Cohen's *d* 之類比較。它的分母含每組果蠅數 *N*~fly~，而原研究很少寫出這個數，作者一律代入 50。設計上的用意是：對照組表現越接近滿分，同樣的絕對差距算出的 Δ*f* 越大（「優異表現的小幅下降，意義比平庸表現的小幅下降更強」）。**92 個比較點的實驗側 PI 全部是從 14 篇論文的圖上目視抽出來的** |
 
 > 除 Tully 1985 的 0.89 ± 0.01 與 5–10% 取自正文外，數值皆為從圖判讀，見 [[numbers]] 與各來源頁。**Handler 2019 不用 P.I.**（全文 grep `performance` 無結果）：它的行為指標是一盒 4–7 隻果蠅的群體重心在 2 s 氣味期間往上風（氣味源）移動的距離（mm）；正值＝往氣味走＝吸引。Cohn 2015 沒有任何行為選擇測驗。
 
@@ -112,6 +113,6 @@ confidence: medium
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 22 列（一列一篇）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
+- 來源：本頁的「庫內的用法」表共 **24 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]
 

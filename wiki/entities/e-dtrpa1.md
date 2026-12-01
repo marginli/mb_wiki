@@ -1,7 +1,7 @@
 ---
 title: 熱活化通道（dTrpA1）
 created: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -45,6 +45,7 @@ confidence: medium
 | [[s-ichinose-2015-reward-recurrent-circuit]] | MBON-α1（MB310C） | 不給糖，只在聞氣味那 1 分鐘活化 MBON-α1，隔天仍偏好該氣味。作者據此說 MBON-α1 的活動本身足以觸發長期記憶，並推論它是經由迴圈帶動 PAM-α1（見 [[t-mbon-dan-feedback]]） |
 | [[s-frances-2026-sugar-sensor-ltm]] | 腦內 Gr43a 神經元；dFB 神經元（70H05-GAL4、70H05-LexA）；Janus 神經元（72A10-GAL4） | 31 °C、1 小時。活化 Gr43a 救回禁食果蠅的長期記憶；活化 dFB 毀掉長期記憶並使訓練後的果糖反應消失；活化 Janus 神經元**無影響**（這個陰性結果排除了已知的飽足路徑，逼出後面的膽鹼路徑） |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-GAL4）、PAM-α1（MB299B、MB043B）、DPM（c316-GAL4）、MBON-α1（MB310C） | 30 °C、1 小時，訓練後。活化 PAM 群、PAM-α1（兩條品系）與 MBON-α1 都傷 24 h 趨向記憶；活化 DPM 增加睡眠但不傷記憶。**活化 MBON-α1 完全不改變睡眠**，是本篇四個「睡眠與記憶脫鉤」的例子之一 |
+| [[s-bennett-2021-rpe-model]] | **不活化真細胞，而是把 dTrpA1 當成「被模擬的對象」。**（庫內另一篇模型 [[s-gkanias-2022-incentive-circuit]] 也以同一批 92 個干預實驗做過同樣的事，只是晚一年發表；本表沒有它那一列。） 模型裡的 D~+~、D~−~、M~+~、M~−~ 四者之一，依協定在指定階段被加上一個常數電流（放電率 *y* → *y* ＋ 5） | 以此重現 27 種基因干預、共 92 個比較點。**模擬只動放電率，不模擬溫度、不模擬表現量、不模擬非目標細胞的漏表現**，所以本頁「已知的問題」列的幾項（升溫本身的效應、品系特異性）在模型裡全部不存在——這是把模型 Δ*f* 與實驗 Δ*f* 並列時要先知道的事 |
 
 數值見 [[numbers]]。
 

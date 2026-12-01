@@ -249,7 +249,7 @@ IC 共 12 顆神經元、20 條連結，全部對應到具名細胞。**作者�
 
 **讀出方式（圖 10、式 22–24）：** 三型吸引側 MBON 的反應相加除以 3 得到吸引力 v_at，三型迴避側同樣得到 v_av，兩者相減並以「離哪個氣味源較近」的貝氏機率加權，得到驅動力 v。
 
-**第一組測試：92 個干預實驗。** 依 Bennett et al. 2021 的彙整，涵蓋 14 篇研究（Felsenberg 2017、Perisse 2016、Aso & Rubin 2016、Yamagata 2016、Ichinose 2015、Huetteroth 2015、Owald 2015、Aso 2014b、Lin 2014、Plaçais 2013、Burke 2012、Liu 2012、Aso 2010、Claridge-Chang 2009），其中 [[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]] 本庫已收。模型預測的 Δf 與實驗報告值相關 **r ＝ 0.76、p ＝ 2.2 × 10⁻¹⁸**（Figure 3—figure supplement 1，本庫未取得圖）。
+**第一組測試：92 個干預實驗。** 依 Bennett et al. 2021 的彙整，涵蓋 14 篇研究（Felsenberg 2017、Perisse 2016、Aso & Rubin 2016、Yamagata 2016、Ichinose 2015、Huetteroth 2015、Owald 2015、Aso 2014b、Lin 2014、Plaçais 2013、Burke 2012、Liu 2012、Aso 2010、Claridge-Chang 2009），其中 [[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2016-dan-cell-type-rules]] 本庫已收（**2026-12-02 更正：原本只列四篇，漏掉 Aso & Rubin 2016 ＝ [[s-aso-2016-dan-cell-type-rules]]，是收錄 [[s-bennett-2021-rpe-model]] 時逐一比對參考文獻編號才發現的**）。模型預測的 Δf 與實驗報告值相關 **r ＝ 0.76、p ＝ 2.2 × 10⁻¹⁸**（Figure 3—figure supplement 1，本庫未取得圖）。
 
 **第二組測試：100 隻模擬果蠅的自由行走。** 六種訓練條件（電擊或糖 × 配 A、配 B、或兩者都配），10 回合。主要結果：後幾回合模擬果蠅偏好沒被電的氣味或被加糖的氣味；兩種氣味都被電或都加糖時，偏好各自為零或兩者皆高。
 
@@ -326,7 +326,13 @@ IC 共 12 顆神經元、20 條連結，全部對應到具名細胞。**作者�
 - **遺忘型 DAN 是否真的不接受增強訊號。** 本篇明說它們沒有直接的增強輸入，而庫內 [[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-jovanoski-2023-reward-seeking-despite-punishment]] 都顯示 PAM 群對增強有廣泛反應。這兩件事要同時成立，需要 PAM-β2β′2a 在嫌惡情境下確實不被電擊驅動——庫內沒有這筆資料。
 - **PPL1-γ2α′1 的兩個終端是不是兩個功能單位。** 見 [[syn-contradictions]] 3.36。[[s-huang-2024-dopamine-memory-dynamics]] 以電壓成像單獨量過這一型，結論是 6 回合訓練前後對 CS+ 與 CS− 的反應都不變；本篇的模型則預測充電型在 acquisition 期間對 CS+ 的反應上升，而本篇自己的鈣成像又顯示它對電擊的反應下降。**三筆資料三個方向**，但讀數（鈣、電壓、模型）與時間尺度都不同，本庫不裁決。
 
-**兩篇本篇反覆引用的對照模型，PDF 已在本庫的待收錄清單裡。** 本篇用來做行為讀出驗證的 92 個干預實驗彙整出自 Bennett et al. 2021（*Nat Commun* 12:2569, doi:10.1038/s41467-021-22592-4），而那篇正是本篇點名的 RPE 陣營代表作之一；另一篇 Springer & Nawrot 2021（*PLoS Comput Biol* 17:e1009205）也在清單裡。**兩篇都已登記為待處理**（見 `intake.md`，2026-11-13 登記）。收錄它們之後，本頁「把 RPE 換進去就垮了」這個論證就能對上 RPE 一方自己的參數與結構，而不是只對上為 DPR 調出來的那一組；[[syn-contradictions]] 3.37 也會有第二個視角。
+**兩篇本篇反覆引用的對照模型，PDF 已在本庫的待收錄清單裡。** 本篇用來做行為讀出驗證的 92 個干預實驗彙整出自 Bennett et al. 2021（*Nat Commun* 12:2569, doi:10.1038/s41467-021-22592-4），而那篇正是本篇點名的 RPE 陣營代表作之一；另一篇 Springer & Nawrot 2021（*PLoS Comput Biol* 17:e1009205）也在清單裡。**Bennett et al. 2021 已於 2026-12-02 收錄為 [[s-bennett-2021-rpe-model]]**；Springer & Nawrot 2021 仍在待處理清單。
+
+**收錄 Bennett 2021 之後，這個對照的結果如下**（細節見該頁）：
+
+- **本篇對 RPE 的批評（KC 安靜時突觸也會改變，而 RPE 的更新量要乘上 KC 活動）對 Bennett 2021 成立**——該篇的兩條規則都乘上 KC 放電率向量。但兩篇相差一年，Bennett 2021 在先，無法回應；而且該篇從未主張 KC 安靜時突觸會動，所以這不是兩篇對同一件事給出相反說法，判別實驗仍是 [[syn-contradictions]] 3.37 那一個。
+- **本頁「把 RPE 換進去就垮了」這個論證的不對等（陷阱：本篇沒有為 RPE 重調參數）現在有了對照組**：Bennett 2021 用自己推導的規則、自己的參數，在同一批 92 個干預實驗上得到 R ＝ 0.68（VSλ）與 0.65（MV），本篇得到 r ＝ 0.76。**但兩邊 Δf 的計算與加權方式是否相同，本庫無法確認**（本篇該圖為 Figure 3—figure supplement 1，未取得），所以不能寫成「本篇擬合得比較好」。
+- **一個本篇沒有處理、Bennett 2021 處理了的問題**：昆蟲缺乏阻斷效應能不能當成 RPE 的反證。本篇只用一句文字論證帶過（表列「阻斷不會發生」），Bennett 2021 跑了完整的模擬，結論是「缺乏阻斷」不足以反駁 RPE（見 [[c-blocking]]）。
 
 **尚未被回答的。** 本篇沒有碰 KC 的氣味編碼本身（PN 只有 2 顆），所以「稀疏編碼怎麼影響記憶容量」這件事在本篇裡被假設掉了；庫內 [[c-sparse-coding]] 的來源也沒有人把編碼與可塑性規則接起來測過。另外，本篇的六型角色是對**一對**對立動機（吸引／迴避）定義的，而「動機之輪」把它推廣到約八種動機——這個推廣完全沒有資料。
 

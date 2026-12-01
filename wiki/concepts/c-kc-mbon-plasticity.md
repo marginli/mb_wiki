@@ -1,7 +1,7 @@
 ---
 title: KC→MBON 突觸可塑性（KC-MBON synaptic plasticity）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -52,6 +52,7 @@ confidence: medium
 | [[s-aso-2014-mbon-valence]] | **沒有量突觸**，也沒有量任何 MBON 對氣味的反應；由「活化某型 MBON 的行為方向」與「同格 DAN 寫入的記憶方向」相反推論 | 作者寫「多巴胺壓低該格 KC→MBON 的突觸傳遞」是**最容易解釋**的假設（圖 14 圖說），並另列兩種替代機制。本篇常被引為「突觸變弱」的依據，但它是推論；直接量測是 [[s-hige-2015-heterosynaptic-plasticity]] |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 數 KC→MBON 突觸與附近的 DAN 末梢 | 只有 6% 的 KC→MBON 突觸在 300 nm 內有 DAN 末梢，作者推論可塑性所需的多巴胺以體積傳遞到達；另發現 DAN 直接接 MBON，提供突觸後作用的解剖基礎 |
 | [[s-gkanias-2022-incentive-circuit]] | **沒有量突觸。** 提出一條更新公式（式 1：ΔW ＝ δ·[k ＋ W − w_rest]），其中 δ 是多巴胺因子（可正可負，依 Handler 2019 的 DopR1／DopR2 時程推得），k 是 KC 活動，w_rest ＝ 1 固定 | 四種效果：KC 活躍時依 δ 正負而變弱或變強，**KC 安靜時仍會改變**——δ 為負則回到 w_rest（遺忘）、為正則往原本偏的方向繼續走（鞏固）。記憶強度定義為 ‖W − w_rest‖。括號內第三項（偏離靜息權重）**沒有生物物理機制**，作者只猜測可能與 synapsin 有關（引 Michels 2011），未檢驗；迴路權重手調 |
+| [[s-bennett-2021-rpe-model]] | **不量測，而是推導規則的形式。** 從「讓增強預測誤差平方和最小」這個目標，對兩側 MBON 的權重分別做梯度下降 | 規則為「改變量 ＝ 學習率 × KC 當下活動 × 兩顆 DAN 放電率之差」（式 2、8）。兩個性質與庫內量測相符：DAN 活動升高會加強對相反價性 MBON 的壓低；**突觸後 MBON 的放電率不出現在規則裡**（與 [[s-hige-2015-heterosynaptic-plasticity]] 一致）。但規則要求同一個突觸收到兩種價性的 DAN 訊號，與價性專一衝突；遷就價性專一的版本學不起來。另一個對庫內量測的直接要求：**無上限的學習一定要包含突觸增強**（補充表 1 的第三條判準），與「以壓低為主」的主流觀察相衝 |
 
 > 數值見 [[numbers]]；γ4 與 Tomchik 的倍數為從圖判讀。
 
@@ -78,7 +79,7 @@ confidence: medium
 
 13. **Aso 2019 的「增強」是模型裡的參數，不是量到的突觸。** 該篇的全部證據是行為 PI；「一氧化氮讓突觸變強」與「一氧化氮讓已經變弱的突觸回彈」在行為上一樣，在 KC→MBON 的記錄上才分得開，而該篇沒有做（該來源頁第六節）。引用 w ∝ (1 − D)(1 + N) 時要連這一點一起引。
 
-14. **「推論的減弱」與「量到的減弱」要分開引。** [[s-aso-2014-mbon-valence]] 常被引為突觸變弱的依據，但它沒有量任何 MBON 的生理反應，作者寫的是「最容易解釋」；[[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 同樣沒有量突觸。本頁用法表共 13 列，其中以電生理或「刺激 KC → 量 MBON」的方式量到傳遞改變的是 Hige 2015、Handler 2019、Cohn 2015、Pribbenow 2022（突觸後側）與 Yamada 2023（MBON 次閾值）五列；Felsenberg 2017／2018 與 Huang 2024 量的是 MBON 對**氣味**的反應（可能混有回饋與鄰格 MBON 的影響，見陷阱 9、10）；Tomchik 2009、Dylla 2017 量 KC 自己的鈣；Minnick 2026 是模擬；Aso 2019、Aso 2014b 完全沒有量。
+14. **「推論的減弱」與「量到的減弱」要分開引。** [[s-aso-2014-mbon-valence]] 常被引為突觸變弱的依據，但它沒有量任何 MBON 的生理反應，作者寫的是「最容易解釋」；[[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 同樣沒有量突觸。本頁用法表共 **16 列**，其中以電生理或「刺激 KC → 量 MBON」的方式量到傳遞改變的是 Hige 2015、Handler 2019、Cohn 2015、Pribbenow 2022（突觸後側）與 Yamada 2023（MBON 次閾值）**五列**；Felsenberg 2017／2018 與 Huang 2024 量的是 MBON 對**氣味**的反應（可能混有回饋與鄰格 MBON 的影響，見陷阱 9、10）；Tomchik 2009、Dylla 2017 量 KC 自己的鈣；**三列是模擬**（Minnick 2026、Gkanias 2022、Bennett 2021，後兩者各給出一條完整的可塑性規則、但形狀相反，見 [[t-dopamine-to-plasticity]] 第五、六環）；Takemura 2017 是連結體；Aso 2019、Aso 2014b 完全沒有量。**（2026-12-02 更正：本句原寫「共 13 列」，在 Takemura 2017、Gkanias 2022、Bennett 2021 三列加入後沒有跟著改。）** 五 ＋ 三 ＋ 二 ＋ 三 ＋ 一 ＋ 二 ＝ 16。
 
 ## 相關
 
