@@ -45,6 +45,7 @@ confidence: medium
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 該頁列在 KC 的驅動品系中（與 R13F02-GAL4 並列） | 該頁沒有指明它用在哪一個實驗：？待查 |
 | [[s-ofstad-2011-visual-place-learning]] | 與另外三條蕈狀體 GAL4 品系（R9A11、R10B08、R67B04）並列，用 [[e-kir2-1]] 靜音蕈狀體內在神經元，測視覺位置學習 | **對位置學習沒有顯著影響。但本篇只在正文列出 OK107 的名字，沒有引任何圖、沒有給 n，也沒有說它是在哪一組實驗裡測的**——圖 4g 的七條品系裡沒有它。本庫無法檢查這一組的任何數值：？待查 |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成蕈狀體的代表之一（圖 3A；另有 c309、MB247） | **陰性結果：三條蕈狀體品系敲低 *klg* 都不影響 24 小時記憶**，而星形膠（Eaat1、Alrm）、多巴胺（TH、MB060B）與麩胺酸（vGlut1）品系都顯著。該篇據此把 Klg 的作用放在膠細胞與神經元之間的溝通上。**值得注意的是這張篩選圖完全沒有碰到該篇最後一段的結論**（記憶痕跡細胞上的 Dop2R，而那些細胞就在蕈狀體） |
+| [[s-caron-2013-random-convergence]] | 驅動 `UAS-GCaMP3` ×2，用於功能驗證（n ＝ 10）：刺激單一嗅小球後在萼部找出亮起來的微小球 | 這裡用它的理由是「KC 專一」而且**涵蓋廣**——要在萼部看到任何一顆被活化的 KC 爪，驅動品系必須標到大部分 KC。該篇沒有報告它在各類 KC 的涵蓋率（`？待查`），而同篇的主資料集改用泛神經元品系加 PA-GFP 逐顆標記，不經 OK107 |
 
 數值見 [[numbers]]。
 
@@ -62,5 +63,5 @@ confidence: medium
 - 其他 KC 品系：[[e-c739-gal4]]（α/β）、[[e-238y-gal4]]（三類 KC）、[[e-c305a-gal4]]（α′/β′）；品系原理見 [[e-split-gal4]]
 - 工具：[[e-gcamp]]、[[e-epac-camp-sensor]]、[[e-dopamine-receptor]]、[[e-kir2-1]]、[[e-gal80ts]]
 - 概念：[[c-mb-compartment]]、[[c-cs-us-timing]]、[[c-coincidence-detection]]
-- 來源：[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-caron-2013-random-convergence]]
 - 待開頁面：[[e-r13f02]]、`e-mb247-dsred`、`e-5htr1b-gal4`、`e-grab-da`

@@ -64,4 +64,4 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - 資料：[[e-hemibrain]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
 - 概念（新增）：[[c-connectome-model]]
-- 待開頁面：`e-banc`、`e-pa-gfp`
+- 待開頁面：`e-banc`、[[e-pa-gfp]]

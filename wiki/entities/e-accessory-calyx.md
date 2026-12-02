@@ -1,7 +1,7 @@
 ---
 title: 副萼（accessory calyx）
 created: 2026-11-24
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [entity, active, visual-learning]
 confidence: medium
 ---
@@ -39,6 +39,7 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 以 split-GAL4 與 MCFO 單細胞影像界定七型 KC 的樹突落點，據此命名 vAC 並把舊稱的「副萼」改名為 dAC | γd（約 75 顆）的樹突在主萼腹外側形成 vAC；α/βp（約 90 顆，先驅 KC）的在背外側形成 dAC。**兩個副萼被認為承載非嗅覺訊息，理由是嗅葉主要的嗅覺 PN 不支配它們** |
 | [[s-li-2020-mb-connectome]] | 在 hemibrain 右半腦把四個萼的輸入**逐一量化**（圖 9–12，四張圖四段文字，論文從未並列） | 三個副萼的輸入組成如上表；另發現 **lACA 的 APL 佔比只有 0.9%，比其他三個萼低一個數量級**（論文只定性說「比 dACA 與 vACA 少得多」），以及 **lACA 全部 928 個溫覺突觸裡，唯一那顆 KCγs2 一個人收走 268 個（28.9%）**，而它只是 15 顆 KC 中的 1 顆 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 全腦（含視葉）逐顆查兩個視覺副萼的 KC 上游，門檻 ≥5 突觸 | KCγ-d（左 147／右 148 顆）的視覺輸入 **75.8% 走直接路**；KCαβ-p（左 67／右 61 顆）**84% 走間接路**——**「腹側走直接、背側走間接」在第二隻腦上重現**，是兩篇之間最乾淨的交叉驗證 |
+| [[s-caron-2013-random-convergence]] | **明確排除。** 方法節寫「只把樹突爪伸到副萼、不伸到主嗅覺萼的 KC 有找到，但不用於本研究」 | 所以該篇的「每顆 KC 平均 7 隻爪、輸入看不出結構」只適用於**主嗅覺萼**的 KC。**這一條界線很重要**：[[s-ganguly-2024-visual-inputs-to-kc]] 處理的視覺 KC 正好住在副萼，兩篇因此是互補的兩群細胞，不是同一問題的兩個答案 |
 
 各篇引用的數字見 [[numbers]]。
 
@@ -59,5 +60,5 @@ confidence: medium
 - 概念：[[c-sparse-coding]]、[[c-mb-compartment]]
 - 主題：[[t-visual-learning-circuits]]
 - 綜述：[[syn-contradictions]]（1.14 視覺 KC 有幾顆、1.15 突觸有沒有爪）
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-caron-2013-random-convergence]]
 - 待開頁面：[[e-flywire]]、`e-optic-lobe`、`e-accessory-medulla`（副髓質；aMe12 是 KCγ-d 以型別計突觸總數最高的輸入）

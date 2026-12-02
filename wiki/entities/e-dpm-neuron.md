@@ -56,4 +56,4 @@ confidence: medium
 - 概念與工具：[[c-camp-signaling]]、[[e-epac-camp-sensor]]、[[e-rutabaga]]
 - 資料：[[e-hemibrain]]
 - 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-hige-2015-heterosynaptic-plasticity]]（只提及）、[[s-gervasi-2010-pka-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
-- 待開頁面：[[e-c316-gal4]]、`e-pa-gfp`
+- 待開頁面：[[e-c316-gal4]]、[[e-pa-gfp]]
