@@ -119,12 +119,16 @@ def sidebar(cur):
         ps = sorted((p for p in pages.values() if p['layer'] == d),
                     key=nav_key)
         if not ps: continue
-        out.append(f'<div class="grp">{label}<span class="n">{len(ps)}</span></div>')
+        has_cur = any(p['slug'] == cur for p in ps)
+        op = ' open' if has_cur else ''
+        out.append(f'<details class="grp-d" data-g="{d}"{op}>'
+                   f'<summary class="grp">{label}<span class="n">{len(ps)}</span></summary>')
         for p in ps:
             k = ' class="cur"' if p['slug'] == cur else ''
             out.append(f'<a{k} href="{p["slug"]}.html">'
                        f'<span class="t">{html.escape(p["short"])}</span>'
                        f'<span class="s">{p["slug"]}</span></a>')
+        out.append('</details>')
     out.append('</div></nav>')
     return '\n'.join(out)
 
@@ -141,6 +145,15 @@ body{margin:0;display:flex;font-family:-apple-system,"Segoe UI","Microsoft Jheng
 #side a .s{display:block;font-size:.7rem;color:#9a9a95;font-family:ui-monospace,monospace}
 .grp{margin:12px 0 4px;font-size:.74rem;font-weight:700;color:#8a8a85;letter-spacing:.06em}
 .grp .n{float:right;font-weight:400}
+/* 分類收合（下拉）。預設只展開目前頁所在的那一類，其餘收起來，側欄才不會太長 */
+summary.grp{cursor:pointer;list-style:none;padding:5px 8px;border-radius:5px;user-select:none;
+  margin:10px 0 2px;display:flex;align-items:center;gap:6px}
+summary.grp::-webkit-details-marker{display:none}
+summary.grp:hover{background:#ececea;color:#5a5a55}
+summary.grp::before{content:"▸";font-size:.8rem;color:#b0b0aa;transition:transform .12s}
+details[open]>summary.grp::before{transform:rotate(90deg)}
+summary.grp .n{margin-left:auto;float:none}
+.grp-d>a{margin-left:6px}
 #results a{border-left:3px solid #7aa2d2;margin:2px 0;background:#fff}
 #results .ctx{display:block;font-size:.72rem;color:#777;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 main{flex:1;min-width:0;padding:34px 46px 100px;max-width:1000px}
@@ -207,6 +220,19 @@ const mb=document.getElementById('menu'); if(mb) mb.addEventListener('click',()=
 const sc=document.getElementById('scrim'); if(sc) sc.addEventListener('click',()=>nav(false));
 document.getElementById('side').addEventListener('click',e=>{if(e.target.closest('a')) nav(false)});
 // 桌機：側欄一開始就捲到目前頁
+// 分類展開狀態記在瀏覽器裡，換頁後維持；目前頁所在的那一類一律展開
+const GK='mbwiki-open-groups';
+try{
+  const saved=JSON.parse(localStorage.getItem(GK)||'[]');
+  document.querySelectorAll('#tree details.grp-d').forEach(d=>{
+    if(saved.includes(d.dataset.g)) d.open=true;
+    if(d.querySelector('a.cur')) d.open=true;
+    d.addEventListener('toggle',()=>{
+      const on=[...document.querySelectorAll('#tree details.grp-d')].filter(x=>x.open).map(x=>x.dataset.g);
+      try{localStorage.setItem(GK,JSON.stringify(on))}catch(e){}
+    });
+  });
+}catch(e){}
 if(window.innerWidth>900){const c=document.querySelector('#side a.cur'); if(c) c.scrollIntoView({block:'center'});}
 let IDX=null;
 const q=document.getElementById('q'), res=document.getElementById('results'), tree=document.getElementById('tree');
