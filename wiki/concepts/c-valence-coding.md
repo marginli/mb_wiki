@@ -51,6 +51,7 @@ confidence: medium
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 在**顏色**這個條件刺激上，把獎賞與懲罰的通路分開：阻斷與熱活化兩面各做一次 | PAM 群寫入正價值、PPL1 四型寫入負價值，與嗅覺的分工相同；而且兩者所需的 KC 子集「驚人地相似」（圖 7B 的 γ 葉對兩種價值都必要）。作者據此主張**同一群代表視覺訊息的 KC，其輸出被獎賞或懲罰以不同方向調製**——這是推論，本篇沒有量過任何突觸或 MBON |
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 不量神經活動，以行為競爭測價值：讓習得的正價值與先天的負價值（電擊）、先天的需求（飢餓）在 T 迷宮裡直接對打 | 人工活化獎賞 DAN 造出的正價值壓過 90 V 電擊與現成蔗糖；**而且同一個操作還會直接削弱先天的電擊迴避**（無氣味、無學習，只給 120 秒光），所以「價值」在這裡不只是被加總，負價值那一側的處理本身被改變了 |
+| [[s-hige-2015-individualized-mbon-tuning]] | **不是用行為判定，而是用氣味。** 量 17 型 MBON 對 10 個氣味的反應，再看哪些氣味在族群編碼空間裡離得遠 | 編碼空間中距離最遠、混淆矩陣中**從未互相誤判**的兩群，恰好是已知誘引的**蘋果醋 ＋ 酵母**與已知驅避的 **CO₂ ＋ 香茅**。**但論文只寫 "interesting to note"，沒有宣稱 MBON 編碼價性**——十個氣味裡只有這四個有明確的先天價性，而「離得最遠」是在一個由這十個氣味張出來的空間裡講的。**與 [[s-aso-2014-mbon-valence]] 以行為界定的趨避極性不是同一個量** |
 
 ## 引用時的陷阱
 
@@ -68,4 +69,5 @@ confidence: medium
 - 主題：[[t-innate-learned-integration]]、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-appetitive-memory]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-feedforward-inhibition]]、[[c-cs-us-timing]]
 - 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、`e-vt1211`
+- 來源：[[s-hige-2015-individualized-mbon-tuning]]（以氣味在族群編碼空間中的距離逼近價性，與以行為判定不同）
 - 綜述：[[syn-contradictions]]

@@ -924,3 +924,31 @@
 Supplementary Fig 1–11 與 Supplementary Table 1 **未取得**（PMC 擋自動下載，當日再試仍被 reCAPTCHA 擋），已在來源頁與 [[numbers]] 逐處標明；全篇最強的陰性宣稱（矩陣分解）的證據就在那裡面，本庫看不到。
 
 `tools/scan.py` 異常 0、`tools/links.py` 壞連結 0。
+
+---
+
+## 2026-12-02（續二）：收錄 Hige 等 2015b（MBON 嗅覺編碼的個體化）
+
+使用者「一篇一篇收完」要求下的第三篇（前兩篇：Matsuno 2026、Caron 2013；中間的 Haynes 2015 被安全分類器擋下，已在 [[intake]] 記「被擋」並跳過）。
+
+→ [[s-hige-2015-individualized-mbon-tuning]]（*Nature* 526(7572):258–262，NIH 作者稿 PMC4860018）。**這是 [[t-stereotypy-to-individualization]] 長期點名欠缺的那一篇**——[[s-aso-2014-mb-architecture]] 討論節寫「同一型 MBON 的氣味反應在不同果蠅之間不一樣」時引的那份未發表資料，就是它。**本 PDF 含完整 Extended Data Fig 1–9 與 Table 1**，不缺補充資料。
+
+**整合 14 頁**：[[e-mbon-alpha2sc]]（本篇主角）、[[e-mbon]]、[[e-rutabaga]]、[[c-sparse-coding]]、[[e-gcamp]]、[[e-kenyon-cell]]、[[e-accessory-calyx]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[e-mbon-alpha1]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[t-stereotypy-to-individualization]]（新開一整節）。[[numbers]] 新增 28 列。
+
+**驗收輪 1 輪（冷讀未做），抓到 32 項，其中 13 項是錯誤。最重要的五項：**
+
+1. **圖 2d 的 KC 中位數讀錯：0.95 → 約 1.00。** 0.95 其實是箱子下方那叢**離群值**（Extended Data Fig 7a 原文就寫 KC 的分類「nearly perfect」）。本庫重新裁圖量測確認。**連帶把「相關性解釋 76% 的落差」改成約 63%，並註明因為 KC 貼到天花板，這個比例是上界。**
+2. **對同年 Neuron 篇的轉述把主角搞錯**：[[s-hige-2015-heterosynaptic-plasticity]] 量「突觸輸入降九成」的是 **MBON-γ1pedc** 不是 α2sc（該頁 γ1pedc 出現 40 次、α2sc 只 6 次）；α2sc 在那篇只出現在圖 6，而且**標準協定對它完全無效**（n ＝ 7、p > 0.1），要 60 倍長的協定才看到抑制。
+3. **「本篇與 Takemura 2017 從未被放在一起校準」不成立。** [[syn-contradictions]] **3.30** 早就登記了這件事，而且該條的「算填上」寫的正是「收錄 Hige 2015b、核對它的測法與藥物條件」。**本庫因此又把一條已登記的空缺當成新發現、開了重複的 3.45。** 已併入 3.30 並在 3.45 的位置記下這次失誤；3.30 同日依本篇更新（29.2%、每對 51 ± 4 試驗、確實加了 100 μM mecamylamine、單一 EPSP 約 0.2 mV），剩下的問題收窄為「那 16 對是突觸沉默還是被藥物壓低」。
+4. **「沒有一篇量過 MBON 反應隨日齡的變化」已被庫內推翻**：[[s-matsuno-2026-age-related-memory-generalization]]（同日稍早收錄）就量過老年果蠅的 α2sc。改寫為「它量的是訓練後 CS+／CS− 的比值、沒有左右對照，所以『個體化怎麼長出來』仍是空缺」。
+5. **兩處文獻張冠李戴**：誘引性食物氣味引的是 Semmelhack & Wang 2009 與 Knaden 2012（不是 Becher／Stensmyr）；側角刻板性引的是 Fişek & Wilson 2014 與 Heimbeck 2001（不是 Strutz／Jefferis）。
+
+**其餘重要更正**：Extended Data Table 1 的 b 類是 **6 型不是 5 型**（9 ＋ 6 ＋ 2 組才等於 17 個訊號）；圖 4d 抑制性 PSP 約 **−2.4 mV** 不是 −1.5（本庫以 1 mV 比例尺重量）；圖 1d 那幾片深色是**接近 0、不是明顯負相關**（非對角中位數約 0.70、最負約 −0.15），而且是**三列**（β′2mp、γ4、α2sc）不是兩列；圖 3a 的逐型數值整排微調（α2sc 0.33 → **0.37**、α′2 0.53 → 0.60、γ4 0.82 → 0.86），連帶四頁 MBON 實體頁與 [[numbers]] 同步；圖 3d 是**橫**軸且上限為 40/10/20/15/20；圖 2 圖說中譯把行列顛倒（原文 Columns ＝ KCs）；「左右腦接線各自獨立」是論文反證法的**前提**而非量過的事實，已標 ※ 推論並說明庫內沒有左右接線的第一手證據；「庫內沒有一篇量過側角」改為「沒有一篇量過**成蟲側角輸出神經元的跨個體刻板性**」（`側角` 其實命中 23 個檔，[[s-eschbach-2021-learned-innate-valence-integration]] 在幼蟲上重建了整條側角下游）。
+
+**補上三項論文做過而本庫漏掉的事**：Extended Data Fig 4（軸突留在葉內的三型反應上升較慢、γ5β′2a 有獨特的抑制期）；Extended Data Fig 6 的圖說自己就寫了「within-fly 相關**有略高的趨勢**、只是四組都不顯著」，所以那個保留是論文承認的、不是本庫發現的；Extended Data Fig 5e **已經用相關係數的變異數做過「活動樣式 vs 反應寬度」的定性分解**，論文沒做的只是「用分類正確率算出比例」。另記兩條單篇自身不一致：方法節把保持電位印成「held at around 60 mV」（漏負號）；α1 的品系在 Extended Data Table 1 寫 MB310C、在 Extended Data Fig 6 寫 MB319C。
+
+**本篇最值得記的一條**：`rutabaga` 突變體裡個體差異消失的**方向**是跨蠅相關從約 0.15 升到約 0.60（組內 0.73 → 0.62、無顯著差異）——**果蠅彼此變得更像，不是變得更亂**。驗收輪獨立量測確認這個判讀無誤。
+
+**新增空缺 3.46**：個體的神經差異與個體的行為差異，庫內從來沒有接起來；而庫內已有同時量神經與行為的技術（[[s-huang-2024-dopamine-memory-dynamics]]）。
+
+`tools/scan.py` 異常 0、`tools/links.py` 壞連結 0。

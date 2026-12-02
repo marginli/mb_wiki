@@ -1,7 +1,7 @@
 ---
 title: MBON-γ1pedc（MVP2）
 created: 2026-10-25
-updated: 2026-11-16
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -59,6 +59,7 @@ confidence: medium
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的軸突（同側與對側各一顆；α1 未能指認） | 主要標的是 α2、α3 的 MBON 樹突（每顆 MBON 數十個突觸），對 KC 很少；與 MBON-β1>α 互相接觸但不對稱（β1>α→γ1pedc>α/β 22 個、反向 6 個）；幾乎沒有緻密核心小泡 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | MB112C 驅動 shi^ts^，在 90 V 訓練時加訓練後 3 小時阻斷 | 阻斷會毀掉八天後才被叫回來的「忘掉的記憶」（p ＝ 0.0011、0.0003，N ＝ 5）。作者據 Perisse 2016 推測它的作用是把氣味的相對專一性建立起來，供後續使用。**只測了這一個時間窗**，提取階段沒有測 |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動吸引的易變型 MBON」（s_at）：由 PPL1-γ1pedc 壓低其 KC 突觸、它反過來抑制該 DAN，並直接抑制 MBON-γ5β′2a；品系對照 MB112C，表 1 的解剖與功能證據引 Aso 2014a 與 Pavlowsky 2018 | 模型中它學得最快也忘得最快（「易變記憶」）。本篇附的鈣成像（n ＝ 7）顯示對氣味 B 的反應在 acquisition 第二回合就急降（約 0.95 → 0.45），與模型一致；Box 1 預測它與 MBON-γ4>γ1γ2 應表現易變記憶，且個體間反應較一致 |
+| [[s-hige-2015-individualized-mbon-tuning]] | MB085C 驅動 GCaMP5，在樹突幹成像 | 反應寬，**跨蠅相關約 0.67**。左右兩側的反應比跨蠅更相關（Extended Data Fig 8a、8d），**是本篇四型個體化證據之一**。另與 β1、γ4 同屬「軸突終端留在蕈狀體葉內」的三型，反應上升時間明顯比其他型慢（Extended Data Fig 4） |
 
 > [[s-aso-2016-dan-cell-type-rules]] 只在圖 5B 示意圖畫出它的 GABA 前饋連結，用來解釋同時活化兩型 DAN 時的結果，沒有操作或量它，所以不列入表。
 
@@ -79,5 +80,5 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-feedforward-inhibition]]、[[c-valence-coding]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]
 

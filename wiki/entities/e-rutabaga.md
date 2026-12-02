@@ -1,7 +1,7 @@
 ---
 title: rutabaga 基因（rutabaga, rut）
 created: 2026-10-26
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -60,6 +60,7 @@ confidence: medium
 | [[s-tully-1985-classical-conditioning]] | 整隻果蠅的 T 迷宮古典制約：學習、0–24 h 記憶保留；與 *dunce*、*amnesiac* 突變株、雙突變株比較；以三種遺傳背景檢查修飾基因 | *rut*/*rut* Λ ＝ 0.41 ± 0.01（同日 C-S 0.87）；KA9/*rut* 0.45、FM7a/*rut* 0.88；1 h ≈ 0.29、3 h ≈ 0.10、7 h ≈ 0.07（※ 從圖判讀），3 h 三種背景皆 0.10；雙突變 0.16。作者據此指出海兔 cAMP 學習模型對不上的三點（見 [[t-dopamine-to-plasticity]]） |
 | [[s-tomchik-2009-camp-dynamics]] | 取出的腦，KC 內 cAMP 成像：單獨給藥的劑量反應；乙醯膽鹼＋多巴胺配對的協同；比較 *rut¹* 與 *rut¹*/+ | 單獨給多巴胺、章魚胺的 cAMP 反應不受 *rut¹* 影響（p ＝ 0.59、0.29，n ＝ 13）；配對協同在 *rut¹* 中消失（配對／相加 ≈ 0.94，異型合子 ≈ 1.46，n ＝ 9）；章魚胺的次加成在 *rut¹* 中仍在 |
 | [[s-gervasi-2010-pka-dynamics]] | 活果蠅 KC 內 PKA 成像：forskolin、IBMX、多巴胺、章魚胺單獨給藥；乙醯膽鹼＋多巴胺或章魚胺配對；另測 2 h 記憶 | forskolin 反應四個部位都降到約一半（0.42–0.51 倍）；IBMX 單獨的反應與對照相同（基礎 cAMP 不是 Rut 做的）；單獨給多巴胺、章魚胺（100 µM）的 PKA 反應剩約 10–30%；配對的協同在 *rut2080* 中消失，**但只測了配對組**；2 h 記憶 PI 約 24，對照約 46（以上 ※ 從圖判讀） |
+| [[s-hige-2015-individualized-mbon-tuning]] | `rut2080` 半合子雄蠅（利用 `rutabaga` 在 X 染色體上）；GCaMP5 量 α2sc 的氣味反應，比較「同一隻左右兩側」與「不同果蠅之間」 | **庫內唯一一筆讓 `rutabaga` 負責「個體差異本身」的來源。** 突變體的跨蠅變異大幅消失，而**方向是變得更像**（跨蠅相關 0.15 → 0.60，對照的組內是 0.73、突變的組內是 0.62，兩者無顯著差異）。**所以「每隻果蠅不一樣」是一個需要 cAMP 訊號維持的狀態，不是接線的誤差。** 作者自陳兩條界線：突變體的反應仍與 KC 的整體反應不同（所以 `rutabaga` 不是唯一決定因素）；突變體的組內相關有下降趨勢但未達顯著 |
 
 > 數值見 [[numbers]]。**只提到、未使用的來源**：[[s-ichinose-2015-reward-recurrent-circuit]] 在背景引 Trannoy et al. 2011，稱 *rut* 的環化酶在 α/β KC 中作用於長期記憶，本身沒有用 *rut* 突變。其餘來源頁以文字搜尋 `rutabaga`、`rut` 都找不到（2026-10-26 搜尋；之後收錄的 Tumkaya 2025、Minnick 2026 也不用 *rut* 突變）。2026-11-13 新收的 11 篇中另有兩篇只是提到：
 >
@@ -83,5 +84,5 @@ confidence: medium
 - 實體：[[e-dunce]]、[[e-238y-gal4]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-epac-camp-sensor]]、[[e-t-maze]]、[[e-dopamine-receptor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]
 - 綜述：[[syn-contradictions]]（3.9 突變株的兩段式記憶衰減）
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-hige-2015-individualized-mbon-tuning]]
 - 待開頁面：`e-amnesiac`

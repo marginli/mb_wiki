@@ -40,6 +40,7 @@ confidence: medium
 | [[s-li-2020-mb-connectome]] | 在 hemibrain 右半腦把四個萼的輸入**逐一量化**（圖 9–12，四張圖四段文字，論文從未並列） | 三個副萼的輸入組成如上表；另發現 **lACA 的 APL 佔比只有 0.9%，比其他三個萼低一個數量級**（論文只定性說「比 dACA 與 vACA 少得多」），以及 **lACA 全部 928 個溫覺突觸裡，唯一那顆 KCγs2 一個人收走 268 個（28.9%）**，而它只是 15 顆 KC 中的 1 顆 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 全腦（含視葉）逐顆查兩個視覺副萼的 KC 上游，門檻 ≥5 突觸 | KCγ-d（左 147／右 148 顆）的視覺輸入 **75.8% 走直接路**；KCαβ-p（左 67／右 61 顆）**84% 走間接路**——**「腹側走直接、背側走間接」在第二隻腦上重現**，是兩篇之間最乾淨的交叉驗證 |
 | [[s-caron-2013-random-convergence]] | **明確排除。** 方法節寫「只把樹突爪伸到副萼、不伸到主嗅覺萼的 KC 有找到，但不用於本研究」 | 所以該篇的「每顆 KC 平均 7 隻爪、輸入看不出結構」只適用於**主嗅覺萼**的 KC。**這一條界線很重要**：[[s-ganguly-2024-visual-inputs-to-kc]] 處理的視覺 KC 正好住在副萼，兩篇因此是互補的兩群細胞，不是同一問題的兩個答案 |
+| [[s-hige-2015-individualized-mbon-tuning]] | 不直接量副萼；在解釋「為什麼 α2p3p 這型 MBON 的反應特別專一」時用到它 | **一條間接但有用的證據**：該篇寫 α2p3p 的樹突「似乎只接觸 α/βp 這一群 KC，而它們的樹突分枝在萼部的副萼，那裡沒有已知的嗅覺輸入」（引 Tanaka 2008）。**所以 2015 年時「副萼不收嗅覺」已經是用來解釋生理結果的前提**，而 [[s-ganguly-2024-visual-inputs-to-kc]] 九年後才量出那裡收的是視覺。本庫記這一條，是因為它把一個解剖分類與一顆 MBON 的反應寬度接了起來 |
 
 各篇引用的數字見 [[numbers]]。
 
@@ -60,5 +61,5 @@ confidence: medium
 - 概念：[[c-sparse-coding]]、[[c-mb-compartment]]
 - 主題：[[t-visual-learning-circuits]]
 - 綜述：[[syn-contradictions]]（1.14 視覺 KC 有幾顆、1.15 突觸有沒有爪）
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-caron-2013-random-convergence]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]
 - 待開頁面：[[e-flywire]]、`e-optic-lobe`、`e-accessory-medulla`（副髓質；aMe12 是 KCγ-d 以型別計突觸總數最高的輸入）

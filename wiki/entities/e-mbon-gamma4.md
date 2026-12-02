@@ -1,7 +1,7 @@
 ---
 title: γ4 輸出神經元（γ4 MBON）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -46,6 +46,7 @@ confidence: medium
 | [[s-aso-2014-mbon-valence]] | CsChrimson 光遺傳活化（MB298B 單型、MB434B 為兩型合併）；shibire<sup>ts</sup> 阻斷六種記憶作業；dTrpA1 活化看睡眠 | 活化 → **走開**（MB298B \*\*\*，是該篇少數有單型證據的方向之一）；促醒；24 小時氣味—酒精記憶需要它（MB298B、MB434B 兩條都顯著）；顏色獎賞記憶 MB434B 顯著 |
 | [[s-handler-2019-dopamine-receptor-timing]] | 離體以乙醯膽鹼刺激 KC、P2X2 活化 PAM，掃描時間差；DopR1、DopR2 剔除；閉迴路同時記錄行為 | 峰值 ΔF/F：逆向（−1.2 s）約 1.22 → 2.8，增強；順向（+0.5 s）約 1.22 → 0.42，減弱；±6 s 幾乎不變；DopR1 剔除後不再減弱、DopR2 剔除後不再增強（見 [[e-dopamine-receptor]]） |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動迴避的易變型 MBON」（s_av），即獎賞側的鏡像：由 PAM-γ4<γ1γ2 壓低其 KC 突觸、它反過來抑制該 DAN，並抑制 MBON-γ2α′1；品系對照 MB298B | **這一型在本篇沒有任何量測**——它與 PAM-γ4<γ1γ2 是 12 顆神經元裡僅有的兩顆沒有鈣成像對照的（本篇的成像只做嫌惡制約，獎賞這個輸入端完全沒有資料；迴路右半邊其他四顆都被測過）。「它抑制 MBON-γ2α′1」是推測（麩胺酸門控氯離子通道，引 Aso 2019、Cohn 2015、Liu & Wilson 2013） |
+| [[s-hige-2015-individualized-mbon-tuning]] | MB298B 驅動 GCaMP5，在軸突幹成像 | 反應寬，**跨蠅相關約 0.86，屬於比較刻板的一端**。與 β′2mp、α2sc 同為圖 1d 相關矩陣裡少數幾列掉到 0 上下的（r 約 −0.15 到 +0.10，※ 從圖判讀；**不是負相關，是幾乎無關**），也是樹狀圖最早分出去的一支。軸突終端留在蕈狀體葉內（γ1γ2），反應上升時間較慢（Extended Data Fig 4） |
 
 > 數值多為從圖判讀（約），見各來源頁與 [[numbers]]。
 
@@ -64,4 +65,4 @@ confidence: medium
 - 工具：[[e-p2x2]]、[[e-r58e02]]、[[e-gcamp]]；製備：[[c-ex-vivo-explant]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-cs-us-timing]]、[[c-mb-compartment]]
 - 主題：[[t-timing-rules]]、[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]
-- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-gkanias-2022-incentive-circuit]]
+- 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]

@@ -1,7 +1,7 @@
 ---
 title: 全細胞膜片鉗記錄（whole-cell patch clamp）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [concept, active, cross-domain]
 confidence: high
 ---
@@ -35,6 +35,7 @@ confidence: high
 | [[s-yamada-2023-second-order-conditioning]] | 活體、頭部固定，沿用 Hige 2015 的裝置；記錄 MBON-α1、MBON-γ5β′2a 與中間神經元 SMP108；電極 4–6 MΩ，注入超極化電流維持約 −60 mV（通常 < 100 pA），5 kHz 低通、10 kHz 取樣；光活化 PAM 群（R58E02-LexA>ChrimsonR）配氣味 | SMP108 對配對氣味（OCT）的放電由約 2 下升到約 10 下，對調配對後退回約 3.5 下、MCH 升到約 7 下（n ＝ 6 顆，※ 從圖判讀）。MBON-γ5β′2a 的放電與突觸電位分不開，只能量次閾值去極化 |
 | [[s-aso-2023-upwind-neurons]] | 活體記錄 UpWiN（R64A11-LexA 標記、隨機挑細胞），電極 6–7 MΩ，注入小於約 10 pA 的超極化電流維持約 −60 mV；光活化 MBON-α3 或 MBON-α1；另以獎賞 DAN 光活化配氣味後再記錄 | 活化 MBON-α3 時 11 顆中 3 顆被興奮（有的放電），活化 MBON-α1 時 17 顆中 4 顆被抑制；訓練後 CS+（OCT）的去極化由約 0.6 升到約 3.7 mV（約 6 倍，※ 從圖判讀），MCH 不變（n ＝ 6） |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 活體記錄 MBON-α1（沿用 Hige 2015a 製備），光刺激 PAM-α1 或 α/β KC，加 TTX、MEC、SCH 23390 | DAN→MBON 為慢速、單突觸、可引發放電的興奮；KC→MBON 為快速、可被 MEC 擋住的膽鹼傳遞（n＝4–6） |
+| [[s-hige-2015-individualized-mbon-tuning]] | **雙電極**：α/β KC（`c739`，電極 6–7 MΩ）與 α2sc（`MZ160`，4–5 MΩ）同時記錄，兩者都保持在約 −60 mV；浴液加 **100 μM mecamylamine** 壓低網路活動；對 KC 注 25.2 ± 5.5 pA、175 ± 9.0 ms 誘發 10.6 ± 0.8 個動作電位 | **庫內唯一一筆 KC 與 MBON 的成對記錄。** 判準：每對記 **51 ± 4 次試驗**，以 t 檢定（p < 0.05）比較 KC 放電期間與基線的 MBON 膜電位；單突觸再要求觸發平均波形有階梯狀單位事件且延遲 < 2 ms。**單一 EPSP 只有約 0.2 mV**，所以偵測極限就在這個量級（作者自陳可能漏掉極弱的連結）。事後以 biocytin 免疫染色確認身分，**標錯的一律丟棄** |
 
 > 數值見 [[numbers]] 與 [[c-kc-mbon-plasticity]]。
 
@@ -53,4 +54,4 @@ confidence: high
 - 概念：[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-presynaptic-calcium]]、[[c-mb-compartment]]
 - 實體：[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-p2x2]]、[[e-cschrimson]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-hige-2015-individualized-mbon-tuning]]

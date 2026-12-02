@@ -1,7 +1,7 @@
 ---
 title: MBON-γ5β′2a（M6；γ5 MBON）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ confidence: medium
 | [[s-yamada-2023-second-order-conditioning]] | SS01308 標記，活體全細胞記錄；二階制約（[[c-second-order-conditioning]]）期間量它對 S2+ 與 S2− 的次閾值反應 | 二階制約第 1 回合之後，對 S2+ 的反應下降（約 5.1 → 2.4–3.6 mV），對 S2− 不變（n ＝ 14）；**本庫第一次看到這一型 MBON 的突觸被「另一格（α1）的記憶」改變**。連結體上它是 SMP108 的輸入之一（圖 4C） |
 | [[s-cohn-2015-coordinated-neuromodulation]] | 以 [[e-p2x2]] 活化它本身、看各格 DAN；活體與離體鈣成像 | 活化後 γ2–γ4 DAN 下降、γ5 DAN 小幅上升；活體氣味反應約 0.05，遠小於 γ3 的約 1.05，離體時兩者無差異 |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動迴避的受抑型 MBON」（r_av）：平常被 MBON-γ1pedc>α/β 抑制，並興奮 PPL1-γ2α′1、被 PAM-β′2a 與 PAM-β2β′2a 壓低 KC 突觸；品系對照 MB011B | 模型預測它儲存**短期**記憶，且在反轉條件下被放出來（模型反應升到約 1.4，消退與非配對只到約 0.3）。本篇附的鈣成像 n ＝ 8，只做過反轉一種條件 |
+| [[s-hige-2015-individualized-mbon-tuning]] | MB011B 驅動 GCaMP5，在 γ5 樹突成像 | **跨蠅相關約 0.74。** 本篇注意到它有一段其他 MBON 都沒有的**短暫抑制期**（Extended Data Fig 4），並認為它看起來反應較專一（生命期稀疏度較高）與這段抑制有關，而不是訊號弱——因為全部 17 型的稀疏度與最大反應強度之間沒有相關（Spearman ρ ＝ 0.16、p ＝ 0.54） |
 
 ## 已知的問題
 
@@ -71,4 +72,4 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-pam-alpha1]]；品系：[[e-split-gal4]]、`e-vt1211`
 - 概念：[[c-memory-extinction]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-second-order-conditioning]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]

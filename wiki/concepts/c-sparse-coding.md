@@ -52,6 +52,7 @@ confidence: medium
 | [[s-bennett-2021-rpe-model]] | 主要模擬用每個氣味 10 顆專屬、**不重疊**的 KC；補充圖 6 另跑一個 2,000 顆 KC 的版本，每顆以 *p* ＝ 0.05 的機率被指派給每個氣味（200 個氣味時，每顆 KC 平均對應 5 個氣味） | **重疊幾乎不影響表現。** 機制是：單顆 KC 的突觸只能學到它所對應那幾個氣味的平均增強（補充圖 6e、6f），但一個氣味的預測由約 100 顆 KC 共同編碼，加總之後精度就回來了（補充圖 6g）。**這是庫內唯一一筆把「稀疏編碼為什麼容得下重疊」算成數字的來源**，但它是模擬，不是量測；2,000 這個規模引的是 Technau & Heisenberg 1982 |
 | [[s-jiang-2021-heterogeneous-dopamine-model]] | 200 顆 KC，每個氣味把其中 **10%**（20 顆）設為 1、其餘為 0，隨機指派；不建模 KC 的輸入，也不建模 KC 之間的連結 | 稀疏度在本篇是一個**沒有被檢驗的設定**（沒有掃過不同比例）。它真正起作用的地方在圖 4C 的對照：非可塑網路在氣味數增加時無法辨識氣味身分，可塑網路因為把身分存在 KC→MBON 的權重裡而不受影響。**也就是說本篇用到的不是「稀疏」本身，而是「不同氣味活化不重疊的 KC 子集」** |
 | [[s-caron-2013-random-convergence]] | **解剖層，而且是唯一一筆不經連結體的。** 逐顆光標記 KC、逐爪電穿染料逆向追蹤，問「一顆 KC 的輸入是不是隨機抽的」；虛無模型是 1,000 次洗牌（保留每個嗅小球的總頻率與每顆 KC 的連結數，只打散搭配） | **找不到結構**：重複輸入（11/200 顆）、特定配對（508/1,378 種出現）、七種分組、以及無預設的 SVD，全部與洗牌相符。唯一的結構是**嗅小球分布不均勻**（DA1、DC3 各 5.1%，最低者 1–2 條，幅度約 30 倍），而洗牌把它保留了。**平均每顆 KC 有 7 隻爪、只追到 3.4 條輸入（覆蓋率 47.5%，本庫計算），而且全篇只有一個 p 值、沒有檢定力分析**——陰性結論的強度受此限制 |
+| [[s-hige-2015-individualized-mbon-tuning]] | **這條路的終點。** 同一實驗室、同一套氣味、同一套分析，背靠背量 KC（細胞體，GCaMP6f）與 MBON（17 型，GCaMP5）；MBON 族群以「虛擬果蠅」拼成 | **稀疏化在 MBON 這一層結束。** MBON 反應寬且彼此高度相關；分類正確率從 KC 的約 1.00 掉到約 0.64，而把 MBON 的氣味標籤重排（人工去相關、細胞數與反應寬度不變）就回到約 0.88——**本庫計算：相關性解釋約 63% 的落差（而且因 KC 貼到天花板，這是上界），其餘約 24% 來自細胞數與反應寬度本身**。最關鍵的對照是**人工去相關對 KC 幾乎沒有效果**：KC 那一層本來就幾乎完全去相關了 |
 
 > 參數見 [[numbers]]。
 
@@ -80,4 +81,4 @@ confidence: medium
 - 概念：[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-neurotransmitter-prediction]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]
