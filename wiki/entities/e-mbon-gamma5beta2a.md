@@ -56,6 +56,7 @@ confidence: medium
 | [[s-cohn-2015-coordinated-neuromodulation]] | 以 [[e-p2x2]] 活化它本身、看各格 DAN；活體與離體鈣成像 | 活化後 γ2–γ4 DAN 下降、γ5 DAN 小幅上升；活體氣味反應約 0.05，遠小於 γ3 的約 1.05，離體時兩者無差異 |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動迴避的受抑型 MBON」（r_av）：平常被 MBON-γ1pedc>α/β 抑制，並興奮 PPL1-γ2α′1、被 PAM-β′2a 與 PAM-β2β′2a 壓低 KC 突觸；品系對照 MB011B | 模型預測它儲存**短期**記憶，且在反轉條件下被放出來（模型反應升到約 1.4，消退與非配對只到約 0.3）。本篇附的鈣成像 n ＝ 8，只做過反轉一種條件 |
 | [[s-hige-2015-individualized-mbon-tuning]] | MB011B 驅動 GCaMP5，在 γ5 樹突成像 | **跨蠅相關約 0.74。** 本篇注意到它有一段其他 MBON 都沒有的**短暫抑制期**（Extended Data Fig 4），並認為它看起來反應較專一（生命期稀疏度較高）與這段抑制有關，而不是訊號弱——因為全部 17 型的稀疏度與最大反應強度之間沒有相關（Spearman ρ ＝ 0.16、p ＝ 0.54） |
+| [[s-owald-2015-mbon-activity-behavior]] | **本篇是它被指認為「走開」通道的原始論文之一。** R66C08-GAL4 只標它（原文 "the two M6"，即**每半腦一顆**；圖 1 標題寫 "Three Pairs"，與本頁其他來源一致）；以 shi<sup>ts1</sup> 阻斷測記憶與天真氣味選擇 | 記憶：3 分鐘糖 0.41／0.39 → **0.26**、24 小時糖 0.36／0.40 → **0.19**、3 分鐘電擊 −0.62／−0.68 → **−0.42**（※ 從圖判讀，全部 p < 0.05）。天真躲避：**只阻斷它只能把躲避抹平、不能翻成趨近**（MCH 1:1000 從 −0.31／−0.50 到 **−0.03**，OCT 從 −0.58／−0.67 到 **−0.20**）；原文 "blunted the aversion but did not induce behavioral reversal"，並說 M4β′ 的角色「particularly prominent」。**這一點與 [[s-felsenberg-2018-memory-extinction]] 轉述的「降低 M6 就足以翻盤」衝突，見 [[syn-contradictions]]** |
 
 ## 已知的問題
 
@@ -72,4 +73,4 @@ confidence: medium
 - 細胞：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-pam-alpha1]]；品系：[[e-split-gal4]]、`e-vt1211`
 - 概念：[[c-memory-extinction]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-second-order-conditioning]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-owald-2015-mbon-activity-behavior]]

@@ -1,7 +1,7 @@
 ---
 title: 跨突觸夥伴 GFP 重組（GFP Reconstitution Across Synaptic Partners, GRASP）
 created: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -28,6 +28,7 @@ confidence: medium
 | [[s-burke-2012-octopamine-dopamine-reward]] | Tdc2-LexA（章魚胺神經元）分別配 0104-GAL4（標記一群 PAM 多巴胺神經元的品系）與 c061-GAL4;MBGAL80（MB-MP1）；圖 4i 與補充圖 S10（本庫未取得） | 兩組都在 ampr 出現強訊號；MB-MP1 這組另在蕈狀體腳跟有訊號。用來支持「章魚胺在 ampr 作用於多巴胺神經元」 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | R72D01-LexA（PAM-α1）配 MB310C（MBON-α1），共軛焦影像用 Olympus FV1200 | SIP、SLP 與 α1 區室都有訊號（圖 2F），支持 PAM-α1 與 MBON-α1 有接觸 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | R58E02-GAL4／-LexA（PAM）配 L0111-LexA 或 eyeless-GAL80;MB-GAL80;c316-GAL4（DPM）；同時做一般 GRASP 與活性依賴 GRASP（nSyb-spGFP1-10） | 兩種 GRASP 都在蕈狀體水平葉出現斑點訊號。本篇另以 restricted *trans*-Tango 補上方向性——**GRASP 只說「貼得夠近」，方向與極性要靠別的實驗** |
+| [[s-owald-2015-mbon-activity-behavior]] | VT1211-GAL4 配 R48B04-LexA（另一組：R66C08-GAL4 配 R58E02-LexA，見圖 S1B，本機 PDF 缺）。只寫「performed as described」（引 Gordon & Scott 2009、Pitman 2011），**無參數** | **兩處訊號**：葉末端（M4/6 樹突 ↔ PAM 軸突）與 **SMP**（M4/6 軸突 ↔ 多巴胺神經元**樹突**）。作者自陳「GRASP is most reliably a proximity marker」，但指出 SMP 的訊號偏好標在末梢而非非突觸性神經突，所以可能真的是突觸 |
 
 兩篇都只用它做解剖支持，都沒有接著用電顯確認突觸。
 
@@ -44,6 +45,6 @@ confidence: medium
 - 品系：[[e-split-gal4]]
 - 細胞：[[e-mbon-alpha1]]、[[e-pam-alpha1]]、[[e-ppl1-gamma1pedc]]
 - 主題：[[t-mbon-dan-feedback]]
-- 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-owald-2015-mbon-activity-behavior]]
 - 概念：[[c-octopamine-reward-signal]]
 - 待開頁面：`e-tdc2-gal4`、[[e-mb310c]]

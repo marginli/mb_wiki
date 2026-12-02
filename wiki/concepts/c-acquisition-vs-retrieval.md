@@ -1,7 +1,7 @@
 ---
 title: 獲得與提取的時段拆分（acquisition vs retrieval）
 created: 2026-11-21
-updated: 2026-11-30
+updated: 2026-12-02
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -35,6 +35,7 @@ confidence: medium
 | [[s-felsenberg-2017-re-evaluation]] | 把拆分當**對照**用：主實驗阻斷的是「再暴露」那一段，再另做訓練時與提取時各一組 | 只在 3 小時測驗時阻斷 MB-MV1，偏好照樣表現（PI 約 0.18，對照 0.155／0.16），所以再暴露期阻斷造成的記憶喪失不是讀不出來；訓練時阻斷 MB-MV1，3 小時記憶照樣形成。**這是本庫把時段拆分用得最精準的一次——用它排除替代解釋，而不是用它下主結論** |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 把 PAM-α1（MB299B）的操作分成三段：訓練後 1 h／2.5 h（鞏固）、測驗前 1 h（標為「遺忘」）、測驗當下（提取） | 鞏固期活化或阻斷都傷 24 h 記憶；測驗前 1 h 活化也傷（`*`）；**測驗當下活化（n = 18–23）或阻斷 30 分鐘（n = 9–10）都不影響**。作者據此說 PAM-α1 可能參與主動遺忘、但不是提取所需。本頁提醒：測驗前那一組同時改變了時長與時點，兩者沒有拆開 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | 四段：只在 90 V 訓練時、訓練時加訓練後 3 小時、只在提取階段（輕度再訓練＋測驗），**再把提取階段拆成「再訓練段」與「測驗段」**（兩段相隔約 15 分鐘） | KCαβ 四段都必要；KCγ 只在訓練與早期必要、提取時不必要；MBON-α3 早期與提取兩段都必要；**PPL1-α3 在早期是必要的（阻斷會毀掉記憶），在再訓練段阻斷反而使分數由約 17 升到約 27（p ＝ 0.0269），在測驗段阻斷則無效**。這是庫內把提取拆得最細的一次——同一型神經元在相隔十五分鐘的兩段裡一段有作用、一段沒有 |
+| [[s-owald-2015-mbon-activity-behavior]] | 兩段：(1) 全程 32 °C（3 分鐘糖、3 分鐘電擊、2 小時糖與電擊）；(2) **訓練 23 °C、測驗前 30 分鐘升溫**（24 小時糖記憶） | 只有第二段能支持「缺陷在提取」。**而本篇行文把九組一起說成「記憶表現（memory expression）受損」**，把只在第一段測過的那幾組也算進去——這是本庫在該頁限制 12 記下的問題 |
 
 數值見 [[numbers]]。
 
@@ -53,6 +54,6 @@ confidence: medium
 - 概念：[[c-memory-consolidation]]、[[c-performance-index]]、[[c-kc-mbon-plasticity]]
 - 細胞與品系：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mb247-gal4]]、[[e-mb008b]]
 - 主題：[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2014-mbon-valence]]、[[s-felsenberg-2017-re-evaluation]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2014-mbon-valence]]、[[s-felsenberg-2017-re-evaluation]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-owald-2015-mbon-activity-behavior]]
 - 待開頁面：`c-reconsolidation-window`
 

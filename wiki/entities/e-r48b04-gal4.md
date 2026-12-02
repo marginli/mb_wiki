@@ -1,7 +1,7 @@
 ---
 title: R48B04 驅動品系（R48B04 driver lines）
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -40,6 +40,7 @@ confidence: medium
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | R48B04-GAL4 與 R15A04-GAL80; R48B04-GAL4，驅動 CsChrimson（活化）、GtACR1（抑制）或 GCaMP6f ＋ tdTomato（成像） | 全篇的主角。以光代替糖訓練，造出「不顧 90 V 電擊、也不顧現成食物」的獎賞追求；抑制它寫下嫌惡記憶；無氣味只給 120 秒光，隨後的天真電擊迴避與蔗糖趨近都變差；鈣成像顯示 β′2 與 γ4 對氣味反應大、γ5n 對糖反應大，且分別被飢餓與脫水調高 |
 | [[s-felsenberg-2018-memory-extinction]] | R48B04-GAL4 驅動 GCaMP6f（離體腦成像） | 活化 M4β′／M6 時量 PAM 末梢的反應：γ5 的 ΔF/F₀ 約 +1.75（5 顆腦，從圖判讀），γ4 無反應，β′2p／β′2m 輕微抑制 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | R48B04-GAL4 驅動 dTrpA1（熱活化 1 小時） | 當成「短期記憶 PAM」的對照組：訓練後活化它**不**損害 24 小時記憶，而活化 R15A04-GAL4（長期記憶 PAM）會。兩條品系的對比是該篇把責任縮到 α1 的第一步 |
+| [[s-owald-2015-mbon-activity-behavior]] | **R48B04-LexA**（不是 GAL4），當 GRASP 的一半，配 VT1211-GAL4 | 在葉末端與 SMP 兩處看到 GRASP 訊號。**本篇用它代表「獎賞型多巴胺神經元」**，引 Lin et al. 2014；表現圖樣見圖 S1A（本機 PDF 缺） |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -57,5 +58,5 @@ confidence: medium
 - 工具：[[e-cschrimson]]、[[e-gcamp]]
 - 概念：[[c-mb-compartment]]、[[c-us-substitution]]
 - 主題：[[t-innate-learned-integration]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]
-- 來源：[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-felsenberg-2018-memory-extinction]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-felsenberg-2018-memory-extinction]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-owald-2015-mbon-activity-behavior]]
 - 待開頁面：`e-r15a04-gal80`、`e-pam-cluster`

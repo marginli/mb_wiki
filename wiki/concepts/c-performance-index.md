@@ -38,6 +38,7 @@ confidence: medium
 | Aso 2019 | 四象限競技場 | （氣味 A 象限隻數 − 氣味 B 象限隻數）／總隻數，取測驗最後 30 s 平均，互換氣味的兩組取平均。與 Aso 2016 同定義、同裝置 | **只表示果蠅待在哪一側，不表示喜歡或討厭**：圖 7B 三欄共用「CS+1st／CS+2nd」刻度，野生型（學到躲避）落在負側、TH 突變（學到喜好）落在正側 |
 | Aso 2023 | 四象限競技場 | 〔對角兩象限中氣味一的隻數 − 另兩象限（氣味二或空氣）的隻數〕÷ 總隻數，60 s 測驗取最後 30 s 平均，互換兩組取平均；圖 7D 改成「照光象限 vs 不照光象限」 | 偏向配過獎賞的 CS+（或照光象限） |
 | Yamada 2023 | 四象限競技場（直徑 9 cm） | (兩個對角象限中某一氣味那側的隻數 − 另兩象限的隻數) ÷ 總數，取 60 s 測驗最後 30 s；每組實驗半數把兩種 S2 的角色對調，圖上報兩半的平均 | 偏向 S2+（二階記憶）或偏向 S1／CS+（一階記憶） |
+| Owald 2015 | T 迷宮（記憶）、T 迷宮二選一（天真氣味與亮暗臂） | **方法逐字印出**：PI ＝（趨近（獎賞）或躲避（嫌惡）受制約氣味的隻數 − 走另一邊的隻數）÷ 總隻數，**一個 PI 值是互換增強／非增強氣味兩組的平均**。天真選擇另定偏好指數 ＝（走向氣味 − 走向礦物油）÷ 總隻數 | 獎賞：偏向 CS+。**嫌惡：⚠️ 定義式與圖對不上**——照方法的字面（avoiding the conditioned odor minus the other direction），嫌惡記憶學得好應該是**正值**，但圖 2A3/B3/C3 與圖 3F 一律畫成**負值**（−0.40 到 −0.68）。兩者只能擇一為真，論文沒有說明 |
 | Pribbenow 2022 | T 迷宮 | 原文未列式，寫「如 Owald et al. 2015」；選對邊比例減選錯邊比例 | 偏向配過糖的 CS+；**嫌惡記憶畫成負值** |
 | Ofstad 2011 | 自製熱—視覺競技場（[[e-kir2-1]] 那組的位置學習）；高架 T 迷宮（嗅覺對照） | **不是二選一的 PI／LI，而是五個自訂指數。** 方向指數＝（第一個進入目標象限的果蠅數 − 進入相對象限者）÷ 總數；探測學習指數＝離開起點後**前 60 秒**（在 Q2 的時間 − 在 Q4 的時間）÷（Q2 ＋ Q4 時間）；熱躲避指數＝（25 °C 時間 − 36 °C 時間）÷ 總時間；方位指數＝（朝向直條紋時間 − 朝向橫條紋時間）÷ 總時間。**第五個「嗅覺學習指數」沒有定義公式**（方法只寫「以兩組平均」）：？待查 | 正值＝跑向正確象限／躲開熱／朝向直條紋。四個有公式的指數範圍都是 −1 到 +1 |
 | Vogt 2014 | 四象限顏色場地（視覺，[[e-color-conditioning-arena]]）；T 迷宮（嗅覺） | 稱學習指數（learning index, LI）。**兩種模態的公式都沒有寫**：視覺只寫「綠+／藍− 與 藍+／綠− 兩組之間視覺刺激偏好的差，用來算出每一影格的學習指數」並引 Schnaitmann et al. 2010；嗅覺只寫「標準嗅覺制約」並引 Tully & Quinn 1985、Schwaerzel et al. 2002。**同一篇裡另有一個有公式的量**：表 1 的偏好指數 ＝（對照半邊隻數 − US 半邊隻數）÷ 總隻數，但那只用來量沒受訓果蠅對糖或電擊本身的反應 | 偏向 CS+。所以糖的實驗為正（對照約 +0.10 到 +0.22）、電擊的實驗為負（視覺對照約 −0.10 到 −0.19，嗅覺對照約 −0.63） |
@@ -80,6 +81,7 @@ confidence: medium
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 二選一的 PI ＝（CS+ 管隻數 − CS− 管隻數）÷ 總數，但**同一篇裡兩種意義的指數並用**：圖 1–2、4a、4b 是記憶分數（CS+ 對 CS−），圖 3d、3e 是電擊偏好（通電管對不通電管），圖 4c 是蔗糖偏好（糖管對空白管）。前者每個資料點是兩種氣味互換的兩組平均，後三者每次實驗就是一個點，只在組間交替哪一管通電或放糖 | 同一條 y 軸在同一篇裡代表三件事，**圖 3d 的「−0.4」是天真電擊迴避、圖 1b 的「0」是一半果蠅往通電的獎賞氣味跑**。引用本篇任何一個數字時必須連讀數的定義一起寫 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | **one-half PI** ＝（選 CS− 隻數 − 選 CS+ 隻數）÷ 總隻數，最終值為兩個互補實驗（兩種氣味各當一次 CS+）的平均；圖上以 0–60 的百分點尺度呈現 | 嫌惡為正。本篇全部行為結論的讀數。**與本庫多數來源的 0–1 尺度差 100 倍**，引用時要先換算：本篇的「PI ＝ 23」相當於別篇的 0.23 |
 | [[s-matsuno-2026-age-related-memory-generalization]] | **指出 PI 的一個盲點並換掉它。** 除了標準 PI，另以躲避指數 **AI**（單一氣味 vs 空氣，(選空氣%) − (選氣味%)）分別量 CS+、CS− 與一個新奇氣味 | **兩個氣味都躲的果蠅，PI 會和什麼都沒學的果蠅一樣接近零**，所以在 PI 上「學得少」與「學得浮濫」無法分辨。改用 AI 之後，老果蠅的低 PI 被拆解成「CS+ 照樣躲（約 ＋20）、CS− 由趨近轉為躲（−12 → ＋8.5）、新奇氣味也躲（＋1 → ＋22）」（圖 2A，從圖判讀）。代價是 AI 含有先天偏好的成分，必須配控制訓練組才能解讀（見 [[c-odor-generalization]]） |
+| [[s-owald-2015-mbon-activity-behavior]] | 三種記憶測驗（3 min 糖、24 h 糖、3 min 電擊）各與兩組對照比；**另把同一個指數用在沒有學習的果蠅身上**（天真氣味選擇、亮暗臂選擇） | **這是庫內多篇所引的那一條 PI 公式的出處**（[[s-pribbenow-2022-postsynaptic-plasticity]] 明寫「如 Owald et al. 2015」）。本篇示範了 PI 的一個用法：**同一個尺度上，學習造成的改變（0.4 左右）與阻斷造成的天真行為改變（最大約 0.9）可以直接比較** |
 
 ## 引用時的陷阱
 
@@ -114,6 +116,6 @@ confidence: medium
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 **25 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 一列）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI
+- 來源：本頁的「庫內的用法」表共 **26 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 

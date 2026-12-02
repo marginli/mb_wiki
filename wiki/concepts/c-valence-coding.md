@@ -52,6 +52,7 @@ confidence: medium
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 不量神經活動，以行為競爭測價值：讓習得的正價值與先天的負價值（電擊）、先天的需求（飢餓）在 T 迷宮裡直接對打 | 人工活化獎賞 DAN 造出的正價值壓過 90 V 電擊與現成蔗糖；**而且同一個操作還會直接削弱先天的電擊迴避**（無氣味、無學習，只給 120 秒光），所以「價值」在這裡不只是被加總，負價值那一側的處理本身被改變了 |
 | [[s-hige-2015-individualized-mbon-tuning]] | **不是用行為判定，而是用氣味。** 量 17 型 MBON 對 10 個氣味的反應，再看哪些氣味在族群編碼空間裡離得遠 | 編碼空間中距離最遠、混淆矩陣中**從未互相誤判**的兩群，恰好是已知誘引的**蘋果醋 ＋ 酵母**與已知驅避的 **CO₂ ＋ 香茅**。**但論文只寫 "interesting to note"，沒有宣稱 MBON 編碼價性**——十個氣味裡只有這四個有明確的先天價性，而「離得最遠」是在一個由這十個氣味張出來的空間裡講的。**與 [[s-aso-2014-mbon-valence]] 以行為界定的趨避極性不是同一個量** |
+| [[s-owald-2015-mbon-activity-behavior]] | **把價性從「活化會讓果蠅怎樣」推進到「阻斷會讓果蠅怎樣」。** 三型水平葉麩胺酸能 MBON：阻斷（shi<sup>ts1</sup>）測天真氣味選擇、活化（ReaChR）測趨光避光、成像測訓練後的相對驅動 | **一關一開方向相反**：阻斷把躲避翻成趨近（MCH 1:1000 從約 −0.45 到 ＋0.46），活化造成躲避（約 −0.195，但**縱軸只有 ±0.2**，幅度約為天真躲 1:100 MCH 的五分之一）。訓練雙向改變 CS+ 相對 CS− 的驅動（獎賞 −13 至 −15%、嫌惡 ＋13 至 ＋15%）。**討論提出的「天真時多條通道淨值為零」是推論，不是量測** |
 
 ## 引用時的陷阱
 
@@ -69,5 +70,5 @@ confidence: medium
 - 主題：[[t-innate-learned-integration]]、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-appetitive-memory]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-feedforward-inhibition]]、[[c-cs-us-timing]]
 - 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、`e-vt1211`
-- 來源：[[s-hige-2015-individualized-mbon-tuning]]（以氣味在族群編碼空間中的距離逼近價性，與以行為判定不同）
+- 來源：[[s-hige-2015-individualized-mbon-tuning]]（以氣味在族群編碼空間中的距離逼近價性，與以行為判定不同）、[[s-owald-2015-mbon-activity-behavior]]（以阻斷與活化的相反方向逼近價性，並提出「淨零」模型）
 - 綜述：[[syn-contradictions]]
