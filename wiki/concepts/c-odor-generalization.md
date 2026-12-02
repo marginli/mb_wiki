@@ -10,6 +10,8 @@ confidence: medium
 
 **果蠅學會對某個氣味靠近或躲開之後，對沒受訓、但相似的氣味也出現同樣的反應，叫類化。** 類化越強，記憶越不「專一」。本庫兩篇用它問兩件事：類化從哪裡來（突觸層級的重疊），以及長期記憶是否比短期記憶更不專一；第三篇（Huang 2024）看到沒受訓的對照氣味一起改變，但不一定是類化（見陷阱 6）。
 
+**第五篇（Matsuno 2026）用的是另一種類化，讀這一頁時要先把兩者分開。** 上面四篇問的都是「相似的氣味」會不會一起被牽動，所以相似度（KC 重疊、混合比例）是自變項。Matsuno 2026 問的是老果蠅會不會對**完全無關的新奇氣味**也躲，它沒有量過任何一對氣味的相似度或 KC 重疊，而且它用的讀數不是 PI 而是 AI（單一氣味 vs 空氣）。兩種「類化」共用一個詞，但自變項、讀數與機制都不同（見陷阱 7、8）。
+
 **本頁用語**（每頁可單獨查閱，故重複列出）：
 
 - **蕈狀體、KC、葉、區室**：蕈狀體（mushroom body）是果蠅腦中把氣味和好壞經驗連起來的構造；代表氣味的 Kenyon 細胞（KC）把軸突成束排成幾條「葉」，每條葉沿長度切成一格一格的「區室」（例如 γ1pedc、γ4、α1），細胞以所在區室命名（見 [[e-mushroom-body]]、[[c-mb-compartment]]）。
@@ -18,14 +20,16 @@ confidence: medium
 - **MBON**：蕈狀體輸出神經元（見 [[e-mbon]]）。
 - **CS+**：訓練時配了懲罰或獎賞的氣味。
 - **STM／LTM**：短期／長期記憶（Ichinose 2015：訓練後 5 分鐘／24 小時）。
-- **PI、LI**：行為分數（表現指數、學習指數），見 [[c-performance-index]]。
+- **PI、LI、AI**：PI＝表現指數、LI＝學習指數（見 [[c-performance-index]]）；AI＝躲避指數（avoidance index），**單一氣味**與空氣二選一，(選空氣的百分比) − (選氣味的百分比)，正值＝躲、負值＝趨近（Matsuno 2026）。
 - **PA、BA、HP、EL、4-MCH、2-MCH**：乙酸戊酯、乙酸丁酯、2-庚酮、乳酸乙酯、4-甲基環己醇、2-甲基環己醇。
 - **OCT、BEN、ACV、EtA**：3-辛醇、苯甲醛、蘋果醋、乙酸乙酯（Huang 2024；前兩者果蠅天生討厭，後兩者天生喜歡）。
 - **偏差（bias）**：Huang 2024 的讀數，MBON 放電的 (CS+ 改變 − CS− 改變) 減去訓練前的同一值，單位每秒放電次數。
 
 ## 怎麼算 / 怎麼判定
 
-訓練一個氣味，測驗時改用未訓練的氣味（或與訓練氣味的混合），把那個氣味的分數除以訓練氣味本身的分數，得到「類化比例」。突觸層級則量「配對後，未配對但相似的氣味送到 MBON 的反應被連帶壓低多少」，再與兩氣味的 KC 重疊比例做相關。
+**依相似度的做法（庫內前四篇）：** 訓練一個氣味，測驗時改用未訓練的氣味（或與訓練氣味的混合），把那個氣味的分數除以訓練氣味本身的分數，得到「類化比例」。
+
+**不依相似度的做法（Matsuno 2026）：** 把二選一的 PI 換成**單一氣味對空氣的躲避指數 AI**，分別量 CS+、CS− 與一個新奇氣味三根獨立的柱子，再看三者能不能區分。這個換法解決了 PI 的一個盲點：**兩個氣味都躲的果蠅，PI 會和什麼都沒學的果蠅一樣接近零**，所以在 PI 上「學得少」與「學得浮濫」長得一樣。代價是 AI 同時含有先天偏好與學習的成分，所以必須配控制訓練組（只給氣味、電擊不配對）才能解讀。突觸層級則量「配對後，未配對但相似的氣味送到 MBON 的反應被連帶壓低多少」，再與兩氣味的 KC 重疊比例做相關。
 
 ## 庫內的用法
 
@@ -34,6 +38,7 @@ confidence: medium
 | [[s-hige-2015-heterosynaptic-plasticity]] | 生理：PA 或 EL 與 PPL1-γ1pedc 活化配對，記錄 MBON-γ1pedc 對四種氣味的反應；行為：以光代替電擊訓練 PA，測 PA、BA、HP 各對 EL | 生理：PA 配對後 BA、HP（與 PA 的 KC 重疊高）被抑制約為 PA 的八成上下，EL 的下降不顯著；重疊與抑制比例的相關 r＝0.90（本庫去掉兩個必然點後重算約 0.85）。行為：PI 約 PA 67、BA 42、HP 38（從圖判讀），即約 PA 的 55–65% |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 4-MCH 配糖；測驗為空氣 vs 4-MCH 與 2-MCH 的不同比例混合，比較 STM 與 LTM | 測驗只有 2-MCH 時，STM 剩約 27%、LTM 剩約 74%（本庫由圖判讀值計算）；作者歸因於訓練後延長的多巴胺釋放（假說，未檢驗） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量 MBON-α3 對 CS+ 與 CS− 的放電；比較兩種都被喜歡的氣味（ACV、1% EtA）與兩種都被討厭的氣味（OCT、0.3% BEN）互換當 CS+／CS− | 吸引氣味對：訓練後只有 CS+ 的反應下降。嫌惡氣味對：訓練三回合後 CS+ **與 CS−** 都大幅下降（延伸圖 8a、圖 4d），所以 3 小時前的偏差不顯著——不是 α3 沒學，是兩種氣味一起變了 |
+| [[s-matsuno-2026-age-related-memory-generalization]] | 行為：間隔訓練後 24 小時，以 AI 分別量 CS+、CS− 與新奇氣味（IAA 或 BEN）；細胞：記憶痕跡細胞被 CS+ 與 CS− 再活化的比例（pERK）；下游：MBON-α2sc 對兩氣味的鈣反應比值 | **老果蠅的類化不依相似度**：年輕 CS+ ＋24／CS− −12／新奇 ＋1，老年 ＋20／＋8.5／＋22，三者無法區分（圖 2A，從圖判讀）。細胞層面：年輕 CS+ 59% vs CS− 25%（`***`），老年兩者皆約 54%、不顯著。下游：CS+/CS− 的鈣反應比由年輕 1.8 倍降到老年 1.38 倍（本庫由 log~10~ 0.26、0.14 換算）。救援（美金剛、MK801、舒必利、抑制 PPL1）**一律是把 CS− 壓回去，CS+ 不動** |
 | [[s-jiang-2021-heterogeneous-dopamine-model]] | 以「報告 CS+ 的價值、但不報告中性 CS 的價值」當成最佳化目標的一部分（最佳化時有 1/2 機率隨機省略 CS 或 US），並比較可塑與非可塑網路在環境氣味數 2 到 20 之間的表現 | **過度類化在本篇是容量不足的症狀，不是學習規則的性質**：非可塑網路（記憶只能靠持續活動維持）的 CS+／中性 CS 反應差從 2 種氣味的 0.93 掉到 20 種的約 0.11，而可塑網路維持在約 0.88。正文寫「降到零」，圖上是約 0.11；而且下降幾乎全發生在 2 → 6 之間（0.93 → 0.32）。※ 推論：這個形狀暗示非可塑網路只能撐住約四到六個可區辨的吸引子（論文未估容量） |
 
 > [[s-aso-2016-dan-cell-type-rules]] 圖 3F 把「未受訓的那一對氣味」放進測驗（接近 0），用來**排除**類化對「記住兩組配對」的解釋；它沒有量類化本身，故不列入表。[[s-yamada-2023-second-order-conditioning]] 同理不列入表：二階制約實驗每組有一半把 PA 與 EL 的角色對調、圖上報兩半平均，作者說這樣可抵銷位置偏差、先天偏好與 S1（MCH）類化到 PA 或 EL 的成分；它沒有量類化的大小。其不配對對照組 PI 約 0.12 而非 0，作者在方法中歸因於餓過的果蠅對 MCH 的先天偏好，不是類化。數值見 [[numbers]]。
@@ -48,9 +53,13 @@ confidence: medium
 
 6. **Huang 2024 的 CS− 一起下降不一定是類化。** 嫌惡氣味對訓練後，沒罰過的 CS− 也大幅下降；來源頁的評價是這等於「嫌惡氣味對的記憶有相當成分不是聯結式的」，本庫來源頁沒有記載該篇量過兩種氣味的 KC 重疊，也沒有「相似度 → 類化程度」那種對照（比較 Hige 2015）。引用時不要直接寫成類化。另外只看偏差（CS+ 減 CS−）會漏掉這個變化，並低估 CS+ 本身的改變。
 
+7. **Matsuno 2026 的「類化」不是相似度類化，不要與前四篇並列比較大小。** 它的新奇氣味（IAA、BEN）與 CS+（OCT、MCH）之間的相似度本篇沒有量，KC 重疊也沒有量；它測到的是「對什麼氣味都躲」。前四篇的類化比例（例如 Hige 2015 的 55–65%）與本篇的 AI 柱子不是同一個量，不能放在同一條軸上。
+8. **Matsuno 2026 老果蠅對新奇氣味的躲避高於對 CS+ 的躲避，而該篇標了顯著卻沒有討論**（圖 5A 老年 −CNO 組：CS+ 約 14、IAA 約 36，圖上以 `*` 相連）。若類化是「CS+ 的記憶擴散出去」，擴散的量不該超過源頭。該篇沒有討論這一點；本庫的推測（※ 推論，無資料可判）是 CS+ 的 AI 同時被「學到的躲避」與「反覆暴露造成的熟悉」兩個相反成分拉扯。引用該篇時只寫「三個氣味的躲避變得無法區分」最安全。
+9. **老化的類化在 MBON 上是「被壓縮」而非「被抹平」。** Matsuno 2026 的 MBON-α2sc 在老果蠅身上仍分得出兩個氣味（1.38 倍），而行為上已經完全分不出。**「神經讀數還有差別、行為卻沒有」這個落差目前庫內沒有任何刻度可以解釋**，不要用該篇的 MBON 資料去推論行為類化的強度。
+
 ## 相關
 
-- 概念：[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-memory-consolidation]]、[[c-performance-index]]
-- 實體：[[e-kenyon-cell]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]、[[e-pam-alpha1]]
+- 概念：[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-spaced-training]]
+- 實體：[[e-kenyon-cell]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]、[[e-pam-alpha1]]、[[e-mbon-alpha2sc]]、[[e-dopamine-receptor]]、[[e-mb060b]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-yamada-2023-second-order-conditioning]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-yamada-2023-second-order-conditioning]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]

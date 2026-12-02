@@ -61,6 +61,7 @@ confidence: medium
 
 數值見 [[numbers]]。
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光抑制）與 CsChrimson（紅光活化）；另有 TH-GAL80（扣除版） | 當成 PPL1 的代表：抑制 TH 神經元本身不寫下任何記憶，但與 0273 神經元同時抑制，會抹掉單獨抑制 0273 所寫下的嫌惡記憶（圖 3b）；活化 TH 神經元不影響天真電擊迴避（延伸資料圖 5a）。TH-GAL80 則同時減少 0273-GAL4 在 PAM 與 PAL 群的標記，並削弱獎賞追求（延伸資料圖 2b、2c） |
+| [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成「多巴胺神經元」的代表（圖 3A） | **敲低顯著降低 24 小時記憶（`**`）**，與 PPL1 專一品系 MB060B（`**`）同方向，而 PAM 專一的 [[e-r58e02]] 不顯著。**所以這一組的 TH-GAL4 效果，依庫內既有的品系比較，較可能來自 PPL1 那一側**（※ 推論：TH-GAL4 不標大部分 PAM，見本頁「版本與規模」）。該篇沒有用它做任何成像或操作，只用於這一張篩選圖 |
 
 ## 已知的問題
 
@@ -79,4 +80,4 @@ confidence: medium
 - 品系：[[e-split-gal4]]、[[e-mb504b]]、[[e-r58e02]]
 - 細胞：[[e-dopaminergic-neuron]]
 - 工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-gcamp]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-matsuno-2026-age-related-memory-generalization]]

@@ -1,7 +1,7 @@
 ---
 title: MB247-GAL4 驅動品系（MB247-GAL4）
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -37,6 +37,7 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 |---|---|---|
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | (1) UAS-DopR⁺（在 *dumb²* 背景下救援，見 [[e-dumb2]]）；(2) UAS-shi<sup>ts1</sup>（阻斷 KC 輸出），全程、只在訓練、或只在測驗 | (1) *dumb²* 的兩種**顏色**記憶皆近零（+0.22／−0.21 → −0.01／−0.01），KC 中補回 DopR⁺ 後**嫌惡回復到約 97%、欲求只回到約 58%**（本庫計算；論文只寫 restores both forms，且只檢定「突變 vs 救援」）。(2) 全程阻斷：兩種顏色記憶都受損（圖 5A）。分時段：嫌惡在訓練與測驗時**都**必要（−0.13 → −0.02、−0.12 → 0.00，n ＝ 10–16），欲求同樣兩段都必要（+0.10 → 0.00、+0.06 → −0.03，n ＝ 10–28） |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | UAS-DopR1（在 *dumb²* 背景下救援） | 救援組的獎賞長期記憶與野生型「無顯著差異」，但**柱高約為野生型七成、n ＝ 7**，而且缺「*dumb²* 同型合子只帶 MB247、不帶 UAS」這個對照。另一組（*dumb²*/+ 雜合子帶 MB247）約 0.29，比救援組還低 |
+| [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成蕈狀體的代表之一（圖 3A） | **陰性結果：不影響 24 小時記憶**（OK107、c309 同樣不顯著，見 [[e-ok107-gal4]]）。該篇沒有說明選這三條蕈狀體品系的理由，也沒有檢查敲低效率 |
 
 ## 已知的問題
 
@@ -52,5 +53,5 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 - 其他 KC 品系：[[e-ok107-gal4]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-238y-gal4]]、[[e-mb008b]]；品系原理見 [[e-split-gal4]]
 - 工具與受體：[[e-dopamine-receptor]]、[[e-dumb2]]、[[e-shibire-ts]]、[[e-gal80ts]]
 - 概念：[[c-acquisition-vs-retrieval]]、[[c-mb-compartment]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - 待開頁面：`e-mb247-gal80`、`e-mb247-switch`、`e-201y-gal4`、`e-mb247-dsred`

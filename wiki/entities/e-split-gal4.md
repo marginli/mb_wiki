@@ -1,7 +1,7 @@
 ---
 title: split-GAL4 驅動品系（split-GAL4 driver lines）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -89,6 +89,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-frances-2026-sugar-sensor-ltm]] | SS01491（FB.5/6）、SS00266 與自製 dFB split-GAL4（dFB 神經元） | 敲低 ChAT 或以 Shi^ts^ 阻斷 FB.5/6；活化或阻斷 dFB。**SS01491 另標三對雌性專一的 PC1 神經元，作者以雌雄分開分析處理這個脫靶** |
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | MB056B（PAM-β′2m、β′2p）、MB109B（PAM-β′2、γ5）、MB312C（PAM-γ4）、MB042B、MB316B、MB504B（PPL1）；另有非 split 的 0273-GAL4、R48B04-GAL4、R58E02-GAL4、VT006202-GAL4 與四種 GAL80 | **本篇是庫內少數讓 split-GAL4 全部失敗的來源**：四條窄品系單獨活化都做不出獎賞追求記憶，MB042B 與 MB316B 只做出微弱、擋不住電擊的記憶。作者的解釋是每條品系只標到該區室的一部分（例如 MB312C 標到已知 31 顆 γ4 DAN 中的 13 顆），所以「必須一起、數量足夠」；**但同一組結果也相容於「需要的細胞不在這幾條品系裡」** |
+| [[s-matsuno-2026-age-related-memory-generalization]] | MB060B（PPL1，全篇關於 PPL1 的操作都用它）、MB080c（MBON-α2sc） | **MB060B 是「表 1 列出某品系 ≠ 該品系只標這一型」的現成實例**：Aso 2014a 表 1 把它列為 PPL1-α3 的品系，同篇圖 11F 圖說寫它「在四型 PPL1 表現」。該篇採四型的寫法並逐一點名（γ2α′1、α′3、α′2α2、α3），所有結論都停在「PPL1 這一群」；而庫內 [[s-wang-2023-forgotten-memory-retrieval]] 用同一條品系重現 PPL1-α3 的結果。詳見 [[e-mb060b]] |
 
 ## 已知的問題（解讀實驗的陷阱）
 
@@ -111,4 +112,4 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 - 品系：[[e-mb099c]]、[[e-mb504b]]、[[e-r58e02]]、[[e-th-gal4]]、[[e-c739-gal4]]、[[e-238y-gal4]]、[[e-mb008b]]、[[e-mb247-gal4]]、[[e-c305a-gal4]]、[[e-ok107-gal4]]
 - 概念：[[c-us-substitution]]、[[c-mb-compartment]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-matsuno-2026-age-related-memory-generalization]]

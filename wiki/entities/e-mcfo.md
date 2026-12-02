@@ -54,4 +54,4 @@ confidence: medium
 - 細胞：[[e-mbon-alpha1]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]、[[e-kenyon-cell]]
 - 概念：[[c-mb-compartment]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]
-- 待開頁面：`c-flp-out-clone`、`e-pa-gfp`、`e-mb077b`、`e-mb060b`、[[e-mb310c]]
+- 待開頁面：`c-flp-out-clone`、`e-pa-gfp`、`e-mb077b`、[[e-mb060b]]、[[e-mb310c]]

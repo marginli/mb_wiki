@@ -1,7 +1,7 @@
 ---
 title: 間隔與集中訓練（spaced and massed training）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -45,6 +45,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 模型先預測最適 ISI，再以電壓成像驗證；6 回合電擊訓練（20 V、0.2 s），ISI 60、360、900 s | 模型在 ISI 約 360 s 時 α3 的長期改變最大（太短時感覺適應讓氣味訊號變弱，太長時短期記憶已消退、回饋閘門又關上）。實測 24 小時 MBON-α3 偏差：60 s 約 −4、360 s 約 −15、900 s 約 −5 次／s（360 s 對另兩組各顯著）；5 分鐘時三組皆約 −25 至 −28，無差異（※ 從圖判讀）。圖說寫「14 隻」，沒說是每組或合計（？待查） |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 嫌惡 24 小時記憶：六循環，每循環 60 s 氣味＋12 下 90 V × 1.5 s，循環之間隔 15 分鐘（引 Tully et al. 1994），Y 迷宮；獎賞 24 小時記憶只用一次訓練（引 Krashes & Waddell 2008）；0 與 2 小時用 T 迷宮、100 V、單循環 | α/β 與 α′/β′ 葉剔除 Dop1R2 損害 24 小時嫌惡與獎賞記憶，γ 葉不需要。「LTM」只以時間點定義，未做蛋白質合成抑制或冷休克檢驗 |
 | [[s-frances-2026-sugar-sensor-ltm]] | 5 次間隔（ITI 15 min，全程約 1 h 30 min）對 5 次集中（約 20 min）對單次（約 4 min），電擊 60 V、12 下；另做 **2 次間隔**訓練，搭配把糖感測器上的 Tk 受體敲低或阻斷其上游 | **第一次給出間隔訓練的生理後果**：訓練後 1 h 內 dFB 神經元的自發鈣振幅由約 60% 降到約 35%，腦內果糖感測器因此恢復反應（集中訓練做不到），效期不到 6 小時。**也第一次顯示間隔可以部分被取代**：去抑制之後 2 次間隔訓練就產生 24 小時記憶（約 31，對照約 10–12） |
+| [[s-matsuno-2026-age-related-memory-generalization]] | 10 輪間隔（ITI 15 分鐘）對 10 輪集中（不休息）的電擊訓練，比較老果蠅的類化與 PPL1 的 phospho-S6 | **間隔訓練才造成老化相關的類化**：集中訓練產生的 ARM 不出現類化（S2B 圖，本庫只有圖說）；間隔訓練增加老年果蠅 TH 陽性細胞的 phospho-S6 數目，集中訓練不會（S3 圖，同上）。**所以間隔訓練在老果蠅身上有一個代價，而這個代價是集中訓練沒有的**——庫內其他來源一律把間隔訓練寫成「換得更持久的記憶」，沒有一篇報告過它的副作用 |
 
 > 數值見 [[numbers]]。
 
@@ -86,4 +87,4 @@ confidence: medium
 - 概念：[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-performance-index]]
 - 實體：[[e-mb099c]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-olfactory-arena]]、[[e-t-maze]]
 - 主題：[[t-memory-updating]]
-- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]
+- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-matsuno-2026-age-related-memory-generalization]]

@@ -1,7 +1,7 @@
 ---
 title: 橢球體（ellipsoid body, EB）
 created: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -35,6 +35,7 @@ confidence: medium
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | **陰性對照。** 在痕跡制約的鈣成像中一併量橢球體（與扇形體 FB1、FB2）的多巴胺神經元，問「配對造成的改變是否只發生在蕈狀體」 | 三格的配對—不配對差值都在 ±0.05 內且不顯著，而蕈狀體九區中有八區顯著（圖 6A）。**這組對照在同一隻果蠅身上，所以它排除的是「全腦 DAN 一起變」這個解釋** |
 | [[s-mao-2009-dopaminergic-neuron-types]] | 解剖描述的附帶觀察 | TH-GAL4 的多巴胺末梢分布到橢球體（圖 3D）。該篇不討論功能 |
 | [[s-li-2020-mb-connectome]] | **陰性結果。** 在 [[e-hemibrain]] v1.1 裡把 34 型 MBON 的下游全部查出來（門檻 10 個突觸），看蕈狀體的輸出打到中央複合體的哪些部位 | **橢球體與原腦橋（protocerebral bridge）完全沒有任何 MBON 的直接標的**（論文自己下的否定句）。MBON 直接接到的中央複合體部位只有兩個：**扇形體**（21 型 MBON、3,705 個突觸，集中在第 4、5 層）與**結節（noduli）**（三型非典型 MBON 在側副葉接到三型軸突終止於結節的細胞）。反方向也幾乎不存在：論文說沒有找到任何中央複合體神經元直接輸入 KC、[[e-apl-neuron]] 或 [[e-dpm-neuron]] 的例子，只找到 3 例在 DAN 上游 |
+| [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 種細胞型分別敲低 *klg* 的篩選中，以 Feb170 這條品系代表一個與蕈狀體無關的對照 | 敲低後 24 小時記憶不顯著受影響。**但正文與圖對不上**：正文寫「在橢球體（ellipsoid bodies）與蕈狀體敲低沒有影響」，圖 3A 的對照表把 Feb170 標為「Central Complex（中央複合體）」——橢球體只是中央複合體的一部分，該篇沒有給 Feb170 的影像（⚠️ 該篇自身不一致，見 [[syn-contradictions]] 第二節）。**本庫無法確認這條品系實際標到什麼** |
 
 [[s-aso-2019-nitric-oxide-cotransmitter]] 另引 Kuntz 2017，說橢球體環狀神經元的視覺工作記憶需要一氧化氮／cGMP，並說那裡的 NOS 被認為是細胞自身作用。**那是引用，不是該篇自己的資料**，所以不列進上表。
 
@@ -51,7 +52,7 @@ confidence: medium
 - 主題：[[t-visual-learning-circuits]]
 - 腦區與細胞：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]
 - 工具：[[e-kir2-1]]、[[e-gal80ts]]、[[e-split-gal4]]
-- 來源：[[s-ofstad-2011-visual-place-learning]]、[[s-basnak-2025-head-direction-cue-learning]]（EPG 活動與模型）、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-li-2020-mb-connectome]]（MBON 沒有直接標的）
+- 來源：[[s-ofstad-2011-visual-place-learning]]、[[s-basnak-2025-head-direction-cue-learning]]（EPG 活動與模型）、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-li-2020-mb-connectome]]（MBON 沒有直接標的）、[[s-matsuno-2026-age-related-memory-generalization]]
 - 細胞：[[e-mbon]]
 - 矛盾與空缺：[[syn-contradictions]]
 - 待開頁面：[[e-ring-neuron]]（環狀神經元 R1–R4）、`e-fan-shaped-body`（扇形體）、`e-r15b07`、`e-r28d01`、`e-r38h02`

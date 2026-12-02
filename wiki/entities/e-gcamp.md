@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -52,6 +52,7 @@ confidence: high
 | [[s-basnak-2025-head-direction-cue-learning]] | jGCaMP7f | EPG 頭向細胞（R60D05-Gal4 > 20XUAS-IVS-jGCaMP7f，VK00005） | 頭固定、走在浮球上的活果蠅（[[e-trackball-assay]]），雙光子成像原腦橋；切 25–40 個 ROI，ΔF/F 的基線 F ＝ 該 ROI 整段試驗的第 10 百分位；每個時間點擬合 von Mises 求活動峰位置、寬度、高度 | 活動峰寬度約 99°–119°、高度約 1.1–1.7 ΔF/F（※ 從圖判讀）隨線索亮度與熟悉度改變；**本庫第一筆用 GCaMP 量中央複合體的來源** |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GCaMP6f ＋ myr::tdTomato | [[e-r48b04-gal4]] 標到的 PAM DAN 末梢：β′2、γ4、γ5n 三個 ROI 在**同一個成像平面**內 | 活體雙光子，910 nm、40× 0.8 NA 水鏡、256×256 @ 5.74 Hz；讀數是 **ΔR/R₀**（GCaMP6f 除以 tdTomato 的比值），R₀ 取刺激前 5 秒（圖 6d 取 10 秒）；峰值取刺激起算 0–20 秒內的最大值 | 同一隻果蠅三格的分工（β′2／γ4 對氣味大、γ5n 對糖大）；飢餓與脫水各自調高哪一格對糖或水的反應。**比值法是為了扣掉果蠅進食時的頭部移動** |
 | [[s-wang-2023-forgotten-memory-retrieval]] | jGCaMP7f（20×UAS） | KCαβ 的 α3 區與萼部（VT49246-GAL4）、MBON-α3（G0239-GAL4）；方法節另列 PPL1-α3（MB630B）的參數，**但全篇沒有它的成像結果** | 活體，上置式顯微鏡、40× 水浸物鏡、488 nm（強度 6%）、5 Hz；KC 組 bin 1／曝光 19 ms，MBON 與 PPL1 組 bin 4／曝光 50 ms。讀數一律是同隻果蠅內 CS+ 與 CS− 的配對比較 |
+| [[s-matsuno-2026-age-related-memory-generalization]] | GCaMP（型號未指明，？待查）在 MB060B 標到的 PPL1；另以 MB080c 在 MBON-α2sc。PPL1 取 4 Hz × 4 分 16 秒共 1,024 幀做傅立葉轉換；MBON 的氣味刺激每次 30 s、氣流 200 ml/min、間隔 2 分鐘 | **庫內第一筆把鈣訊號當成「振盪」分析的來源**：取 < 0.05 Hz 的功率（老年受訓約 3.2 對年輕受訓約 0.2）。MBON 那一側的讀數是 log~10~(CS+ 峰值／CS− 峰值)，方法節寫明選比值的理由是「以倍率表示選擇性、分布對稱於零、避免基線反應小時百分比不穩」。**同篇的麩胺酸感測器 iGluSnFR 則用絕對螢光值，而兩個年齡畫在不同的縱軸尺度上**（1,500 與 2,000），跨年齡不可比 |
 
 各篇的參數與數值見 [[numbers]]。
 
@@ -79,5 +80,5 @@ confidence: high
 - 製備：[[c-ex-vivo-explant]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[c-presynaptic-calcium]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 

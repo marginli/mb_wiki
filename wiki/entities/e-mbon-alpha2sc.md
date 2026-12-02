@@ -1,7 +1,7 @@
 ---
 title: MBON-α2sc（α2sc 輸出神經元）
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -48,6 +48,7 @@ confidence: medium
 | [[s-felsenberg-2017-re-evaluation]] | 以 V2 群的一員被阻斷（MB052B）或光活化（R71D08-LexA 等） | 阻斷 V2 群擋住糖獎賞記憶的部分消退；活化 V2 群讓 PPL1 的鈣有反應（方向不一）；訓練後 V2 群對 CS+、CS− 的反應與假訓練組無差異。都是群體層級，不能單獨歸給它 |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量放電；模型中的 Mα2 | 自發約 11 次／s，六型 MBON 中最低（※ 從圖判讀）；在 11 型神經元對五種氣味的反應相關矩陣中，只有它那一列像 DAN（圖 2j）。模型：一個訓練回合後它出現較持久、正負號依氣味先天價值而定的可塑性；拿掉 MBON-γ1pedc>α/β 的回饋，它的可塑性完全消失；它到 PPL1-α3 的興奮性回饋擬合出來近乎為 0 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 α 葉內的樹突輸入 | 收 909 顆 KC 共 11,281 個突觸，99.4% 來自表層與核心 KC；PPL1-α′2α2 直接突觸 246 個（2.18%）；同格另有新發現的 MBON-α2sp。引述 Hige 2015b：電生理只測到約 30% 的 KC 接到它（[[syn-contradictions]] 3.30） |
+| [[s-matsuno-2026-age-related-memory-generalization]] | MB080c split-GAL4 驅動 GCaMP，訓練後 20–24 小時在活果蠅上量它對 CS+ 與 CS− 的鈣反應，讀數是 log~10~(CS+ 峰值／CS− 峰值) | **訓練造成的氣味差在老果蠅身上被壓縮、但沒有被抹平**：年輕 log~10~ ＝ 0.26（CS+ 是 CS− 的 **1.8 倍**）、老年 0.14（**1.38 倍**），兩者差異 `*`（本庫由 log 值換算）。美金剛、3IY 與抑制 PPL1 三種處理都讓老年的比值回升。**而老果蠅的行為已經完全分不出兩個氣味**——這個落差該篇沒有討論，庫內也沒有刻度可以解釋（見 [[syn-contradictions]] 空缺 3.43）。另注意：圖 7A 上排顯示訓練讓絕對反應幅度由約 20% ΔF/F 升到約 50–90%，該篇只分析比值、未討論 |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -66,5 +67,5 @@ confidence: medium
 - 品系與工具：[[e-split-gal4]]、[[e-mb099c]]、[[e-cschrimson]]、[[e-shibire-ts]]
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-whole-cell-patch-clamp]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - 待開頁面：`e-mbon-v2-cluster`
