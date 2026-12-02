@@ -2,6 +2,15 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-02] query | 回填 Francés 2026 的補充資料：dFB／FB.5/6 的 FlyWire 型別與 RNAi 敲低幅度
+
+使用者 2026-12-02 問「AB → dFB → Gr43a → thyrostimulin → Lgr1 這條路徑的論文有沒有收」。該篇（[[s-frances-2026-sugar-sensor-ltm]]）11-30 就已收錄，PDF 11-13 就在 `papers/`；缺的是連結體那一段的細節，因為它寫在補充資料裡，而補充資料是 12-01 才下載的。本次只做回填，不改結論。
+
+- [[s-frances-2026-sugar-sensor-ltm]]：第 3.3 節新增兩段（FB.5/6 怎麼被篩出來：Janus→SA1／SA2→vDeltaA 21 顆→上游型別排名→CB.FB2G0；以及「補充表 8 把 dFB 的預測傳遞物質標成麩胺酸，而本篇講的是 Tk」這個未被討論的點）；圖 2g 的說明把「89 個突觸沒有分母」改成有分母（CB.FB2G0→21 顆 dFB 共 147 個、佔 7%，89 是其中不對稱體後部的部分，※ 推論）；名詞表的 dFB 與 FB.5／FB.6 兩列補上型別名稱；「問題與限制」第 2 條由「敲低幅度無法查核」改寫成 11 條 RNAi 的實際數值，並寫明那是在 elav-GAL4 下量的、不是行為實驗用的品系。
+- [[e-flywire]]：Francés 那一列補上型別與分母；陷阱第 4 條改寫（dFB 側的分母有了、FB.5/6 側仍缺）；新增陷阱第 5 條——**論文只寫 `vDeltaA`，本機 FlyWire v783 標註檔分成 vDeltaA_a 55 顆、vDeltaA_b 26 顆（本庫自行統計），論文沒說是哪一個亞型，引用時不要自己補成 `vDeltaA_a`**。
+- `numbers.md`：Francés 一節新增 7 列（型別、顆數、147 個突觸、上游型別前十名、13 顆直接下游、11 條 RNAi 敲低幅度）。
+- `intake.md`：該列備註註明已回填的範圍（補充表 1–4、6、9 與 Supplementary Data 1 尚未逐項核對）。
+
 ## [2026-12-02] ingest | Jiang & Litwin-Kumar 2021（異質多巴胺訊號的蕈狀體模型，*PLoS Comput Biol* 17(8):e1009205）
 
 - 新增來源頁 [[s-jiang-2021-heterogeneous-dopamine-model]]（CC BY，PMC8354444）。**庫內第五篇以模型為主要論證的來源，也是唯一一篇不預先規定 DAN 報告什麼的**：只規定網路要會做一階制約、消退、二階制約（外加新奇度、內在狀態、氣味導航），把 [[s-handler-2019-dopamine-receptor-timing]] 量到的雙相規則當成唯一能動的部分，用梯度下降調出輸出迴路後凍結。
