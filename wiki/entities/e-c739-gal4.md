@@ -44,6 +44,7 @@ confidence: medium
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 只在 α/β KC 切除多巴胺受體 Dop1R2（[[e-dopamine-receptor]]） | 訓練後立刻測不受影響；2 小時記憶嫌惡由三組對照均值約 40.5 降到約 6、獎賞由約 47.3 降到約 25；24 小時嫌惡約 61.0 → 12、獎賞約 46.8 → 9（皆 ※ 從圖判讀，各組 N＝12，24 小時嫌惡組 N＝14） |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 訓練時、訓練後 1 h 關掉 α/β KC 的輸出；在 α/β KC 降低多巴胺受體 DopR1（[[e-dopamine-receptor]]） | 訓練時阻斷：24 小時記憶約 0.15，對照約 0.42、0.44（n＝7）；訓練後 1 h 阻斷剩約 15%；降低 DopR1 後 LTM 約 0.13，對照約 0.43–0.53（皆圖判讀；見 [[c-memory-consolidation]]） |
 | [[s-frances-2026-sugar-sensor-ltm]] | 只在 α/β KC 敲低 Gpa2–Gpb5 的受體 Lgr1（兩個不重疊的 RNAi），並以 Lgr1–HA 敲入品系確認染色下降 | 24 h 嫌惡與趨向長期記憶都垮，立即與集中訓練的記憶不受影響；訓練後蕈狀體的丙酮酸與葡萄糖消耗上升也消失。Lgr1–HA 的訊號只見於 α 與 β 葉 |
+| [[s-ullah-2025-contradictory-memory]] | 以 shi^ts^（[[e-shibire-ts]]）在提取期阻斷 αβ KC 的輸出，測 **1 小時**的 R + P（先糖後電）記憶 | 躲避被破壞（圖 3I，n ＝ 7、6、7；P ＝ 0.0002），實驗組柱子約 −5、兩個對照約 −25 至 −45（※ 從圖判讀；該格縱軸 0 至 −50，與同圖其餘各格相反）。23 °C 常溫對照無變化（補充圖 S4F，本庫未取得該圖）。**同一篇的 24 小時實驗改用 [[e-vt49246-gal4]]，論文沒有說明為什麼換品系，也沒有在同一個時間點上拿兩條互相印證** |
 
 數值見 [[numbers]]。
 
@@ -60,4 +61,4 @@ confidence: medium
 - 細胞：[[e-kenyon-cell]]；品系：[[e-split-gal4]]、[[e-238y-gal4]]
 - 工具：[[e-epac-camp-sensor]]、[[e-shibire-ts]]、[[e-dopamine-receptor]]
 - 概念：[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-memory-consolidation]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-kaldun-2025-dop1r2-memory-phases]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ullah-2025-contradictory-memory]]

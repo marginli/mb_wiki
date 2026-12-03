@@ -42,6 +42,7 @@ Huang 2024 以哪一條品系量它，來源頁沒有列出（？待查）。
 | [[s-aso-2014-mb-architecture]] | split-GAL4 解剖分類 | 列為六型 PPL1 之一、1 顆；圖 16E 有它的影像 |
 | [[s-felsenberg-2017-re-evaluation]] | MB308B 驅動 shi，在糖獎賞記憶再聞 CS+ 時阻斷 | 消退不受影響（延伸圖 3e） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量放電 | 自發約 9 次／s，五型 PPL1 中最低（※ 從圖判讀）；單下電擊與吃糖都無顯著變化；其他四型的氣味反應與果蠅的好惡呈負相關，它不論氣味好惡主要是上升；6 回合電擊訓練後對 CS+、CS− 都不變。沒有放進模型 |
+| [[s-ullah-2025-contradictory-memory]] | MB304B 驅動 shi^ts^（[[e-shibire-ts]]），牴觸訓練後升溫阻斷它的輸出 | 24 小時的牴觸記憶「largely unaffected」（原文如此，補充圖 S6I；**本庫未取得補充資料，只有正文這一句**，沒有 n 與 P 值）。作者選它的理由寫在正文：**它不在 MB504B 標到的四型之內**（該篇 ref 40），所以用來界定 MB504B 那一組結果的範圍 |
 
 數值見各來源頁與 [[numbers]]。Aso 2019 只在註記中提到 PPL1 不只四型（引 Huang 2024 的五型含 α′3），沒有操作它，不列入表。
 
@@ -59,5 +60,5 @@ Huang 2024 以哪一條品系量它，來源頁沒有列出（？待查）。
 - 品系與工具：[[e-th-gal4]]、[[e-mb099c]]、[[e-split-gal4]]、[[e-shibire-ts]]、[[e-gcamp]]
 - 概念：[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-valence-coding]]
 - 主題：[[t-memory-updating]]、[[t-innate-learned-integration]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-ullah-2025-contradictory-memory]]
 - 待開頁面：`e-mb308b`、`e-mbon-alpha3prime`
