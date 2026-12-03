@@ -65,11 +65,11 @@
 
 ### [[t-memory-updating]]｜記憶怎麼被改寫：消退、再鞏固與新舊記憶並存
 
-訓練時果蠅會先後聞兩個氣味：一個配糖或電擊（受訓氣味），另一個不配（對照氣味）。學會之後，再聞受訓氣味卻沒有糖或電擊，記憶會變弱，這叫消退。另一種情況是再聞對照氣味，記憶反而被叫出來、重新穩定一次，這叫再鞏固。變弱的原因，是舊記憶被擦掉了，還是另外寫下一筆方向相反的新記憶把它蓋過去？DAN 依細胞體的位置分成兩大群，簡稱 PPL1 與 PAM：PPL1 群的活動通常代表懲罰，PAM 群通常代表獎賞。同一團隊的兩篇（Felsenberg 2017、2018）互為鏡像：獎賞記憶的消退要靠 PPL1 群（「該來的糖沒來」被當成壞事記下），懲罰記憶的消退要靠 PAM 群（「該來的電擊沒來」被當成好事記下）；後一篇（Felsenberg 2018）並看到舊的痕跡還在，新的痕跡寫在另一格。另一篇（Aso 2016）只用光叫醒單一型多巴胺神經元，發現各格改寫記憶的規則不同：有的格只記得最新的一組「氣味—結果」配對，有的格能同時記住兩組、而且不容易被抹掉。**「抹除」與「被蓋過」在行為上分不出來，只有一篇直接量過神經痕跡；而且兩篇鏡像實驗消退的記憶，一個是訓練後 3 小時、一個是訓練後 30 分鐘，不是條件對齊的比較。**
+訓練時果蠅會先後聞兩個氣味：一個配糖或電擊（受訓氣味），另一個不配（對照氣味）。學會之後，再聞受訓氣味卻沒有糖或電擊，記憶會變弱，這叫消退。另一種情況是再聞對照氣味，記憶反而被叫出來、重新穩定一次，這叫再鞏固。變弱的原因，是舊記憶被擦掉了，還是另外寫下一筆方向相反的新記憶把它蓋過去？DAN 依細胞體的位置分成兩大群，簡稱 PPL1 與 PAM：PPL1 群的活動通常代表懲罰，PAM 群通常代表獎賞。同一團隊的兩篇（Felsenberg 2017、2018）互為鏡像：獎賞記憶的消退要靠 PPL1 群（「該來的糖沒來」被當成壞事記下），懲罰記憶的消退要靠 PAM 群（「該來的電擊沒來」被當成好事記下）；後一篇（Felsenberg 2018）並看到舊的痕跡還在，新的痕跡寫在另一格。另一篇（Aso 2016）只用光叫醒單一型多巴胺神經元，發現各格改寫記憶的規則不同：有的格只記得最新的一組「氣味—結果」配對，有的格能同時記住兩組、而且不容易被抹掉。2026-12-04 收錄的 Ullah 2025 從相反的方向切進來：**不推翻任何既有記憶，而是把兩筆方向相反的記錄同時塞給果蠅**（同一個氣味先配電擊再配糖，或反過來）。前 3 小時果蠅跟著最近一次訓練走但幅度只剩一半，3 小時後兩種順序都倒向趨近；作者據此主張「競爭」與「整合」兩種說法各管一段時間。**最硬的一格是只把兩段訓練的順序對調，用到的 Kenyon 細胞就換一組**（鞏固期 KCαβ 與 KCα′β′ 在獎賞記憶與 R + P 之間雙向解離）。**「抹除」與「被蓋過」在行為上分不出來，庫內兩篇直接量過神經痕跡（Felsenberg 2018、Ullah 2025），而後者的三個「痕跡不見了」全是不顯著、九格鈣成像一次跨組比較都沒做（空缺 3.53）；而且兩篇鏡像實驗消退的記憶，一個是訓練後 3 小時、一個是訓練後 30 分鐘，不是條件對齊的比較。**
 
 - 概念：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-active-forgetting]]
-- 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-mb504b]]、[[e-r58e02]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-bennett-2021-rpe-model]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-mb504b]]、[[e-r58e02]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-ricin-cs]]、[[e-ppl1-gamma1pedc]]、[[e-dtrpa1]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-bennett-2021-rpe-model]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]
 
 ### [[t-mbon-dan-feedback]]｜輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 
@@ -151,13 +151,14 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-r13f02]]：一段在幾乎全部 Kenyon 細胞中開啟表現的增強子片段，以 GAL4、LexA 或 split-GAL4 的一半三種形式出現在庫內四篇；三種形式標到的範圍不同
 - [[e-r14h06-gal4]]：另一段 KC 增強子片段，庫內三篇用它代表 KC（兩篇幼蟲、一篇成蟲）。**唯一說明它出自哪個基因的是成蟲那一篇**——它取自 *Adcy1*（即 [[e-rutabaga]]）的調控區，而三篇都沒有量它標了幾顆 KC
 - [[e-shibire-ts]]：升溫時暫時阻斷神經元輸出的工具，用來問「哪段時間需要哪群神經元」
+- [[e-ricin-cs]]：冷敏型蓖麻毒素 A 鏈，升溫時**永久殺掉**表現它的神經元。與 shibire^ts^ 相反，它問的是「那群細胞在不在」而不是「那段時間需不需要它」，而庫內兩篇都沒有驗證過殺細胞的效率
 - [[e-mb310c]]、[[e-c316-gal4]]：兩條分別用來只操作 MBON-α1 與 DPM 的品系。c316 本身還會標到蕈狀體本體與眼睛，所以實際使用常要再加兩個 GAL80 把那些細胞扣掉
 - [[e-t-maze]]、[[e-olfactory-arena]]：兩種量果蠅氣味偏好的行為裝置；T 迷宮的古典制約版本來自 Tully 1985
 - [[e-color-conditioning-arena]]：四象限顏色制約場地，地板同時是螢幕與透明的電擊格柵，讓顏色制約能用與氣味制約相同的懲罰
 - [[c-ex-vivo-explant]]、[[c-whole-cell-patch-clamp]]：取出整顆腦做實驗、以電極記錄單顆神經元的兩種方法
 - [[c-acquisition-vs-retrieval]]：只在訓練時或只在測驗時阻斷，用來分辨「記憶寫不進去」與「記憶讀不出來」
 - [[c-memory-engram]]：「帶著這段記憶的那一小群細胞」。庫內兩篇都用了這個詞，**但用不同的報導基因、不同的學習典範定義出兩群未經比對的細胞**；必要性與充分性也各由一篇提供，沒有一篇兩者都做
-- [[c-arm-asm]]：以一次冷休克把記憶切成「被打掉的」與「剩下的」兩半，是庫內三篇用到的操作型分類。**ARM 不是長期記憶**——它一次訓練就能形成、可持續超過 24 小時，卻不需要新的蛋白質合成。三篇施用冷休克的時機各不相同（訓練後 30 分、1 小時、2 小時），而沒有人檢驗過時機是否重要
+- [[c-arm-asm]]：以一次冷休克把記憶切成「被打掉的」與「剩下的」兩半，是庫內四篇用到的操作型分類。**ARM 不是長期記憶**——它一次訓練就能形成、可持續超過 24 小時，卻不需要新的蛋白質合成。四篇施用冷休克的時機各不相同（訓練後 30 分、1 小時、2 小時，另一篇綁在**測驗前** 1 小時），而沒有人檢驗過時機是否重要
 - [[e-pam-cluster]]：果蠅腦裡最大的一群多巴胺神經元，末梢幾乎只投射到蕈狀體水平葉。**庫內六篇用到它，而「它有幾顆」有五個數字（12.85、約 100、約 90、約 130、151），差異來自定義而非矛盾**——`TH-GAL4` 只標到約八分之一，各驅動品系涵蓋度不同，電顯重建數的是解剖上的全部
 - [[e-nachr]]：菸鹼型乙醯膽鹼受體。乙醯膽鹼是果蠅腦的主要快速傳遞物質，而**十個次單元裡哪一個帶在哪種細胞上，決定了誰收得到 KC 的訊號**。庫內兩篇實際用它做操作，而兩篇在**同一條突觸的下游兩種細胞**上：Pribbenow 2022 做 MBON 的 α5／α2，Yamagata 2026 做 PAM DAN 的 Dα1
 - [[c-neurotransmitter-prediction]]：由電顯影像預測突觸用哪一種傳遞物質；連結體研究的「興奮或抑制」多半來自它，而它是預測不是量測
@@ -213,6 +214,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-kaldun-2025-dop1r2-memory-phases]] — Kaldun et al., *eLife*：細胞專一剔除多巴胺受體 Dop1R2，較晚的記憶在 α/β、α′/β′ 葉需要它 · 2026-11-13
 - [[s-basnak-2025-head-direction-cue-learning]] — Basnak et al., *Nat Neurosci*：在虛擬實境中成像中央複合體的頭向細胞；線索越亮越熟，活動峰越窄、羅盤越準，熟悉的線索引導不熟的線索重新對應，部分果蠅在左右反轉的世界裡重新對準；可塑性只在模型裡（環狀神經元→頭向細胞），沒有記錄環狀神經元 · 2026-12-01
 - [[s-jones-2025-memory-transcriptome-time-course]] — Jones et al., *Nat Commun*（CC BY）：**庫內第一篇轉錄體來源，也是第一篇用求偶條件化的來源。** 把蕈狀體的細胞核從一整顆頭裡撈出來，在長期記憶形成的八個時間點定序，找到一條**只在蕈狀體、只在訓練後段打開**的轉錄痕跡；再從痕跡裡挑 48 個基因逐一剔除，16 個關掉之後長期記憶就消失，其中 *Hr38* 與 *sr* 兩個轉錄因子三種獨立證據齊備。**但「必需」的判準是「差異不再顯著」，本庫建議一律引用成「篩選命中的候選」** · 2026-12-03
+- [[s-ullah-2025-contradictory-memory]] — Ullah, Hwang, Hsu & Chiang, *Sci Adv*（CC BY-NC）：**庫內第一篇把兩筆方向相反的記錄同時塞進同一個氣味的來源。** 同一氣味先配電擊再配糖（或反過來），前 3 小時果蠅跟著最近一次訓練走但幅度只剩一半，3 小時後兩種順序都倒向趨近；只把兩段訓練的順序對調，鞏固期需要的 Kenyon 細胞亞型就在 KCαβ 與 KCα′β′ 之間對調。**但「原本的痕跡不見了」全靠三個不顯著，而九格鈣成像一次跨組比較都沒做**（空缺 3.53）· 2026-12-04
 - [[s-minnick-2026-untrained-connectome]] — Minnick et al., *arXiv* 預印本：把整份果蠅連結體原樣跑成脈衝網路並放進模擬身體；蕈狀體的學習讓趨近變成躲避，但原樣網路的 Kenyon 細胞不依賴氣味，那個學習並非聯結式 · 2026-11-12
 - [[s-frances-2026-sugar-sensor-ltm]] — Francés et al., *Nature*：嫌惡學習的長期記憶要靠「吃」來授權——間隔訓練把腦內果糖感測神經元騙回飢餓狀態，訓練後進食才放出糖蛋白激素 Gpa2–Gpb5，由蕈狀體 α/β 葉的 Lgr1 接住；同一條路也讓吃飽的果蠅變得愛吃糖 · 2026-11-30
 - [[s-yan-2026-pam-dpm-sleep-ltm]] — Yan et al., *eLife*：訓練後那幾小時裡，α1 格的獎賞多巴胺神經元直接抑制一對遍布蕈狀體的 DPM 神經元；活動量太高或太低都讓隔天的記憶壞掉，作者主張途徑是睡眠被切碎，並以促眠藥救回記憶。本庫第一篇以睡眠為核心變數的來源，但它的記憶與睡眠量在不同果蠅上（連性別都不同），而且自己的資料裡有五組操作讓兩者脫鉤 · 2026-11-30

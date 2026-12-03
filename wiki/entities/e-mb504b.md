@@ -1,7 +1,7 @@
 ---
 title: MB504B 驅動品系（MB504B split-GAL4）
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -57,6 +57,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | pAce（電壓指示劑） | 電壓成像量 PPL1 各型的單次放電；三型在影像中分得開，是因為它們支配不同區室（圖 1b）。各型實際用哪個品系量，在延伸表 1，未印出（？待查） |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光連續抑制） | **測驗期間**抑制 PPL1，量天真的電擊迴避（沒有訓練、沒有氣味）：偏好指數由約 −0.41 升到約 −0.26（n ＝ 16，※ 從圖 3e 判讀）。⚠️ **與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 牴觸**：該篇以 shibire^ts1^ 阻斷同一條品系時，天生電擊迴避完全正常（表 1：−0.382 對 −0.385／−0.429），見 [[syn-contradictions]] 1.20 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | shi^ts^ | 在 90 V 訓練時加訓練後 3 小時阻斷這四型 PPL1，八天後叫不回「忘掉的記憶」（p ＝ 0.0468，補充圖 2b）；同一組實驗阻斷 PAM 群（[[e-r58e02]]）則無影響。該篇另以單型品系 MB630B 指認出其中的 PPL1-α3（見 [[e-ppl1-alpha3]]） |
+| [[s-ullah-2025-contradictory-memory]] | shi^ts^ | 牴觸訓練（P + R）後阻斷這四型 PPL1 **2 小時**：未餵 CHX 時只有輕微下降（n ＝ 6、5、6；P ＝ 0.590、0.207），**餵了 CHX 就整個消失**（P ＝ 0.032、0.038）。作者的解讀是「原本屬於冷休克敏感的那筆記憶，現在變成蛋白質合成依賴的」。不在這四型之內的 PPL1-α′3（MB304B）沒有影響（圖 S6I）。⚠️ 這一格的對照命名與同圖其他各格不同（寫成 `MB504B-Gal4` 與 `UAS-shi^ts^`，而同圖 A–C 寫 `shi^ts^/2u` 與 `2u/MB320C`） |
 
 數值見各來源頁與 [[numbers]]。
 

@@ -2,7 +2,7 @@
 title: "Forgotten memory storage and retrieval in Drosophila"
 citation: "Nature Communications 14:7153 (2023). doi: 10.1038/s41467-023-42753-x [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC10630420/)"
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-04
 tags: [source, active, mb-memory-dynamics, mb-learning]
 confidence: medium
 ---
@@ -441,7 +441,7 @@ MBON-α3 的痕跡在輕度再訓練後**立刻**重新出現，而 90 V 訓練�
 - 概念：[[c-performance-index]]、[[c-memory-consolidation]]、[[c-acquisition-vs-retrieval]]、[[c-memory-extinction]]、[[c-spaced-training]]
 - 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-mb504b]]、[[e-r58e02]]、[[e-shibire-ts]]、[[e-gal80ts]]、[[e-gcamp]]、[[e-t-maze]]、[[e-dopamine-receptor]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-split-gal4]]、[[e-r13f02]]、[[e-mb310c]]、[[e-mbon-alpha2sc]]、[[e-mbon-gamma5beta2a]]
 - 矛盾：[[syn-contradictions]] 1.21（MBON-α3 的痕跡方向，本篇對 Huang 2024）、3.35（「PPL1-α3 壓住提取」的中間步驟沒有人量過）
-- 待開頁面：[[c-memory-engram]]（記憶痕跡細胞；2026-12-03 已開頁，本篇只做背景引用，操作型定義來自另兩篇）、[[c-active-forgetting]]、[[c-arm-asm]]（麻醉抗性與麻醉敏感記憶；2026-12-03 已開頁，三篇實際使用）、`e-ricin-cs`、`e-vt49246-gal4`、`e-g0239-gal4`、`e-mb630b`、`e-mb082c`、`e-creb`、`e-orb`、`e-radish`
+- 待開頁面：[[c-memory-engram]]（記憶痕跡細胞；2026-12-03 已開頁，本篇只做背景引用，操作型定義來自另兩篇）、[[c-active-forgetting]]、[[c-arm-asm]]（麻醉抗性與麻醉敏感記憶；2026-12-03 已開頁，三篇實際使用）、[[e-ricin-cs]]（冷敏型蓖麻毒素；2026-12-04 已開頁）、`e-vt49246-gal4`、`e-g0239-gal4`、`e-mb630b`、`e-mb082c`、`e-creb`、`e-orb`、`e-radish`
 
 ## 出處
 
