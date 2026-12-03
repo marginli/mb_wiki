@@ -91,7 +91,7 @@ def intake_rows():
 # 下面三個指紋都不看檔名。
 
 CACHE = os.path.join(ROOT, '.cache', 'fingerprints.json')
-FP_VERSION = 'v4'          # 指紋格式版本。改了要一併改，否則會讀到舊快取
+FP_VERSION = 'v5'          # 指紋格式版本。改了要一併改，否則會讀到舊快取
 DOI_RE = re.compile(r'10\.\d{4,9}/[-._;()/:A-Za-z0-9]+')
 
 
@@ -133,12 +133,23 @@ def _pdf_text(path, last_page):
         return ''
 
 
+# 期刊排版範本留下的內嵌標題。這些值和論文無關，同一家期刊的每一篇都一樣，
+# 拿來當指紋會把不同的論文判成重複（2026-12-04 實際發生：Science Advances 的
+# Ullah 2025 與 Zimmerman 2026 都內嵌「Science Journals — AAAS」）。
+# 與 `_clean_dois` 擋 PNAS 的 DOI 殘段同一類問題：指紋取到了版面元件而不是內容。
+TEMPLATE_TITLES = {
+    'science journals aaas',      # Science／Science Advances 的 InDesign 範本
+    'untitled',
+}
+
+
 def _pdf_title(path):
     try:
         out = subprocess.run(['pdfinfo', path], capture_output=True, timeout=30)
         for line in out.stdout.decode('utf-8', 'replace').splitlines():
             if line.startswith('Title:'):
-                return line.split(':', 1)[1].strip()
+                title = line.split(':', 1)[1].strip()
+                return '' if _norm(title) in TEMPLATE_TITLES else title
     except (OSError, subprocess.SubprocessError):
         pass
     return ''
