@@ -388,6 +388,7 @@ flowchart TD
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇的數字（待併入）：各圖 PI（※ 從圖判讀）、冷休克時間點（0／30／90 分鐘）、γ2α′1 MBON 的 CS− 反應變大（約 14%／24%）、離體連結的 ΔF/F<sub>0</sub> 與 n、成像排除數、行為與成像協定參數
 - 本庫已有的相關頁：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-gcamp]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]、[[c-prediction-error]]（本庫以 `c-prediction-error` 取代原待開清單中的 `c-reward-prediction-error`）
 - 主題：[[t-timing-rules]]、[[t-dopamine-to-plasticity]]

@@ -694,6 +694,7 @@ flowchart TD
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]]（本庫的數字登記簿）— 本篇的訓練參數、Λ 的各種條件值、時序曲線、非聯結對照、保留曲線與表 1
 - 本庫已有的相關頁：[[e-t-maze]]、[[e-olfactory-arena]]、[[c-performance-index]]、[[c-cs-us-timing]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-odor-generalization]]
 - 本篇新開、因本篇而過門檻的頁：[[e-rutabaga]]（原列在 Tomchik 2009 的待開清單，本篇是第二篇使用它的來源）

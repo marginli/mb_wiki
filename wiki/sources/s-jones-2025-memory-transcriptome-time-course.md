@@ -388,6 +388,7 @@ CAMEL 是一段只在 CREB 活化時發出 GFP 的轉殖構築，主要表現在
 - 品系與工具：[[e-mb247-gal4]]、[[e-r14h06-gal4]]、[[e-gal80ts]]、[[e-tnt]]
 - 概念：[[c-memory-consolidation]]、[[c-camp-signaling]]、[[c-memory-engram]]、[[c-performance-index]]（本篇的 CI／MI 與庫內的 PI 不可並比）
 - 直接相關的來源：[[s-wang-2023-forgotten-memory-retrieval]]（庫內另一篇做蛋白質合成抑制的）、[[s-zimmerman-2026-larval-mb-laterality]]（同樣用 R14H06-GAL4，但在幼蟲）、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- [[e-canton-s]]（本篇是 Canton-S／Oregon-R 混合背景，不是純 Canton-S）
 - [[numbers]] — 本篇貢獻了轉錄體的基因計數、CXM 與 RNAi 的記憶指數、以及三個轉錄因子的結合廣度
 - 待開頁面：`c-courtship-conditioning`（求偶條件化；庫內目前只有本篇使用）、`e-intact`（標記細胞核分離法）、`e-camel`（CREB 活化報告子）、`e-creb`、`e-hr38`、`e-sr`、`c-activity-regulated-gene`（神經活動調控基因）、`e-atac-seq`、`e-smart-seq2`、`e-diopt`
 

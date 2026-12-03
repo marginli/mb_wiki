@@ -613,6 +613,7 @@ DopR 失效突變 *dumb²* 的兩種視覺記憶幾乎歸零（糖 ≈ −0.01�
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了電壓—記憶曲線、八張圖的全部學習指數與 n、表 1 的全部反射性反應、顏色與電擊的物理參數（452/456 nm、520 nm、14.1／70.7 cd m⁻²s⁻¹、AC 60 V、ITO 格柵 1.6/0.1 mm），以及五條 split-GAL4 的完整構築式
 - 主題：[[t-dopamine-to-plasticity]]（把 DopR 的作用點定在 KC 上，但只到「蕈狀體」這一層；本篇沒有碰 cAMP 或任何第二傳訊者）、[[t-timing-rules]]（本篇只切「訓練 vs 測驗」兩段，沒有任何 CS–US 時間差的操作，是這條線上解析度最低的一篇）、[[t-mbon-to-action]]（本篇完全沒有 MBON，但它指出顏色記憶需要 γ 葉，為該線留下「顏色記憶走哪條輸出路徑」的開口）
 - 概念：[[c-performance-index]]（本篇的學習指數公式未寫，且與嗅覺指數的刻度差六倍）、[[c-us-substitution]]（dTrpA1 熱活化取代糖與電擊）、[[c-appetitive-memory]]、[[c-valence-coding]]、[[c-mb-compartment]]（本篇只做到「葉」，沒有做到區室）、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-nonassociative-learning]]（本篇沒有非聯結對照）

@@ -299,7 +299,7 @@ R21D02>ReaChR 的果蠅躲避亮臂，PI 約 **−0.195**（兩組對照約 −0
 ## 相關
 
 - 細胞與品系：[[e-mbon]]、[[e-mbon-gamma5beta2a]]、[[e-vt1211]]、[[e-kenyon-cell]]、[[e-r48b04-gal4]]、[[e-r58e02]]、[[e-dopaminergic-neuron]]
-- 工具：[[e-shibire-ts]]、[[e-gcamp]]、[[e-grasp]]、[[e-t-maze]]
+- 工具：[[e-shibire-ts]]、[[e-gcamp]]、[[e-grasp]]、[[e-t-maze]]、[[e-canton-s]]（本篇用它做遺傳對照的交配對象）
 - 概念：[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-performance-index]]、[[c-acquisition-vs-retrieval]]、[[c-appetitive-memory]]
 - 主題：[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-dopamine-to-plasticity]]、[[t-innate-learned-integration]]
 - 同實驗室前後作：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-pribbenow-2022-postsynaptic-plasticity]]

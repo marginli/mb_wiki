@@ -629,6 +629,7 @@ CN-33 的品系 SS02108 每側標兩顆形態相似的神經元（CN-33 與 MB2O
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了 MBON 價值分類的型數、MB2ON／LHN／CN 的數目與組成、側向抑制的處數、鈣成像與行為的樣本數與從圖判讀的反應值、電顯偽陽性率與可靠連結門檻
 - 主題：[[t-mbon-dan-feedback]]（CN 中有 18 型直接回饋到調控神經元；CN-33 即回饋神經元 FAN-7；回饋發生在 MBON 下游一層）、[[t-memory-updating]]（只是旁及：學習結果怎麼被讀出）
 - 概念：[[c-connectome-model]]、[[c-mb-compartment]]（幼蟲的區室系統與成蟲不同）、[[c-ex-vivo-explant]]（幼蟲中樞神經系統離體加 PTX／MCA）、[[c-kc-mbon-plasticity]]（本篇假設嫌惡學習壓低 KC→正價值 MBON，未在幼蟲直接量突觸）、[[c-performance-index]]（本篇用導航指數，不是 PI）

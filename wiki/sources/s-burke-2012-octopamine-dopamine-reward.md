@@ -569,6 +569,7 @@ flowchart TD
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了章魚胺／多巴胺神經元阻斷與活化的表現指數、PAM 群的細胞數（約 130 與約 40）、鈣成像的濃度與峰值、*oamb* RNAi 的轉錄本降幅
 - 概念：[[c-octopamine-reward-signal]]（本篇是把章魚胺放到多巴胺上游的原始來源）、[[c-us-substitution]]（人工活化取代糖）、[[c-performance-index]]、[[c-mb-compartment]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]（＝本篇的 MB-MP1）、[[e-shibire-ts]]、[[e-gcamp]]、[[e-dopamine-receptor]]、[[e-t-maze]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-split-gal4]]、[[e-dtrpa1]]

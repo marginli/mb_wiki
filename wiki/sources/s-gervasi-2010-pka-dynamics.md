@@ -546,6 +546,7 @@ flowchart TD
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]]（本庫的數字登記簿頁面，列出每個數字的定義與出處）— 本篇的 forskolin 各部位幅度與上升時間、細胞體 0.48%、突變株的 forskolin 與 IBMX 反應、多巴胺與章魚胺的部位反應、配對協同倍數、行為 PI、方法參數（濃度、取樣頻率、物鏡）
 - 本庫已有的相關頁：[[e-rutabaga]]、[[e-dunce]]、[[e-238y-gal4]]、[[c-octopamine-reward-signal]]、[[c-camp-signaling]]、[[c-coincidence-detection]]、[[e-dopamine-receptor]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[c-mb-compartment]]、[[e-epac-camp-sensor]]、[[c-performance-index]]、[[e-t-maze]]
 - 同主題的來源：[[s-tomchik-2009-camp-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tully-1985-classical-conditioning]]

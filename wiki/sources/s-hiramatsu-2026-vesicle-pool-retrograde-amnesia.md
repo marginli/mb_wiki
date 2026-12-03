@@ -303,6 +303,7 @@ flowchart TD
 - 行為與指標：[[e-t-maze]]、[[c-performance-index]]（本篇的 LI 與庫內主流算法同型，可並比）
 - 概念：[[c-arm-asm]]（**本篇促成開頁**，與 [[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]] 共三篇實際使用）、[[c-memory-consolidation]]、[[c-memory-engram]]、[[c-active-forgetting]]
 - 直接相關的來源：[[s-pribbenow-2022-postsynaptic-plasticity]]（同一個突觸的**後**側，兩篇都宣稱自己那一側承載記憶）、[[s-wang-2023-forgotten-memory-retrieval]]（同樣用 90 V 電擊；儲存與提取之分）、[[s-jones-2025-memory-transcriptome-time-course]]（共用同一種「以不顯著宣告選擇性」的推論形式，見限制 13）、[[s-aso-2019-nitric-oxide-cotransmitter]]（**ASM／ARM 這組區分的源頭，本篇記的是 Quinn & Dudai 1976，該篇不在庫內**；[[s-tully-1985-classical-conditioning]] 全頁沒有 ASM／ARM，不是這組區分的來源——2026-12-03 驗收輪更正）
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了四種失憶處理的恢復時間與記憶分數、Synapsin 與 Rab3 的定量、以及三組剔除／過表現的 LI
 - 待開頁面：`e-synapsin`、`e-rab3`、`e-synaptojanin`、`e-brp`、`e-gh146-gal4`、`e-r57c10-gal4`、`e-syt1-halo`、`c-synaptic-vesicle-pool`、`c-split-gfp`、`c-retrograde-amnesia`
 

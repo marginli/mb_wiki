@@ -466,6 +466,7 @@ MBON-β1>α（麩胺酸；來自獎賞記憶的 β1）與 MBON-γ1pedc>α/β（G
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻 α 葉的細胞數（983、949、78）、突觸總數（89,406／224,697）、KC→MBON、DAN→KC、KC→DAN、DAN→MBON 各表的加總與比例、DCV 直徑、生理與行為的 n 與參數
 - 主題：[[t-dopamine-to-plasticity]]（體積傳遞、DAN 直接接 MBON）、[[t-mbon-dan-feedback]]（KC→DAN、前饋 MBON）、[[t-memory-updating]]（前饋 MBON 協調平行記憶、測試時活化 DAN 壓低記憶表現）、[[t-stereotypy-to-individualization]]（KC→MBON 連結呈卜瓦松、看不出結構）
 - 概念：[[c-connectome-model]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-performance-index]]、[[c-whole-cell-patch-clamp]]、[[c-ex-vivo-explant]]、[[c-valence-coding]]、[[c-memory-consolidation]]

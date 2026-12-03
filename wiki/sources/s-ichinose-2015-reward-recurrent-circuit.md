@@ -591,6 +591,7 @@ flowchart TD
 
 ## 相關
 
+- [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]]（本庫的數字登記簿，所有引用的數字都先登記在那裡）— 本篇登記各圖的 n、STM／LTM 學習指數（從圖判讀）、行為協定參數（溫度、氣味濃度、時長）、Airyscan 解析度、MBON-α1 的細胞數（2）
 - 本庫已有的相關頁：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[c-mb-compartment]]、[[c-us-substitution]]、[[c-performance-index]]、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[e-dtrpa1]]
 - 本庫其他來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]
