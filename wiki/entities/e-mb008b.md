@@ -1,7 +1,7 @@
 ---
 title: MB008B split-GAL4 品系（MB008B）
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -24,8 +24,9 @@ split-GAL4 把轉錄活化子切成兩半，只有兩段調控序列都作用到
 |---|---|
 | Vogt 2014 | 「MB008B-GAL4 標記 α/β 葉」（圖 7A 圖說）。影像為**部分投影**（partial projections），比例尺 100 µm。給出完整構築式 |
 | Ichinose 2015 | 「標 α/β KC」，品系來源註明 Aso et al. 2014a。與 [[e-c739-gal4]] 並用為第二條 α/β KC 品系 |
+| Roussel 2026 | 「MB008B（α/β KCs; RRID:BDSC_68291）」，方法節 Key resources table 與 Fly strains，來源註明 Aso et al. 2014。**本庫第一次登記到它的 BDSC 編號 #68291** |
 
-**兩篇都沒有量它標了幾顆 KC**：？待查。數值見 [[numbers]]。
+**三篇都沒有量它標了幾顆 KC**：？待查（2026-12-04 加入 Roussel 2026 時重新確認；該篇只引用 Aso 等 2009 的族群平均 1,002 顆 α/β，不是這條品系的計數）。數值見 [[numbers]]。
 
 ## 庫內誰用了它
 
@@ -33,6 +34,7 @@ split-GAL4 把轉錄活化子切成兩半，只有兩段調控序列都作用到
 |---|---|---|
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | UAS-shi<sup>ts1</sup>，全程阻斷 α/β KC 的輸出 | **兩種顏色記憶都只剩約 55%**（由圖 7B 柱高計算），但都未達顯著；正文補一句「有受損的傾向」，圖 7B 的圖說與圖 9 的模型圖則把它歸到「不需要」那一邊。n ＝ 8–23 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | (1) UAS-shi<sup>ts1</sup>（阻斷 α/β KC 輸出）；(2) UAS-DopR1-RNAi（降低 α/β KC 上的多巴胺受體） | (1) 訓練時阻斷使獎賞長期記憶降到約 0.26（兩對照約 0.41 與 0.44），n ＝ 18–19。(2) 降低 DopR1 後長期記憶約 0（對照約 0.43–0.53），與 c739 的約 0.13 同向——這是該篇「多巴胺作用在 KC 而非 MBON」的主要依據之一 |
+| [[s-roussel-2026-nadph-flim-metabolism]] | `UAS-mCherry-NLS`（細胞核標記，**不做任何功能操弄**）；另一組再加 `UAS-ALAT^RNAi^` | **本頁上表的三篇裡，只有這一篇把它當成「圈出訊號範圍」用，而不是用來開關細胞。** 核標記經門檻後直接當 FLIM 影像的遮罩，取得 α/β 細胞本體周圍的 NAD(P)H 狀態：基礎 f_free 0.730 ± 0.019（n ＝ 13，三型中最高）；單循環制約後由 0.735 降到 0.718（t₃₅ ＝ 2.0，p ＝ 4.99×10⁻²）。**論文自陳這個遮罩可能把緊貼的皮質膠細胞突起算進來**，所以它圈出的不等於「只有 α/β KC」 |
 
 ## 已知的問題
 

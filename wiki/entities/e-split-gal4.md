@@ -1,7 +1,7 @@
 ---
 title: split-GAL4 驅動品系（split-GAL4 driver lines）
 created: 2026-10-25
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -83,6 +83,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-yamada-2023-second-order-conditioning]] | 既有：MB043C、MB109B、MB315C、MB213B、MB312C、MB032B、MB196B、SS01308、MB319C、empty-split；新做：SS67221、SS45234（SMP108）、SS33917（SMP353／354）、MB043-split-LexA（PAM-α1） | 活化或阻斷各格 PAM 做二階制約；以兩條獨立的 SMP108 品系做阻斷，是該篇解剖專一性的主要防線（兩條的完整表現範圍在未取得的補充圖 8-1：？待查） |
 | [[s-aso-2023-upwind-neurons]] | 約 63 條新品系做活化篩選；UpWiN 用 SS33917、SS33918（行為）與 SS67249（電生理）；DAN 用 MB043C、MB213B、MB312C、MB109B＋MB315C；MBON 用 MB310C、MB082C、MB077B、MB083C | 光遺傳篩選迎風表型；圖 7C 的 shibire 實驗以三組對照與實驗組並比，依該篇基因型清單，對照之一只帶半套品系（VT007746-p65ADZp）加效應基因 |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | MB504B、MB010B、MB009B、MB008B、MB186B | 以 [[e-shibire-ts]] 阻斷（或 [[e-dtrpa1]] 活化）逐葉、逐 DAN 群測**顏色**記憶的必要性與充分性。**本篇給出這五條品系的完整構築式**（見上表），正文稱其製作與評估方法「將另文發表（Aso et al., in preparation）」＝ [[s-aso-2014-mb-architecture]] |
+| [[s-roussel-2026-nadph-flim-metabolism]] | MB010B（全 KC，#68293）、MB008B（α/β，#68291）、MB005B（α′/β′，#68306）、MB009B（γ，#68292） | **用法與本表其餘各篇都不同：四條 KC 品系都只驅動核標記（Stinger 或 mCherry-NLS），作用是界定「無標記的 NAD(P)H FLIM 訊號取自哪一型細胞周圍」，不做活化也不做阻斷**；只有 Ldh 與 ALAT 兩組 RNAi 是功能操弄。本篇的 Key resources table 列出這四條的 BDSC 編號 |
 | [[s-ofstad-2011-visual-place-learning]] | **不是 split-GAL4，是一般 GAL4**：七條 Janelia 系列品系（R9A11、R10B08、R67B04、R15B07、R28D01、R38H02，對照 attP2），依 Pfeiffer 2008 製作、Gerry Rubin 提供，PDF 未給品系編號 | 配 tubP-GAL80<sup>ts</sup>;UAS-Kir2.1（[[e-kir2-1]]）做成蟲期靜音。**本篇沒有做任何交集限制，所以「小群細胞」的程度完全由單一調控片段決定；圖 4d–f 顯示三條橢球體品系都有橢球體以外的表現**（見該來源頁對圖 4 的解讀） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | MB504B、MB502B、MB065B、MB304B、MB085C、MB093C、MB080C、MB077B、MB542B（皆來自 Janelia，與 w1118 回交五代） | 在五型 PPL1 與六型 MBON 表現電壓指示劑 pAce；MB085C 驅動 TnT 或 CsChrimson 阻斷或活化 MBON-γ1pedc>α/β；MB093C 驅動 TnT 阻斷 MBON-α3；MB065B 驅動 jGCaMP7b 做 PPL1-α3 的鈣成像對照 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | MB043C、MB630B、MB065B、MB504B、MB058B、MB008D；R58E02-p65ADZp／R32D11-ZpGAL4DBD；對照為 empty split | 光遺傳活化 DAN 與 α/β KC |

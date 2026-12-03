@@ -1,7 +1,7 @@
 ---
 title: 記憶鞏固與再鞏固（memory consolidation and reconsolidation）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -53,6 +53,7 @@ confidence: medium
 
 > 數值見 [[numbers]]；鞏固、再鞏固與消退在記憶更新中的關係見 [[t-memory-updating]]，迴路回饋見 [[t-mbon-dan-feedback]]。
 
+| [[s-roussel-2026-nadph-flim-metabolism]] | **不操弄、只觀察**：單循環嫌惡制約之後 30 分鐘到 1.5 小時之間，量 α/β 與 γ 兩型 KC 細胞本體周圍的 NAD(P)H 自由比例 f_free，與不配對對照比 | **α/β 的 f_free 由 0.735 降到 0.718（t₃₅ ＝ 2.0，p ＝ 4.99×10⁻²），γ 不變（p ＝ 0.30）。** 依 f_free 的既有解讀，α/β 在這個時窗內轉向氧化磷酸化。作者把它接到「中期記憶由 α/β 承載、而中期記憶的形成需要粒線體能量」這條前人線索。**證據很弱**：單一比較、幅度 2.3%、期刊的公開評估寫「small and only weakly significant」；而且**本篇沒有任何行為讀數**，「這批果蠅形成了記憶」是依協定假定的，不是量到的 |
 ## 引用時的陷阱
 
 1. **「需要」是阻斷的結論，不是活動的量測。** Ichinose 2015 的圖題寫「dopamine release」，全篇沒有量多巴胺或神經活動；Felsenberg 2017 也沒有在活果蠅再暴露時量 DAN 活動。
@@ -69,10 +70,12 @@ confidence: medium
 10. **Pribbenow 2022 的「誘發在前、表現在後」時間線是拼出來的**（見上表）；「3 小時才需要 α1／α2／Dlg」是 RNAi 的結果，RNAi 效率未驗證。
 11. **Francés 2026 的時間窗不是「蕈狀體的鞏固期」。** 它阻斷的是蕈狀體以外的糖感測神經元，而且該篇自己證明了時鐘不是關鍵變數（進食時機才是）。引用「鞏固發生在訓練後 0–3 小時」時要寫清楚是哪一個環節：該篇只定位了**授權訊號**的時間窗，沒有量過蕈狀體內的痕跡何時變穩定。
 
+12. **Roussel 2026 的時窗是「取像方便」決定的，不是鞏固階段決定的。** 該篇寫明資料「不加區分地在訓練後 30 分鐘到 1.5 小時之間採集」（collected indiscriminately），所以它量到的是這段區間的平均狀態，**不能用來推論代謝位移何時開始、何時結束**。本表其他各篇多數有明確的時窗操作（阻斷或冷休克落在哪一段），這一篇沒有。
+
 ## 相關
 
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]
-- 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]
+- 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-energy-metabolism-memory]]
 - 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-pam-alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-dopamine-receptor]]
-- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 
