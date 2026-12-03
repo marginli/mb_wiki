@@ -90,7 +90,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | MB056B（PAM-β′2m、β′2p）、MB109B（PAM-β′2、γ5）、MB312C（PAM-γ4）、MB042B、MB316B、MB504B（PPL1）；另有非 split 的 0273-GAL4、R48B04-GAL4、R58E02-GAL4、VT006202-GAL4 與四種 GAL80 | **本篇是庫內少數讓 split-GAL4 全部失敗的來源**：四條窄品系單獨活化都做不出獎賞追求記憶，MB042B 與 MB316B 只做出微弱、擋不住電擊的記憶。作者的解釋是每條品系只標到該區室的一部分（例如 MB312C 標到已知 31 顆 γ4 DAN 中的 13 顆），所以「必須一起、數量足夠」；**但同一組結果也相容於「需要的細胞不在這幾條品系裡」** |
 | [[s-matsuno-2026-age-related-memory-generalization]] | MB060B（PPL1，全篇關於 PPL1 的操作都用它）、MB080c（MBON-α2sc） | **MB060B 是「表 1 列出某品系 ≠ 該品系只標這一型」的現成實例**：Aso 2014a 表 1 把它列為 PPL1-α3 的品系，同篇圖 11F 圖說寫它「在四型 PPL1 表現」。該篇採四型的寫法並逐一點名（γ2α′1、α′3、α′2α2、α3），所有結論都停在「PPL1 這一群」；而庫內 [[s-wang-2023-forgotten-memory-retrieval]] 用同一條品系重現 PPL1-α3 的結果。詳見 [[e-mb060b]] |
-| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲品系**：`SS24765`（OAN-a1、a2）、`SS25844`（OAN-g1）、`SS01696`（DAN-h1）、`SS00864`（DAN-i1）、`MB316B`（DAN-j1）、`SS01757`（DAN-k1）、`MB054B`（DAN-f1、g1） | 逐型活化章魚胺神經元（chop2^XXL^）、逐顆量多巴胺神經元的鈣、逐顆敲低 Octβ3R。**兩條章魚胺品系都另標到腹神經索（與背側原腦）的細胞，而本篇沒有用 `tsh-GAL80` 之類的工具排除它們** |
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲品系**：`SS24765`（OAN-a1、a2）、`SS25844`（OAN-g1）、`SS01696`（DAN-h1）、`SS00864`（DAN-i1）、`MB316B`（DAN-j1）、`SS01757`（DAN-k1）、`MB054B`（DAN-f1、g1） | 逐型活化章魚胺神經元（chop2^XXL^）、逐顆量多巴胺神經元的鈣、在 DAN-h1（`SS01696`）敲低 Octβ3R（只有這一顆用單顆品系敲過）。**兩條章魚胺品系都另標到腹神經索（與背側原腦）的細胞，而本篇沒有用 `tsh-GAL80` 之類的工具排除它們** |
 ## 已知的問題（解讀實驗的陷阱）
 
 - **「一個品系」不等於「一型細胞」。** MB099C 同時活化多型 PPL1（幾型，兩篇說法不同，見上表）；Aso 2016 有三組品系各活化兩型；TH-GAL4 標多數 PPL1、少數 PAM 以及蕈狀體以外的許多 DAN。讀到「活化 MB099C」時，要記得是不止一型一起放電。

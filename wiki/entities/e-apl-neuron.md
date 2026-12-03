@@ -1,7 +1,7 @@
 ---
 title: APL 神經元（anterior paired lateral neuron, MB-APL）
 created: 2026-11-13
-updated: 2026-11-24
+updated: 2026-12-03
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - **「沉默 APL」只關了一半。** Minnick 2026 只沉默有標註的那一顆，另一顆照常運作，且正是校正版殘餘 MBON 輸出（MBON05）的來源；另外，論文討論節有一次未預先登記的探索性測試，把兩顆都改成抑制性：KC 活化比例 68%→42%，仍高於果蠅的範圍，作者據此認為 APL 正負號不是密編碼的主因（見該頁問題與限制 4b）。
 - **Minnick 2026 的主結果全在「APL 是興奮性」下算出。** 該篇所有主圖都用自動預測的正負號，只在一次探索性測試把 APL 改回抑制性；KC 編碼的校正（嗅葉增益 0.15）與學習結果都建立在這個錯誤前提上（見 [[s-minnick-2026-untrained-connectome]] 問題與限制 4h）。
 - **「壓稀疏」在庫內沒有直接證據。** 這是 Minnick 2026 與 Tomchik 2009 背景敘述中的公認說法；庫內沒有一篇直接操弄 APL 並量 KC 稀疏度的實驗（Minnick 的沉默是在錯誤正負號下做的模擬）：？待查。
+- **幼蟲的 APL 在本庫零筆，而它被點名為一條未測的路徑。** [[s-franke-2026-octopamine-tunes-dan]] 的討論節提出，章魚胺神經元對蕈狀體萼部的調節「可能經由 GABA 能的 APL 神經元」，並引連結體資料（該篇 refs 31、66）說這些章魚胺神經元與 APL 之間有直接突觸連結；**該篇沒有做任何 APL 實驗**，本頁也沒有任何一筆資料出自幼蟲。
 - **單數與複數。** 本庫 [[c-sparse-coding]] 與 Minnick 來源頁的用語表寫「一顆」，Minnick 正文是「兩顆」；以每半腦一顆讀即不衝突（※ 推論）。
 
 ## 相關
@@ -62,6 +63,6 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - 同類：[[e-dpm-neuron]]；蕈狀體：[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 概念：[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 資料：[[e-hemibrain]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
+- 來源：[[s-franke-2026-octopamine-tunes-dan]]（只提及，幼蟲）、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
 - 概念（新增）：[[c-connectome-model]]
 - 待開頁面：`e-banc`、[[e-pa-gfp]]
