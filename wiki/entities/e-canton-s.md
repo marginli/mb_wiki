@@ -1,0 +1,51 @@
+---
+title: Canton-S（實驗室野生型品系）
+created: 2026-12-03
+updated: 2026-12-03
+tags: [entity, active, cross-domain]
+confidence: medium
+---
+
+# Canton-S（實驗室野生型品系）
+
+**庫內最常見的「野生型」，十篇來源用它。** 但它在這十篇裡扮演的**不是同一個角色**，而且**沒有任何一篇給出品系編號**——所以本庫無法確認不同來源的「Canton-S」是不是同一批果蠅。
+
+**三種角色要分清楚，混在一起讀會出錯：**
+
+| 角色 | 它是什麼 | 誰這樣用 |
+|---|---|---|
+| (1) **實驗用的野生型** | 直接拿來跑行為或成像，當成「正常果蠅」的代表 | [[s-tully-1985-classical-conditioning]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-poppinga-2026-no-memory-through-metamorphosis]] |
+| (2) **做遺傳對照時的交配對象** | 把 GAL4 品系或 UAS 品系各自與 Canton-S 交配，得到只帶一半構築的雜合子對照 | [[s-felsenberg-2017-re-evaluation]]、[[s-owald-2015-mbon-activity-behavior]] |
+| (3) **轉基因所在的遺傳背景** | 構築本身另有來源，但被回交到 Canton-S 背景上 | [[s-gervasi-2010-pka-dynamics]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（**只把 X 染色體換成 Canton-S（w+）**，不是全基因體） |
+
+**角色 (2) 與 (1) 的差別很重要**：(2) 的對照組果蠅身上有一半的基因體來自 Canton-S、另一半來自 GAL4 或 UAS 品系，**它不是 Canton-S，是 Canton-S 的雜交子代**。
+
+## 庫內的用法
+
+| 來源 | 它在那篇裡是什麼 | 註記 |
+|---|---|---|
+| [[s-tully-1985-classical-conditioning]] | 實驗用野生型，論文寫作 **Canton-Special（C-S）** | **庫內唯一一篇實際量過不同野生型品系差多少的來源**：C-S 的學習分數 0.90，Berlin 只有 0.52±0.08（約為同日 C-S 的 0.58）。作者據此強調比較突變株時必須與同背景的野生型比 |
+| [[s-burke-2012-octopamine-dopamine-reward]] | 實驗用野生型，6–8 日齡混性別 | 該頁明記「**本頁未記錄它實際出現在哪些實驗裡**」 |
+| [[s-ichinose-2015-reward-recurrent-circuit]] | 實驗用野生型，論文簡寫 **CS** | ⚠️ 該篇的 CS 同時用來指條件刺激（conditioned stimulus），該頁已標出這個撞名 |
+| [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | 實驗用野生型（圖 1A 的恢復時間、各遺傳對照的交配對象） | 該篇的圖 1A 測了 214–245 隻 Canton-S 的麻醉恢復時間 |
+| [[s-poppinga-2026-no-memory-through-metamorphosis]] | 實驗用野生型（圖 1 全部） | 該篇的遺傳對照改用 *w^1118^* 交配，不是 Canton-S |
+| [[s-felsenberg-2017-re-evaluation]] | 交配對象：GAL4 與 UAS-shi^ts1^ 各自與 Canton-S 雜交得到兩組對照 | 這是庫內最標準的三組設計（GAL4 only／UAS only／兩者皆帶） |
+| [[s-owald-2015-mbon-activity-behavior]] | 交配對象，用法同上 | — |
+| [[s-gervasi-2010-pka-dynamics]] | 遺傳背景（UAS-AKAR2 與 238Y-Gal4 所在的背景） | — |
+| [[s-vogt-2014-shared-visual-olfactory-circuits]] | **只有 X 染色體**換成 Canton-S（w+） | **這是部分背景置換，不是 Canton-S 果蠅**；該頁的流程圖已標明 |
+| [[s-jones-2025-memory-transcriptome-time-course]] | **不是純 Canton-S**：院內自製的 **Canton-S／Oregon-R 混合背景**「Nijmegen wild type」 | 列在這裡是為了提醒：寫著「野生型」的那一欄，不一定是 Canton-S |
+
+> **刻意不用 Canton-S 的來源**：[[s-ofstad-2011-visual-place-learning]] 用的是 **DL 野生型**（1995 年由數十條野外單雌系雜交建立，由 Michael Dickinson 實驗室維持），該頁明寫「不是常見的 Canton-S 或 Berlin」。**庫內因此至少有三種不同的「野生型」。**
+
+## 已知的問題
+
+1. **⚠️ 庫內沒有任何一篇給出 Canton-S 的品系編號或來源實驗室。** 其他品系（R13F02、GMR71G10 等）多半附了 BDSC 編號，Canton-S 一次都沒有。**所以本庫無法確認這十篇的 Canton-S 是不是同一批果蠅**——而 [[s-tully-1985-classical-conditioning]] 自己量出來的野生型品系間差異（0.90 對 0.52）正好說明這件事為什麼重要：`？待查`。
+2. **「野生型對照」這個詞在庫內指三種不同的東西**（見上表的三種角色）。引用某篇的「野生型數值」之前，要先回該頁確認它是哪一種。
+3. **數值不可跨篇並比。** 各篇的訓練強度、裝置、日齡、禁食條件都不同；Canton-S 相同不代表基線相同。
+
+## 相關
+
+- [[e-t-maze]]、[[c-performance-index]]
+- [[s-tully-1985-classical-conditioning]]（庫內唯一量過野生型品系間差異的來源）
+- [[numbers]]
+- 待開頁面：`e-w1118`（庫內另一個常見的交配對象與背景）、`e-oregon-r`
