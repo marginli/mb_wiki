@@ -395,7 +395,7 @@ flowchart TD
 - 同庫來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]
 - 本批（2026-10-25 第二批）已開頁、與本篇相關：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[t-mbon-dan-feedback]]、[[e-shibire-ts]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mb504b]]、[[e-r58e02]]、[[e-th-gal4]]、[[e-t-maze]]
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]
-- 待開頁面：`c-cold-shock-anaesthesia`、[[c-valence-coding]]、`e-mbon-v2-cluster`
+- 待開頁面：`c-cold-shock-anaesthesia`、[[c-valence-coding]]、[[e-mbon-v2-cluster]]（2026-12-04 已開頁）
 
 ## 出處
 

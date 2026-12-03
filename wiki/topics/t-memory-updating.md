@@ -366,7 +366,7 @@ Yamada 2023 做的是二階制約（[[c-second-order-conditioning]]）：先讓�
 - [[s-matsuno-2026-age-related-memory-generalization]] — 第三種走樣：記憶內容在、指向變寬（老化相關類化）；鞏固期的 PPL1 活動升高是原因，記憶痕跡細胞上的 Dop2R 是最後一棒；讀數換成單一氣味對空氣的躲避指數才看得見
 - 主題：[[t-mbon-dan-feedback]]（教學訊號從哪條迴路來）、[[t-timing-rules]]、[[t-dopamine-to-plasticity]]
 - 概念：[[c-active-forgetting]]、[[c-connectome-model]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]、[[c-prediction-error]]
-- 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-r58e02]]、[[e-mb504b]]、[[e-t-maze]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-olfactory-arena]]、[[e-dopamine-receptor]]、[[e-ppl1-gamma1pedc]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-c739-gal4]]
+- 實體：[[e-mbon-v2-cluster]]、[[e-mbon-beta2mp]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-r58e02]]、[[e-mb504b]]、[[e-t-maze]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-olfactory-arena]]、[[e-dopamine-receptor]]、[[e-ppl1-gamma1pedc]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-c739-gal4]]
 - 矛盾與空缺：[[syn-contradictions]] 1.3（未配對的多巴胺）、1.5（R58E02 的標記範圍）、3.7（CS− 反應變大）
 - 待開頁面：`c-cold-shock-anaesthesia`、`c-parallel-memories`、`c-spontaneous-recovery`、[[e-pam-cluster]]、`e-ppl1-cluster`、`e-nitric-oxide-synthase`
 - 其他相關參考頁：[[c-presynaptic-calcium]]、[[c-spaced-training]]、[[c-feedforward-inhibition]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-pam-alpha1]]、[[e-ppl1-gamma2alpha1]]

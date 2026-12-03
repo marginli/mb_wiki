@@ -137,7 +137,7 @@ confidence: low
 - [[s-aso-2023-upwind-neurons]] — UpWiN 同時收 MBON 與大量側角輸入（連結體），先天那一側沒有功能資料
 - [[s-jovanoski-2023-reward-seeking-despite-punishment]] — 成蟲 PAM：人工活化獎賞 DAN 直接削弱先天的電擊迴避與蔗糖趨近（無須學習）；上游 1,996 顆神經元中味覺只佔極少數
 - 主題：[[t-mbon-to-action]]（MBON 下游怎麼變成動作）、[[t-mbon-dan-feedback]]（MBON-γ1pedc>α/β → PPL1-α3 的回饋）
-- 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]
+- 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-convergence-neuron]]
 - 實體：[[e-r48b04-gal4]]、[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-gcamp]]
 - 矛盾與空缺：[[syn-contradictions]]
-- 待開頁面：[[e-lateral-horn]]（2026-12-03 已開頁）、`c-convergence-neuron`、`c-innate-valence`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）、[[e-smp353-354]]（2026-12-04 已開頁）
+- 待開頁面：[[e-lateral-horn]]（2026-12-03 已開頁）、[[c-convergence-neuron]]（2026-12-04 已開頁）、`c-innate-valence`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）、[[e-smp353-354]]（2026-12-04 已開頁）

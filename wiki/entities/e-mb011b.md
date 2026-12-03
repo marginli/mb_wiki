@@ -73,4 +73,4 @@ confidence: medium
 - 概念：[[c-mb-compartment]]、[[c-valence-coding]]、[[c-appetitive-memory]]、[[c-kc-mbon-plasticity]]、[[c-performance-index]]
 - 主題：[[t-mbon-to-action]]、[[t-dopamine-to-plasticity]]、[[t-memory-updating]]
 - 來源：[[s-aso-2014-mbon-valence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-gkanias-2022-incentive-circuit]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]、[[s-handler-2019-dopamine-receptor-timing]]
-- 待開頁面：`e-mb210b`（只標 MB011B 的子集，兩篇提到但都沒有獨立結果）、`e-mb002b`、`e-mbon-beta2mp`（MBON-β′2mp 本身，四篇點名）
+- 待開頁面：`e-mb210b`（只標 MB011B 的子集，兩篇提到但都沒有獨立結果）、`e-mb002b`、[[e-mbon-beta2mp]]（2026-12-04 已開頁）

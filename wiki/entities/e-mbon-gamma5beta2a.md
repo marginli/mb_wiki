@@ -70,7 +70,7 @@ confidence: medium
 
 ## 相關
 
-- 細胞：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-pam-alpha1]]；下游：[[e-smp108]]；品系：[[e-split-gal4]]、[[e-vt1211]]、[[e-mb011b]]（標到含它在內的三型）
+- 細胞：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-beta2mp]]（同群的 M4β′，常與它一起被操作）、[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-pam-alpha1]]；下游：[[e-smp108]]；品系：[[e-split-gal4]]、[[e-vt1211]]、[[e-mb011b]]（標到含它在內的三型）
 - 概念：[[c-memory-extinction]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-second-order-conditioning]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-owald-2015-mbon-activity-behavior]]

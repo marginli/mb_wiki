@@ -101,7 +101,7 @@ confidence: medium
 | 傳遞物質 | 神經元之間傳訊用的化學物質。用乙醯膽鹼的連結是**興奮**（讓收訊細胞更容易發出訊號），用 GABA 的是**抑制**（更不容易），用麩胺酸的在果蠅「可能」是抑制（本篇引 Liu & Wilson 2013）。另有章魚胺等其他傳遞物質，本篇沒有交代它們是興奮還是抑制 |
 | 價值 | 一個氣味對動物是好是壞。天生就有的叫**先天價值**，學來的叫**習得價值** |
 | 正價值、負價值 MBON | 本篇的定義是**行為效果**，而且看兩個時刻：光一亮（細胞活動上升）時幼蟲轉彎變少和／或爬更快，**和／或**光一熄（活動下降）時幼蟲轉彎變多、爬得更慢——符合其中之一就叫正價值（推動靠近）；兩個時刻的反應**反過來**（同樣是符合其中之一即可，原文 `Avoidance-like responses are characterized by the reverse responses`）就叫負價值（推動走開）。**這不是量它對好氣味或壞氣味的自然反應** |
-| 匯聚神經元（CN） | 同時收到 MBON 與側角神經元兩邊輸入的神經元。本篇在幼蟲每側腦找到 62 型 |
+| 匯聚神經元（CN） | 同時收到 MBON 與側角神經元兩邊輸入的神經元。本篇在幼蟲每側腦找到 62 型（見 [[c-convergence-neuron]]）。**單位要留意**：本篇討論節寫的是「每半腦 62 顆神經元」、圖 3a 以「對」計，而摘要與討論另有「CN types」「10 other … CN types」的寫法；幼蟲連結體裡每個被命名的 CN 就是每側一顆，所以兩種讀法在本篇重合，本頁一律寫「型」 |
 | CsChrimson | 一種對光有反應的蛋白。用基因方法只在想操作的那一型細胞裡放進它，照紅光時就只有那一型被活化。這是本篇所有「用光活化」的做法 |
 | GtACR2、Kir2.1、TNTe | 三種讓細胞安靜下來的工具。GtACR2 照光時讓細胞當場被抑制，也就是想抑制的那一刻才抑制（論文沒有印出這一項用的光波長）；Kir2.1 是一個鉀離子通道，從幼蟲發育期起就一直讓細胞被抑制；TNTe 是破傷風毒素的一段，讓細胞無法釋放傳遞物質 |
 | PTX、MCA | 兩種藥。PTX（picrotoxin）堵住接收 GABA 與麩胺酸的那種受體，等於把抑制拿掉；MCA（mecamylamine）堵住接收乙醯膽鹼的受體，等於把興奮拿掉 |
@@ -394,6 +394,8 @@ PN42a、PN42b 只接 KC 與側角的 22 對 LHN（正文說「不顯著地接到
 | **合計 CN** | | **62** |
 
 > 14 ＋ 4 ＋ 44 ＝ 62，與討論節「每側 62 個神經元」及圖 3b 的 R:62/L:62 一致（本庫驗算）。
+>
+> ⚠️ **單篇自身用語不一致（不需裁決）：論文混用「顆／對」與「型」兩種單位。** 討論節寫 62 neurons per brain hemisphere、圖 3a 寫 167 pairs 與 22 pairs；摘要寫 multiple convergence neuron types、討論另一處寫 10 other similar, partially redundant CN types。本篇每個被命名的 CN 都是每側一顆，兩者重合，但**跨到成蟲比較時不能混用**（成蟲一型常有多顆）。見 [[c-convergence-neuron]]。
 
 ※ 推論（本庫計算）：22 型 LHN 中有 14 型（64%）直接收 MBON 輸入；167 型 MB2ON 中有 44 型（26%）也收 LHN 輸入。**論文把 (i) 寫成「some MBONs synapse directly onto some LHNs」，但在這條吸引通路上，接受蕈狀體直接輸入的 LHN 是多數，不是少數。** 這使討論節「先天與習得的表徵在某種程度上仍保持分開」的說法變弱。
 
@@ -637,7 +639,7 @@ CN-33 的品系 SS02108 每側標兩顆形態相似的神經元（CN-33 與 MB2O
 - 相關來源：[[s-aso-2014-mbon-valence]]（成蟲 MBON 價值與傳遞物質的通則、匯聚區的推測）、[[s-huang-2024-dopamine-memory-dynamics]]（成蟲：先天與習得價值在 DAN 上相加）、[[s-felsenberg-2018-memory-extinction]]（成蟲 MBON 之間的抑制）、[[s-hige-2015-heterosynaptic-plasticity]]（本篇引為 KC→MBON 壓低的依據）
 - 矛盾：無跨來源矛盾；與 Aso 2014 的「傳遞物質決定價值方向」在幼蟲不成立，屬發育階段不同，列為引用陷阱（見整合建議）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
-- 待開頁面：[[e-lateral-horn]]（2026-12-03 已開頁）、`c-convergence-neuron`（匯聚神經元）、[[c-valence-coding]]、[[c-feedforward-inhibition]]（MBON 之間的側向抑制）、[[e-catmaid]]、[[e-kir2-1]]（2026-11-21 已開頁）、`e-gtacr2`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（一齡幼蟲電顯資料）、`e-basin-neurons`、[[c-larval-chemotaxis]]（2026-12-03 已開頁）（幼蟲以轉彎導航）、`c-reverse-correlation`
+- 待開頁面：[[e-lateral-horn]]（2026-12-03 已開頁）、[[c-convergence-neuron]]（2026-12-04 已開頁）、[[c-valence-coding]]、[[c-feedforward-inhibition]]（MBON 之間的側向抑制）、[[e-catmaid]]、[[e-kir2-1]]（2026-11-21 已開頁）、`e-gtacr2`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（一齡幼蟲電顯資料）、`e-basin-neurons`、[[c-larval-chemotaxis]]（2026-12-03 已開頁）（幼蟲以轉彎導航）、`c-reverse-correlation`
 
 ## 出處
 

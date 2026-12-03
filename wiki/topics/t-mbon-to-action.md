@@ -179,7 +179,7 @@ confidence: medium
 - [[s-huang-2024-dopamine-memory-dynamics]] — MBON-α3 的長期可塑性，UpWiN 懲罰側的待測預測
 - [[s-vogt-2014-shared-visual-olfactory-circuits]] — 顏色記憶需要 γ 葉 KC 的輸出（提取時尤其明確）；本篇沒有 MBON 資料
 - 主題：[[t-innate-learned-integration]]（下游同時收先天訊號的問題）、[[t-mbon-dan-feedback]]（MBON 的另一個出口：回頭指揮 DAN）、[[t-visual-learning-circuits]]（蕈狀體以外的讀出，以及顏色記憶的動作通路空缺）
-- 概念：[[c-performance-index]]、[[c-valence-coding]]、[[c-second-order-conditioning]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-acquisition-vs-retrieval]]
-- 實體：[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma1pedc]]、[[e-hemibrain]]、[[e-tnt]]、[[e-cschrimson]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ellipsoid-body]]
+- 概念：[[c-performance-index]]、[[c-valence-coding]]、[[c-second-order-conditioning]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-acquisition-vs-retrieval]]、[[c-convergence-neuron]]
+- 實體：[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]、[[e-mbon-gamma1pedc]]、[[e-hemibrain]]、[[e-tnt]]、[[e-cschrimson]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ellipsoid-body]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5）
-- 待開頁面：`c-upwind-locomotion`、[[e-smp353-354]]（2026-12-04 已開頁）、[[e-smp108]]（2026-12-04 已開頁）、[[e-mb310c]]、`e-mb112c`、`c-convergence-neuron`
+- 待開頁面：`c-upwind-locomotion`、[[e-smp353-354]]（2026-12-04 已開頁）、[[e-smp108]]（2026-12-04 已開頁）、[[e-mb310c]]、`e-mb112c`、[[c-convergence-neuron]]（2026-12-04 已開頁）

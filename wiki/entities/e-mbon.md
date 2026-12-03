@@ -79,7 +79,8 @@ confidence: medium
 ## 相關
 
 - 細胞：[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]；結構：[[e-mushroom-body]]
-- 各型 MBON：[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-alpha2sc]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]
+- 各型 MBON：[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-alpha2sc]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]
+- 細胞體群：[[e-mbon-v2-cluster]]（V2 群五型）；幼蟲的下游條件：[[c-convergence-neuron]]
 - 工具：[[e-gcamp]]、[[e-split-gal4]]、[[e-cschrimson]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-cs-us-timing]]、[[c-larval-chemotaxis]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]、[[t-innate-learned-integration]]；矛盾：[[syn-contradictions]]

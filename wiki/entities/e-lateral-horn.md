@@ -76,4 +76,4 @@ confidence: medium
 - 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-larval-chemotaxis]]
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-larval-l1-connectome]]、[[e-hemibrain]]、[[e-mbon-alpha2sc]]
 - 來源：[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2023-upwind-neurons]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-caron-2013-random-convergence]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]
-- 待開頁面：`c-convergence-neuron`（匯聚神經元）、`c-innate-valence`、[[e-smp353-354]]（2026-12-04 已開頁）
+- 待開頁面：[[c-convergence-neuron]]（2026-12-04 已開頁）、`c-innate-valence`、[[e-smp353-354]]（2026-12-04 已開頁）

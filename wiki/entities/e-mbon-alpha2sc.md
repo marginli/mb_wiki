@@ -64,9 +64,10 @@ confidence: medium
 ## 相關
 
 - 同格 DAN：[[e-ppl1-alpha2alpha2]]；同模型的 DAN：[[e-ppl1-alpha3]]；上游回饋：[[e-mbon-gamma1pedc]]
+- 所屬細胞體群：[[e-mbon-v2-cluster]]（V2 群五型；庫內關於它的結論幾乎都在群層級）
 - 細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]
 - 品系與工具：[[e-split-gal4]]、[[e-mb099c]]、[[e-cschrimson]]、[[e-shibire-ts]]
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-whole-cell-patch-clamp]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-hige-2015-individualized-mbon-tuning]]
-- 待開頁面：`e-mbon-v2-cluster`
+- 待開頁面：`e-mbon-alpha-prime-3`、`e-mbon-alpha2p3p`（[[e-mbon-v2-cluster]]（2026-12-04 已開頁） 已於 2026-12-04 開頁）

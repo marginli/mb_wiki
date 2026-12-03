@@ -68,7 +68,7 @@
 訓練時果蠅會先後聞兩個氣味：一個配糖或電擊（受訓氣味），另一個不配（對照氣味）。學會之後，再聞受訓氣味卻沒有糖或電擊，記憶會變弱，這叫消退。另一種情況是再聞對照氣味，記憶反而被叫出來、重新穩定一次，這叫再鞏固。變弱的原因，是舊記憶被擦掉了，還是另外寫下一筆方向相反的新記憶把它蓋過去？DAN 依細胞體的位置分成兩大群，簡稱 PPL1 與 PAM：PPL1 群的活動通常代表懲罰，PAM 群通常代表獎賞。同一團隊的兩篇（Felsenberg 2017、2018）互為鏡像：獎賞記憶的消退要靠 PPL1 群（「該來的糖沒來」被當成壞事記下），懲罰記憶的消退要靠 PAM 群（「該來的電擊沒來」被當成好事記下）；後一篇（Felsenberg 2018）並看到舊的痕跡還在，新的痕跡寫在另一格。另一篇（Aso 2016）只用光叫醒單一型多巴胺神經元，發現各格改寫記憶的規則不同：有的格只記得最新的一組「氣味—結果」配對，有的格能同時記住兩組、而且不容易被抹掉。2026-12-04 收錄的 Ullah 2025 從相反的方向切進來：**不推翻任何既有記憶，而是把兩筆方向相反的記錄同時塞給果蠅**（同一個氣味先配電擊再配糖，或反過來）。前 3 小時果蠅跟著最近一次訓練走但幅度只剩一半，3 小時後兩種順序都倒向趨近；作者據此主張「競爭」與「整合」兩種說法各管一段時間。**最硬的一格是鞏固期 KCαβ 與 KCα′β′ 的雙向解離**（αβ 管 R + P 卻不管單獨獎賞，α′β′ 正好相反）；而只把兩段訓練的順序對調，提取期用到的 Kenyon 細胞也換一組（P + R 要 αβ、R + P 改要 γ）。**「抹除」與「被蓋過」在行為上分不出來，庫內兩篇直接量過神經痕跡（Felsenberg 2018、Ullah 2025），而後者的三個「痕跡不見了」全是不顯著、九格鈣成像一次跨組比較都沒做（空缺 3.53）；而且兩篇鏡像實驗消退的記憶，一個是訓練後 3 小時、一個是訓練後 30 分鐘，不是條件對齊的比較。**
 
 - 概念：[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-active-forgetting]]
-- 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-mb504b]]、[[e-r58e02]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-ricin-cs]]、[[e-ppl1-gamma1pedc]]、[[e-dtrpa1]]、[[e-vt49246-gal4]]、[[e-vt30604-gal4]]、[[e-r16a06-gal4]]
+- 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-mb504b]]、[[e-r58e02]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]（消退的兩側：嫌惡記憶的消退在 M4β′／M6，獎賞記憶的消退在 V2 群；兩頁 2026-12-04 開頁）、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-ricin-cs]]、[[e-ppl1-gamma1pedc]]、[[e-dtrpa1]]、[[e-vt49246-gal4]]、[[e-vt30604-gal4]]、[[e-r16a06-gal4]]
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-bennett-2021-rpe-model]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]
 
 ### [[t-mbon-dan-feedback]]｜輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
@@ -95,13 +95,15 @@
 
 MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠近或走開大致依傳遞物質分邊，而迎風神經元把兩型 MBON 的訊號整合成迎風移動；二選一的分數和迎風行為可以分開，所以「學到了」和「怎麼走過去」是兩件事。幼蟲的通則與成蟲不同。2026-12-03 加入的 Zimmerman 2026 再加一個維度：**同一型 MBON 讀出的是左右哪一邊**——只點亮左右一對當中的一顆，幼蟲的轉彎就有左右偏向，而價值與側別是兩件可以分開的事。
 
-- 實體：[[e-smp353-354]]、[[e-smp108]]（兩層讀出 MBON 訊號的蕈狀體外神經元，2026-12-04 開頁）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma5beta2a]]、[[e-lateral-horn]]
+- 實體：[[e-smp353-354]]、[[e-smp108]]（兩層讀出 MBON 訊號的蕈狀體外神經元，2026-12-04 開頁）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]（M4β′ 與 V2 群，2026-12-04 開頁）、[[e-lateral-horn]]
+- 概念：[[c-convergence-neuron]]（幼蟲用「同時收 MBON 與側角輸入」定義的讀出層，2026-12-04 開頁）
 - 來源：[[s-aso-2014-mbon-valence]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-tully-1985-classical-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-li-2020-mb-connectome]]、[[s-zimmerman-2026-larval-mb-laterality]]
 
 ### [[t-innate-learned-integration]]｜先天與習得的價值在哪裡整合
 
 天生的好惡與學來的好惡在哪裡加總？三篇給了三個位置：神經氈的匯聚區（解剖推測）、成蟲的多巴胺神經元（電壓成像）、幼蟲 MBON 下游的匯聚神經元（電顯追蹤）。三者不互斥，也沒有一篇在同一個實驗裡同時測過兩處。2026-12-01 加入的 Jovanoski 2023 補上多巴胺神經元這一層的反方向：**人工活化獎賞多巴胺神經元，會直接削弱果蠅對電擊的先天迴避，而且不需要經過學習**。
 
+- 概念：[[c-convergence-neuron]]（這條線的核心術語；2026-12-04 開頁，並釐清「匯聚區」與「匯聚神經元」是兩個尺度）；實體：[[e-lateral-horn]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
 
 ---
@@ -152,6 +154,9 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-r13f02]]：一段在幾乎全部 Kenyon 細胞中開啟表現的增強子片段，以 GAL4、LexA 或 split-GAL4 的一半三種形式出現在庫內四篇；三種形式標到的範圍不同
 - [[e-vt49246-gal4]]、[[e-vt30604-gal4]]、[[e-r16a06-gal4]]：分別標到 αβ、α′β′、γ 三型 Kenyon 細胞的三條驅動品系（2026-12-04 開頁）。庫內兩篇（Wang 2023、Ullah 2025）用的是同一組品系，所以兩者的結果可以並比——**這是庫內少見的條件對齊**；但三條都沒有任何一篇附上標記範圍的影像或細胞數
 - [[e-mb011b]]：標到 M4/M6 群**三型**麩胺酸 MBON（MBON-γ5β′2a、MBON-β′2mp、MBON-β′2mp_bilateral）的 split-GAL4，BDSC #68294（2026-12-04 開頁）。庫內六篇用過它，而它們給它**五種不同的名字**（三型／M4/6 群四型／兩型／MBON-γ5β′2a 一顆／MBON-β′2）；**庫內沒有一條只標 MBON-γ5β′2a 的品系**（最接近的 MB002B 強標的是 MBON-β′2mp），所以 MB011B 的效果一律是三型合起來的效果
+- [[e-mbon-beta2mp]]：MBON-β′2mp，舊名 MB-M4／M4β′（2026-12-04 開頁）。M4/M6 群裡與 [[e-mbon-gamma5beta2a]] 配成一對的那一型；庫內五篇用到它，**而只有 Felsenberg 2018 的 R39A05 這一條品系只標它一型**，其餘全是兩型或三型一起，所以多數結論只到群層級
+- [[e-mbon-v2-cluster]]：V2 群五型乙醯膽鹼 MBON，樹突都在垂直的 α／α′ 葉（2026-12-04 開頁）。庫內八篇用到，**全部是群層級**；而且「V2」這個名字在不同年代涵蓋三型或五型，舊名 MB-V2 只對到其中三型
+- [[c-convergence-neuron]]：匯聚神經元——同時收 MBON 與側角輸入的細胞（2026-12-04 開頁）。Eschbach 2021 在幼蟲造的術語，判定要兩步（兩份下游名單＋「還要收到其他同類的輸入」這個附加條件）；**本庫在成蟲頁面上借用過這個詞，而那幾篇論文沒有用它**
 - [[e-r14h06-gal4]]：另一段 KC 增強子片段，庫內三篇用它代表 KC（兩篇幼蟲、一篇成蟲）。**唯一說明它出自哪個基因的是成蟲那一篇**——它取自 *Adcy1*（即 [[e-rutabaga]]）的調控區，而三篇都沒有量它標了幾顆 KC
 - [[e-shibire-ts]]：升溫時暫時阻斷神經元輸出的工具，用來問「哪段時間需要哪群神經元」
 - [[e-ricin-cs]]：冷敏型蓖麻毒素 A 鏈，升溫時切斷核糖體的 28S rRNA，**在選定的細胞裡關掉蛋白質合成**（2026-12-04 更正：本行原寫「永久殺掉表現它的神經元」，與該頁及兩篇原文牴觸——兩篇都把它當成轉譯抑制劑，降溫即恢復）。與 shibire^ts^ 相反，它問的是「那群細胞要不要新合成蛋白質」而不是「那段時間需不需要它的輸出」，而庫內兩篇都沒有驗證過它實際把轉譯壓低了多少
