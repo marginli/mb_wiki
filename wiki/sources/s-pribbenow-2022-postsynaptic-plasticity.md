@@ -549,7 +549,7 @@ hemibrain 分析顯示，提供輸入給 M4、M6 或 α′3 MBON 的 KC 突觸�
 - 實體：[[e-mbon]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-mbon-gamma5beta2a]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-shibire-ts]]、[[e-t-maze]]、[[e-gcamp]]、[[e-cschrimson]]、[[e-vt1211]]、[[e-ok107-gal4]]、[[e-gal80ts]]
 - 矛盾與空缺：[[syn-contradictions]] 3.2（學習造成的改變在突觸前還是突觸後）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-tomchik-2009-camp-dynamics]]
-- 待開頁面：`c-postsynaptic-plasticity`（突觸後可塑性）、`e-nachr`（菸鹼型乙醯膽鹼受體與其 α 次單元）、`e-dlg`（支架蛋白 Dlg）、`c-frap`（光漂白後螢光回復）、`e-mb011b`、`e-mb027b`、[[e-r13f02]]、[[c-nonassociative-learning]]、[[c-appetitive-memory]]、[[e-hemibrain]]、`e-ttx`、`e-synaptophluorin`、[[e-apl-neuron]]、[[e-dpm-neuron]]
+- 待開頁面：`c-postsynaptic-plasticity`（突觸後可塑性）、[[e-nachr]]（菸鹼型乙醯膽鹼受體與其 α 次單元）、`e-dlg`（支架蛋白 Dlg）、`c-frap`（光漂白後螢光回復）、`e-mb011b`、`e-mb027b`、[[e-r13f02]]、[[c-nonassociative-learning]]、[[c-appetitive-memory]]、[[e-hemibrain]]、`e-ttx`、`e-synaptophluorin`、[[e-apl-neuron]]、[[e-dpm-neuron]]
 
 ## 出處
 

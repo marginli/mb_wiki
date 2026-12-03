@@ -59,4 +59,4 @@ confidence: medium
 - 概念：[[c-mb-compartment]]、[[c-us-substitution]]
 - 主題：[[t-innate-learned-integration]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 來源：[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-felsenberg-2018-memory-extinction]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-owald-2015-mbon-activity-behavior]]
-- 待開頁面：`e-r15a04-gal80`、`e-pam-cluster`
+- 待開頁面：`e-r15a04-gal80`、[[e-pam-cluster]]

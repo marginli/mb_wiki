@@ -58,6 +58,7 @@ confidence: high
 | [[s-owald-2015-mbon-activity-behavior]] | **GCaMP6m** | [[e-vt1211]] 驅動（M4β′ ＋ M6） | 雙光子 910 nm（70 fs、80 MHz）、256 × 128 像素、**11.5 Hz**、40×／0.8 NA 水鏡；量 β′ 葉的樹突與突觸前小結。基線 F 取掃描開始後 9 秒起算的 8 秒窗、反應視窗 2.5–12.5 秒；**一側半腦算一個獨立的 n** | 訓練後 CS+ 相對 CS− 的峰值差（對假訓練的百分比）。**γ 葉的訊號低於雜訊所以沒用**，全部結論來自 β′ |
 | [[s-franke-2026-octopamine-tunes-dan]] | GCaMP6m | **幼蟲**：KC（`H24-GAL4`）、pPAM 合量（`R58e02-GAL4`）、單顆 DAN（`SS01696`＝DAN-h1、`SS00864`＝i1、`MB316B`＝j1、`SS01757`＝k1）、DL1 兩顆（`MB054B`＝DAN-f1/g1） | KC 量萼部與各葉區室，DAN 量**細胞體**；離體腦浴灌章魚胺／酪胺／多巴胺 | 四顆 pPAM 對兩種胺的反應模式各不相同；DL1 兩顆被壓低（軸名為 norm. **min** ΔF/F₀）。**讀數定義為「相對基線的最大差值」再與載體對照比，誤差棒的統計量全篇未定義** |
 | [[s-zimmerman-2026-larval-mb-laterality]] | **GCaMP6m 與 syt::GCaMP6s 兩套** | **幼蟲**：GCaMP6m 在 KC（`R14H06-GAL4`）；突觸前定向的 syt::GCaMP6s 在 MBIN（`Vmat-T2A-GAL4`）與五型 MBON（split-GAL4）。兩套都共表現 `MB247-RFP` 與 `Orco-RFP` | 一齡幼蟲活體雙色體積成像；KC 量葉內軸突的整體（bulk）訊號，MBIN／MBON 逐區室畫 ROI；取刺激開始後 15 秒內的峰值，同側與對側做配對 t 檢定加 Holm 校正 | 單側燒斷觸角神經後：KC 幾乎只有同側反應；MBIN 十格的同側／對側差全部不顯著；五型 MBON 分三群（c1、a2 同側偏，m1 對側偏，i1、h1/h2 對稱）。**※ 本庫提醒：KC 用 GCaMP6m、MBIN／MBON 用 syt::GCaMP6s，而且一個量 bulk、一個量區室 ROI，所以幅度不能跨組比**（來源頁圖 2 解讀 3） |
+| [[s-yamagata-2026-nachr-dan-odor-choice]] | **GCaMP6s.brpS.mCherry 比值法** | 成蟲活體：以 `R15A04-GAL4` 表現於 PAM，GCaMP6s 融合活性區蛋白 Brp 的短版（brpS）**定位到活性區**，再除以同株表現的 mCherry 校正感測器量多寡；取 log₁₀ 比值 | 氣味反應在 β′1 與 α1 被 Dα1 敲低減弱、糖反應三格皆不顯著（N ＝ 5）。**比值法的好處是不受表現量差異影響，代價是讀數不是 ΔF/F，不能與庫內其他篇並比** |
 
 各篇的參數與數值見 [[numbers]]。
 ## 已知的問題

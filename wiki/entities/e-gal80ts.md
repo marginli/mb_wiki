@@ -66,5 +66,5 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 - 受體與基因：[[e-dopamine-receptor]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-performance-index]]
 - 來源：[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]；只用非溫度型 GAL80 者：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2014-mb-architecture]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
-- 待開頁面：`c-conditional-knockout`、`e-mb011b`、`e-nachr`、`e-dlg`
+- 待開頁面：`c-conditional-knockout`、`e-mb011b`、[[e-nachr]]、`e-dlg`
 

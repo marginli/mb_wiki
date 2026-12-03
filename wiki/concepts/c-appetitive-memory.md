@@ -50,6 +50,7 @@ confidence: medium
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 單次氣味配光的趨向制約，US 是光活化 PAM 的 β′2 與 γ4 DAN（不是糖）；測驗時把記憶放進兩種競爭：CS+ 管通 90 V 電擊，或 CS− 管鋪乾燥蔗糖 | 這份「趨向記憶」強到讓飢餓果蠅放棄現成的糖（PI 約 +0.35）、也不躲 90 V 電擊；**以真糖訓練的同一批果蠅不會如此**（面對糖時 PI 約 +0.04、面對電擊時約 −0.45）。所以「趨向記憶」的強度不是單一刻度——它在不同的競爭對手面前表現不同 |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**氣味—糖學習（果糖 2 M 或阿拉伯糖 2 M，1 或 3 循環），以及以光活化章魚胺／多巴胺神經元取代糖 | 幼蟲趨近記憶需要 pPAM 上的 Octβ3R：敲低後兩種糖的學習都落到機率水準，救援後回復；縮到單顆 DAN-h1 敲低則**只有阿拉伯糖壞、果糖不壞**。另見「章魚胺造出的趨近記憶只在 CS1 學習出現」（見 [[c-us-substitution]]） |
+| [[s-yamagata-2026-nachr-dan-odor-choice]] | 成蟲氣味—糖學習（乾燥 2 M 蔗糖紙，單循環），訓練後**立即**測驗 | **把獎賞記憶的讀數拆成四種作業結構**：二選一、單一氣味對空氣、對新氣味、相似氣味混合 | 缺損只出現在兩個氣味競爭時；**這把「獎賞記憶」這個詞底下的兩件事（記得住、選得好）分開了** |
 ## 引用時的陷阱
 
 1. **飢餓處理各篇不同，分數不宜並排。** 禁食時數：Burke 2012 為 18–20 小時；Felsenberg 2017 為 18–24 小時；Kaldun 2025 為 19–21 小時；Pribbenow 2022 為 20–24 小時；Aso 2016 方法寫 24–48 小時、圖 4 圖說寫 48 小時；Yamada 2023 為 40–48 小時。Ichinose 2015 與 Aso 2014b 改以死亡率為準：前者餓到測試時死亡 5–15%，後者約 10%（圖 7 圖說寫 28–40 小時）。Aso 2016 光活化 PAM 的實驗是否先餓過，PDF 沒有明說。
@@ -67,4 +68,4 @@ confidence: medium
 - 實體：[[e-pam-alpha1]]、[[e-mbon-alpha1]]、[[e-r58e02]]、[[e-dtrpa1]]、[[e-tnt]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-dopamine-receptor]]、[[e-dumb2]]
 - 綜述：[[syn-contradictions]]
 - 來源：見上方「庫內的用法」表；2026-11-30 新增 [[s-frances-2026-sugar-sensor-ltm]]（趨向長期記憶同樣需要腦內果糖感測器）；2026-11-30 另新增 [[s-yan-2026-pam-dpm-sleep-ltm]]；2026-12-01 新增 [[s-jovanoski-2023-reward-seeking-despite-punishment]]（以光代替糖寫下的趨向記憶壓過電擊與飢餓）
-- 待開頁面：`e-pam-cluster`、`c-sweet-vs-nutrient`
+- 待開頁面：[[e-pam-cluster]]、`c-sweet-vs-nutrient`

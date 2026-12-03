@@ -85,6 +85,7 @@ confidence: medium
 | [[s-owald-2015-mbon-activity-behavior]] | 三種記憶測驗（3 min 糖、24 h 糖、3 min 電擊）各與兩組對照比；**另把同一個指數用在沒有學習的果蠅身上**（天真氣味選擇、亮暗臂選擇） | **這是庫內多篇所引的那一條 PI 公式的出處**（[[s-pribbenow-2022-postsynaptic-plasticity]] 明寫「如 Owald et al. 2015」）。本篇示範了 PI 的一個用法：**同一個尺度上，學習造成的改變（0.4 左右）與阻斷造成的天真行為改變（最大約 0.9）可以直接比較** |
 | [[s-franke-2026-octopamine-tunes-dan]] | 幼蟲平皿二選一，1 循環或 3 循環訓練；**光遺傳實驗通常 N ＝ 20（CS1 十次、CS2 十次），其他學習實驗通常 N ＝ 15** | **庫內第一筆幼蟲的二選一偏好讀數**（庫內另一篇幼蟲來源 [[s-eschbach-2021-learned-innate-valence-integration]] 量的是轉彎角與爬行速度，不是二選一分數），與成蟲的 T 迷宮或競技場不是同一套裝置（幼蟲用爬的，不靠氣流匯流點做選擇）。該篇的逐格 N 沒有報告，只有這句概括；散點圖上看得到每一格的點數 |
 | [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | 標準 T 迷宮 LI，與庫內主流算法同型（可並比）。以訓練後的冷休克把分數拆成 ARM 與 **ASM ＝ 總記憶 − ARM**（見 [[c-arm-asm]]） | **⚠️ 庫內第一筆「指標本身是兩個組平均之差」的用法**：ASM 沒有逐群果蠅的值，所以該篇圖 3C、3M、4J、5G 的堆疊長條沒有誤差棒，而標在上面的星號檢的是**同一基因型內部**「總記憶 vs ARM」，不是基因型之間的 ASM。**另：同篇三張行為圖的對照組基線差將近一倍**（LI 約 0.45、0.42–0.53、0.78–0.83），不可跨圖並比 |
+| [[s-yamagata-2026-nachr-dan-odor-choice]] | 標準 T 迷宮糖獎賞 LI，由兩個互換組的偏好指數算出，與庫內主流算法同型。**本篇的貢獻不在算法，而在它同時跑了四種作業結構**：CS+ 對 CS−（二選一）、單一氣味對空氣（無選擇）、CS+ 對新氣味（二選一）、相似氣味混合（類化）。Dα1 敲低只在**兩個二選一**的作業裡造成缺損（0.408→0.249、0.505→0.282），在兩個無選擇作業裡測不到。**並附補充表 S1 給出無選擇作業的平均差、95% CI 與 Cohen's d** |
 ## 引用時的陷阱
 
 1. **刻度不同。** Tully 1985、Tomchik 2009、Aso 2016、Felsenberg 兩篇的值落在 −1 到 +1（Tully 1985 正文只定義 0 與 1 兩端）；Hige 2015 圖上的值在數十，上下限與換算方式都 ？待查。跨篇不要直接比數值。
@@ -117,11 +118,13 @@ confidence: medium
 
 17. **「差值型指標」不能當成每一群果蠅都有的分數。** [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] 的 ASM ＝ 總記憶的組平均 − ARM 的組平均，[[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 也是前後兩個分數之差（見陷阱 8）。**這類量沒有個別樣本，所以沒有誤差棒，也不能直接做跨組檢定**——要比較它們，必須另以自助法、或把它改寫成「處理 × 組別」的交互作用來檢驗。**庫內兩篇都沒有這樣做**，而 Hiramatsu 2026 的核心主張（某個基因只傷 ASM／只傷 ARM）正是建立在這個量上。
 
+18. **⚠️ 二選一的分數低，不等於「記得比較少」——也可能是「在競爭中選得比較差」，而標準的 T 迷宮分不開這兩件事。** [[s-yamagata-2026-nachr-dan-odor-choice]] 把同一批操作放進四種作業結構，發現 Dα1 敲低只在果蠅必須**在兩個氣味之間選**時才有缺損（CS+ 對 CS− 0.408→0.249；CS+ 對新氣味 0.505→0.282），而在「單一氣味對空氣」的追逐作業裡測不到。**庫內幾乎每一條以 PI／LI 為依據的結論，用的都是二選一的版本**，因此「某個操作損害記憶」這句話在原則上都可以改讀成「某個操作損害競爭條件下的選擇」。**要分開這兩者，唯一的辦法是補一個不需要比較的測驗。** 庫內已有四篇用「單一氣味對空氣」做過這種拆解，但各自問的問題不同：[[s-tully-1985-classical-conditioning]]（發現對照程序讓兩個氣味的躲避同等下降，而差值看不出來）、[[s-yamada-2023-second-order-conditioning]]（量一階記憶）、[[s-matsuno-2026-age-related-memory-generalization]]（把「學得少」與「學得浮濫」分開）、以及本篇（把「記得住」與「選得好」分開）。**但要用這一招否定什麼，單一氣味那一組的樣本數必須夠**：本篇四個無選擇比較裡有兩個的 95% 信賴區間寬到裝得下二選一作業的整個缺損（見該頁限制 2）。
+
 ## 相關
 
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 **28 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26**——同一類漏改在同一頁發生兩次，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
+- 來源：本頁的「庫內的用法」表共 **29 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26**——同一類漏改在同一頁發生兩次，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 

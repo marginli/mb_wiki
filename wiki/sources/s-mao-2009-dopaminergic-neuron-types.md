@@ -711,7 +711,7 @@ Huang 2024 看到 PPL1-α3、α′2α2 對「後來拿來配電擊的那個氣�
 - 來源：[[s-huang-2024-dopamine-memory-dynamics]]（同五型 PPL1 的電壓成像）、[[s-felsenberg-2017-re-evaluation]]（舊名對照）、[[s-tomchik-2009-camp-dynamics]]（同實驗室同年）、[[s-aso-2016-dan-cell-type-rules]]、[[s-hige-2015-heterosynaptic-plasticity]]
 - 矛盾：[[syn-contradictions]]（候選條目草稿：只聞氣味是否改變 PPL1 的氣味反應）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-cohn-2015-coordinated-neuromodulation]]
-- 待開頁面：[[e-ppl1-alpha3prime]]（PPL1-α′3，α′ 尖端）、`e-pam-cluster`、`e-ppl2ab`（萼部的 DAN）、`c-flp-out-clone`（單細胞選殖）、`e-tanaka-2008-mben-nomenclature`（舊名系統）
+- 待開頁面：[[e-ppl1-alpha3prime]]（PPL1-α′3，α′ 尖端）、[[e-pam-cluster]]、`e-ppl2ab`（萼部的 DAN）、`c-flp-out-clone`（單細胞選殖）、`e-tanaka-2008-mben-nomenclature`（舊名系統）
 
 ## 出處
 
