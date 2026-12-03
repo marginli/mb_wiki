@@ -26,6 +26,7 @@ confidence: high
 | GCaMP6m | Felsenberg 2017（PAM 成像）、Felsenberg 2018 | — |
 | sytGCaMP | Cohn 2015 **自製**：GCaMP6s 接在突觸小泡蛋白 synaptotagmin 1 上 | 只待在突觸前末梢，量的是末梢的鈣，不是整個細胞質的鈣（見 [[c-presynaptic-calcium]]） |
 | ER-GCaMP6-210 | Handler 2019 **自製**的轉基因果蠅（感測器設計引 de Juan-Sanz et al. 2017） | 低親和力版本（對鈣結合較弱，依來源頁說法適合內質網內的高鈣濃度），前端接一段把蛋白送進內質網的訊號序列、尾端接留在內質網的序列，所以量的是**內質網（細胞內儲存鈣的小倉庫）裡面**的鈣。**變暗＝內質網放出鈣**，方向與一般 GCaMP 相反 |
+| **GCaMP6s.brpS.mCherry** | [[s-yamagata-2026-nachr-dan-odor-choice]]（BDSC #77131）：GCaMP6s 以 Brp-short 定位到活性區，並與 mCherry 共表現做比值法 | 庫內唯一一個把 GCaMP 同時做「活性區定位」與「內建比值參照」的版本（2026-12-03 驗收輪補列） |
 | jGCaMP7f | Basnak 2025（引 Dana et al. 2019） | 庫內唯一用在中央複合體（EPG 頭向細胞）的版本；成像位置是原腦橋 |
 
 ## 庫內誰用了它
