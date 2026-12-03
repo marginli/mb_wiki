@@ -87,7 +87,7 @@
 **兩篇模型論文把同一個麻煩當成不同的東西。** 這些回饋的正負號在果蠅身上並不一致（有時同價值放大、有時反價值修正），而這對「多巴胺神經元計算預測誤差」這個理論是致命的。Gkanias 2022 把不一致當成**答案**——正負號的組合決定一顆神經元扮演什麼角色；Bennett 2021（早一年）把它當成**還缺連結**，並推出一條新連結（輸出神經元經抑制性中介神經元回饋到同價性的多巴胺神經元）——本庫在現象層面有一筆最接近的（Cohn 2015 活化 γ3 輸出神經元時同格多巴胺神經元下降），但沒有人辨識過中介神經元是誰。兩篇都沒有自己的實驗資料。
 
 - 概念：[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-connectome-model]]
-- 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-p2x2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-alpha2sc]]
+- 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-p2x2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-alpha2sc]]、[[e-smp353-354]]、[[e-smp108]]（2026-12-04 開頁：MBON-α1 的訊號離開蕈狀體之後的兩層中繼）
 - 來源：[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-li-2020-mb-connectome]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]
 
 
@@ -95,6 +95,7 @@
 
 MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠近或走開大致依傳遞物質分邊，而迎風神經元把兩型 MBON 的訊號整合成迎風移動；二選一的分數和迎風行為可以分開，所以「學到了」和「怎麼走過去」是兩件事。幼蟲的通則與成蟲不同。2026-12-03 加入的 Zimmerman 2026 再加一個維度：**同一型 MBON 讀出的是左右哪一邊**——只點亮左右一對當中的一顆，幼蟲的轉彎就有左右偏向，而價值與側別是兩件可以分開的事。
 
+- 實體：[[e-smp353-354]]、[[e-smp108]]（兩層讀出 MBON 訊號的蕈狀體外神經元，2026-12-04 開頁）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma5beta2a]]、[[e-lateral-horn]]
 - 來源：[[s-aso-2014-mbon-valence]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-tully-1985-classical-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-li-2020-mb-connectome]]、[[s-zimmerman-2026-larval-mb-laterality]]
 
 ### [[t-innate-learned-integration]]｜先天與習得的價值在哪裡整合
@@ -150,6 +151,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-dumb2]]：多巴胺受體 DopR 的無效突變，插入片段帶 UAS，所以同一個等位基因既是突變、又能被叫回來表現
 - [[e-r13f02]]：一段在幾乎全部 Kenyon 細胞中開啟表現的增強子片段，以 GAL4、LexA 或 split-GAL4 的一半三種形式出現在庫內四篇；三種形式標到的範圍不同
 - [[e-vt49246-gal4]]、[[e-vt30604-gal4]]、[[e-r16a06-gal4]]：分別標到 αβ、α′β′、γ 三型 Kenyon 細胞的三條驅動品系（2026-12-04 開頁）。庫內兩篇（Wang 2023、Ullah 2025）用的是同一組品系，所以兩者的結果可以並比——**這是庫內少見的條件對齊**；但三條都沒有任何一篇附上標記範圍的影像或細胞數
+- [[e-mb011b]]：標到 M4/M6 群**三型**麩胺酸 MBON（MBON-γ5β′2a、MBON-β′2mp、MBON-β′2mp_bilateral）的 split-GAL4，BDSC #68294（2026-12-04 開頁）。庫內六篇用過它，而它們給它**五種不同的名字**（三型／M4/6 群四型／兩型／MBON-γ5β′2a 一顆／MBON-β′2）；**庫內沒有一條只標 MBON-γ5β′2a 的品系**（最接近的 MB002B 強標的是 MBON-β′2mp），所以 MB011B 的效果一律是三型合起來的效果
 - [[e-r14h06-gal4]]：另一段 KC 增強子片段，庫內三篇用它代表 KC（兩篇幼蟲、一篇成蟲）。**唯一說明它出自哪個基因的是成蟲那一篇**——它取自 *Adcy1*（即 [[e-rutabaga]]）的調控區，而三篇都沒有量它標了幾顆 KC
 - [[e-shibire-ts]]：升溫時暫時阻斷神經元輸出的工具，用來問「哪段時間需要哪群神經元」
 - [[e-ricin-cs]]：冷敏型蓖麻毒素 A 鏈，升溫時切斷核糖體的 28S rRNA，**在選定的細胞裡關掉蛋白質合成**（2026-12-04 更正：本行原寫「永久殺掉表現它的神經元」，與該頁及兩篇原文牴觸——兩篇都把它當成轉譯抑制劑，降溫即恢復）。與 shibire^ts^ 相反，它問的是「那群細胞要不要新合成蛋白質」而不是「那段時間需不需要它的輸出」，而庫內兩篇都沒有驗證過它實際把轉譯壓低了多少

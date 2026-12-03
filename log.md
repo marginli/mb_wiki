@@ -1211,3 +1211,15 @@ fictive chemotaxis 對 fictive tropotaxis、「最多 5 個突觸」在討論節
 - **新發現的論文自身不一致 2 項**：圖 3 圖說「Inhibition of KCγ and KCα′β′」的句序與格序相反（F 是 KCα′β′、G 才是 KCγ）；圖 1D 的 `***` 對不到圖說任何一個 P 值。syn-contradictions 的 Ullah 列由 4 項改為 6 項。
 - 收錄外的兩條自查更正：index.md 把 [[e-ricin-cs]] 寫成「升溫時永久殺掉神經元」（兩篇原文都說它擋的是蛋白質合成，壬 50）；numbers.md 寫「intake 的 23 頁已更正」而 intake 當時還沒改（己 5，實為 15 頁）。
 - syn-changelog 階段二十六；規模由 167 頁改為 **170 頁**（49 來源／8 主題／32 概念／79 實體／2 綜述）。
+
+## 2026-12-04　門檻回查三頁（每日自動收錄第 3 篇：沒有論文可收）
+- **`papers/` 的待收錄清單已空**（只剩標「處理中／被擋」的 Haynes 2015，依規則自動排程不挑它），`scan.py` 異常 0、`links.py` 三項皆 0。**第 3 篇沒有論文可收**，改做 `STATE.md`「下一步」登記已久的門檻回查。
+- 重新統計全庫「待開頁面」反引號被點名的次數，再逐一回查是不是真的有兩篇以上**來源**使用，開出三頁：
+  - [[e-mb011b]]（M4/M6 群三型麩胺酸 MBON 的 split-GAL4，BDSC #68294）：**七篇來源用過或引用它**（Aso 2014b、Hige 2015b、Pribbenow 2022、Gkanias 2022、Wang 2023、Ullah 2025，加上只引用的 Handler 2019）。Hige 2015b 那一篇是回查原文 Extended Data Table 1 才確認的，該篇來源頁上沒寫品系名。
+  - [[e-smp108]]（蕈狀體外的乙醯膽鹼中繼神經元）：Yamada 2023 與 Aso 2023 兩篇。
+  - [[e-smp353-354]]（MBON 下游第一層的匯聚神經元）：同兩篇。
+- **更正一處跨頁的細胞群／子集混淆**：[[t-mbon-dan-feedback]] 兩處寫「UpWiN（即／＝SMP353/354）」，而 Aso 2023 的 UpWiN 是 11 顆、5 型，SMP353/354 只佔 4 顆、2 型；Yamada 2023 正文自己寫 SMP353/354 是 UpWiN 的子集。
+- 另把十處指向既有頁、卻還是反引號的頁名改成內部連結（`e-tnt`、`e-dtrpa1`、`e-vt1211`、`e-larval-l1-connectome`），並在 index、c-second-order-conditioning、e-mbon-alpha1、e-mbon-alpha3、e-mbon-gamma5beta2a、e-pam-cluster 補上互指。
+- **驗收輪（新代理、對照原文）提出 25 項，逐條回查後全部採納**；14 項登記為本庫更正（乙 3、丙 1、戊 5、辛 2、壬 3）。最重的三項：(1) [[e-mb011b]] 把本庫自己 2026-11-13 的回查誤掛成 Handler 2019 的論述（該篇全文沒有 MB011B）；(2) 兩個否定句被原文推翻——Wang 2023 圖 3 的品系表就寫著 MB011B 標兩型、Aso 2014b 表 2 的 MB399B 只標一型；(3) Yamada 2023 來源頁的「圖 6B 三排縱軸刻度不同、不可比高度」是誤讀，像素量得第一、三排同尺度。
+- **跨頁同步的數值更正**：圖 4C 的 SMP108 連結數 480 → **540**（480 其實是綠色的 SMP127）；圖 6B 的 SS33917 多巴胺釋放「≤0.2」→ **0.25／0.24／0.11**；圖 6 的效應器 CsChrimson → **Chrimson88-tdTomato**；圖 8G 的「非負最小平方」改標 ※ 推論（原文只寫 fitted best with weights）。`numbers.md`、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]（「一隻果蠅記一顆」原文沒有）與三個新頁都已同步。
+- syn-changelog 階段二十七；規模由 170 頁改為 **173 頁**（49 來源／8 主題／32 概念／82 實體／2 綜述）。

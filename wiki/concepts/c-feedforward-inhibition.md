@@ -50,4 +50,4 @@ confidence: low
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]、[[t-innate-learned-integration]]
 - 概念：[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-second-order-conditioning]]
 - 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-hemibrain]]、[[e-catmaid]]
-- 待開頁面：`e-mbon-beta2mp`（M4β′）、`e-smp108`、`c-convergence-neuron`
+- 待開頁面：`e-mbon-beta2mp`（M4β′）、[[e-smp108]]（2026-12-04 已開頁）、`c-convergence-neuron`

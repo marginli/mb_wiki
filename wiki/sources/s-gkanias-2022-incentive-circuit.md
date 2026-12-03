@@ -497,7 +497,7 @@ IC 共 12 顆神經元、20 條連結，全部對應到具名細胞。**作者�
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-pam-alpha1]]、[[e-mbon-alpha1]]、[[e-dopamine-receptor]]、[[e-apl-neuron]]、[[e-gcamp]]、[[e-split-gal4]]
 - 來源（對照模型，2026-12-02 新增）：[[s-jiang-2021-heterogeneous-dopamine-model]]（2021，本篇之前一年）。**本篇用來排除 RPE 的那條判準在該篇身上切不開**：該篇的主規則（式 4）兩項都帶 KC 的活動，KC 安靜時突觸完全不動（符合本篇的判準）；但它為持續學習加的式 (5) 多了一項 β·r̄^DAN^，**那就是「KC 安靜、DAN 放電 → 權重上升」**，而且引的正是本篇也會用到的 [[s-cohn-2015-coordinated-neuromodulation]]。見 [[c-prediction-error]] 陷阱 14
 - 矛盾與未解問題：[[syn-contradictions]] 3.36（同一顆 PPL1-γ2α′1 的兩個軸突終端是不是兩個獨立的功能單位）、3.37（「KC 安靜時突觸也會改變」在果蠅身上沒有被直接量過，而 DPR 與 RPE 的分界完全靠它）
-- 待開頁面：`c-dopaminergic-plasticity-rule`（本篇的 DPR 本身）、`c-winner-take-all`、`c-exploration-exploitation`、`e-mbon-alpha-prime-1`、`e-mbon-beta2beta2a`、`e-pam-beta-prime-2a`、`e-pam-beta2beta2a`、`e-pam-gamma4`、`e-mb296b`、`e-mb011b`、`e-mb399b`、`e-mb298b`、`e-mb077b`、`e-mb050b`、`e-mb109b`、`e-mb301b`、`e-mb312b`、`e-mb320c`、`e-virtual-fly-brain`、`e-incentive-circuit-code`
+- 待開頁面：`c-dopaminergic-plasticity-rule`（本篇的 DPR 本身）、`c-winner-take-all`、`c-exploration-exploitation`、`e-mbon-alpha-prime-1`、`e-mbon-beta2beta2a`、`e-pam-beta-prime-2a`、`e-pam-beta2beta2a`、`e-pam-gamma4`、`e-mb296b`、[[e-mb011b]]（2026-12-04 已開頁）、`e-mb399b`、`e-mb298b`、`e-mb077b`、`e-mb050b`、`e-mb109b`、`e-mb301b`、`e-mb312b`、`e-mb320c`、`e-virtual-fly-brain`、`e-incentive-circuit-code`
 
 ## 出處
 

@@ -236,7 +236,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 | M4β′／M6 → γ5 PAM（Felsenberg 2018） | M6 同格、M4β′ 跨格（※ 推論） | 本頁各篇未提供 | 約 +1.75，5 個腦；γ4 無顯著反應 | 關兩顆 MBON 削弱消退，但 CS− 組結果反常 | 想量但量不到（DAN 自發起伏） |
 | MBON-γ1pedc>α/β（MVP2）→ PPL1-α3、PPL1-α′2α2（Huang 2024） | 跨格（γ1pedc → α 葉） | 依連結體（hemibrain），本篇自己沒有做解剖 | 沒有做 | 訓練時光活化 MBON-γ1pedc>α/β：5 分鐘記憶正常、3 小時記憶消失（每組 12 隻） | **有**：電壓成像量到訓練後 PPL1-α3 對 CS+ 由降轉升；破傷風毒素阻斷 MBON-γ1pedc>α/β 後這個改變消失（每組 12 隻）；PPL1-α3 降低 GABA-A 受體後先天氣味反應被破壞 |
 | MBON-α1 →（SMP353／SMP354）→ SMP108 → γ4、γ5、β′2 等格的 PAM（Yamada 2023） | 跨格，隔兩個中間神經元 | 依連結體（hemibrain 右半腦）；SMP108 軸突的膽鹼乙醯轉移酶染色呈陽性，中間兩層的傳遞物質其餘為演算法預測 | 離體腦中光活化 SMP108 或 SMP353/354，以多巴胺感測器看到 β′2、γ4、γ5 有釋放（N ＝ 8–12，方法寫 4–6） | 破傷風毒素阻斷 SMP108，二階記憶由約 0.53 降到 0.35、由約 0.60 降到 0.33，一階記憶不受影響（N ＝ 10–12） | **部分**：活體記錄到 SMP108 在一階制約後對 S1 的放電由約 2 下增至約 10 下、並隨配對關係更新（6 顆細胞）；但沒有量到 MBON-α1 推動 SMP353/354 或 SMP108 |
-| MBON-α1（抑制）、MBON-α3（興奮）→ UpWiN（＝SMP353/354）→ SMP108（Aso 2023） | MBON 的下游一層，**不是 MBON→DAN** | 依連結體（hemibrain 右半腦）：SMP354 收 MBON-α1 的 268 個、MBON-α3 的 319 個突觸；11 顆 UpWiN 全部輸出到 SMP108（共 882 個） | 離體鈣成像：活化 MBON-α3 峰值約 0.43 ΔF/F（n ＝ 5）、活化 MBON-α1 看不到下降（n ＝ 11）、兩者同時約 0.04（n ＝ 7）；**圖說沒有統計檢定** | 破傷風毒素阻斷 UpWiN，記憶驅動的迎風由約 0.17 減到約 0.12；只在測驗時阻斷，二選一分數由約 0.32–0.43 降到約 0.12。沒有測對 DAN 的影響 | 沒有量 DAN。活體全細胞記錄量到 MBON 推動它的下游第一層：MBON-α3 興奮 UpWiN（11 顆中 3 顆）、MBON-α1 抑制（17 顆中 4 顆）；獎賞訓練後 UpWiN 對 CS+ 的去極化由約 0.6 升到約 3.7 mV（6 顆） |
+| MBON-α1（抑制）、MBON-α3（興奮）→ UpWiN（11 顆、5 型，含 [[e-smp353-354]] 4 顆）→ SMP108（Aso 2023） | MBON 的下游一層，**不是 MBON→DAN** | 依連結體（hemibrain 右半腦）：SMP354 收 MBON-α1 的 268 個、MBON-α3 的 319 個突觸；11 顆 UpWiN 全部輸出到 SMP108（共 882 個） | 離體鈣成像：活化 MBON-α3 峰值約 0.43 ΔF/F（n ＝ 5）、活化 MBON-α1 看不到下降（n ＝ 11）、兩者同時約 0.04（n ＝ 7）；**圖說沒有統計檢定** | 破傷風毒素阻斷 UpWiN，記憶驅動的迎風由約 0.17 減到約 0.12；只在測驗時阻斷，二選一分數由約 0.32–0.43 降到約 0.12。沒有測對 DAN 的影響 | 沒有量 DAN。活體全細胞記錄量到 MBON 推動它的下游第一層：MBON-α3 興奮 UpWiN（11 顆中 3 顆）、MBON-α1 抑制（17 顆中 4 顆）；獎賞訓練後 UpWiN 對 CS+ 的去極化由約 0.6 升到約 3.7 mV（6 顆） |
 | 幼蟲 MBON 的下游（CN／MB2ON）→ 調控神經元（Eschbach 2021，幼蟲） | MBON 下游一層 | 電顯全追蹤：167 型 MB2ON 中 40 型直接、58 型經一層；62 型匯聚神經元中 18 型直接 | 本篇未做 | 本篇未做（前作 Eschbach 2020 顯示 CN-33 配氣味可形成記憶） | 沒有量 |
 
 表中最後兩列（Aso 2023 的 UpWiN、Eschbach 2021 的幼蟲）不是 MBON 直接接到 DAN 的連結，所以不算在開頭說的八條之內。
@@ -352,7 +352,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-felsenberg-2018-memory-extinction]]：嫌惡記憶消退由 M4β′／M6 → γ5 PAM 提供獎賞型教學訊號，新舊記憶在 M6 相抵；活體成像量到網路被學習調歪，回饋那一環在活體量不到
 - [[s-huang-2024-dopamine-memory-dynamics]]：MBON-γ1pedc>α/β（MVP2）抑制 PPL1-α3；短期記憶讓這條抑制放鬆，PPL1-α3 才對 CS+ 放電，閘控 α3 的長期改變；活體電壓成像與行為
 - [[s-yamada-2023-second-order-conditioning]]：二階制約；α1 的一階記憶經 SMP353/354 與 SMP108 兩層興奮性中間神經元，去活化別格的獎賞型 DAN；連結體、離體多巴胺成像、活體電生理與行為阻斷俱全，獨缺「MBON-α1 推動中間神經元」這一環
-- [[s-aso-2023-upwind-neurons]]：MBON-α1（抑制）與 MBON-α3（興奮）匯聚到迎風神經元 UpWiN（即 SMP353/354）；獎賞訓練後 UpWiN 對 CS+ 的反應增強；UpWiN 全部輸出到 SMP108，再經它間接連到 DAN（引 Yamada 2023）
+- [[s-aso-2023-upwind-neurons]]：MBON-α1（抑制）與 MBON-α3（興奮）匯聚到迎風神經元 UpWiN（11 顆、5 型，其中 [[e-smp353-354]] 佔 4 顆；[[s-yamada-2023-second-order-conditioning]] 稱的「SMP353/354」是這一群的子集，不是全部）；獎賞訓練後 UpWiN 對 CS+ 的反應增強；UpWiN 全部輸出到 SMP108，再經它間接連到 DAN（引 Yamada 2023）
 - [[s-eschbach-2021-learned-innate-valence-integration]]：幼蟲；MBON 下游 167 型中約六成直接或經一層回到調控神經元，回饋的起點在 MBON 下游；只有解剖與前作的行為證據
 - [[s-li-2020-mb-connectome]]：成蟲連結體的普查——99/150 PAM ＋ 5/5 PPL1 收到直接 MBON 輸入，19/20 典型與 12/14 非典型 MBON 會接到 DAN，分同格／跨格／兩者三種模式；`※ 推論`約 50 顆 PAM 完全不收直接回饋；α1 那句「唯一」的主詞是**區室**不是 MBON 型。只有解剖，沒有功能
 - [[s-wang-2023-forgotten-memory-retrieval]]：同格 DAN 管提取——輕度再訓練時阻斷 PPL1-α3，已遺忘的記憶分數反而高於對照；它提出的 MBON-α3 → PPL1-α3 正回饋只是推測，本庫既有資料不支持該方向
@@ -373,5 +373,5 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - 概念：[[c-connectome-model]]、[[c-active-forgetting]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34）；數字：[[numbers]]
-- 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、[[e-lateral-horn]]（2026-12-03 已開頁）
+- 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、[[e-smp108]]（2026-12-04 已開頁）、`e-upwind-neurons`、[[e-lateral-horn]]（2026-12-03 已開頁）
 - 其他相關參考頁：[[e-mbon-gamma4]]、[[e-th-gal4]]、[[e-vt1211]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-appetitive-memory]]

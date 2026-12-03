@@ -28,7 +28,7 @@ confidence: medium
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
 | [[s-aso-2014-mbon-valence]] | 逐型阻斷 MBON，測 2 小時氣味—糖、顏色—糖與氣味—酒精三種獎賞記憶 | 需要很多型（氣味配糖 8 條品系、顏色配糖 5 條、酒精 8 條）；三種都需要 M4/M6 麩胺酸 MBON。作者稱「嫌惡集中、獎賞分散」，但篩檢流程不對稱，證據中等 |
-| [[s-burke-2012-octopamine-dopamine-reward]] | 以 [[e-shibire-ts]] 阻斷、`e-dtrpa1` 活化章魚胺神經元，對照蔗糖與「甜而無熱量」的阿拉伯糖 | 章魚胺只負責糖的甜味那一份，且在 PAM 多巴胺神經元的上游；活化章魚胺造的記憶撐不過 3 小時，活化 PAM 則在無章魚胺的突變株照樣成形 |
+| [[s-burke-2012-octopamine-dopamine-reward]] | 以 [[e-shibire-ts]] 阻斷、[[e-dtrpa1]] 活化章魚胺神經元，對照蔗糖與「甜而無熱量」的阿拉伯糖 | 章魚胺只負責糖的甜味那一份，且在 PAM 多巴胺神經元的上游；活化章魚胺造的記憶撐不過 3 小時，活化 PAM 則在無章魚胺的突變株照樣成形 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 一次糖訓練後，分階段阻斷 α/β KC、[[e-mbon-alpha1]]、[[e-pam-alpha1]] | 三者在訓練時與訓練後 1 小時內都必要，只影響 24 小時記憶、不影響 5 分鐘記憶；作者提出 PAM-α1→KC→MBON-α1→PAM-α1 迴圈 |
 | [[s-aso-2016-dan-cell-type-rules]] | 以光活化單型 PAM（α1、β1/β2、γ5/β′2a）代替糖，比較六項學習性質 | PAM-α1 學得慢、記得穩，連學兩組氣味都記得；α1、β1/β2 的記憶一天後仍留一部分 |
 | [[s-handler-2019-dopamine-receptor-timing]] | 以光活化 PAM 配蘋果醋氣味，量迎風距離 | 一次配對即可改變追氣味的程度，方向與懲罰 DAN 相反；順序對調（DAN 在前）時方向也翻過來 |
@@ -37,7 +37,7 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 在無多巴胺的 TH 突變果蠅活化懲罰型 PPL1-γ1pedc | 果蠅反而學會喜歡該氣味（價性反轉）；據此找到共同傳遞物一氧化氮 |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 在 M4/6 降低乙醯膽鹼受體次單元，對照糖與電擊記憶 | 降 α5 時立即記憶就學不起來，降 α2、α1 或 Dlg 時 3 小時記憶消失；同樣處理對電擊記憶幾乎無影響 |
 | [[s-yamada-2023-second-order-conditioning]] | 以糖或光活化 PAM-α1 寫一階記憶，再做二階制約 | α1 的一階記憶經 SMP353/354、SMP108 活化別格的獎賞 DAN，教出二階記憶（見 [[c-second-order-conditioning]]） |
-| [[s-aso-2023-upwind-neurons]] | 在四個區室分別以光寫入獎賞記憶，並以糖訓練、`e-tnt` 阻斷 UpWiN | 四組 PI 都顯著，只有 α1 與 β1β2 兩組會迎風走向氣味 |
+| [[s-aso-2023-upwind-neurons]] | 在四個區室分別以光寫入獎賞記憶，並以糖訓練、[[e-tnt]] 阻斷 UpWiN | 四組 PI 都顯著，只有 α1 與 β1β2 兩組會迎風走向氣味 |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 在各葉條件式剔除 Dop1R2，測糖記憶 0、2、24 小時 | 立即記憶不受影響；2 小時起 α/β、α′/β′ 剔除組下降，γ 不受影響。2 小時獎賞記憶剩 53–59%，嫌惡剩 15–21%（本庫由圖判讀計算，論文未檢定兩者差異） |
 | [[s-tumkaya-2025-synthetic-memory-inception]] | 紅光活化嗅覺受體神經元當氣味，藍光活化 PAM（R58E02-LexA）當獎賞 | 全人工獎賞記憶在兩台裝置都成立：ΔPI +0.50（MOT）、+0.38（WALISAR） |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | 把 CS 換成**顏色**（不是氣味），用同樣的 2 M 蔗糖獎賞；以 [[e-shibire-ts]] 阻斷、[[e-dtrpa1]] 活化，並測 DopR 突變與救援（[[e-dumb2]]） | 欲求**顏色**記憶需要 PAM 群（殘存約 44%）、KC 的 γ 葉（MB009B 殘存約 34%）、KC 中的 DopR；熱活化 PAM 足以造出它。章魚胺／酪胺神經元（TDC2）無影響——**但本篇用的是有熱量的蔗糖**，依 [[s-burke-2012-octopamine-dopamine-reward]] 章魚胺只傳遞甜味那一份，所以這個陰性結果不能推廣到無熱量的糖 |

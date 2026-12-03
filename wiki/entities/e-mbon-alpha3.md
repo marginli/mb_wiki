@@ -17,7 +17,7 @@ confidence: medium
 - **DAN、PPL1**：多巴胺神經元（dopaminergic neuron）送出代表懲罰或獎賞的多巴胺；PPL1 群多傳遞懲罰。PPL1-α3 是送多巴胺進 α3 的那一型（[[e-ppl1-alpha3]]）。
 - **CS+／CS−、bias**：訓練時配了電擊的氣味（CS+）與沒配的對照氣味（CS−）。Huang 2024 的 bias＝（CS+ 引起的放電改變 − CS− 引起的放電改變）減去訓練前的同一值，單位每秒放電次數。
 - **驅動品系**：讓外加基因只在選定神經元表現的果蠅品系；split-GAL4 把 GAL4 拆成兩半，兩半都在的細胞才有作用（[[e-split-gal4]]）。「弱標」＝也標到另一型，但表現量低。
-- **工具**：CsChrimson／Chrimson88 照紅光讓神經元放電（[[e-cschrimson]]）；shibire^ts1（shi）升溫時暫時關掉神經元的輸出（[[e-shibire-ts]]）；TnT（破傷風毒素輕鏈）讓神經元從發育期起就無法釋放傳遞物質（`e-tnt`）；電壓成像＝用會隨膜電壓變亮變暗的螢光蛋白（Huang 2024 用 pAce）、每秒拍 1,000 張，看每一次放電。
+- **工具**：CsChrimson／Chrimson88 照紅光讓神經元放電（[[e-cschrimson]]）；shibire^ts1（shi）升溫時暫時關掉神經元的輸出（[[e-shibire-ts]]）；TnT（破傷風毒素輕鏈）讓神經元從發育期起就無法釋放傳遞物質（[[e-tnt]]）；電壓成像＝用會隨膜電壓變亮變暗的螢光蛋白（Huang 2024 用 pAce）、每秒拍 1,000 張，看每一次放電。
 - **連結體、hemibrain**：用電子顯微鏡重建的神經接線圖；hemibrain 是其中一份（[[e-hemibrain]]），只涵蓋半邊中央腦。
 - **UpWiN**：Aso 2023 命名的一群「迎風神經元」，活化時果蠅轉向上風。
 - **標記**：※ 推論＝本庫推得、原文沒明說；？待查＝要靠其他資料確認；「從圖判讀」＝從圖上估讀的值；「該頁」指表格同一列的來源頁。
@@ -62,8 +62,8 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 ## 相關
 
 - 同格 DAN：[[e-ppl1-alpha3]]；末梢交會的另一型：[[e-mbon-alpha1]]；上游回饋：[[e-mbon-gamma1pedc]]；同模型：[[e-mbon-alpha2sc]]
-- 細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]
-- 品系與工具：[[e-split-gal4]]、`e-tnt`、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-hemibrain]]
+- 細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]；下游：[[e-smp353-354]]（SMP354 收它 319 個突觸）
+- 品系與工具：[[e-split-gal4]]、[[e-tnt]]、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-hemibrain]]
 - 概念：[[c-memory-consolidation]]、[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-valence-coding]]、[[c-memory-extinction]]
 - 主題：[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-innate-learned-integration]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]

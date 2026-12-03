@@ -18,7 +18,7 @@ confidence: medium
 - **STM、LTM**：短期記憶（Ichinose 2015 指訓練後 5 分鐘測得）與長期記憶（指 24 小時後測得）。
 - **LI、PI**：行為分數，一群果蠅在兩種氣味間選擇換算成的一個數，0＝沒有偏好（見 [[c-performance-index]]）。
 - **驅動品系**：讓外加基因只在選定神經元表現的果蠅品系；split-GAL4 把 GAL4 拆成兩半，兩半都在的細胞才有作用（[[e-split-gal4]]）。基因型「X/+」是只帶一個品系的對照組。
-- **工具**：CsChrimson 照紅光讓神經元放電（[[e-cschrimson]]）；dTrpA1 遇熱讓神經元放電（`e-dtrpa1`）；shibire^ts1（shi）升溫時暫時關掉神經元的輸出（[[e-shibire-ts]]）；GRASP 檢驗兩顆細胞的膜是否緊貼（[[e-grasp]]）；全細胞記錄＝把玻璃電極接上細胞、直接量電位（[[c-whole-cell-patch-clamp]]）。
+- **工具**：CsChrimson 照紅光讓神經元放電（[[e-cschrimson]]）；dTrpA1 遇熱讓神經元放電（[[e-dtrpa1]]）；shibire^ts1（shi）升溫時暫時關掉神經元的輸出（[[e-shibire-ts]]）；GRASP 檢驗兩顆細胞的膜是否緊貼（[[e-grasp]]）；全細胞記錄＝把玻璃電極接上細胞、直接量電位（[[c-whole-cell-patch-clamp]]）。
 - **連結體、hemibrain**：用電子顯微鏡重建的神經接線圖；hemibrain 是其中一份（[[e-hemibrain]]），只涵蓋半邊中央腦。「兩跳」＝中間隔兩個神經元的路徑。
 - **UpWiN**：Aso 2023 命名的一群「迎風神經元」，活化時果蠅轉向上風。
 - **標記**：※ 推論＝本庫推得、原文沒明說；？待查＝要靠其他資料確認；「從圖判讀」＝從圖上估讀的值；「該頁」指表格同一列的來源頁。
@@ -63,8 +63,8 @@ Aso 2016 與 Kaldun 2025 只在討論或引言引用 Ichinose 2015 的迴圈，�
 
 ## 相關
 
-- 同格 DAN：[[e-pam-alpha1]]；末梢交會的另一型：[[e-mbon-alpha3]]；細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]
-- 品系與工具：[[e-split-gal4]]、[[e-shibire-ts]]、`e-dtrpa1`、[[e-cschrimson]]、[[e-grasp]]、[[e-hemibrain]]
+- 同格 DAN：[[e-pam-alpha1]]；末梢交會的另一型：[[e-mbon-alpha3]]；下游兩層：[[e-smp353-354]] → [[e-smp108]]；細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]
+- 品系與工具：[[e-split-gal4]]、[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-cschrimson]]、[[e-grasp]]、[[e-hemibrain]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-valence-coding]]、[[c-kc-mbon-plasticity]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]；矛盾與未解：[[syn-contradictions]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-li-2020-mb-connectome]]（「唯一」的正確措辭與 α1 區室的亞型結構）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-hige-2015-individualized-mbon-tuning]]

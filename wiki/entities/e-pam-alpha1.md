@@ -65,7 +65,7 @@ confidence: medium
 ## 相關
 
 - 細胞群：[[e-dopaminergic-neuron]]；同格輸出：[[e-mbon-alpha1]]、[[e-mbon]]；其他型：[[e-ppl1-gamma1pedc]]
-- 品系：[[e-split-gal4]]、[[e-r58e02]]；工具：[[e-shibire-ts]]、[[e-cschrimson]]、`e-tnt`
+- 品系：[[e-split-gal4]]、[[e-r58e02]]；工具：[[e-shibire-ts]]、[[e-cschrimson]]、[[e-tnt]]
 - 概念：[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-appetitive-memory]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]
 - 來源：[[s-aso-2014-mb-architecture]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]

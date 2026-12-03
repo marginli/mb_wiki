@@ -54,6 +54,7 @@ confidence: medium
 - [[e-dopaminergic-neuron]]、[[e-pam-alpha1]]、[[e-r58e02]]、[[e-r48b04-gal4]]、[[e-th-gal4]]（只標到約八分之一的 PAM）、[[e-kenyon-cell]]、[[e-mbon]]
 - [[c-mb-compartment]]（PAM 亞型以區室為單位組織）、[[c-appetitive-memory]]、[[c-valence-coding]]、[[c-prediction-error]]
 - [[e-nachr]]（PAM 身上接收 KC 膽鹼訊號的受體）
+- [[e-smp108]]（蕈狀體外、與獎賞 PAM 連結最多的乙醯膽鹼中繼神經元）、[[e-smp353-354]]
 - [[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]
 - [[numbers]]
 - 待開頁面：`e-r15a04-gal4`、`e-0273-gal4`、`e-pam-beta-prime-2a`、`e-pam-gamma5`

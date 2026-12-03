@@ -70,6 +70,6 @@ confidence: medium
 
 - 主題：[[t-innate-learned-integration]]、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-appetitive-memory]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-feedforward-inhibition]]、[[c-cs-us-timing]]
-- 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、`e-vt1211`
+- 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-vt1211]]
 - 來源：[[s-hige-2015-individualized-mbon-tuning]]（以氣味在族群編碼空間中的距離逼近價性，與以行為判定不同）、[[s-owald-2015-mbon-activity-behavior]]（以阻斷與活化的相反方向逼近價性，並提出「淨零」模型）
 - 綜述：[[syn-contradictions]]

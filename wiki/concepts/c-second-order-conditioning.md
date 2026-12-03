@@ -56,6 +56,6 @@ Yamada 2023 的協定：S1（MCH）配糖 5 分鐘；一天後做五回合「S2+
 
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-dopamine-to-plasticity]]
 - 概念：[[c-us-substitution]]、[[c-prediction-error]]、[[c-appetitive-memory]]、[[c-feedforward-inhibition]]、[[c-nonassociative-learning]]、[[c-memory-extinction]]
-- 實體：[[e-mbon-alpha1]]、[[e-pam-alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-hemibrain]]、`e-tnt`、[[e-olfactory-arena]]
+- 實體：[[e-mbon-alpha1]]、[[e-pam-alpha1]]、[[e-mbon-gamma5beta2a]]、[[e-smp353-354]]、[[e-smp108]]（教學訊號的兩層中繼）、[[e-hemibrain]]、[[e-tnt]]、[[e-olfactory-arena]]
 - 綜述：[[syn-contradictions]]（第二節 Yamada 2023 的單篇不一致）
-- 待開頁面：`e-smp108`、`e-smp353-354`、`c-sensory-preconditioning`
+- 待開頁面：[[e-smp108]]（2026-12-04 已開頁）、[[e-smp353-354]]（2026-12-04 已開頁）、`c-sensory-preconditioning`
