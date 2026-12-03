@@ -64,11 +64,13 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-jiang-2021-heterogeneous-dopamine-model]] | **不量測任何部位——純模型。** 只保留三項架構特徵：KC→MBON 的連接、MBON 與 DAN 的區室化（20 格）、輸出迴路有遞迴（MBON、DAN 與 60 顆回饋神經元共 100 顆全連接） | 無空間解析度。**本篇刻意不使用任何連結體**（見 [[c-connectome-model]] 陷阱 7）；區室數在 S5 Fig 中被當成自變數掃過 1、2、4、10、20 |
 | [[s-caron-2013-random-convergence]] | 在活體腦（離體）上逐顆光標記 KC、逐爪電穿染料逆向追蹤到觸角葉 | **萼部的輸入沒有可辨識的組織。** 683 條輸入連到 51 個嗅小球中的 49 個；分布不均勻（DA1、DC3 各 5.1%），但在這個不均勻之上看不出搭配偏好。**另有 11 條來自感溫假小球、18 條來自未辨識腦區**——同一顆 KC 可以同時收到食物氣味、費洛蒙與溫度的輸入。庫內處理「非嗅覺訊息進入蕈狀體」的來源只有這一筆與 [[s-ganguly-2024-visual-inputs-to-kc]]（視覺） |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**蕈狀體：萼部與葉的各區室（圖 2A 的示意圖把幼蟲蕈狀體標成 a–k 十一格，與成蟲的 15 格是兩套命名） | 光學成像（離體腦，GCaMP6m 與 Epac1-camps）；行為實驗不涉及空間解析 |
+| [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲**蕈狀體，而且是**左右兩個一起看**：KC 軸突的整體鈣、11 個區室裡 MBIN 末梢的鈣、五型 MBON 的突觸前鈣。圖 2B 是本庫目前唯一一張標出 11 格解剖位置與縮寫的幼蟲蕈狀體示意圖（UVL／IVL／LVL／LA 屬垂直葉，UT／IT／LT／SHA 屬內側葉，LP／IP 屬柄部，CA 為萼部） | 旋轉盤共軛焦，40×／1.15 水鏡，約 18 ± 4 層、間距 1.5 µm、0.9 ± 0.2 Hz；區室由 `MB247-RFP` 的共表現界定。**IT 與 LT 兩格在記錄中分不開，被合併成一欄** |
 ## 已知的問題
 
 - **各篇量的部位幾乎不重疊。** Tomchik 量 α、α′ 葉與萼部；Hige 量 γ1pedc 與 α2；Handler 量 γ4/γ5；Cohn 量 γ2–γ5；Ichinose 操作 α1；Felsenberg 兩篇操作 α/α′ 葉的 V2、γ2α′1、γ1pedc、β′2、γ5；Huang 2024 量 PPL1 支配的 γ1pedc、γ2α′1、α′2α2、α3、α′3，沒有量 PAM 支配的區室。把各篇的結論接在一起時，等於假設不同葉、不同區室遵守同樣的規則，而 Hige 2015 自己就發現 γ1 與 α2 的誘發門檻（要多少「氣味＋多巴胺」的配對才會讓突觸變弱）不同。
 - **Tomchik 2009 的空間解析度只到葉。** 它看到 cAMP 的協同（乙醯膽鹼與多巴胺一起給時，cAMP 上升比兩者分開給的總和還大）出現在葉部，但無法回答協同是否只出現在收到多巴胺的那一個區室（該來源頁「未來」一節）。
-- **幼蟲的蕈狀體不照成蟲的分法。** [[s-eschbach-2021-learned-innate-valence-integration]] 用的是萼、柄、側附區、垂直葉、垂直葉上段、內側葉這一套幼蟲區室，與成蟲 γ、α′/β′、α/β 三條葉的 15 格不對應；幼蟲 MBON 只有 24 型。引用幼蟲的結果時要註明是哪一套座標。
+- **幼蟲的蕈狀體不照成蟲的分法，而且幼蟲自己也有兩套名字。** [[s-eschbach-2021-learned-innate-valence-integration]] 用的是萼、柄、側附區、垂直葉、垂直葉上段、內側葉這一套幼蟲區室，與成蟲 γ、α′/β′、α/β 三條葉的 15 格不對應；幼蟲 MBON 只有 24 型。引用幼蟲的結果時要註明是哪一套座標。**更麻煩的是，兩篇幼蟲來源用的是兩套不同的 11 格命名**：[[s-franke-2026-octopamine-tunes-dan]] 用字母 a–k，[[s-zimmerman-2026-larval-mb-laterality]] 用解剖縮寫（CA、IP、LP、LA、UVL、IVL、LVL、SHA、IT、LT、UT）。**沒有任何一篇把兩套逐格對照過**；本庫目前只能從 Zimmerman 2026 的圖 3B 讀出五型 MBON 的樹突落在哪一格（a2 在 CA、c1 在 LP、i1 在 UT、h1/h2 在 SHA，m1 跨 IVL／LVL／LA 三格）。
+- **幼蟲蕈狀體有幾顆 KC，本庫有兩個數字，而差別在一個限定詞。** 約 **70 顆「成熟」** KC（[[s-aso-2023-upwind-neurons]]）對約 **100 顆** KC（[[s-zimmerman-2026-larval-mb-laterality]]），兩筆都標「引 Eichler 2017」。**不是矛盾，是定義不同**（2026-12-03 回查兩篇原文確認 Aso 2023 寫的是 mature KCs）；Eichler 2017 不在本庫，總數與成熟數各多少 ？待查。見 [[e-larval-l1-connectome]] 陷阱 2。
 - **光學顯微鏡層級的「相鄰」不等於相連。** [[s-aso-2014-mb-architecture]] 自陳它給的是 potential connections：兩條纖維落在同一塊 3.8 µm 立方體內就算共存，而 3.8 µm 比一個突觸大兩個數量級。
 - **「蕈狀體是嗅覺的」這個簡寫在庫內已經不成立，但程度有限。** [[s-vogt-2014-shared-visual-olfactory-circuits]] 顯示顏色記憶需要 γ 葉 KC 的輸出，[[s-ganguly-2024-visual-inputs-to-kc]] 在連結體裡找出視覺訊息進萼部的路；而 [[s-ofstad-2011-visual-place-learning]] 顯示視覺**位置**學習完全不需要蕈狀體，並以「果蠅的蕈狀體輸入以嗅覺為主」來解釋這一點。三者是否相容是本庫的待裁決矛盾 1.13（見 [[syn-contradictions]]）；在裁決之前，**不要把任何一篇的視覺結論推廣成「蕈狀體（不）做視覺學習」**。
 - ⚠️ **Handler 2019 方法中區室的近端／遠端標示自相矛盾**：同一段先說「近端的 γ2/γ3」，三行後又說「遠端（γ2/γ3）與近端（γ4/γ5）」（單篇不一致，見該來源頁 3.5 節）。近、遠是相對於什麼，原文也沒說；哪一組在近端，本頁不補。
@@ -76,6 +78,6 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 ## 相關
 
 - 細胞：[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-ellipsoid-body]]（庫內唯一一個「不經過蕈狀體的學習」的腦區）
-- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]
+- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-larval-chemotaxis]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]

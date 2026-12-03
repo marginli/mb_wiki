@@ -61,6 +61,7 @@ confidence: high
 | [[s-takemura-2017-alpha-lobe-connectome]] | PAM-α1（MB043C）、PPL1-α3（MB630B）、PPL1-α3＋其他 PPL1（MB065B、MB504B）、PPL1-α′2α2（MB058B）；生理另用 Chrimson-tdTomato 與 ChrimsonR | 行為：以光代替糖寫入獎賞記憶，再於**測試時**給光看記憶表現；未訓練果蠅的光偏好。627 nm、34.9 µW/mm²、1 s 開 1 s 關 × 30 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-GAL4），讀數在 DPM（VT064246-LexA 驅動 GCaMP6f） | 活體鈣成像，630 nm LED、1–2 mW、30 s 2 Hz 脈衝。活化 PAM 使 DPM 鈣下降約 20%（※ 從圖判讀），而且**光熄掉之後還繼續加深**（61–120 s 的統計比 31–60 s 更顯著） |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 0273-GAL4、R48B04-GAL4、R15A04-GAL80; R48B04-GAL4、R58E02-GAL4、VT006202-GAL4、TH-GAL4 與五條 split-GAL4（MB056B、MB109B、MB312C、MB042B、MB316B） | 代替糖當獎賞：三顆 630 nm LED（700 mA、最大 3 W）、500 Hz、1 ms 脈衝、1.25 V，與 CS+ 氣味同時給 2 分鐘。**另有一個不配氣味的用法**：在無氣味管中只給 120 秒（或 30 秒）光，用來測它對隨後的天真電擊迴避與蔗糖趨近的影響。果蠅在黑暗中餵 1 mM all-trans-retinal 3 天 |
+| [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲；活化的不是 DAN**：三型 MBON（`SS00894` h1/h2、`SS02163` m1、`SS01417` a2）與 42a／42b 嗅覺受體神經元。**關鍵在隨機標記**——MBON 用熱休克 FLP ＋ `UAS-FRT-stop-FRT-CsChrimson::mVenus`，ORN 用 `UAS-SPARC2-D-CsChrimson::tdTomato`；行為側錄完再逐隻看共軛焦影像、數出標到 0／1／2 顆。DLP 投影機光，5 µW mm⁻²；濾片波長方法節寫 **600 nm**、圖 4A 圖說寫 **cut-on 610 nm**（單篇自身不一致）；酵母糊加全反式視黃醛 **100 mM**（原文如此） | (1) 只點亮左右一對 MBON 當中的一顆，測轉彎的左右偏向（圖 4D）；(2) 用紅光梯度代替氣味梯度當虛擬嗅覺刺激，比較「同側兩顆」（cis）與「一邊一顆」（trans）的趨化分數（圖 5，見 [[c-larval-chemotaxis]]） |
 
 ## 已知的問題
 

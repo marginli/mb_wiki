@@ -140,4 +140,4 @@ confidence: low
 - 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]
 - 實體：[[e-r48b04-gal4]]、[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-hemibrain]]、[[e-catmaid]]、`e-tnt`、[[e-gcamp]]
 - 矛盾與空缺：[[syn-contradictions]]
-- 待開頁面：`e-lateral-horn`、`c-convergence-neuron`、`c-innate-valence`、`e-larval-l1-connectome`、`e-smp353-354`
+- 待開頁面：`e-lateral-horn`、`c-convergence-neuron`、`c-innate-valence`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）、`e-smp353-354`

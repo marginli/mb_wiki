@@ -33,6 +33,7 @@ confidence: medium
 | [[s-felsenberg-2018-memory-extinction]] | 活體 GCaMP 量 M4β′、M6 等 MBON 的**軸突**（輸出端），與樹突比較 | 只訓練時 M6 軸突對 CS+ 的反應較大、樹突沒有差別；消退後 M6 軸突的差別不顯著、M4β′ 軸突仍在；作者的解釋：另一顆會抑制 M6 的 MBON（MVP2）把突觸接在 M6 樹突根部附近，學習讓 MVP2 變安靜，M6 的「煞車」在這個關口鬆開，所以變化只在關口下游的軸突看得到（電顯解剖支持接點位置，見 [[e-mbon-gamma5beta2a]]） |
 
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | 活果蠅；GCaMP3 表現於 KC（[[e-ok107-gal4]]），痕跡制約（氣味與電擊不重疊）後量九格的 KC 軸突鈣。ROI 畫在 KC 軸突穿過該格、與 MBON 接觸的位置 | 配對組相對於不配對組，β′1（*）、β′2（**）、junction（*）三格變小，第 10 回合差值 −0.09、−0.10、−0.17；γ 葉各格不顯著（γ1 差值 −0.17，p＝0.068）。作者據此推測 KC→MBON 的突觸前減弱 |
+| [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲**；`syt::GCaMP6s`（突觸小泡蛋白標籤、運到突觸前末梢）表現於 MBIN（`Vmat-T2A-GAL4`，涵蓋全部單胺神經元）與五型 MBON（split-GAL4），以 `MB247-RFP` 當解剖標記做雙色體積成像；單側燒斷觸角神經後給單側氣味 | MBIN 十格的同側／對側峰值差在 Holm 校正後**沒有一格顯著**；五型 MBON 分成三群：c1、a2 同側偏（Padj < 0.01），m1 **對側偏**（Padj < 0.05），i1、h1/h2 對稱。**量到的是一對細胞合併後的突觸前輸出**——同型的左右兩顆軸突樹在光學上分不開，作者自己先講明（來源頁 3.3 節） |
 > 對照：[[s-hige-2015-heterosynaptic-plasticity]] 量的是 KC **細胞體**的鈣（離突觸遠，配對後沒有配對專屬的改變）；[[s-handler-2019-dopamine-receptor-timing]] 在 KC 軸突量的是**內質網內**的鈣（ER-GCaMP，變暗＝放鈣），不是胞質鈣。兩者都不是本頁意義的突觸前讀數，故不列入表。數值見 [[numbers]]。
 
 ## 引用時的陷阱
