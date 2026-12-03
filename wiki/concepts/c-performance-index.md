@@ -45,6 +45,7 @@ confidence: medium
 | Takemura 2017 | 四象限競技場 | ［（氣味 A 象限隻數）−（氣味 B 象限隻數）］÷ 總隻數，正反兩組平均（圖 8 圖說） | 偏向氣味 A（配光者）；嫌惡記憶為負 |
 | Kaldun 2025 | T 迷宮（0、2 h 與 24 h 獎賞）；Y 迷宮（24 h 嫌惡） | **同一篇兩個公式。** T 迷宮：PREF＝(一臂隻數 − 另一臂隻數) × 100 ÷ 總數（原文沒有指明哪一臂當被減數），LI＝兩次互換氣味制約的 PREF 平均；Y 迷宮：LI＝(未受訓氣味隻數 − 受訓氣味隻數) × 100 ÷ 總數，只做一次、不互換。兩者刻度都是 −100 到 +100 | 兩者都是正值＝學到了（躲開配過電擊的氣味、趨向配過糖的氣味）；LI＝0＝沒有偏好（※ 推論，依據是互換設計） |
 | Franke 2026 | **幼蟲**的平皿二選一（直接在洋菜膠平皿上放兩個氣味容器，5 分鐘後數兩側的幼蟲） | **方法逐字寫出**：偏好指數 ＝（一側的幼蟲數 − 另一側的幼蟲數）÷ 幼蟲總數（原文沒有指明哪一側當被減數）；**學習指數 ＝ 兩次互易實驗的偏好指數平均**（兩個氣味各當一次 CS+）。刻度 −1 到 +1 | 趨近配過糖或配過光的 CS+；**嫌惡記憶為負值**。注意本篇同時用「CS1 學習／CS2 學習」把同一批資料再拆一次，拆的依據是 US 配在第一個還是第二個氣味，不是分數的算法 |
+| Hiramatsu 2026 | T 迷宮 | **LI ＝ (N_CS− − N_CS+)/(N_CS− + N_CS+)**，兩個互換訓練組取平均 | 躲開 CS+ |
 ## 庫內的用法
 
 | 來源 | 怎麼用 | 得到什麼 |
@@ -83,6 +84,7 @@ confidence: medium
 | [[s-matsuno-2026-age-related-memory-generalization]] | **指出 PI 的一個盲點並換掉它。** 除了標準 PI，另以躲避指數 **AI**（單一氣味 vs 空氣，(選空氣%) − (選氣味%)）分別量 CS+、CS− 與一個新奇氣味 | **兩個氣味都躲的果蠅，PI 會和什麼都沒學的果蠅一樣接近零**，所以在 PI 上「學得少」與「學得浮濫」無法分辨。改用 AI 之後，老果蠅的低 PI 被拆解成「CS+ 照樣躲（約 ＋20）、CS− 由趨近轉為躲（−12 → ＋8.5）、新奇氣味也躲（＋1 → ＋22）」（圖 2A，從圖判讀）。代價是 AI 含有先天偏好的成分，必須配控制訓練組才能解讀（見 [[c-odor-generalization]]） |
 | [[s-owald-2015-mbon-activity-behavior]] | 三種記憶測驗（3 min 糖、24 h 糖、3 min 電擊）各與兩組對照比；**另把同一個指數用在沒有學習的果蠅身上**（天真氣味選擇、亮暗臂選擇） | **這是庫內多篇所引的那一條 PI 公式的出處**（[[s-pribbenow-2022-postsynaptic-plasticity]] 明寫「如 Owald et al. 2015」）。本篇示範了 PI 的一個用法：**同一個尺度上，學習造成的改變（0.4 左右）與阻斷造成的天真行為改變（最大約 0.9）可以直接比較** |
 | [[s-franke-2026-octopamine-tunes-dan]] | 幼蟲平皿二選一，1 循環或 3 循環訓練；**光遺傳實驗通常 N ＝ 20（CS1 十次、CS2 十次），其他學習實驗通常 N ＝ 15** | **庫內第一筆幼蟲的二選一偏好讀數**（庫內另一篇幼蟲來源 [[s-eschbach-2021-learned-innate-valence-integration]] 量的是轉彎角與爬行速度，不是二選一分數），與成蟲的 T 迷宮或競技場不是同一套裝置（幼蟲用爬的，不靠氣流匯流點做選擇）。該篇的逐格 N 沒有報告，只有這句概括；散點圖上看得到每一格的點數 |
+| [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | 標準 T 迷宮 LI，與庫內主流算法同型（可並比）。以訓練後的冷休克把分數拆成 ARM 與 **ASM ＝ 總記憶 − ARM**（見 [[c-arm-asm]]） | **⚠️ 庫內第一筆「指標本身是兩個組平均之差」的用法**：ASM 沒有逐群果蠅的值，所以該篇圖 3C、3M、4J、5G 的堆疊長條沒有誤差棒，而標在上面的星號檢的是**同一基因型內部**「總記憶 vs ARM」，不是基因型之間的 ASM。**另：同篇三張行為圖的對照組基線差將近一倍**（LI 約 0.45、0.42–0.53、0.78–0.83），不可跨圖並比 |
 ## 引用時的陷阱
 
 1. **刻度不同。** Tully 1985、Tomchik 2009、Aso 2016、Felsenberg 兩篇的值落在 −1 到 +1（Tully 1985 正文只定義 0 與 1 兩端）；Hige 2015 圖上的值在數十，上下限與換算方式都 ？待查。跨篇不要直接比數值。
@@ -113,11 +115,13 @@ confidence: medium
 
 16. **求偶條件化的 CI 與 MI 不是 PI，不可與本頁任何一列並排。** [[s-jones-2025-memory-transcriptome-time-course]] 用的是求偶指數 CI（求偶時間佔 10 分鐘測驗的百分比）與記憶指數 MI ＝ (CI<sub>天真</sub> − CI<sub>受訓</sub>) / CI<sub>天真</sub>。三處差異都是實質的：(a) **不是二選一的差**，而是單一組的行為時間比例，所以「0」的意義完全不同；(b) **學會的果蠅 CI 較低**，方向與多數 PI 相反；(c) **MI 是組層級的單一數字**，不是每隻果蠅各有一個值——⚠️ 這也是為什麼該篇圖 2D 與圖 7D 的長條沒有誤差棒，而兩張圖的圖說都寫「所有誤差棒代表 SEM」。**本頁因此不為該篇加列**，它列在 `c-courtship-conditioning`（待開頁面）底下。
 
+17. **「差值型指標」不能當成每一群果蠅都有的分數。** [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] 的 ASM ＝ 總記憶的組平均 − ARM 的組平均，[[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 也是前後兩個分數之差（見陷阱 8）。**這類量沒有個別樣本，所以沒有誤差棒，也不能直接做跨組檢定**——要比較它們，必須另以自助法、或把它改寫成「處理 × 組別」的交互作用來檢驗。**庫內兩篇都沒有這樣做**，而 Hiramatsu 2026 的核心主張（某個基因只傷 ASM／只傷 ARM）正是建立在這個量上。
+
 ## 相關
 
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 **27 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26**——同一類漏改在同一頁發生兩次，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
+- 來源：本頁的「庫內的用法」表共 **28 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26**——同一類漏改在同一頁發生兩次，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 
