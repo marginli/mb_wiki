@@ -414,7 +414,7 @@ flowchart TD
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 綜述：[[syn-contradictions]]（新增矛盾 1.23 與空缺 3.43）、[[syn-changelog]]
 - [[numbers]] — 本篇貢獻了老化相關類化的全套行為與成像數值，以及「本篇沒有做檢定力分析」這一條
-- 待開頁面：`c-memory-engram`（記憶痕跡細胞；本篇實際使用，庫內目前只有這一篇）、`e-kayak-gal4`、`e-eaat1`、`e-dreadd`、`e-iglusnfr`、`c-glia-neuron-signaling`、`e-nmda-receptor`、`e-mb080c`、`e-luciferase-reporter`
+- 待開頁面：[[c-memory-engram]]（記憶痕跡細胞；**2026-12-03 開頁**，與 [[s-jones-2025-memory-transcriptome-time-course]] 湊到兩篇，但兩篇的操作型定義不同）、`e-kayak-gal4`、`e-eaat1`、`e-dreadd`、`e-iglusnfr`、`c-glia-neuron-signaling`、`e-nmda-receptor`、`e-mb080c`、`e-luciferase-reporter`
 
 ## 出處
 

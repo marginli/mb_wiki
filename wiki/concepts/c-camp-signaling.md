@@ -48,6 +48,8 @@ Tully 1985 沒有量 cAMP：它用改變 cAMP 製造或分解的全身突變果�
 | [[s-handler-2019-dopamine-receptor-timing]] | 不同時間差下的 cAMP；剔除受體 DopR1、DopR2 | 六個時間差都有 cAMP，0 s 最高；DopR1−/− 降到野生型約 27%，DopR2−/− 不變 → cAMP 主要走 DopR1；cAMP 被歸為推動突觸**減弱**的一方 |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**：以 Epac1-camps（FRET）量 DAN-i1 的 cAMP，因為該細胞在鈣成像上對章魚胺與酪胺都沒有反應 | **同一顆細胞，鈣不動而 cAMP 動**（SI 圖 S2 K、L，本庫未取得，只有正文敘述）。作者據此主張四顆 pPAM「全部都對章魚胺和／或酪胺有反應，只是走鈣或走 cAMP」。**這是庫內第一次用 cAMP 讀數救一個鈣讀數的陰性結果**，而兩種讀數的靈敏度不能直接比（見 [[c-octopamine-reward-signal]] 陷阱 7） |
 
+| [[s-jones-2025-memory-transcriptome-time-course]] | **不量也不操作 cAMP 本身**，而是把 cAMP 路徑的突變株當成「記憶缺損對照」送進單細胞轉錄體：*Adcy1^2080^*（即 [[e-rutabaga]]）與野生型受訓、天真三組一起分選定序 | **庫內第一筆這條路徑突變株的轉錄體側寫**：突變株的細胞不是分不開，而是偏到另一群（佔第 3 群多數、移除蕈狀體基因後重分群時佔 B 群的 51%）。⚠️ 但該篇**沒有驗證該等位基因在這批細胞裡真的失去功能**，也沒有量 *Adcy1* 自身的轉錄量——**所以這一列支持的是「它的細胞轉錄輪廓不同」，不是「cAMP 低造成了這個差異」** |
+
 > 數值見 [[numbers]]。**Hige 2015 只提到**：討論中引 Boto et al. 2014（cAMP 上升侷限在被活化 DAN 支配的區室）與「遺傳證據顯示 cAMP 是蕈狀體可塑性誘發的核心」，本身沒有量或操作 cAMP。
 >
 > **2015–2018 新收的五篇都沒有量或操作 cAMP**（Cohn 2015 grep `cAMP|PKA|rutabaga` 無結果；Ichinose 2015 只在背景引 *rutabaga*；Felsenberg 2018 引言轉述 Schwaerzel et al. 2002 的「消退在 KC 內對抗 cAMP 訊號」，並主張自己的結果是細胞之間而非細胞內的拮抗）。cAMP 上游受體 DopR1 的用法見 [[e-dopamine-receptor]]。

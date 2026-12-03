@@ -32,6 +32,7 @@ confidence: medium
 | Yamada 2023 | TNT、TeNT | SMP108（SS67221、SS45234）；PAM-α1（MB043C）；γ4、γ4<γ1γ2、γ5、β′2a 的 PAM（MB196B，約 27 顆／半腦） | 各品系的 /+ 對照與 empty-split＋TNT |
 | Huang 2024 | TnT | MBON-α3（MB093C）；MBON-γ1pedc>α/β（MB085C） | 該頁未逐一列出：？待查 |
 | Eschbach 2021（幼蟲） | TNTe | KC | 同篇另用 Kir2.1（慢性抑制）與 GtACR2（急性抑制） |
+| Jones 2025 | TNT | **CAMEL 陽性（CREB 被活化）的蕈狀體細胞**，不是某一型已定義的細胞 | `6xCRE-splitGal4AD` 單獨、`UAS-eGFP;R21B06-splitGal4DBD` 單獨 |
 
 各篇用的 TNT 轉殖基因版本與插入位置，來源頁都沒有記錄：？待查。
 
@@ -46,6 +47,8 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 關掉 MBON-γ1pedc>α/β 的回饋（MB085C），量 PPL1-α3（圖 4i–j） | 阻斷組的 PPL1-α3 對兩種吸引氣味都只有輕微上升、訓練前後不變、bias 不顯著；對照組重現了「對 CS+ 由降轉升」 |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | 幼蟲中關掉 KC，看 MBON-m1 還剩多少氣味反應 | 對乙酸乙酯仍顯著上升，約 0.72 ΔF/F₀（n＝6，※）——MBON-m1 的氣味輸入不只來自蕈狀體，也來自側角（見 [[t-innate-learned-integration]]） |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**章魚胺／酪胺神經元（`Tdc2-GAL4`），抑制突觸傳遞 | 不影響幼蟲的氣味—鹽嫌惡記憶（SI 圖 S3，本庫未取得，只有正文敘述）。**三種互補的干擾工具得到同一個陰性結果，是本篇陰性結論裡最紮實的一組**；但沒有陽性對照證明這三種工具在該品系裡確實生效 |
+
+| [[s-jones-2025-memory-transcriptome-time-course]] | 關掉 CAMEL 陽性細胞的輸出，測求偶長期記憶（圖 4C） | 受訓與天真的 CI 差異 p ＝ **0.214**（阻斷）對 **0.004**（對照）。**庫內唯一一筆用 TNT 關掉「以活動報導基因定義」而非「以細胞型定義」的細胞**，也是本庫 [[c-memory-engram]] 必要性那一半的唯一來源 |
 
 數值見 [[numbers]]。
 ## 已知的問題

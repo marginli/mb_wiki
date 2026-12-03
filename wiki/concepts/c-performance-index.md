@@ -111,11 +111,13 @@ confidence: medium
 
 15. **同一篇裡的兩個「學習指數」也可能不是同一個量（陷阱 1 的篇內版本）。** [[s-vogt-2014-shared-visual-olfactory-circuits]] 的圖 6 把視覺 LI（對照 −0.10）與嗅覺 LI（對照 −0.63）並排在同一張圖上，兩者用的是不同裝置（四象限顏色場地對 T 迷宮）、不同電擊（AC 60 V 對 DC 100 V），而且**兩個公式都沒有寫出來**。該篇所有跨模態的結論都建立在視覺側那個小刻度上的陰性結果。**看到並排的兩個面板時，先問「這兩根柱子是同一個刻度嗎」。** 另見陷阱 12（同一篇裡換裝置就換公式）。
 
+16. **求偶條件化的 CI 與 MI 不是 PI，不可與本頁任何一列並排。** [[s-jones-2025-memory-transcriptome-time-course]] 用的是求偶指數 CI（求偶時間佔 10 分鐘測驗的百分比）與記憶指數 MI ＝ (CI<sub>天真</sub> − CI<sub>受訓</sub>) / CI<sub>天真</sub>。三處差異都是實質的：(a) **不是二選一的差**，而是單一組的行為時間比例，所以「0」的意義完全不同；(b) **學會的果蠅 CI 較低**，方向與多數 PI 相反；(c) **MI 是組層級的單一數字**，不是每隻果蠅各有一個值——⚠️ 這也是為什麼該篇圖 2D 與圖 7D 的長條沒有誤差棒，而兩張圖的圖說都寫「所有誤差棒代表 SEM」。**本頁因此不為該篇加列**，它列在 `c-courtship-conditioning`（待開頁面）底下。
+
 ## 相關
 
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 **26 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
+- 來源：本頁的「庫內的用法」表共 **27 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26**——同一類漏改在同一頁發生兩次，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
 - 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 
