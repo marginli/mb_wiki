@@ -1142,3 +1142,11 @@ fictive chemotaxis 對 fictive tropotaxis、「最多 5 個突觸」在討論節
 **不開矛盾。冷讀未做；驗收輪待跑。**
 
 `tools/scan.py` 異常 0、`tools/links.py` 壞連結 0。
+
+## 2026-12-03　Hiramatsu 2026 驗收輪
+- 驗收輪（子代理，逐像素重測六張圖、逐處 grep 否定句）回報 12 項錯誤、2 項新的單篇自身不一致、2 項方向待確認、9 項措辭。
+- 本人獨立核實了五項（Tully 1985 全頁無 ASM／ARM；Dunnett 只出現在方法節；圖說裡 BH 12 次；圖 4J／5G 的 y 軸題字為 Median LI；e-r13f02 的「兩篇」已長到三篇）之後採用其餘各項。
+- 來源頁改 19 處；同步 numbers.md（14 列）、c-arm-asm、c-performance-index、e-r13f02。
+- 單篇自身不一致由 3 項增為 5 項（syn-contradictions 同步）。
+- 修復 index.md 一句被另一段尾巴接壞的文字損壞（本次收錄過程自己造成的）。
+- syn-changelog：階段二十三；更正條目乙 +6、戊 +3、庚 +2、辛 +1、壬 +1；**新開卯類**（查到了兩說，而採信對自己論點有利的那一說）。
