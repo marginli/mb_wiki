@@ -17,7 +17,7 @@ confidence: medium
 | **出處** | eLife 10, e62567 (2021). doi: 10.7554/eLife.62567 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8616581/) |
 | 日期 | 預印本 2020-04-24；投稿 2020-09-30；接受 2021-11-03；刊出 2021-11-10。修訂日期 PDF 未印。*eLife* 為線上期刊，以文章編號 e62567 取代頁碼（PDF 共 36 頁） |
 | 通訊作者 | Claire Eschbach（ce394@cam.ac.uk）、Albert Cardona（ac2040@cam.ac.uk）、Marta Zlatic（mzlatic@mrc-lmb.cam.ac.uk）。PDF 只有英文名 |
-| 作者 | 共 16 人：Claire Eschbach、Akira Fushiki（兩人為共同第一作者）、Michael Winding、Bruno Afonso、Ingrid V Andrade、Benjamin T Cocanougher、Katharina Eichler、Ruben Gepner、Guangwei Si、Javier Valdes-Aleman、Richard D Fetter、Marc Gershow、Gregory SXE Jefferis、Aravinthan DT Samuel、James W Truman、Albert Cardona、Marta Zlatic |
+| 作者 | 共 17 人（**2026-12-03 更正：本欄原寫「共 16 人」，而同一欄的名單一直列著 17 個名字；Zimmerman 2026 的參考文獻第 31 條列的也是 17 位**）：Claire Eschbach、Akira Fushiki（兩人為共同第一作者）、Michael Winding、Bruno Afonso、Ingrid V Andrade、Benjamin T Cocanougher、Katharina Eichler、Ruben Gepner、Guangwei Si、Javier Valdes-Aleman、Richard D Fetter、Marc Gershow、Gregory SXE Jefferis、Aravinthan DT Samuel、James W Truman、Albert Cardona、Marta Zlatic |
 | 機構 | HHMI Janelia Research Campus（PDF 印作「Richmond, United Kingdom」，照原文）；MRC Laboratory of Molecular Biology 神經生物學部（Cambridge）；University of Cambridge 動物學系、生理發育與神經科學系；Columbia University 神經科學與神經學系暨 Zuckerman Mind Brain Institute；UCLA 分子細胞與發育生物學系；New York University 物理系、神經科學中心、神經科學研究所；Harvard University 物理系、腦科學中心；University of Washington 生物系 |
 | 資料庫 | 電顯影像與重建：https://l1em.catmaid.virtualflybrain.org/?pid=1 （幼蟲第一齡的完整中樞神經系統）；行為分析程式：https://github.com/GershowLab |
 | 補充資料 | 主圖 7 張在 PDF 內。**圖補充（figure supplement；圖 2 有 3 張、圖 3 有 6 張、圖 4 有 2 張、圖 5 有 1 張、圖 6 有 2 張）、Supplementary file 1（全部重建神經元的鄰接矩陣）、Supplementary file 2（影像資料的統計結果）、各圖的 Source data 都不在 PDF 內，本庫未取得**；PDF 只印出它們的標題。審查信（Decision letter）與作者回覆只有連結 |
@@ -636,7 +636,7 @@ CN-33 的品系 SS02108 每側標兩顆形態相似的神經元（CN-33 與 MB2O
 - 相關來源：[[s-aso-2014-mbon-valence]]（成蟲 MBON 價值與傳遞物質的通則、匯聚區的推測）、[[s-huang-2024-dopamine-memory-dynamics]]（成蟲：先天與習得價值在 DAN 上相加）、[[s-felsenberg-2018-memory-extinction]]（成蟲 MBON 之間的抑制）、[[s-hige-2015-heterosynaptic-plasticity]]（本篇引為 KC→MBON 壓低的依據）
 - 矛盾：無跨來源矛盾；與 Aso 2014 的「傳遞物質決定價值方向」在幼蟲不成立，屬發育階段不同，列為引用陷阱（見整合建議）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
-- 待開頁面：`e-lateral-horn`（側角）、`c-convergence-neuron`（匯聚神經元）、[[c-valence-coding]]、[[c-feedforward-inhibition]]（MBON 之間的側向抑制）、[[e-catmaid]]、[[e-kir2-1]]（2026-11-21 已開頁）、`e-gtacr2`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（一齡幼蟲電顯資料）、`e-basin-neurons`、[[c-larval-chemotaxis]]（2026-12-03 已開頁）（幼蟲以轉彎導航）、`c-reverse-correlation`
+- 待開頁面：[[e-lateral-horn]]（2026-12-03 已開頁）、`c-convergence-neuron`（匯聚神經元）、[[c-valence-coding]]、[[c-feedforward-inhibition]]（MBON 之間的側向抑制）、[[e-catmaid]]、[[e-kir2-1]]（2026-11-21 已開頁）、`e-gtacr2`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（一齡幼蟲電顯資料）、`e-basin-neurons`、[[c-larval-chemotaxis]]（2026-12-03 已開頁）（幼蟲以轉彎導航）、`c-reverse-correlation`
 
 ## 出處
 

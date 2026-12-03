@@ -373,5 +373,5 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - 概念：[[c-connectome-model]]、[[c-active-forgetting]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34）；數字：[[numbers]]
-- 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、`e-lateral-horn`
+- 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、`e-mbon-v2-cluster`、`e-nmda-receptor`、`e-smp108`、`e-upwind-neurons`、[[e-lateral-horn]]（2026-12-03 已開頁）
 - 其他相關參考頁：[[e-mbon-gamma4]]、[[e-th-gal4]]、[[e-vt1211]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-appetitive-memory]]

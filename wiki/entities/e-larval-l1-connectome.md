@@ -64,4 +64,4 @@ confidence: medium
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-catmaid]]、[[e-hemibrain]]、[[e-fafb]]、[[e-flywire]]、[[e-split-gal4]]
 - 主題：[[t-mbon-to-action]]、[[t-innate-learned-integration]]
 - 來源：[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-li-2020-mb-connectome]]、[[s-takemura-2017-alpha-lobe-connectome]]
-- 待開頁面：`e-dorsal-organ`、`e-lateral-horn`、`c-synapse-count-vs-strength`
+- 待開頁面：`e-dorsal-organ`、[[e-lateral-horn]]（2026-12-03 已開頁）、`c-synapse-count-vs-strength`

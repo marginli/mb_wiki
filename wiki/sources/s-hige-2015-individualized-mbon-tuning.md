@@ -368,7 +368,7 @@ MBON 普遍對多數氣味都有反應，只有四個例外（α2p3p、β′1、
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
 - [[numbers]] — 本篇貢獻了 17 型／19 型的涵蓋率、分類正確率三個數、各型的跨蠅相關排序、24 對的連結機率，以及 `rut` 實驗的四個中位數
 - 來源：[[s-hige-2015-heterosynaptic-plasticity]]（同年同組人的另一面）、[[s-aso-2014-mb-architecture]]（工具與命名）、[[s-aso-2014-mbon-valence]]（族群分工的刻板性）、[[s-takemura-2017-alpha-lobe-connectome]]（同一個突觸的解剖）、[[s-caron-2013-random-convergence]]（上游抽籤）、[[s-li-2020-mb-connectome]]
-- 待開頁面：`e-mz160-gal4`、`e-mecamylamine`、`c-lifetime-sparseness`、`e-lateral-horn`（側角：23 個檔提到、[[s-eschbach-2021-learned-innate-valence-integration]] 有實質內容，**開頁門檻早已達到**）、`c-population-coding`
+- 待開頁面：`e-mz160-gal4`、`e-mecamylamine`、`c-lifetime-sparseness`、[[e-lateral-horn]]（2026-12-03 已開頁；該頁開頭即記下「開頁門檻早已達到」這件事）、`c-population-coding`
 
 ## 出處
 
