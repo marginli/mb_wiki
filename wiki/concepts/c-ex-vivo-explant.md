@@ -1,7 +1,7 @@
 ---
 title: 離體全腦製備（ex vivo brain explant）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-03
 tags: [concept, active, cross-domain]
 confidence: high
 ---
@@ -41,9 +41,9 @@ confidence: high
 | [[s-yamada-2023-second-order-conditioning]] | 取出的腦；KC 表現多巴胺感測器 DA2m，660 nm 光 1 s、12 µW/mm² 活化帶 Chrimson88 的 DAN、SMP353/354 或 SMP108；雙光子掃描含蕈狀體葉的體積（231 × 231 × 42 µm，約 1.07 Hz），重複 10 次 | 活化 SMP108 使 β′2、γ4 釋放最多多巴胺（約 0.8、0.6，※ 從圖判讀），α1 不亮。沒有氣味、沒有 KC 配對活動，只說明「這條路能走通」 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 離體腦置於 20 °C 生理液，雙光子鈣成像 MBON-α1、光刺激 PAM-α1 | 慢速鈣上升；加 TTX＋MEC 後仍在（原始螢光的基線同時下降，比較幅度時要注意） |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 離體腦置於 AHL 生理液，以 P2X2 ＋ 2.5 mM ATP 活化 PAM／PAM-α1，量 DPM 細胞體的 GCaMP6f；另有 EPAC 的 cAMP 實驗（全程 TTX） | 同基因型只給 AHL 的對照組也有約 −15% 的基線下漂（※ 從圖 2A 判讀），**所以效果量必須相對於該對照讀，而不是相對於零**；論文的措辭（strong decrease）沒有扣掉基線。這是庫內離體製備基線漂移被看得最清楚的一次 |
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**離體腦置於 405 µL HL3.1，靜置 15–20 分鐘後浴灌章魚胺／酪胺／多巴胺（10⁻¹–10⁻⁴ M），以 GCaMP6m 量鈣、以 Epac1-camps 量 cAMP；部分實驗加 1 µM 河豚毒素（預浸 20 分鐘） | 建立了「章魚胺調節多巴胺神經元」的全部生理證據。**代價是全部來自浴灌**：本篇沒有一次是活化章魚胺神經元之後量多巴胺神經元；而 KC 要 10⁻¹ M 才反應、多巴胺神經元用 10⁻² M，兩套實驗濃度差十倍。方法節寫卡巴膽鹼為陽性對照，但主圖沒有任何一格是它的資料 |
 
 > 參數見 [[numbers]]。
-
 ## 引用時的陷阱
 
 1. **離體腦的狀態與活體不同。** Cohn 2015 指出離體時 DAN 的自發活動大幅減少，正是它用來解釋「分區樣式消失」的理由；所以在離體量到的突觸規則，起點狀態可能與活果蠅不同。

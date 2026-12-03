@@ -1,7 +1,7 @@
 ---
 title: Epac 系 cAMP 感測器（Epac-based cAMP sensor）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-03
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -30,13 +30,13 @@ confidence: medium
 | [[s-tomchik-2009-camp-dynamics]] | KC：238Y、c739（這一組同時改用另一個感測器轉基因品系，插在第 3 號染色體，用來排除插入位置造成的假象）、c305a、1471；另有 DPM 神經元（c316）、投射神經元（GH146） | 離體腦，共軛焦顯微鏡 | 「反 FRET 比」（CFP 放分子、YFP 放分母，cAMP 升高時比值上升）的變化 ΔR/R0，以百分比表示 | 多巴胺、章魚胺（昆蟲腦中類似腎上腺素的物質）的劑量反應；乙醯膽鹼與多巴胺配對時的協同（配對比兩者單獨相加還大）及其時間窗 |
 | [[s-handler-2019-dopamine-receptor-timing]] | KC：OK107-Gal4；在 γ4/γ5 區室量軸突 | 離體腦，雙光子，激發波長 850 nm（其他感測器用 920 nm） | DAN 活化後 4 s 內的 CFP/YFP 比平均，除以刺激前 2–4 s 的比值，寫成 ΔR/R（小數） | 不同時間差（ISI）下的 cAMP；DopR1、DopR2 突變後 cAMP 的變化 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | **DPM 神經元**（VT046004-GAL4 ＋ UAS-dcr2） | 離體腦，全程有 TTX（方法節寫 1 µM、圖 10B 圖說寫 2.0 mM，⚠️ 單篇自身不一致）；先照光 5 min 減少光漂白 | CFP/YFP 比值相對前 20 張的變化；取 31–150 s（給藥）與 151–240 s（沖洗）的最大變化 | 多巴胺（1 mM）使 DPM 的 cAMP 上升；敲低 Dop1R1 使上升變小（`*`），敲低 Dop1R2 只有相反趨勢。**縱軸下降＝cAMP 上升**，右方「Maximum (%)」數字越大代表 cAMP 升得越少 |
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲** DAN-i1（`SS00864-GAL4`） | 離體腦 FRET，每 5 s 一幀、照明 120 ms、激發 435 nm，CFP 480/30 與 YFP 535/30，溢漏校正係數 0.6 | 比值＝CFP(校正)/YFP(校正)，對施藥前一分鐘的基線標準化 | **救一個鈣讀數的陰性結果**：DAN-i1 的鈣對章魚胺與酪胺都不動，cAMP 卻顯著變化（SI 圖 S2 K、L，本庫未取得，只有正文敘述）。作者據此說四顆 pPAM 全部都有反應，只是走鈣或走 cAMP |
 
 **Tomchik 2009 的驗證**：用 forskolin（直接活化製造 cAMP 的酵素）確認感測器有濃度依賴的反應，最高可達約 40%（從圖判讀，見 [[numbers]]），而多巴胺即使加到最高劑量（10 mM），ΔR/R0 也只升到約 12%（見 [[numbers]]），可見多巴胺停在約 12% 不是感測器到頂；若 YFP 自己因褪色等原因變暗，CFP/YFP 比值也會上升、像是 cAMP 升高；作者用 514 nm 的光只激發 YFP，看到 YFP 沒有變暗，排除了這種假訊號；另一種結構相近的訊號分子 cGMP 也可能讓感測器反應，這項干擾的檢查在補充圖 2：？待查。Handler 2019 的正文與方法沒有提到這類驗證（已搜 forskolin、validat、bleach；補充圖未取得，裡面有沒有：？待查），作者在討論中自陳感測器的靈敏度與動態範圍有限。
 
 **2015–2018 新收的五篇（Cohn、Ichinose、Aso、Felsenberg 2017、2018）都沒有用 cAMP 感測器**（全文 grep `epac` 無結果）。
 
 **[[s-gervasi-2010-pka-dynamics]] 沒有用它，但用它的靈敏度解釋與 Tomchik 2009 的分歧**：Epac1-camps 對 cAMP 的 EC50 約 2.4 µM（引 Nikolaev et al. 2004），PKA 的調節次單元約 100–500 nM，所以 PKA 感測器 AKAR2 看得到的少量 cAMP，Epac1-camps 可能看不到（PDF 第 9 頁）。這個解釋對多巴胺的劑量差異說得通、對章魚胺說不通，見 [[syn-contradictions]] 1.7。
-
 ## 已知的問題
 
 - **兩篇的 cAMP 結論不同，本頁不裁決。** Tomchik：只有乙醯膽鹼在前、多巴胺在後才出現協同，倒過來沒有。Handler：順向、逆向都產生 cAMP，同時發生最多，因此 cAMP「分不出先後」。見 [[syn-contradictions]] 1.2 與 [[c-coincidence-detection]]。

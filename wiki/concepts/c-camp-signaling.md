@@ -1,7 +1,7 @@
 ---
 title: cAMP 訊號（cAMP signaling）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-03
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -46,13 +46,13 @@ Tully 1985 沒有量 cAMP：它用改變 cAMP 製造或分解的全身突變果�
 | [[s-tully-1985-classical-conditioning]] | 以全身突變操作 cAMP 路徑：*rut*（缺受鈣／攜鈣素刺激的環化酶活性，全身 cAMP 較低）、*dnc*（缺分解 cAMP 的第二型磷酸二酯酶，cAMP 較高）、兩者的雙突變（全身 cAMP 接近正常）；量整隻果蠅的學習與記憶，拿去對照海兔的 cAMP 學習模型 | *rut*/*rut* Λ ＝ 0.41、*dnc*^M11 0.34、雙突變 0.16（同日 C-S 0.84–0.87）；cAMP 往相反方向偏的兩個突變缺陷相似、cAMP 接近正常的雙突變反而最差，作者據此指出海兔模型對不上的三點；本篇全文沒有提到蕈狀體 |
 | [[s-gervasi-2010-pka-dynamics]] | 量 cAMP 的下游 PKA：forskolin、IBMX 直接推高 cAMP；浴灌多巴胺、章魚胺；與乙醯膽鹼配對；比較 *rut2080*、*dnc1* 與對照 | PKA 反應在軸突比樹突大（約 1.6 倍）、快（約 1.8 倍）；浴灌多巴胺只打開 α 葉（約 3.5%，約為 forskolin 上限的四分之一），章魚胺打開全部；在 *dnc1* 中多巴胺打開所有葉，作者主張 Dunce 把 cAMP 的作用侷限在 α 葉；IBMX 顯示有一個不是 Rut、持續活動的環化酶（以上 ※ 從圖判讀） |
 | [[s-handler-2019-dopamine-receptor-timing]] | 不同時間差下的 cAMP；剔除受體 DopR1、DopR2 | 六個時間差都有 cAMP，0 s 最高；DopR1−/− 降到野生型約 27%，DopR2−/− 不變 → cAMP 主要走 DopR1；cAMP 被歸為推動突觸**減弱**的一方 |
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**：以 Epac1-camps（FRET）量 DAN-i1 的 cAMP，因為該細胞在鈣成像上對章魚胺與酪胺都沒有反應 | **同一顆細胞，鈣不動而 cAMP 動**（SI 圖 S2 K、L，本庫未取得，只有正文敘述）。作者據此主張四顆 pPAM「全部都對章魚胺和／或酪胺有反應，只是走鈣或走 cAMP」。**這是庫內第一次用 cAMP 讀數救一個鈣讀數的陰性結果**，而兩種讀數的靈敏度不能直接比（見 [[c-octopamine-reward-signal]] 陷阱 7） |
 
 > 數值見 [[numbers]]。**Hige 2015 只提到**：討論中引 Boto et al. 2014（cAMP 上升侷限在被活化 DAN 支配的區室）與「遺傳證據顯示 cAMP 是蕈狀體可塑性誘發的核心」，本身沒有量或操作 cAMP。
 >
 > **2015–2018 新收的五篇都沒有量或操作 cAMP**（Cohn 2015 grep `cAMP|PKA|rutabaga` 無結果；Ichinose 2015 只在背景引 *rutabaga*；Felsenberg 2018 引言轉述 Schwaerzel et al. 2002 的「消退在 KC 內對抗 cAMP 訊號」，並主張自己的結果是細胞之間而非細胞內的拮抗）。cAMP 上游受體 DopR1 的用法見 [[e-dopamine-receptor]]。
 >
 > **[[s-aso-2019-nitric-oxide-cotransmitter]] 也不列入表**：它沒有量或操作 cAMP，量的是平行的另一條路——DAN 放出的一氧化氮（NO）作用在 KC 的可溶性鳥苷酸環化酶（sGC），產生 cGMP。它與 cAMP 的關係只在討論中出現：作者在 KC 裡測不到兩個果蠅 PKG 基因，但有環核苷酸閘控通道與 cGMP 專一的磷酸二酯酶 Pde9；並引用 sGC 可被 PKA 磷酸化、*rutabaga* 突變腦的 sGC 活性較低，暗示 cAMP 與 cGMP 互相串話（引用，未自己檢驗）。
-
 ## 引用時的陷阱
 
 1. **Tomchik 2009 與 Handler 2019 的數字不能直接比大小。** 都是比值變化，但感測器版本、驅動品系、顯微鏡、讀法不同；連 Tomchik 2009 自己不同遺傳背景的圖之間，多巴胺的最大反應都不同（約 11.9% vs 約 8.5%）。

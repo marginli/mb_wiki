@@ -3,7 +3,7 @@
 **[[syn-changelog|更新履歷]]**：這座知識庫怎麼長成現在的樣子，以及它更正過自己幾次
 **[[syn-contradictions|矛盾與空缺]]**：論文之間說法不同、等人裁決的地方，以及沒有人做過的實驗
 
-範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。目前 **34 篇來源**、8 條主題、24 個概念、66 個實體、2 個綜述，分屬四個研究問題群。
+範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。目前 **42 篇來源**、8 條主題、28 個概念、69 個實體、2 個綜述，分屬四個研究問題群。
 
 **怎麼讀這份索引。** 第一層是**研究問題群**，第二層是**主題**。主題頁（`t-`）回答「這批論文對這件事說了什麼、彼此怎麼對話」，用白話寫成，是讀者的入口。概念頁（`c-`）與實體頁（`e-`）掛在主題底下，供查詞。來源頁（`s-`）是一篇論文一頁，含科普文、專業文與每張主圖的解讀。完整的來源清單在文末。
 
@@ -13,7 +13,7 @@
 
 ## 學習的訊號機制：多巴胺如何改變 KC→MBON 突觸
 
-蕈狀體的學習模型是：每個氣味活化一小群 Kenyon 細胞（KC），所以「哪一群 KC 在活動」就代表是哪個氣味；多巴胺神經元（DAN）帶來好壞訊號（在實驗裡常用電擊當懲罰、用糖當獎賞）；兩者同時出現時，KC 與輸出神經元（MBON，它的活動推動果蠅靠近或走開）之間的接點（突觸）會變強或變弱。蕈狀體沿長度分成一格一格的區室，每格由一型 DAN 支配、一型 MBON 讀取。最早收錄的三篇都在這條線上，分別量了 KC 內部的化學訊號、輸出突觸的電流、以及受體與時序的關係；第二批的 Cohn 2015 直接看了 KC 送訊號那一端的鈣，Aso 2016 在行為上比較了各型多巴胺神經元的時序規則。2026-10-26 收錄的 Tully 1985 年代最早、全文沒有提到蕈狀體：它建立了庫內多篇沿用的 T 迷宮「氣味—電擊」學習測驗，用它量了電擊要在氣味之後多快來才學得到，並比較了 *rutabaga* 等學習突變株的記憶曲線。這些突變株壞掉的基因都在製造或分解 cAMP 的路徑上，但這是作者引用前人的生化結果，Tully 1985 自己沒有量 cAMP。 2026-11-12 收錄的 Tumkaya 2025 走到這條線的另一端：它把氣味和懲罰（或獎賞）都換成光，整場訓練沒有任何自然刺激，果蠅照樣學得起來，可見「兩條路徑同時有活動」就足以指揮記憶形成；同一篇也發現，ORN 放電的精細節奏果蠅學不起來。
+蕈狀體的學習模型是：每個氣味活化一小群 Kenyon 細胞（KC），所以「哪一群 KC 在活動」就代表是哪個氣味；多巴胺神經元（DAN）帶來好壞訊號（在實驗裡常用電擊當懲罰、用糖當獎賞）；兩者同時出現時，KC 與輸出神經元（MBON，它的活動推動果蠅靠近或走開）之間的接點（突觸）會變強或變弱。蕈狀體沿長度分成一格一格的區室，每格由一型 DAN 支配、一型 MBON 讀取。最早收錄的三篇都在這條線上，分別量了 KC 內部的化學訊號、輸出突觸的電流、以及受體與時序的關係；第二批的 Cohn 2015 直接看了 KC 送訊號那一端的鈣，Aso 2016 在行為上比較了各型多巴胺神經元的時序規則。2026-10-26 收錄的 Tully 1985 年代最早、全文沒有提到蕈狀體：它建立了庫內多篇沿用的 T 迷宮「氣味—電擊」學習測驗，用它量了電擊要在氣味之後多快來才學得到，並比較了 *rutabaga* 等學習突變株的記憶曲線。這些突變株壞掉的基因都在製造或分解 cAMP 的路徑上，但這是作者引用前人的生化結果，Tully 1985 自己沒有量 cAMP。 2026-11-12 收錄的 Tumkaya 2025 走到這條線的另一端：它把氣味和懲罰（或獎賞）都換成光，整場訓練沒有任何自然刺激，果蠅照樣學得起來，可見「兩條路徑同時有活動」就足以指揮記憶形成；同一篇也發現，ORN 放電的精細節奏果蠅學不起來。 2026-12-03 收錄的 Franke 2026 把這條線搬到**幼蟲**身上——那裡傳遞獎賞的多巴胺神經元只有四顆，所以能逐顆量、逐顆敲：章魚胺把這四顆推上去、把兩顆傳懲罰的壓下去，受體是 Octβ3R（與成蟲的 Burke 2012 指認的 OAMB 不同，列為矛盾 1.25）。
 
 ### [[t-timing-rules]]｜先後與間隔：氣味和多巴胺的時序如何決定學到什麼
 
@@ -27,7 +27,7 @@
 
 - 概念：[[c-cs-us-timing]]、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-us-substitution]]、[[c-performance-index]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-franke-2026-octopamine-tunes-dan]]
 
 ### [[t-dopamine-to-plasticity]]｜從多巴胺到突觸改變：KC 軸突怎麼讀出增強訊號
 
@@ -51,7 +51,7 @@
 - 實體（第二批）：[[e-dopamine-receptor]]、[[e-mbon-gamma4]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]
 - 實體（2026-10-26）：[[e-rutabaga]]
 - 2026-11-12 因 Gervasi 2010 新開：[[e-dunce]]、[[e-238y-gal4]]、[[c-octopamine-reward-signal]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-minnick-2026-untrained-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-minnick-2026-untrained-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-franke-2026-octopamine-tunes-dan]]
 
 ---
 
@@ -137,6 +137,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-epac-camp-sensor]]：cAMP 感測器
 - [[e-cschrimson]]：紅光活化的光遺傳通道，用來以光代替懲罰或獎賞
 - [[e-split-gal4]]：只在少數幾型神經元表現的驅動品系，決定「活化了誰」。個別品系另有頁：[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-vt1211]]、[[e-mb099c]]、[[e-mb504b]]、[[e-mb043c]]、[[e-r58e02]]、[[e-r48b04-gal4]]、[[e-th-gal4]]、[[e-c739-gal4]]、[[e-238y-gal4]]、[[e-mb247-gal4]]、[[e-mb008b]]；其中 MB099C 與 R58E02 標記了哪些神經元，各篇說法不同，列為待裁決
+- [[e-tdc2-gal4]]：標記章魚胺與酪胺神經元的驅動品系。它標的是**兩類**細胞（酪胺是章魚胺的前驅物），所以「活化 Tdc2 神經元」等於同時動兩種傳遞物；成蟲與幼蟲版本涵蓋的細胞數不同，不能互相代入
 - [[e-p2x2]]：遇到 ATP 就打開的通道，用化學方法活化神經元
 - [[e-tnt]]：破傷風毒素輕鏈，永久阻斷神經元的化學傳遞（發育期就開始，不能只在某段時間關掉）
 - [[e-dtrpa1]]：升溫時打開的通道，用加熱活化神經元，常用來以熱代替電擊或糖
@@ -208,6 +209,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-caron-2013-random-convergence]] — Caron, Ruta, Abbott & Axel, *Nature*：**庫內最早的一篇，也是「KC 的嗅覺輸入看不出結構」這句話的源頭。** 逐顆光標記 KC、再一爪一爪把染料電穿進去逆向追蹤上游投射神經元；一隻果蠅只能做一顆 KC，所以 200 顆 KC ＝ 200 隻果蠅。四種檢定加七種分組加一次奇異值分解全部與洗牌模型相符。但每顆 KC 平均 7 隻爪、只追到 3.4 條（覆蓋率 47.5%），全篇只有一個 p 值、沒有檢定力分析——而那個唯一的 p 值（α/β 與 γ 的輸入分布不同，p < 0.001）正是七年後 [[s-li-2020-mb-connectome]] 認定的「不是隨機」的來源，當年被當成干擾項處理掉
 - [[s-bennett-2021-rpe-model]] — Bennett et al., *Nat Commun*：庫內第一篇主張果蠅的多巴胺神經元計算「增強預測誤差」的來源。從「讓誤差最小」推導出可塑性規則，發現它與「每格多巴胺神經元與輸出神經元價性相反」衝突；遷就該限制的版本完全學不起來，加一個常數項可以學但預測值有上限，要拿掉上限則必須提出一條沒人看過的連結。另證明昆蟲缺乏阻斷效應不足以反駁誤差學習。沒有自己的實驗資料；五項預測沒有一項被專門檢驗過（其中兩項有先前研究留下的間接資料） · 2026-12-02
 - [[s-jiang-2021-heterogeneous-dopamine-model]] — Jiang & Litwin-Kumar, *PLoS Comput Biol*：庫內第五篇以模型為主要論證的來源（前四篇是 Huang 2024、Minnick 2026、Gkanias 2022、Bennett 2021），也是其中唯一**不預先規定多巴胺神經元報告什麼**的。它只規定網路要會做一階制約、消退、二階制約（以及新奇度、內在狀態、氣味導航），把 Handler 2019 量到的雙相可塑性規則當成唯一能動的部分，用梯度下降調出輸出迴路、凍結，再丟新作業進去。結果：每顆模型多巴胺神經元的調諧都不同，而增強預測誤差浮現為族群活動的一個主成分；一階制約不需要 MBON→DAN 回饋，消退與二階制約需要。**本庫對它最核心的那句「主要模式」有保留**——論文沒報告任何變異解釋量，而且只要多要求網路報告「這氣味聞過沒有」，第一主成分就換成新奇度 · 2026-12-02
+- [[s-franke-2026-octopamine-tunes-dan]] — Franke et al., *PNAS*：**庫內第二篇整篇做在幼蟲身上的來源。** 幼蟲傳遞獎賞的多巴胺神經元只有四顆，所以能逐顆量：章魚胺興奮這四顆（經 **Octβ3R**，與成蟲的 OAMB 衝突，見矛盾 1.25）、壓低兩顆傳懲罰的；章魚胺神經元能取代糖當獎賞，但**配在第一個氣味上是趨近、配在第二個氣味上是躲避**。全部生理資料來自離體腦浴灌，KC 要 100 mM 才反應。（2026-12-03 收錄）
 
 ---
 

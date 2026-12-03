@@ -1,7 +1,7 @@
 ---
 title: 破傷風毒素輕鏈（TNT / TeNT / TnT / TNTe）
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-03
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -45,9 +45,9 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 關掉 MBON-α3 的輸出（MB093C） | 5 分鐘記憶正常、3 小時記憶消失（延伸圖 7d–e，每組 10 隻） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 關掉 MBON-γ1pedc>α/β 的回饋（MB085C），量 PPL1-α3（圖 4i–j） | 阻斷組的 PPL1-α3 對兩種吸引氣味都只有輕微上升、訓練前後不變、bias 不顯著；對照組重現了「對 CS+ 由降轉升」 |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | 幼蟲中關掉 KC，看 MBON-m1 還剩多少氣味反應 | 對乙酸乙酯仍顯著上升，約 0.72 ΔF/F₀（n＝6，※）——MBON-m1 的氣味輸入不只來自蕈狀體，也來自側角（見 [[t-innate-learned-integration]]） |
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**章魚胺／酪胺神經元（`Tdc2-GAL4`），抑制突觸傳遞 | 不影響幼蟲的氣味—鹽嫌惡記憶（SI 圖 S3，本庫未取得，只有正文敘述）。**三種互補的干擾工具得到同一個陰性結果，是本篇陰性結論裡最紮實的一組**；但沒有陽性對照證明這三種工具在該品系裡確實生效 |
 
 數值見 [[numbers]]。
-
 ## 已知的問題
 
 - **從發育期起就阻斷。** 四篇都寫了這一點。所以「關掉之後某個行為變差」不能排除發育異常或長期代償；也不能把效果歸給「訓練那一刻的傳遞」。

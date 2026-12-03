@@ -1,7 +1,7 @@
 ---
 title: 多巴胺神經元（dopaminergic neuron, DAN）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -49,11 +49,11 @@ confidence: medium
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 光遺傳活化（CsChrimson）或抑制（GtACR1）；不量 DAN 活動，但另以 GCaMP6f 量 β′2、γ4、γ5n 對氣味與糖的鈣反應 | 0273-GAL4（約 130 顆 PAM，只有 16.7% 是 DAN）、R48B04-GAL4（約 55 顆）、R15A04-GAL80; R48B04-GAL4（β′2&γ4）、R58E02-GAL4、VT006202（γ5）、TH-GAL4（PPL1）、MB504B（PPL1）。**本庫第一次看到「活化獎賞 DAN 直接削弱先天的電擊迴避」**（無氣味、無學習，120 秒光即可，1 小時後恢復），以及「抑制獎賞 DAN 寫下的嫌惡記憶需要 PPL1 有輸出」 |
 | [[s-jiang-2021-heterogeneous-dopamine-model]] | **不讓多巴胺出現——純模型。** 20 顆模擬 DAN，全部輸入都經 60 顆回饋神經元轉手（I~i~(t) ＝ 0），放電率由最佳化決定而非由實驗者設定 | **沒有任何具名的 DAN 或驅動品系。** 20 顆對應 20 個區室，各自閘控一格的 KC→MBON 可塑性；DAN→MBON 的直接連線被歸零（作者註明「but see [50]」，即 [[s-takemura-2017-alpha-lobe-connectome]] 在 α1 量到的慢速興奮）。基線放電率設為 0.1，並以正則項（λ ＝ 0.1）懲罰超過基線的活動 |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 以 MB060B（四型 PPL1）表現螢光素酶與 GCaMP，量**自由活動**果蠅訓練後 20 小時的活動，以及鈣振盪的功率頻譜；再以 DREADD 雙向操作 | **PPL1 群的活動在老果蠅間隔訓練後升高，而這個升高是有害的。** 螢光素酶：老年受訓組在訓練後 4、5、6、8、12 小時顯著高於年輕受訓組（圖 4A，本庫逐點判讀；正文寫「3–6 小時」）。鈣振盪：< 0.05 Hz 功率老年受訓約 3.2、年輕受訓約 0.2。訓練後抑制 PPL1 救回老果蠅、刺激 PPL1 讓年輕果蠅出現類化。**庫內第三筆「PPL1 在訓練後的活動有害」**（另兩筆是 Wang 2023、Takemura 2017 一線的提取與遺忘），也是第一筆用頻率維度描述 DAN 活動的來源 |
+| [[s-franke-2026-octopamine-tunes-dan]] | 不給多巴胺，而是浴灌**章魚胺與酪胺**看多巴胺神經元怎麼被調節；另以光活化（chop2^XXL^）與 `reaper` 切除做行為實驗 | **幼蟲**：pPAM 四顆（DAN-h1、i1、j1、k1，`R58e02-GAL4` 只涵蓋前三顆）與 DL1 的 DAN-f1、g1（`MB054B`）。獎賞型被章魚胺興奮（經 Octβ3R）、嫌惡型被壓低 |
 
 品系的專一性問題見 [[e-split-gal4]]。
 
 **Handler 2019 也量了 DAN 本身。** 用 GCaMP6s（DAN 的鈣，約等於放電活動）、VMAT-pHluorin（多巴胺的釋放）與 KC 軸突上的 GRAB_DA1m（KC 收到的多巴胺），發現順向配對（氣味或 KC 刺激在前、DAN 在後）與逆向配對（DAN 在前）時三者都一樣（樣本數見 [[numbers]]）。所以先後次序不是靠「送來多少多巴胺」區分，而是靠 KC 怎麼讀（見 [[c-camp-signaling]]）。
-
 ## 已知的問題
 
 - **PPL 與 PAM 的時間規則在 Handler 2019 的行為資料裡不一樣。** Handler 把「DAN 比氣味晚幾秒」從負（DAN 在前）掃到正（DAN 在後），量果蠅之後追氣味的變化。PPL 與 PAM 都會在某個時間差上把效果翻成反方向，但翻轉的位置不同：PPL 約在 DAN 晚 0.49 s、PAM 約在 DAN 早 0.44 s，相差約 0.9 s（以相鄰兩點線性內插，本庫推算，見 [[numbers]]）。0 秒落在 PPL 翻轉點（+0.49 s）之前、PAM 翻轉點（−0.44 s）之後，所以氣味與 DAN 同時開始時，PPL 給的效果和它的逆向配對同方向，PAM 給的效果卻和它的順向配對同方向。至於 PPL 的翻轉點為何不同，論文沒有分子層次的檢驗：離體腦中的 cAMP 等分子實驗只做了 PAM 對 γ4 區室（見 [[t-timing-rules]]）。

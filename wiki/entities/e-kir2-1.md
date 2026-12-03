@@ -1,7 +1,7 @@
 ---
 title: Kir2.1 內向整流鉀通道（Kir2.1）
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-03
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -40,7 +40,7 @@ Kir2.1（inward-rectifier potassium channel 2.1）是哺乳類的鉀通道，在
 |---|---|---|
 | [[s-ofstad-2011-visual-place-learning]] | 蕈狀體內在神經元（三條 GAL4 ＋ OK107）或橢球體（[[e-ellipsoid-body]]）環狀神經元（三條 GAL4） | **雙向的雙重分離。** 兩條標到 R1 的橢球體品系靜音後，探測學習指數中位數由 0.485／0.46 掉到 0.065／0.05（降 87%／89%，※ 從圖 4g 判讀），而嗅覺學習完好；三條蕈狀體品系的位置學習不受影響，但嗅覺學習指數由約 0.17 掉到約 0（三者皆 P < 0.05，圖 4m）。走路速度、熱躲避、視動反應、綁飛圖樣辨別四項對照在七組之間都無差異 |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲**：KC、MBON-m1、CN-33 | 關掉 KC：光活化 Or42b 時「開燈少轉彎」照舊、「熄燈多轉彎」消失（圖 3g），作者據此把 ON 反應歸給側角通路、OFF 反應歸給蕈狀體。關掉 MBON-m1：氣味梯度中的轉彎頻率上升，與急性光抑制同向（圖 5c）。關掉 CN-33：依朝向調節轉彎率的能力消失、靠近吸引氣味顯著受損（圖 6f，Nexp ＝ 8、146 隻） |
-
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**章魚胺／酪胺神經元（`Tdc2-GAL4`），組成性過極化 | 不影響幼蟲的氣味—鹽嫌惡記憶（SI 圖 S3，本庫未取得，只有正文敘述）；與同篇的 shibire^ts^ 與破傷風毒素三者結論一致 |
 ## 已知的問題
 
 - **它不是分時段的工具，所以分不出「哪一段需要」。** [[s-ofstad-2011-visual-place-learning]] 自己把這一點列為限制：GAL80<sup>ts</sup> 把操作推遲到成蟲期，但在成蟲期內仍是連續 40 小時，分不出學習時、保存時還是測驗時需要。[[s-eschbach-2021-learned-innate-valence-integration]] 的版本更寬，從發育期就開始，該頁也明寫不能排除發育期的代償或缺陷。

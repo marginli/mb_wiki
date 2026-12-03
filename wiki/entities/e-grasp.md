@@ -1,7 +1,7 @@
 ---
 title: 跨突觸夥伴 GFP 重組（GFP Reconstitution Across Synaptic Partners, GRASP）
 created: 2026-11-13
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -47,4 +47,4 @@ confidence: medium
 - 主題：[[t-mbon-dan-feedback]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-owald-2015-mbon-activity-behavior]]
 - 概念：[[c-octopamine-reward-signal]]
-- 待開頁面：`e-tdc2-gal4`、[[e-mb310c]]
+- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]

@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體（mushroom body）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -63,7 +63,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-frances-2026-sugar-sensor-ltm]] | 垂直葉的軸突（丙酮酸）與細胞體（葡萄糖）；α 與 β 葉的 Lgr1 受體分布 | 葉的層級（未分辨 α1／α2／α3 等區室） |
 | [[s-jiang-2021-heterogeneous-dopamine-model]] | **不量測任何部位——純模型。** 只保留三項架構特徵：KC→MBON 的連接、MBON 與 DAN 的區室化（20 格）、輸出迴路有遞迴（MBON、DAN 與 60 顆回饋神經元共 100 顆全連接） | 無空間解析度。**本篇刻意不使用任何連結體**（見 [[c-connectome-model]] 陷阱 7）；區室數在 S5 Fig 中被當成自變數掃過 1、2、4、10、20 |
 | [[s-caron-2013-random-convergence]] | 在活體腦（離體）上逐顆光標記 KC、逐爪電穿染料逆向追蹤到觸角葉 | **萼部的輸入沒有可辨識的組織。** 683 條輸入連到 51 個嗅小球中的 49 個；分布不均勻（DA1、DC3 各 5.1%），但在這個不均勻之上看不出搭配偏好。**另有 11 條來自感溫假小球、18 條來自未辨識腦區**——同一顆 KC 可以同時收到食物氣味、費洛蒙與溫度的輸入。庫內處理「非嗅覺訊息進入蕈狀體」的來源只有這一筆與 [[s-ganguly-2024-visual-inputs-to-kc]]（視覺） |
-
+| [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**蕈狀體：萼部與葉的各區室（圖 2A 的示意圖把幼蟲蕈狀體標成 a–k 十一格，與成蟲的 15 格是兩套命名） | 光學成像（離體腦，GCaMP6m 與 Epac1-camps）；行為實驗不涉及空間解析 |
 ## 已知的問題
 
 - **各篇量的部位幾乎不重疊。** Tomchik 量 α、α′ 葉與萼部；Hige 量 γ1pedc 與 α2；Handler 量 γ4/γ5；Cohn 量 γ2–γ5；Ichinose 操作 α1；Felsenberg 兩篇操作 α/α′ 葉的 V2、γ2α′1、γ1pedc、β′2、γ5；Huang 2024 量 PPL1 支配的 γ1pedc、γ2α′1、α′2α2、α3、α′3，沒有量 PAM 支配的區室。把各篇的結論接在一起時，等於假設不同葉、不同區室遵守同樣的規則，而 Hige 2015 自己就發現 γ1 與 α2 的誘發門檻（要多少「氣味＋多巴胺」的配對才會讓突觸變弱）不同。

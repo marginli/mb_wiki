@@ -1,7 +1,7 @@
 ---
 title: 熱活化通道（dTrpA1）
 created: 2026-11-13
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -66,4 +66,4 @@ confidence: medium
 - 概念：[[c-us-substitution]]、[[c-octopamine-reward-signal]]、[[c-appetitive-memory]]、[[c-valence-coding]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]、[[t-visual-learning-circuits]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
-- 待開頁面：`e-tdc2-gal4`、[[e-mb310c]]、`e-mb438b`、`c-sleep-regulation`
+- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]、`e-mb438b`、`c-sleep-regulation`
