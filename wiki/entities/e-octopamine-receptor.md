@@ -35,7 +35,7 @@ confidence: medium
 |---|---|---|
 | [[s-burke-2012-octopamine-dopamine-reward]] | *oamb*、*octβ2R* 全身突變；在 `0104-GAL4`（約 40 顆 PAM）與 MB-MP1 上以 RNAi 定位 | 章魚胺只傳遞糖的「甜」那一份，而且作用在多巴胺神經元的上游。受體位置：OAMB 在獎賞型 PAM、Octβ2R 在懲罰型的 MB-MP1（[[e-ppl1-gamma1pedc]]） |
 | [[s-franke-2026-octopamine-tunes-dan]] | 在 `R58e02-GAL4` 涵蓋的三顆幼蟲 pPAM 上逐一敲低七種受體；`Trojan-Octβ3R` 全身突變；在 pPAM 補回 Octβ3R 救援 | **只有 Octβ3R 必要**：敲低使果糖學習降到約 0.00（P ＝ 0.8523）、阿拉伯糖約 0.02（P ＝ 0.606），對照 0.18–0.23；全身突變同樣降到機率水準；pPAM 救援救得回來。OAMB、Octα2R、Octβ1R、Octβ2R、TyrR、TyrRII 六種敲低都沒有影響（SI 圖 S4 A–L） |
-| [[s-reyes-2026-vpm3-sleep-arousal]] | 四套：(1) 六個基因、七條無效／低效突變株量睡眠；(2) `elav-GAL4` 泛神經元 RNAi（Octβ2R 與 Oamb 以 qRT-PCR 驗效）；(3) Watanabe 等 2017 的 25 條受體 CRM-GAL4 活化篩選＋細胞上位；(4) 在 γ KC（`14H06`）、多巴胺神經元（`Th;58E02`）、MBON5（`MB298B`）上以 RNAi 敲低 | **突變株**：圖 7A 標星的是 Octα2R、Octβ2R、OAMB 與 Octβ1R 的一條品系，增量幾乎全在白天（Octβ2R 白天多約 298 分鐘）。**泛神經元 RNAi**：OAMB（兩條裡一條）、Octβ1R（兩條）、Octβ2R（兩條）顯著增加睡眠，Octβ3R 與 Oct-TyrR 全部不顯著。**細胞型 RNAi**：顯著的是多巴胺神經元與 γ KC；**MBON5 在四張圖裡一次都沒有被標記**，與正文的敘述不符（見該頁不一致表第 4 條）。**活化救援**：在 OAMB 或 Octβ2R 雜合背景下活化 VPM 神經元，睡眠損失分別救回約 40% 與 51% |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | 四套：(1) 六個基因、七條無效／低效突變株量睡眠；(2) `elav-GAL4` 泛神經元 RNAi（Octβ2R 與 Oamb 以 qRT-PCR 驗效）；(3) Watanabe 等 2017 的 25 條受體 CRM-GAL4 活化篩選＋細胞上位；(4) 在 γ KC（`14H06`）、多巴胺神經元（`Th;58E02`）、MBON5（`MB298B`）上以 RNAi 敲低 | **突變株**：圖 7A 標星的是 Octα2R、Octβ2R、OAMB 與 Octβ1R 的一條品系，增量幾乎全在白天（Octβ2R 白天多約 298 分鐘）。**泛神經元 RNAi**：OAMB（兩條裡一條）、Octβ1R（兩條）、Octβ2R（兩條）顯著增加睡眠，Octβ3R 與 Oct-TyrR 全部不顯著。**細胞型 RNAi**：多巴胺神經元與 γ KC 在四張圖裡都被標記；**MBON5 只在 Octβ2R 的兩條 RNAi 之一（圖 8F 第一組，50580）與 Oamb（圖 8G）被標記**，正文一併列入的 Octβ3R 在 MBON5 欄沒有標記（見該頁不一致表第 4 條；2026-12-04 以像素量測更正，本頁原寫「四張圖裡一次都沒有被標記」）。**活化救援**：在 OAMB 或 Octβ2R 雜合背景下活化 VPM 神經元，睡眠損失分別救回約 40% 與 51% |
 | [[s-wang-2023-forgotten-memory-retrieval]] | **只有一組陰性對照**：在成蟲蕈狀體神經元中剔除 **OCTβ2R**（補充圖 4c，本庫未取得），讀數是「忘掉的記憶」能不能被叫回來 | **不影響**。該篇用它與 *radish* 剔除並列，當成「破壞 ARM 的兩種手段」的對照。**這一筆與 Reyes 2026 的 γ KC 結果落在同一個受體—細胞配對上，但讀數不同**（Reyes 量睡眠、Wang 量記憶），所以兩者不衝突；放在一起才看得出「同一個配對在兩種讀數下的差別」 |
 
 ## 引用時的陷阱
@@ -43,10 +43,9 @@ confidence: medium
 1. **「哪一個受體重要」在本庫完全取決於讀數與發育階段。** 學習（成蟲）→ OAMB 與 Octβ2R；學習（幼蟲）→ 只有 Octβ3R；睡眠（成蟲）→ OAMB 與 Octβ2R。**不要把三組結論合併成一句「章魚胺經 OAMB／Octβ2R 作用」。** 第四篇 [[s-wang-2023-forgotten-memory-retrieval]] 又加一種讀數：在 KC 剔除 Octβ2R 對「忘掉的記憶」沒有影響。
 2. **「無效（null）」與「低效（hypomorph）」在論文裡被合稱，而七條品系其實分兩類。** [[s-reyes-2026-vpm3-sleep-arousal]] 的關鍵資源表顯示：**五條是插入式**——`PBac{WH}`（18589 Octβ1R-1、18659 Octα2R、18896 Octβ2R）與 `Mi{MIC}`（38558 Oct-TyrR、43050 Octβ3R）；**另兩條（84554 Octβ1R-2、84555 Oamb）是 `TI{RFP[3xP3.cUa]=TI}…[attP]` 的標的置換等位**，那一類一般是真無效（※ 推論，論文只寫 "validated nulls/hypomorphs"，沒有逐條說明）。殘餘功能的程度本篇一條都沒有量。該篇的活化救援實驗更只是**雜合**（圖 7G–7J），而圖例寫的是 "null"。
 3. **「果蠅有幾個章魚胺受體」在不同論文裡是四或六，而這是定義不同、不是矛盾。** 本頁開頭寫「常被測的有六個基因」（五個章魚胺受體 ＋ 同時接章魚胺與酪胺的 Oct-TyrR）；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 的討論節寫「*Drosophila* has four distinct octopamine receptors（Oamb、Octβ1R、Octβ2R、Octβ3R）」。**差的兩個是 Octα2R 與 Oct-TyrR**（※ 推論：依本頁開頭對 Oct-TyrR 的描述，它同時接兩種胺，一般不被算進「專一的章魚胺受體」；Octα2R 被排除的理由 Kurata 2026 沒有寫，本庫也查不到：`？待查`）。**本庫依 `CLAUDE.md`「值不同不等於矛盾，先查定義欄」的規則，不為此開矛盾條目**，但引用「四個」或「六個」時要寫明是哪一種算法。**本篇沒有操作任何受體，所以它不列進上面的「庫內的用法」表。**
-
-4. **RNAi 的敲低效率多半沒有量。** [[s-reyes-2026-vpm3-sleep-arousal]] 只對 Octβ2R 與 Oamb 做了 qRT-PCR（圖 S11，本庫未取得），Octβ1R 與 Octβ3R 的效率在該篇全文找不到。[[s-franke-2026-octopamine-tunes-dan]] 的六個陰性結果同樣沒有敲低效率，**所以「這六種沒有影響」有一部分可能是沒敲下去**。
-4. **同一條 GAL4 可能同時是受體品系與細胞型品系。** [[s-reyes-2026-vpm3-sleep-arousal]] 自己指出，它用來標 PAM 的 `R48B04`（[[e-r48b04-gal4]]）本身就含 OAMB 的順式調控模組，出自 Watanabe 等 2017 那批為四個章魚胺受體基因建立的品系。**用它當「PAM 驅動品系」時要記得它的表現樣式是由受體基因的調控區決定的。**
-5. **酪胺（tyramine）是章魚胺的前驅物，而 Oct-TyrR 兩者都接。** 牽涉 `Tdc2-GAL4`（[[e-tdc2-gal4]]）的實驗都同時動到兩種傳遞物質，區分它們要靠 *Tβh* 突變（做不出章魚胺但酪胺堆積）。
+4. **RNAi 的敲低效率多半沒有量。** [[s-reyes-2026-vpm3-sleep-arousal]] 的方法節只對 Octβ2R 與 Oamb 做了 qRT-PCR（圖 S11，本庫未取得；引子清單也只有這兩對加內參 rpl32），**而結果節卻宣稱 Oamb、Octβ1R、Octβ2R 三條都「經 qPCR 確認」**——多出 Octβ1R，這一處已登記為該頁不一致表第 23 條（2026-12-04 補做品質檢查時發現，原本本頁與來源頁都寫成「Octβ1R 的效率找不到」，方向錯了：論文有宣稱、只是方法節沒有這一項）。Octβ3R 兩處都沒有。[[s-franke-2026-octopamine-tunes-dan]] 的六個陰性結果同樣沒有敲低效率，**所以「這六種沒有影響」有一部分可能是沒敲下去**。
+5. **同一條 GAL4 可能同時是受體品系與細胞型品系。** [[s-reyes-2026-vpm3-sleep-arousal]] 自己指出，它用來標 PAM 的 `R48B04`（[[e-r48b04-gal4]]）本身就含 OAMB 的順式調控模組，出自 Watanabe 等 2017 那批為四個章魚胺受體基因建立的品系。**用它當「PAM 驅動品系」時要記得它的表現樣式是由受體基因的調控區決定的。**
+6. **酪胺（tyramine）是章魚胺的前驅物，而 Oct-TyrR 兩者都接。** 牽涉 `Tdc2-GAL4`（[[e-tdc2-gal4]]）的實驗都同時動到兩種傳遞物質，區分它們要靠 *Tβh* 突變（做不出章魚胺但酪胺堆積）。
 
 ## 相關
 
