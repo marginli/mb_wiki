@@ -59,4 +59,4 @@ confidence: medium
 - [[e-gal80ts]]、[[e-tnt]]、[[e-cschrimson]]（兩篇用來做時間控制與因果操作的工具）
 - 來源：[[s-ullah-2025-contradictory-memory]]（量的是區室層次的痕跡、不標記細胞；也是庫內唯一一篇把主要結論建立在三個「量不到」上的來源）
 - [[numbers]]
-- 待開頁面：`e-kayak-gal4`、`e-camel`、`e-creb`、`c-activity-regulated-gene`、`c-courtship-conditioning`
+- 待開頁面：`e-kayak-gal4`、`e-camel`、`e-creb`、`c-activity-regulated-gene`、[[c-courtship-conditioning]]（2026-12-04 已開頁）

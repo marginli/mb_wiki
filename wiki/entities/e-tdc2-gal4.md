@@ -41,10 +41,12 @@ confidence: medium
 4. **品系涵蓋腦以外的細胞。** 章魚胺／酪胺神經元大量分布在腹神經索。Franke 2026 的三型專一品系都另標到腹神經索細胞（圖 3A–3F），而該篇沒有用 `tsh-GAL80` 之類的工具把它們關掉；Tdc2-GAL4 的涵蓋範圍只會更廣。**以全身性活化造出的行為效果，無法歸給腦內的特定迴路。**
 5. **兩篇用的活化工具不同，閾值差很多。** Burke 2012 用 dTrpA1（升溫到 31 °C），Franke 2026 用 chop2^XXL^／chop2^XXM^（照藍光，前者在比舊版低三個數量級的光強下就有效）。Franke 2026 自己示範了這件事的重要性：光強由 10⁻¹ 降到 10⁻⁴ mW/mm²，獎賞型多巴胺神經元那一組的分數從約 0.50 掉到約 0.31。**跨篇比較「活化章魚胺神經元的效果」時，活化強度不可比。**
 
+6. **抗 Tdc2 抗體與 Tbh-GFP 報導品系在同一群細胞上可以給出不同的名單，而且差距很大。** [[s-kurata-2026-clock-neuron-octopamine-ltm]] 用的是抗體與 *Tdc2* RNAi（**不是本頁這條驅動品系**），它在 s-LNv 上得到：抗 Tdc2 幾乎全陰（18 顆腦裡只有一顆腦的一側的單一顆細胞有訊號），而 Tbh-GFP 四顆全陽；LNd 上也是抗體只標到兩顆、Tbh-GFP 標到全部六顆。**該篇的解釋是抗體對低表現量不靈敏。** 這對本頁的意義是：**「Tdc2 陽性」這個描述的涵蓋範圍取決於用什麼方法認它**，而 `Tdc2-GAL4` 用的是調控序列（涵蓋最廣）、抗體用的是蛋白量（可能漏掉低表現細胞）。**三種方法的名單不保證一致，跨篇引用「Tdc2 神經元」時要寫明是哪一種。**
+
 ## 相關
 
 - 概念：[[c-octopamine-reward-signal]]、[[c-us-substitution]]、[[c-appetitive-memory]]
-- 實體：[[e-split-gal4]]、[[e-r58e02]]、[[e-chr2-xxl]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-kir2-1]]、[[e-tnt]]、[[e-grasp]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
+- 實體：[[e-tbh]]（路徑上的下一個酵素，2026-12-04 開頁）、[[e-split-gal4]]、[[e-r58e02]]、[[e-chr2-xxl]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-kir2-1]]、[[e-tnt]]、[[e-grasp]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-franke-2026-octopamine-tunes-dan]]
-- 待開頁面：`e-tbh`、`e-tyramine`
+- 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-reyes-2026-vpm3-sleep-arousal]]；**用抗體與 RNAi 而非本驅動品系**：[[s-kurata-2026-clock-neuron-octopamine-ltm]]
+- 待開頁面：`e-tyramine`

@@ -93,6 +93,8 @@
 - [s-toshima-2026-individual-dan-multifunction](wiki/sources/s-toshima-2026-individual-dan-multifunction.md)：Toshima 2026, **eLife**
 - [s-yamagata-2026-nachr-dan-odor-choice](wiki/sources/s-yamagata-2026-nachr-dan-odor-choice.md)：Yamagata 2026, **PLoS Genetics**
 - [s-zimmerman-2026-larval-mb-laterality](wiki/sources/s-zimmerman-2026-larval-mb-laterality.md)：Zimmerman 2026, *Sci Adv*
+- [s-kurata-2026-clock-neuron-octopamine-ltm](wiki/sources/s-kurata-2026-clock-neuron-octopamine-ltm.md)：Kurata 2026, **PLoS Genetics**
+- [s-reyes-2026-vpm3-sleep-arousal](wiki/sources/s-reyes-2026-vpm3-sleep-arousal.md)：Reyes 2026, **iScience**
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -128,6 +130,8 @@
 - [c-energy-metabolism-memory](wiki/concepts/c-energy-metabolism-memory.md)：記憶形成的能量代謝（energy metabolism of memory formation）
 - [c-larval-chemotaxis](wiki/concepts/c-larval-chemotaxis.md)：幼蟲的循氣味導航（larval chemotaxis）
 - [c-memory-engram](wiki/concepts/c-memory-engram.md)：記憶痕跡細胞（memory engram cell）
+- [c-courtship-conditioning](wiki/concepts/c-courtship-conditioning.md)：求偶制約與它的兩個指標（courtship conditioning, CI and MI）
+- [c-sleep-regulation](wiki/concepts/c-sleep-regulation.md)：果蠅的睡眠與它的量法（sleep regulation and its measurement）
 
 **實體**
 - [e-c739-gal4](wiki/entities/e-c739-gal4.md)：c739-GAL4 驅動品系（c739-GAL4）
@@ -219,6 +223,9 @@
 - [e-tdc2-gal4](wiki/entities/e-tdc2-gal4.md)：Tdc2 驅動品系（Tdc2-GAL4 / Tdc2-LexA）
 - [e-vt30604-gal4](wiki/entities/e-vt30604-gal4.md)：VT30604-GAL4 驅動品系（KCα′β′）
 - [e-vt49246-gal4](wiki/entities/e-vt49246-gal4.md)：VT49246-GAL4 驅動品系（KCαβ）
+- [e-fan-shaped-body](wiki/entities/e-fan-shaped-body.md)：扇形體（fan-shaped body, FB）
+- [e-octopamine-receptor](wiki/entities/e-octopamine-receptor.md)：章魚胺受體（octopamine receptors：OAMB、Octα2R、Octβ1R、Octβ2R、Octβ3R、Oct-TyrR）
+- [e-tbh](wiki/entities/e-tbh.md)：酪胺 β 羥化酶（Tβh / Tbh）與操作它的工具
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

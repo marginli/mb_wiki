@@ -2,6 +2,20 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-04] ingest | Kurata, Yoshii & Sakai 2026（時鐘神經元的章魚胺訊號對果蠅長期記憶的雙重作用，*PLoS Genetics* 22(2):e1012045）
+
+- 新增來源頁 [[s-kurata-2026-clock-neuron-octopamine-ltm]]（`tags: [source, active, mb-memory-dynamics]`，confidence medium）。CC BY，全文連 PMC12923120；**Supporting information（S1–S6 Fig、S1 Data）未下載**。
+- 抽出主圖八張入庫（`assets/kurata2026-fig1.jpg`–`fig8.jpg`），每張附出處行與 CC BY 標示；fig7 由 PNG 轉 JPEG。
+- **新開兩頁（皆已過門檻）**：[[c-courtship-conditioning]]（求偶制約；本篇與 [[s-jones-2025-memory-transcriptome-time-course]] 兩篇實際使用同一套 CI／MI 與同一種拔靴隨機化檢定）、[[e-tbh]]（Tβh；本篇以 RNAi ＋ Tbh-GFP，[[s-burke-2012-octopamine-dopamine-reward]] 以 *Tβh^nM18^* 突變背景）。開頁依據是回查其他來源頁的「待開頁面」清單。
+- **改寫四個概念頁**：[[c-memory-consolidation]]（新增陷阱 13：本庫「鞏固」一詞底下有兩種互不相通的操作定義）、[[c-performance-index]]（陷阱 16 補上兩篇求偶制約來源的 CI／MI 尺度差 100 倍）、[[c-octopamine-reward-signal]]、[[c-sleep-regulation]]（庫內的用法由三列增為四列，但三欄對照表維持三欄，因本篇睡眠圖未取得）。
+- **改寫四個實體頁**：[[e-gal80ts]]、[[e-shibire-ts]]（同時補登 Perisse 2016 一列）、[[e-tdc2-gal4]]（新增陷阱：抗體、報導品系與驅動品系給出的「Tdc2 陽性」名單不一致）、[[e-octopamine-receptor]]（新增陷阱：本篇寫四個受體、本頁寫六個，是定義不同不是矛盾）。
+- **把四處指向新頁、卻還是反引號的頁名改成內部連結**：[[s-burke-2012-octopamine-dopamine-reward]] 與 [[e-octopamine-receptor]] 的 `e-tbh`、[[s-jones-2025-memory-transcriptome-time-course]] 與 [[c-memory-engram]] 的 `c-courtship-conditioning`。
+- `numbers.md` 新增「Kurata, Yoshii & Sakai 2026」一節。
+- [[syn-contradictions]]：第二節加入本篇 6 項單篇自身不一致；**新增空缺 3.59**（「鞏固期」與「維持期」是用日曆時間切的，沒有人用干擾實驗證明它們是兩回事），第三節標題計數由 56 條改為 57 條；4.3 的篇數由五十二改為五十三。**不開跨來源矛盾。**
+- `index.md`：「記憶寫入之後」一節補上本篇的敘述與尚無主題線的說明；全部來源表加一列；工具段加 [[e-tbh]]；規模改為 **190 頁**（53 來源／8 主題／35 概念／92 實體／2 綜述）。
+- [[syn-changelog]]：規模表**補兩列**（Reyes 2026 漏登的 187 頁，以及本批的 190 頁）；「現在的狀態」新增本篇一條並更正停在 183 頁／四個問題群的那一行；更正清單新增 **4 條庚類**（50–53），庚類標題由 49 處改為 53 處。**本批依既有規則收錄，沒有改變結構或規則，故不另開階段。**
+- `intake.md`：該列狀態 `處理中` → `已收錄`，補上來源頁、領域與備註（冷讀未做；驗收輪 1 輪）。
+
 ## [2026-12-04] ingest | Reyes et al. 2026（章魚胺調控蕈狀體與中央複合體的神經迴路，影響睡眠與激發狀態，*iScience* 29(5):115564）
 
 - 新增來源頁 [[s-reyes-2026-vpm3-sleep-arousal]]（CC BY 4.0，PMC13122709）。**待收錄清單的第 3 篇**。收 9 張主圖（全部，整張重製，已逐張核對長寬比未被裁切），存為 `assets/reyes2026-fig1.jpg` ～ `fig9.jpg`。**補充資料（圖 S1–S11、表 S1、影片 S1–S3）全部未取得**：PMC 下載通道要通過瀏覽器端的工作量證明、Europe PMC 的 `fulltextRepo` 回 403／500、PMC 開放資料 S3 封包查無此篇。

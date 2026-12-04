@@ -42,7 +42,9 @@ confidence: medium
 
 1. **「哪一個受體重要」在本庫完全取決於讀數與發育階段。** 學習（成蟲）→ OAMB 與 Octβ2R；學習（幼蟲）→ 只有 Octβ3R；睡眠（成蟲）→ OAMB 與 Octβ2R。**不要把三組結論合併成一句「章魚胺經 OAMB／Octβ2R 作用」。** 第四篇 [[s-wang-2023-forgotten-memory-retrieval]] 又加一種讀數：在 KC 剔除 Octβ2R 對「忘掉的記憶」沒有影響。
 2. **「無效（null）」與「低效（hypomorph）」在論文裡被合稱，而七條品系其實分兩類。** [[s-reyes-2026-vpm3-sleep-arousal]] 的關鍵資源表顯示：**五條是插入式**——`PBac{WH}`（18589 Octβ1R-1、18659 Octα2R、18896 Octβ2R）與 `Mi{MIC}`（38558 Oct-TyrR、43050 Octβ3R）；**另兩條（84554 Octβ1R-2、84555 Oamb）是 `TI{RFP[3xP3.cUa]=TI}…[attP]` 的標的置換等位**，那一類一般是真無效（※ 推論，論文只寫 "validated nulls/hypomorphs"，沒有逐條說明）。殘餘功能的程度本篇一條都沒有量。該篇的活化救援實驗更只是**雜合**（圖 7G–7J），而圖例寫的是 "null"。
-3. **RNAi 的敲低效率多半沒有量。** [[s-reyes-2026-vpm3-sleep-arousal]] 只對 Octβ2R 與 Oamb 做了 qRT-PCR（圖 S11，本庫未取得），Octβ1R 與 Octβ3R 的效率在該篇全文找不到。[[s-franke-2026-octopamine-tunes-dan]] 的六個陰性結果同樣沒有敲低效率，**所以「這六種沒有影響」有一部分可能是沒敲下去**。
+3. **「果蠅有幾個章魚胺受體」在不同論文裡是四或六，而這是定義不同、不是矛盾。** 本頁開頭寫「常被測的有六個基因」（五個章魚胺受體 ＋ 同時接章魚胺與酪胺的 Oct-TyrR）；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 的討論節寫「*Drosophila* has four distinct octopamine receptors（Oamb、Octβ1R、Octβ2R、Octβ3R）」。**差的兩個是 Octα2R 與 Oct-TyrR**（※ 推論：依本頁開頭對 Oct-TyrR 的描述，它同時接兩種胺，一般不被算進「專一的章魚胺受體」；Octα2R 被排除的理由 Kurata 2026 沒有寫，本庫也查不到：`？待查`）。**本庫依 `CLAUDE.md`「值不同不等於矛盾，先查定義欄」的規則，不為此開矛盾條目**，但引用「四個」或「六個」時要寫明是哪一種算法。**本篇沒有操作任何受體，所以它不列進上面的「庫內的用法」表。**
+
+4. **RNAi 的敲低效率多半沒有量。** [[s-reyes-2026-vpm3-sleep-arousal]] 只對 Octβ2R 與 Oamb 做了 qRT-PCR（圖 S11，本庫未取得），Octβ1R 與 Octβ3R 的效率在該篇全文找不到。[[s-franke-2026-octopamine-tunes-dan]] 的六個陰性結果同樣沒有敲低效率，**所以「這六種沒有影響」有一部分可能是沒敲下去**。
 4. **同一條 GAL4 可能同時是受體品系與細胞型品系。** [[s-reyes-2026-vpm3-sleep-arousal]] 自己指出，它用來標 PAM 的 `R48B04`（[[e-r48b04-gal4]]）本身就含 OAMB 的順式調控模組，出自 Watanabe 等 2017 那批為四個章魚胺受體基因建立的品系。**用它當「PAM 驅動品系」時要記得它的表現樣式是由受體基因的調控區決定的。**
 5. **酪胺（tyramine）是章魚胺的前驅物，而 Oct-TyrR 兩者都接。** 牽涉 `Tdc2-GAL4`（[[e-tdc2-gal4]]）的實驗都同時動到兩種傳遞物質，區分它們要靠 *Tβh* 突變（做不出章魚胺但酪胺堆積）。
 
@@ -51,4 +53,4 @@ confidence: medium
 - 概念：[[c-octopamine-reward-signal]]、[[c-sleep-regulation]]
 - 實體：[[e-tdc2-gal4]]、[[e-ppl1-gamma1pedc]]、[[e-pam-cluster]]、[[e-r48b04-gal4]]、[[e-r58e02]]、[[e-r14h06-gal4]]、[[e-mbon-gamma4]]、[[e-dopamine-receptor]]（同型的受體頁，結構可對照）
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-wang-2023-forgotten-memory-retrieval]]
-- 待開頁面：`e-tbh`（Tβh，章魚胺合成酶）、`e-tyramine`、`c-conditional-knockout`
+- 待開頁面：[[e-tbh]]（Tβh，章魚胺合成酶，2026-12-04 已開頁）、`e-tyramine`、`c-conditional-knockout`
