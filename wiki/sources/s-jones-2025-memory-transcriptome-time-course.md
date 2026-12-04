@@ -387,10 +387,12 @@ CAMEL 是一段只在 CREB 活化時發出 GFP 的轉殖構築，主要表現在
 - 基因與受體：[[e-rutabaga]]（本篇的 *Adcy1^2080^* 即此基因）、[[e-dopamine-receptor]]（*Dop1R2* 在本篇是蕈狀體身分標記之一）
 - 品系與工具：[[e-mb247-gal4]]、[[e-r14h06-gal4]]、[[e-gal80ts]]、[[e-tnt]]
 - 概念：[[c-memory-consolidation]]、[[c-camp-signaling]]、[[c-memory-engram]]、[[c-performance-index]]（本篇的 CI／MI 與庫內的 PI 不可並比）
+- **直接的續作：[[s-jones-2026-bap60-swi-snf-ltm]]**（同實驗室、同一套求偶制約與 INTACT 流程。本篇問「訓練誘導了哪些基因」，續作問「誰讓它們被誘導」，答案是 SWI/SNF 的次單元 Bap60；續作也沿用本篇定出的 *Hr38* 與 *sr*。⚠️ 兩篇不是互相獨立的證實，見續作的限制 11）
+- 概念：[[c-transcriptional-memory-trace]]（本頁與續作是這一頁的兩篇來源）
 - 直接相關的來源：[[s-wang-2023-forgotten-memory-retrieval]]（庫內另一篇做蛋白質合成抑制的）、[[s-zimmerman-2026-larval-mb-laterality]]（同樣用 R14H06-GAL4，但在幼蟲）、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - [[e-canton-s]]（本篇是 Canton-S／Oregon-R 混合背景，不是純 Canton-S）
 - [[numbers]] — 本篇貢獻了轉錄體的基因計數、CXM 與 RNAi 的記憶指數、以及三個轉錄因子的結合廣度
-- 待開頁面：[[c-courtship-conditioning]]（求偶制約；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、`e-intact`（標記細胞核分離法）、`e-camel`（CREB 活化報告子）、`e-creb`、`e-hr38`、`e-sr`、`c-activity-regulated-gene`（神經活動調控基因）、`e-atac-seq`、`e-smart-seq2`、`e-diopt`
+- 待開頁面：[[c-courtship-conditioning]]（求偶制約；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、[[e-intact]]（標記細胞核分離法；[[s-jones-2026-bap60-swi-snf-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、`e-camel`（CREB 活化報告子）、`e-creb`、`e-hr38`、`e-sr`、[[c-activity-regulated-gene]]（神經活動調控基因；2026-12-04 開頁）、`e-atac-seq`、`e-smart-seq2`、`e-diopt`
 
 ## 出處
 

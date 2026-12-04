@@ -409,7 +409,7 @@ flowchart TD
 
 ## 相關
 
-- 概念：[[c-odor-generalization]]（本篇是第五筆，也是唯一不依相似度的一筆）、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-mb-compartment]]
+- 概念：[[c-activity-regulated-gene]]（**2026-12-04 開頁**；本篇的 *kayak* 是庫內三筆活動調控基因用法中唯一「拿它當標記、不當機制」的一筆）、[[c-odor-generalization]]（本篇是第五筆，也是唯一不依相似度的一筆）、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-mb-compartment]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]、[[e-3iy]]（**2026-12-04 開頁**，與 [[s-toshima-2026-individual-dan-multifunction]] 湊到兩篇，而且餵食濃度相同）、[[e-mbon-alpha2sc]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha3prime]]、[[e-ppl1-gamma2alpha1]]、[[e-mb060b]]、[[e-gal80ts]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-th-gal4]]、[[e-r58e02]]、[[e-ok107-gal4]]、[[e-mb247-gal4]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 綜述：[[syn-contradictions]]（新增矛盾 1.23 與空缺 3.43）、[[syn-changelog]]

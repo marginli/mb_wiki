@@ -46,16 +46,14 @@ confidence: medium
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 以 dTrpA1 活化 1 h 或 shi^ts1^ 阻斷 2.5 h，在訓練後操作 PAM 群、PAM-α1、DPM、MBON-α1；另以藥物（THIP）在同一時間窗補回睡眠 | 鞏固期需要的是**基礎活動量的維持**：同一群 PAM-α1 活化與阻斷都傷 24 h 記憶。作者主張鞏固的中介是睡眠，而**本庫整理論文自己的 13 組操作後發現有 5 組睡眠與記憶脫鉤**（見該來源頁的對照表）。訓練前與訓練中阻斷 DPM 不傷記憶，訓練後阻斷才傷，是乾淨的「鞏固期專一」證據 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | 一次 90 V 嫌惡訓練，以 CHX（全身餵食）與 Ricin^CS^（細胞專一）在訓練前 12 小時至訓練後 24 小時阻斷蛋白質合成；放線菌素 D 分別在訓練前與再訓練前給；第 8 天以 30 V 輕度再訓練當作讀出 | **一次訓練也會觸發蛋白質合成，而且是這筆「忘掉的記憶」的必要條件**（CHX：p ＝ 0.0009、0.0048；訓練後 24 小時嘌呤黴素訊號上升，p ＝ 0.0005）。22 條品系的 Ricin^CS^ 篩檢中只有 KCαβ（VT49246）與 MBON-α3（MB082C）必要，**DAL 神經元不必要**——與長期記憶文獻（Chen 2012）分道。轉錄只在訓練前必要、再訓練前不必要。**這一筆記憶與既有的 STM／MTM／LTM 分期對不齊**：需要蛋白質合成（像 LTM）、源自麻醉敏感記憶（像 STM）、不走 DAL（不像 LTM） |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 把操作一律放在**訓練之後**（藥物從訓練結束餵到測驗、DREADD 的 CNO 訓練後才給、GAL80^ts^ 的升溫在訓練期間），只動鞏固期 | **鞏固期的多巴胺活動決定 24 小時記憶的「專一性」，不只是強度。** 老果蠅 PPL1 的活動在訓練後 4–12 小時升高（圖 4A），訓練後才給的四種處理（美金剛、MK801、舒必利、抑制型 DREADD）都能同時救回 PI 與專一性。**這是庫內第一筆「鞏固期的訊號過多會讓記憶變得不專一」的因果資料**；庫內既有的鞏固期操作（Ichinose 2015、Felsenberg 2017、Aso 2019）問的都是記憶在不在，沒有問它指向哪個氣味 |
-
 | [[s-jones-2025-memory-transcriptome-time-course]] | **求偶條件化**（一次 7 小時），以 35 mM 放線菌酮全身餵食做三套設計：STM 全程餵、LTM 訓練與休息都餵、**LTM 只在訓練期間餵、休息期換回正常食物**；另以 INTACT 純化蕈狀體細胞核做八個時間點的轉錄體 | **必要的時窗在訓練之後**：只在訓練期間餵藥不損害長期記憶，訓練後也餵才損害。轉錄面上，蕈狀體有一波只在訓練後段出現的誘導（1hDT 達峰），而整頭的峰值落在 7hDT。**⚠️ 短期記憶那一組的 MI 由 25.2 升到 33.7**（p ＝ 0.3226），論文寫成「不受影響」 |
-
 | [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | 一次 T 迷宮訓練（12 個 1.5 秒 90 V 脈衝），訓練後 1 小時以四種失憶手段（冷、異氟醚、CO₂、機械性腦震盪）切出 ARM；再以 KC 專一的 CRISPR 剔除 *synj* 與 *rab3* | **把「鞏固」拆成兩群突觸前囊泡**：Synapsin 所叢聚的儲備池對應易變成分，活性區旁由 Rab3 管的囊泡對應已鞏固成分。**庫內第一次有來源檢驗「換一種失憶手段，打掉的還是同一個東西嗎」**（四種彼此不可加）。⚠️ 但「選擇性」的三個主張在統計形式上都是接受虛無假設，見該頁限制 1、2 |
-
-> 數值見 [[numbers]]；鞏固、再鞏固與消退在記憶更新中的關係見 [[t-memory-updating]]，迴路回饋見 [[t-mbon-dan-feedback]]。
-
 | [[s-ullah-2025-contradictory-memory]] | **牴觸訓練**（同一氣味先配 90 V 電擊再配 2 M 蔗糖，或反序）後，用三種判準各掃一次鞏固期：冷休克（測驗前 1 小時，測驗點設在訓練後 3／7／11／15／24 小時）、全身餵 35 mM CHX、以及 Shi^ts^ 與 [[e-ricin-cs]] 分別在鞏固期阻斷三型 KC 的輸出與轉譯 | **合併兩筆相反記錄的鞏固慢得異常**：3、7、11、15 小時的記憶都還被冷休克敲得掉（P ＝ 0.010、0.014、0.049），24 小時才敲不動（P ＝ 0.204）；單獨的糖獎賞記憶則很快就敲不掉。**鞏固期用到哪些 KC 由訓練順序決定**：P + R 只要 KCγ，R + P 要 KCγ ＋ KCαβ，單獨獎賞要 KCγ ＋ KCα′β′（KCαβ 與 KCα′β′ 在獎賞與 R + P 之間呈雙向解離）。**庫內第一個「同一筆記憶可以在兩種判準之間移動」的例子**：訓練後阻斷四型 PPL1 兩小時，原本屬於冷休克敏感的那筆記憶變成 CHX 敏感的（圖 6D，P ＝ 0.032、0.038）。⚠️ 所有「某型 KC 不必要」都來自不顯著，全篇無檢力分析 |
 | [[s-roussel-2026-nadph-flim-metabolism]] | **不操弄、只觀察**：單循環嫌惡制約之後 30 分鐘到 1.5 小時之間，量 α/β 與 γ 兩型 KC 細胞本體周圍的 NAD(P)H 自由比例 f_free，與不配對對照比 | **α/β 的 f_free 由 0.735 降到 0.718（t₃₅ ＝ 2.0，p ＝ 4.99×10⁻²），γ 不變（p ＝ 0.30）。** 依 f_free 的既有解讀，α/β 在這個時窗內轉向氧化磷酸化。作者把它接到「中期記憶由 α/β 承載、而中期記憶的形成需要粒線體能量」這條前人線索。**證據很弱**：單一比較、幅度 2.3%、期刊的公開評估寫「small and only weakly significant」；而且**本篇沒有任何行為讀數**，「這批果蠅形成了記憶」是依協定假定的，不是量到的 |
 | [[s-kurata-2026-clock-neuron-octopamine-ltm]] | **求偶制約**（一次 7 小時），以 `tub-GAL80ts` 把 *Tbh* RNAi 或以 shibire^ts1^ 把傳遞阻斷限制在三個 24 小時時窗：制約結束前 24 h（鞏固）、制約後 39–63 h（**維持**）、測驗前（提取）；細胞是兩群時鐘神經元 | **本庫第一篇把「鞏固期」與「維持期」分開操作的來源。** 求偶記憶這一支文獻把訓練後到隔天叫鞏固期、第二天起叫維持期（本篇引言，引參考文獻 3、7）。結果是雙重解離：`R78G02`（含 LNd）的兩段都壞，`Pdf-GAL4` 只壞鞏固（維持期 MI 0.47 vs 對照 0.49／0.36，兩個比較皆不顯著）。**⚠️ 本篇的分期完全由「訓練後第幾天」界定，沒有做冷休克、蛋白質合成抑制或麻醉**（見陷阱 13） |
+| [[s-jones-2026-bap60-swi-snf-ltm]] | **求偶制約**（短期一次 2 h、長期一次 7 h 後隔離 20–24 h）；以 [[e-gal80ts]] 把蕈狀體的 *Bap60*（SWI/SNF 染色質重塑複合體的次單元）或 *pros* RNAi 限制在成蟲期、**訓練前 1 天起**開始敲低，擾動窗因此同時涵蓋訓練與訓練後；**同一套基因型再以 [[e-intact]] 純化蕈狀體細胞核，做天真與受訓的 RNA-seq** | *Bap60* 敲低使長期記憶消失（MI 由對照的約 21.8 變成約 −4.8，天真 vs 受訓不顯著），短期記憶指數反而上升（約 19.5 → 約 36）；*pros* 敲低同型（長期約 21.6 → 約 2.6，短期約 19.7 → 約 35.8）。**後者本庫判為記憶指數的天花板效應**（見該頁限制 8 與 [[c-courtship-conditioning]] 陷阱 8）。**468 個基因的訓練後表現需要 Bap60**（120 個在對照中被訓練誘導、敲低組沒有；387 個受訓後對照高於敲低組），其中含 IEG *Hr38* 與 *sr*。**本表唯一一筆把「鞏固期的基因型擾動」與「同一批基因型在蕈狀體細胞核裡的轉錄讀數」放在一起的來源**——其餘各篇做了分子操作的都沒有轉錄讀數，做了轉錄體的 [[s-jones-2025-memory-transcriptome-time-course]] 則用的是藥物（放線菌酮）而非細胞專一的基因操作。⚠️ 擾動窗的起點在圖說與方法節之間差一整天（見該頁限制 2）|
+
+> 數值見 [[numbers]]；鞏固、再鞏固與消退在記憶更新中的關係見 [[t-memory-updating]]，迴路回饋見 [[t-mbon-dan-feedback]]。
 
 ## 引用時的陷阱
 
@@ -77,9 +75,12 @@ confidence: medium
 
 13. **本頁的「鞏固」有兩種互不相通的操作定義，而 2026-12-04 之後才看得出來。** 上表多數來源的鞏固期是**由干擾手段界定**的：在某段時間給冷休克、餵蛋白質合成抑制劑或阻斷某群神經元，記憶壞掉，那一段才叫鞏固期。[[s-kurata-2026-clock-neuron-octopamine-ltm]]（以及它所屬的求偶記憶文獻）的鞏固期則是**由日曆界定**的——訓練後到隔天叫鞏固期、第二天起叫維持期，依據是「一天後與兩天後的分子機制不同」這個前人結論，本篇自己沒有做任何判準檢驗。**兩種定義在同一個詞底下，所以「鞏固期需要 X」這句話跨頁搬運時必須先問是哪一種。** 本頁其餘各篇沒有「維持期」這個分段（多數只測到 24 小時），所以本篇的維持期結果在庫內目前沒有可比的對象。
 
+14. **⚠️ [[s-jones-2026-bap60-swi-snf-ltm]] 的擾動窗涵蓋訓練，所以它不是「鞏固期專一」的證據。** 該篇把 RNAi 的誘發定在訓練前 1 天（方法節；圖說另寫成「測驗前 1 天」，兩者差一整天，見該頁限制 2），升溫之後就一直維持到測驗，**所以敲低在學習當下已經存在**。本表裡 Ichinose 2015、Felsenberg 2017、Yan 2026、Matsuno 2026 都另外做了「訓練後才操作」的版本，Jones 2026 沒有。**引用它時只能說「Bap60 是長期記憶所必需」，不能說「Bap60 在鞏固期所必需」**；它真正獨特的地方在轉錄讀數的時間點（訓練後），不在擾動的時間點。同一篇的前作 [[s-jones-2025-memory-transcriptome-time-course]] 用藥物做到了時窗分離（只在訓練期間餵不損害、訓練後也餵才損害），**兩篇合起來才指向訓練後，而那一半靠的是藥物、不是 Bap60。**
+
+
 ## 相關
 
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]
-- 概念：[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-energy-metabolism-memory]]
+- 概念：[[c-transcriptional-memory-trace]]、[[c-courtship-conditioning]]、[[c-memory-extinction]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-energy-metabolism-memory]]
 - 實體：[[e-shibire-ts]]、[[e-t-maze]]、[[e-pam-alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma1pedc]]、[[e-dopamine-receptor]]
-- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]
+- 來源：[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-tully-1985-classical-conditioning]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]

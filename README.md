@@ -95,6 +95,7 @@
 - [s-zimmerman-2026-larval-mb-laterality](wiki/sources/s-zimmerman-2026-larval-mb-laterality.md)：Zimmerman 2026, *Sci Adv*
 - [s-kurata-2026-clock-neuron-octopamine-ltm](wiki/sources/s-kurata-2026-clock-neuron-octopamine-ltm.md)：Kurata 2026, **PLoS Genetics**
 - [s-reyes-2026-vpm3-sleep-arousal](wiki/sources/s-reyes-2026-vpm3-sleep-arousal.md)：Reyes 2026, **iScience**
+- [s-jones-2026-bap60-swi-snf-ltm](wiki/sources/s-jones-2026-bap60-swi-snf-ltm.md)：Jones 2026, **GENETICS**
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -132,6 +133,8 @@
 - [c-memory-engram](wiki/concepts/c-memory-engram.md)：記憶痕跡細胞（memory engram cell）
 - [c-courtship-conditioning](wiki/concepts/c-courtship-conditioning.md)：求偶制約與它的兩個指標（courtship conditioning, CI and MI）
 - [c-sleep-regulation](wiki/concepts/c-sleep-regulation.md)：果蠅的睡眠與它的量法（sleep regulation and its measurement）
+- [c-activity-regulated-gene](wiki/concepts/c-activity-regulated-gene.md)：神經活動調控基因與即時早期基因（activity-regulated gene, ARG／immediate early gene, IEG）
+- [c-transcriptional-memory-trace](wiki/concepts/c-transcriptional-memory-trace.md)：轉錄記憶痕跡（transcriptional memory trace）
 
 **實體**
 - [e-c739-gal4](wiki/entities/e-c739-gal4.md)：c739-GAL4 驅動品系（c739-GAL4）
@@ -226,6 +229,7 @@
 - [e-fan-shaped-body](wiki/entities/e-fan-shaped-body.md)：扇形體（fan-shaped body, FB）
 - [e-octopamine-receptor](wiki/entities/e-octopamine-receptor.md)：章魚胺受體（octopamine receptors：OAMB、Octα2R、Octβ1R、Octβ2R、Octβ3R、Oct-TyrR）
 - [e-tbh](wiki/entities/e-tbh.md)：酪胺 β 羥化酶（Tβh / Tbh）與操作它的工具
+- [e-intact](wiki/entities/e-intact.md)：INTACT 細胞核純化法（isolation of nuclei tagged in a specific cell type）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性
