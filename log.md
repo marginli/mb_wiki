@@ -2,6 +2,17 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-04] ingest | Perisse et al. 2016（嫌惡學習與食慾動機雙向切換蕈狀體內的前饋抑制，*Neuron* 90(5):1086–1099）
+
+- 新增來源頁 [[s-perisse-2016-feedforward-inhibition-toggle]]（CC BY，PMC4893166）。**額外找文清單的第 1 篇**；收錄前庫內已有 14 個頁面提到它（`git grep -il perisse abd2bab -- wiki/`），其中三頁把「MVP2 抑制其他 MBON」當成已知來用，而本庫一直只有二手轉述。收 7 張主圖（全部，整張重製），存為 `assets/perisse2016-fig1.jpg` ～ `fig7.jpg`。補充資料未下載，補充圖的數值取自主文引用與圖說。
+- 新開 2 個實體頁：[[e-mb112c]]（九篇來源用過的 split-GAL4，只標 MVP2）與 [[e-r21d02-gal4]]（本篇與 [[s-owald-2015-mbon-activity-behavior]] 兩篇使用，一次標 M4β、M4β′、M6 三型）。
+- 改寫 5 條主題線：[[t-mbon-to-action]]、[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-innate-learned-integration]]、[[t-mbon-dan-feedback]]；改寫 6 個既有頁面：[[c-feedforward-inhibition]]、[[c-appetitive-memory]]、[[e-mbon-gamma1pedc]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]、[[e-ppl1-gamma1pedc]]。
+- `numbers.md` 新增一節（約 35 列）。**不開跨來源矛盾**；新增空缺 **3.54**（下游的「變強」是突觸自己變強還是上游抑制鬆開）與 **3.55**（MVP2 接到 M4/6 的位置，光學說軸突段、電顯說樹突根部）。
+- **單篇自身不一致 5 項**，最重的是補充圖 S2 與 S4 的三個 P 值達顯著（S2A 的 MB112C P < 0.01、S2B 的 R83A12 P ＝ 0.03、S4B 的 R83A12 P < 0.05），而標題與正文都寫「在許可溫度下沒有顯著差異」。
+- **驗收跑了兩輪，共 53 項**（來源頁 27、兩個新實體頁 26），逐條回查原文後全部採納、無一退回；其中 **26 條登記為本庫的更正**（甲 28–30、丙 44–48、庚 42–47、辛 43–46、壬 55–62）。最重的三項：圖 2D／2F 的 mock 柱高被讀成非零（甲 28）、「本庫前饋抑制這個詞的一手來源」過寬（丙 44，第十八次唯一性）、把本篇的話填回 Aso 2014b 的欄位（壬 55）。
+- 回查鄰頁時更正兩處既有錯誤：[[s-owald-2015-mbon-activity-behavior]] 與 [[numbers]] 的「R21D02 六格全為負」（OCT 只有三格）、[[s-felsenberg-2017-re-evaluation]] 稽核清單裡兩條互相牴觸的否定句。另修正 [[syn-changelog]] 丙類的編號重複（兩個「5.」、缺「17.」）。
+- [[syn-changelog]] 新增階段二十八（「標整群、量一型」：涵蓋範圍、操作範圍、量測範圍是三件事）。`index.md`、`intake.md`（狀態改已收錄）、[[syn-contradictions]] 同步更新。**冷讀未做**（依每日自動流程）。
+
 ## [2026-12-04] ingest | Roussel et al. 2026（NAD(P)H FLIM 的蕈狀體代謝地圖，*eLife* 14:RP106040）
 
 - 新增來源頁 [[s-roussel-2026-nadph-flim-metabolism]]（CC BY，PMC12885480）。**庫內第一篇把「腦在燒什麼燃料」當成主要讀數的來源**（`grep -ril '丙酮酸|糖解|粒線體|代謝速率' wiki/sources/` 只命中本頁、[[s-frances-2026-sugar-sensor-ltm]] 與 [[s-jones-2025-memory-transcriptome-time-course]]，後者量的是基因表現）。收 5 張主圖（全部，整張重製）。**圖補充六張與影片五段未取得**（本機 PDF 只印標題、無圖說與數值）；附錄一（圖 1–12 ＋ 補充方法）與附錄二（表 1–9）在 PDF 內，已逐項使用。

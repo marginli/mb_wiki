@@ -29,6 +29,7 @@ confidence: medium
 |---|---|---|
 | [[s-aso-2014-mbon-valence]] | 逐型阻斷 MBON，測 2 小時氣味—糖、顏色—糖與氣味—酒精三種獎賞記憶 | 需要很多型（氣味配糖 8 條品系、顏色配糖 5 條、酒精 8 條）；三種都需要 M4/M6 麩胺酸 MBON。作者稱「嫌惡集中、獎賞分散」，但篩檢流程不對稱，證據中等 |
 | [[s-burke-2012-octopamine-dopamine-reward]] | 以 [[e-shibire-ts]] 阻斷、[[e-dtrpa1]] 活化章魚胺神經元，對照蔗糖與「甜而無熱量」的阿拉伯糖 | 章魚胺只負責糖的甜味那一份，且在 PAM 多巴胺神經元的上游；活化章魚胺造的記憶撐不過 3 小時，活化 PAM 則在無章魚胺的突變株照樣成形 |
+| [[s-perisse-2016-feedforward-inhibition-toggle]] | 禁食 **19–23 小時**；2 分鐘氣味 A 無增強 → 30 秒空氣 → 2 分鐘氣味 B ＋ 飽和 **5.8 M** 蔗糖（乾於濾紙）。以 [[e-shibire-ts]] 阻斷或 [[e-dtrpa1]] 活化 [[e-mbon-gamma1pedc]]（MVP2），在 30 分鐘／3 小時／24 小時三個時間點測記憶；另在**訓練後餵食**的果蠅身上活化 MVP2 | **阻斷 MVP2 三個時間點的糖記憶全部受損**（對照之下嫌惡記憶只有 30 分鐘受損）；⚠️ 3 小時那一格只用了 `R83A12` 一條驅動品系，正文卻寫「at every time point」。**在飽食果蠅身上活化 MVP2，被壓抑的 3 小時糖記憶回來**（約 0.16 對 0.03–0.05，※ 從圖判讀）；在飢餓果蠅身上活化則未偵測到提升（p > 0.1、p > 0.5，n ＝ 8–10，**無效力分析**）。本篇把「飢餓」從動機前提變成可量的變數：飢餓果蠅的 MVP2 對四種氣味的反應整體高出約 50–80%（※ 從圖判讀，n ＝ 20／21，皆 p < 0.05），**且沒有氣味專一性**。它與 [[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-frances-2026-sugar-sensor-ltm]] 的差別在時間窗：那兩篇處理**鞏固期**，本篇處理**提取期**（測驗前 15–30 分鐘的操作） |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 一次糖訓練後，分階段阻斷 α/β KC、[[e-mbon-alpha1]]、[[e-pam-alpha1]] | 三者在訓練時與訓練後 1 小時內都必要，只影響 24 小時記憶、不影響 5 分鐘記憶；作者提出 PAM-α1→KC→MBON-α1→PAM-α1 迴圈 |
 | [[s-aso-2016-dan-cell-type-rules]] | 以光活化單型 PAM（α1、β1/β2、γ5/β′2a）代替糖，比較六項學習性質 | PAM-α1 學得慢、記得穩，連學兩組氣味都記得；α1、β1/β2 的記憶一天後仍留一部分 |
 | [[s-handler-2019-dopamine-receptor-timing]] | 以光活化 PAM 配蘋果醋氣味，量迎風距離 | 一次配對即可改變追氣味的程度，方向與懲罰 DAN 相反；順序對調（DAN 在前）時方向也翻過來 |
@@ -55,7 +56,7 @@ confidence: medium
 
 ## 引用時的陷阱
 
-1. **飢餓處理各篇不同，分數不宜並排。** 禁食時數：Burke 2012 為 18–20 小時；Felsenberg 2017 為 18–24 小時；Kaldun 2025 為 19–21 小時；Pribbenow 2022 為 20–24 小時；Aso 2016 方法寫 24–48 小時、圖 4 圖說寫 48 小時；Yamada 2023 為 40–48 小時。Ichinose 2015 與 Aso 2014b 改以死亡率為準：前者餓到測試時死亡 5–15%，後者約 10%（圖 7 圖說寫 28–40 小時）。Aso 2016 光活化 PAM 的實驗是否先餓過，PDF 沒有明說。
+1. **飢餓處理各篇不同，分數不宜並排。** 禁食時數：Burke 2012 為 18–20 小時；Perisse 2016 為 19–23 小時；Felsenberg 2017 為 18–24 小時；Kaldun 2025 為 19–21 小時；Pribbenow 2022 為 20–24 小時；Aso 2016 方法寫 24–48 小時、圖 4 圖說寫 48 小時；Yamada 2023 為 40–48 小時。Ichinose 2015 與 Aso 2014b 改以死亡率為準：前者餓到測試時死亡 5–15%，後者約 10%（圖 7 圖說寫 28–40 小時）。Aso 2016 光活化 PAM 的實驗是否先餓過，PDF 沒有明說。
 2. **24 小時記憶的「中間餵食」也不同。** Burke 2012 訓練後先餵 3 小時、再禁食 21 小時；Kaldun 2025 也是先餵 3 小時再餓。不同的餵食安排會改變測驗時的動機，跨篇比較 24 小時分數前要先對齊。
 3. **「糖」不是單一訊號。** Burke 2012 把甜味與熱量拆開：阻斷章魚胺只在阿拉伯糖訓練時有影響。Ichinose 2015 引言也說，有營養的糖一次就能形成長期記憶，沒營養的只形成短期記憶。引用「糖獎賞需要 X」時要寫明用的是哪一種糖。
 4. **人工獎賞不等於糖。** 光活化單型 PAM 留下的記憶性質，不代表真糖訓練時的分工（Aso 2016 自承）；Aso 2023 量 UpWiN 可塑性用的 R58E02-LexA 會叫醒多格 PAM，不只 α1。Tumkaya 2025 的全人工記憶比自然學習弱。
@@ -69,5 +70,5 @@ confidence: medium
 - 概念：[[c-valence-coding]]、[[c-prediction-error]]、[[c-second-order-conditioning]]、[[c-us-substitution]]、[[c-octopamine-reward-signal]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-mb-compartment]]
 - 實體：[[e-pam-alpha1]]、[[e-mbon-alpha1]]、[[e-r58e02]]、[[e-dtrpa1]]、[[e-tnt]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-dopamine-receptor]]、[[e-dumb2]]
 - 綜述：[[syn-contradictions]]
-- 來源：見上方「庫內的用法」表；2026-11-30 新增 [[s-frances-2026-sugar-sensor-ltm]]（趨向長期記憶同樣需要腦內果糖感測器）；2026-11-30 另新增 [[s-yan-2026-pam-dpm-sleep-ltm]]；2026-12-01 新增 [[s-jovanoski-2023-reward-seeking-despite-punishment]]（以光代替糖寫下的趨向記憶壓過電擊與飢餓）
+- 來源：見上方「庫內的用法」表；2026-12-04 新增 [[s-perisse-2016-feedforward-inhibition-toggle]]（飢餓在**提取期**經 MVP2 門控糖記憶的表現）；2026-11-30 新增 [[s-frances-2026-sugar-sensor-ltm]]（趨向長期記憶同樣需要腦內果糖感測器）；2026-11-30 另新增 [[s-yan-2026-pam-dpm-sleep-ltm]]；2026-12-01 新增 [[s-jovanoski-2023-reward-seeking-despite-punishment]]（以光代替糖寫下的趨向記憶壓過電擊與飢餓）
 - 待開頁面：[[e-pam-cluster]]、`c-sweet-vs-nutrient`

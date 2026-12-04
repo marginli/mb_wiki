@@ -3,7 +3,7 @@ title: MBON-γ1pedc（MVP2）
 created: 2026-10-25
 updated: 2026-12-04
 tags: [entity, active, cross-domain]
-confidence: medium
+confidence: high
 ---
 
 # MBON-γ1pedc（MVP2）
@@ -29,7 +29,7 @@ confidence: medium
 
 ## 是什麼
 
-蕈狀體輸出神經元（[[e-mbon]]）的一型，樹突（收訊號的分枝）在 γ1pedc 區室，也就是 γ 葉最靠近根部的那一格（區室見 [[c-mb-compartment]]）。字尾 pedc 指柄遠端的核心部位（core of distal pedunculus；柄是 KC 軸突從萼部往前集成的一束），依 [[s-aso-2014-mb-architecture]]，它不算在 15 個區室裡，但有專屬的一型 MBON（就是這一型）與一型 DAN。完整型名 MBON-γ1pedc>α/β 也出自 Aso 2014a：「>α/β」表示它的軸突再伸到 α/β 葉。舊名 MB-MVP2（新舊名對照出自 Aso 2014a 表 1，作者註明是「最可能的對應」；Hige 2015 用這個舊名）或 MVP2（Felsenberg 2018）。依 Aso 2014a：每半腦 1 顆；樹突在同側的 γ1 與柄核心，軸突投射到兩側的 α/β 葉與對側的柄核心，在 α3 的末梢集中在表層（圖 15E、17C）；末梢對 GABA 合成酵素的抗體有反應（圖 9B，屬「推定」的傳遞物質）。依 Felsenberg 2017／2018，它放出 GABA（一種抑制性傳遞物質），活化時讓果蠅偏向「靠近」；它的軸突接到其他 MBON（M4β′、M6，見 [[e-mbon-gamma5beta2a]]）身上抑制它們，這叫前饋抑制（feedforward inhibition）。同一格的多巴胺神經元是傳遞懲罰的 [[e-ppl1-gamma1pedc]]。
+蕈狀體輸出神經元（[[e-mbon]]）的一型，樹突（收訊號的分枝）在 γ1pedc 區室，也就是 γ 葉最靠近根部的那一格（區室見 [[c-mb-compartment]]）。字尾 pedc 指柄遠端的核心部位（core of distal pedunculus；柄是 KC 軸突從萼部往前集成的一束），依 [[s-aso-2014-mb-architecture]]，它不算在 15 個區室裡，但有專屬的一型 MBON（就是這一型）與一型 DAN。完整型名 MBON-γ1pedc>α/β 也出自 Aso 2014a：「>α/β」表示它的軸突再伸到 α/β 葉。舊名 MB-MVP2（新舊名對照出自 Aso 2014a 表 1，作者註明是「最可能的對應」；Hige 2015 用這個舊名）或 MVP2（Felsenberg 2018）。依 Aso 2014a：每半腦 1 顆；樹突在同側的 γ1 與柄核心，軸突投射到兩側的 α/β 葉與對側的柄核心，在 α3 的末梢集中在表層（圖 15E、17C）；末梢對 GABA 合成酵素的抗體有反應（圖 9B，屬「推定」的傳遞物質）。依 Felsenberg 2017／2018，它放出 GABA（一種抑制性傳遞物質），活化時讓果蠅偏向「靠近」；它的軸突接到其他 MBON（M4β′，見 [[e-mbon-beta2mp]]；M6，見 [[e-mbon-gamma5beta2a]]）身上抑制它們，這叫前饋抑制（feedforward inhibition）。**這條抑制的一手功能證據是 [[s-perisse-2016-feedforward-inhibition-toggle]]**（2026-12-04 收錄）：光遺傳活化它的同時量 M4β′ 軸突的鈣，反應被壓低又恢復（n ＝ 9，交互作用 p < 0.001）；在此之前本庫各頁都只引用 Felsenberg 2017／2018 對它的轉述。同一格的多巴胺神經元是傳遞懲罰的 [[e-ppl1-gamma1pedc]]。
 
 ## 版本與規模（標記它的品系）
 
@@ -38,6 +38,7 @@ confidence: medium
 | Aso 2014a | 表 1：MB112C、MB085C、MB262B | 命名與形態 |
 | Aso 2014b | MB112C（光遺傳活化只用這一條）；MB112C、MB085C、MB262B（shibire^ts 阻斷）；R12G04-LexA（與 PPL1-γ1pedc 雙色標記，圖 6K） | 逐型活化、阻斷篩檢 |
 | Hige 2015 | R12G04-LexA（讓它帶 GFP，方便電極對準） | 活體全細胞記錄 |
+| Perisse 2016 | `R83A12-GAL4`（**另標六顆食道下神經節大細胞**）、`MB112C`（見 [[e-mb112c]]）、`R12G04-LexA`（光遺傳用） | 行為阻斷與活化、鈣成像、解剖、抗 GABA 染色 |
 | Felsenberg 2017 | MB112C（Methods、延伸圖 4a）；延伸圖 6i 寫 MB122C | 行為阻斷 |
 | Felsenberg 2018 | MB112C-GAL4 | 活體鈣成像、解剖 |
 | Huang 2024 | MB085C | TnT 阻斷（圖 4i）、CsChrimson 活化（圖 4k–m）；電壓成像用的品系在延伸表 1，未印出（？待查） |
@@ -51,13 +52,14 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 命名與形態的原始出處（表 1、圖 9B、15E、17C） | GABA 性（推定）、每半腦 1 顆；三型「軸突送回葉內」的 MBON 之一，作者據此提出多層前饋網路的構想（純推論，沒有測功能） |
 | [[s-aso-2014-mbon-valence]] | CsChrimson 光遺傳活化（MB112C，未訓練、無氣味）；shibire^ts 阻斷（MB112C、MB085C、MB262B）；MCFO 單細胞形態；與 PPL1-γ1pedc 雙色標記 | 活化 → **推動靠近**（MB112C，中位數約 0.26，※ 從圖 4 的單獨品系判讀），但光遺傳只有這一條品系；與 GABA 的 MB083C 一起活化沒有加成（約 0.24）。阻斷 → 2 小時嫌惡氣味記憶由對照的約 −0.45～−0.57 降到約 −0.25（MB112C；複篩後唯一剩下的品系），嫌惡顏色記憶由約 −0.12～−0.17 降到約 −0.03（皆 ※ 從圖判讀）；獎賞記憶與睡眠篩檢都沒有它的效果。樹突與 PPL1-γ1pedc 的末梢在 γ1、pedc 精確重疊 |
 | [[s-hige-2015-heterosynaptic-plasticity]] | 全細胞膜片鉗（[[c-whole-cell-patch-clamp]]），氣味配一顆 PPL1-γ1pedc 的光活化 | 配對氣味的放電降 80% ± 5.7%（這一項**至少持續 40 分鐘**，PDF 第 987 頁；原寫法把 40 分鐘也掛在電荷上，而電荷那一組沒有做時間歷程，已更正）、突觸電荷降 90% ± 3.7%；逆向配對無效；MBON 不放電也會發生（見 [[c-kc-mbon-plasticity]]） |
+| [[s-perisse-2016-feedforward-inhibition-toggle]] | **本庫關於這顆細胞最完整的一篇。** 活體鈣成像（MB112C>GCaMP6f，量 γ1 樹突）＋ 光遺傳活化它並量下游 ＋ 十一格行為實驗（十格用兩條驅動品系） | 嫌惡訓練後對 CS+ 的反應低於 CS−，30–60 min 與 3–4 hr 都成立（四組皆 p < 0.05，3–4 hr 的 OCT 組 **n 僅 5／5**）；**飢餓整體抬高它對四種氣味的反應**（n ＝ 20／21，皆 p < 0.05，約 +50–80%，※ 從圖判讀）——與學習不同，這個改變**沒有氣味專一性**。活化它壓低 M4β′ 軸突的氣味反應（n ＝ 9，p < 0.001），對 V2αV2α′ 幾乎無效（OCT p > 0.6，n ＝ 13）。行為：阻斷只損及 30 min 嫌惡記憶（3 hr 不受影響），卻損及 30 min／3 hr／24 hr **全部**的食慾記憶；在飽食果蠅身上活化它，被壓抑的 3 hr 糖記憶回來（約 0.16 對 0.03–0.05，※ 從圖判讀）。⚠️ 3 hr 食慾記憶那一格只做了 R83A12，正文卻寫「at every time point」 |
 | [[s-felsenberg-2017-re-evaluation]] | 在糖記憶再活化期間以 [[e-shibire-ts]] 阻斷 | 不影響消退與再鞏固；作者用它確認消退需要的是 V2 群 MBON（α、α′ 葉上的一群 MBON），不是與它相鄰的 MVP2 |
 | [[s-felsenberg-2018-memory-extinction]] | 電擊訓練後活體雙光子鈣成像樹突；FAFB 電顯追蹤 | 訓練後對 CS+ 的反應比 CS− 小，消退後**仍然**比較小（中位數約 0.2 vs 0.4，從圖判讀）；接到 M6R 17 個、M6L 16 個、M4β′ 47 個突觸，接 M6 的點靠近樹突根部 |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 離體腦鈣成像：TH 突變背景（不能合成多巴胺）下光活化 PPL1-γ1pedc（5 次、間隔 30 秒、最高 1.2 mW/mm²），餵或不餵 NOS 抑制劑 L-NNA；RNA 定序的預試細胞型 | 它的鈣**長時間上升**，且被 L-NNA 壓制 → 一氧化氮作用到這顆 MBON（該篇唯一的生理量測，細節在圖 5 補充圖 2，本庫未取得）。RNA 定序先拿它試水溫：三個重複、每個約 350 顆細胞，平均 5.3 µg cDNA |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量放電（寫作 MBON-γ1pedc>α/β）；TnT 阻斷後量 PPL1-α3；訓練時以 CsChrimson 持續活化（30 下 0.5 s 紅光）；模型中的 Mγ1 | 自發約 38 次／s，六型 MBON 中最高（※ 從圖判讀）；6 回合電擊訓練後對 CS+ 的反應下降、約 1 小時內恢復；它對 PPL1-α3 與 PPL1-α′2α2 有抑制性回饋，阻斷後 PPL1-α3 訓練後不再對 CS+ 增加放電；訓練時活化它 → 5 分鐘記憶正常、3 小時記憶消失（每組 12 隻）。模型拿掉這條回饋，MBON-α3 在 3 小時的改變少 36–63% |
 | [[s-minnick-2026-untrained-connectome]] | BANC 全腦模擬中寫作 MBON11（γ1pedc>α/β），列在嫌惡區室的可塑名單，價性讀法中算「推靠近」 | BANC 2 顆；傳遞物質 GABA（連結體表「已驗證」欄，補充表 5）；模型中對下游為 −1（抑制），但價性只數它的放電次數 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的軸突（同側與對側各一顆；α1 未能指認） | 主要標的是 α2、α3 的 MBON 樹突（每顆 MBON 數十個突觸），對 KC 很少；與 MBON-β1>α 互相接觸但不對稱（β1>α→γ1pedc>α/β 22 個、反向 6 個）；幾乎沒有緻密核心小泡 |
-| [[s-wang-2023-forgotten-memory-retrieval]] | MB112C 驅動 shi^ts^，在 90 V 訓練時加訓練後 3 小時阻斷 | 阻斷會毀掉八天後才被叫回來的「忘掉的記憶」（p ＝ 0.0011、0.0003，N ＝ 5）。作者據 Perisse 2016 推測它的作用是把氣味的相對專一性建立起來，供後續使用。**只測了這一個時間窗**，提取階段沒有測 |
+| [[s-wang-2023-forgotten-memory-retrieval]] | MB112C 驅動 shi^ts^，在 90 V 訓練時加訓練後 3 小時阻斷 | 阻斷會毀掉八天後才被叫回來的「忘掉的記憶」（p ＝ 0.0011、0.0003，N ＝ 5）。作者據「Perisse et al. (2016)」推測它的作用是把氣味的相對專一性建立起來，供後續使用——**但那一條引用（該篇參考文獻第 42 條）其實是 Perisse et al. 2013**（*Different Kenyon Cell Populations Drive Learned Approach and Avoidance in Drosophila*, Neuron **79**, 945–956），Wang 2023 把年份誤印成 2016；所以它引的不是本庫收錄的 [[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 更正）。**只測了這一個時間窗**，提取階段沒有測 |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。指認它為「驅動吸引的易變型 MBON」（s_at）：由 PPL1-γ1pedc 壓低其 KC 突觸、它反過來抑制該 DAN，並直接抑制 MBON-γ5β′2a；品系對照 MB112C，表 1 的解剖與功能證據引 Aso 2014a 與 Pavlowsky 2018 | 模型中它學得最快也忘得最快（「易變記憶」）。本篇附的鈣成像（n ＝ 7）顯示對氣味 B 的反應在 acquisition 第二回合就急降（約 0.95 → 0.45），與模型一致；Box 1 預測它與 MBON-γ4>γ1γ2 應表現易變記憶，且個體間反應較一致 |
 | [[s-hige-2015-individualized-mbon-tuning]] | MB085C 驅動 GCaMP5，在樹突幹成像 | 反應寬，**跨蠅相關約 0.67**。左右兩側的反應比跨蠅更相關（Extended Data Fig 8a、8d），**是本篇四型個體化證據之一**。另與 β1、γ4 同屬「軸突終端留在蕈狀體葉內」的三型，反應上升時間明顯比其他型慢（Extended Data Fig 4） |
 | [[s-ullah-2025-contradictory-memory]] | MB112C 驅動 shi^ts^，只在測驗時（31 °C）阻斷 | 24 小時 **R + P**（先糖後電的牴觸訓練）記憶的提取受損（n ＝ 6 與 6，P ＝ 0.004）；同一篇的 P + R 記憶改由 MBON-β′2（MB011B）與 MBON-β′1（MB057B）負責（圖 3D）。⚠️ 這一格只有「只帶 UAS」一個對照，**沒有只帶 GAL4 的對照**，而同篇圖 3A–C、3E–G 都有兩個對照 |
@@ -69,6 +71,8 @@ confidence: medium
 ## 已知的問題
 
 - **兩種讀法不能直接並列。** Hige 用電極量放電與電荷，誘發學習的是光活化單一顆 DAN；Felsenberg 2018 用鈣成像、真電擊、訓練後 60 分鐘量。兩者方向一致（配對氣味的反應變小），幅度不能比。
+- **抑制的位置，兩篇說法不同。** [[s-perisse-2016-feedforward-inhibition-toggle]] 的光學共標顯示它的末梢落在 M4/6 **離開蕈狀體葉的主軸突段**（圖 3B），並據此類比哺乳類的胞體周邊抑制；[[s-felsenberg-2018-memory-extinction]] 以 FAFB 電顯追蹤，說它接 M6 的突觸集中在 **樹突根部**，並據此推論「分流」。**兩篇的方法（光學 vs 電顯）與目標細胞（M4β′ 為主 vs M6）都不同，所以不是跨篇矛盾，而是一個還沒有人直接比較過的空缺。**
+- **它身上有兩種性質不同的調節，不要混用。** 嫌惡學習只壓低**受訓那一個氣味**傳給它的驅動（氣味專一）；飢餓則整體抬高它對**所有測過的氣味**的反應（無專一性）。[[s-perisse-2016-feedforward-inhibition-toggle]] 把前者歸給同格 MP1 的相位性放電、後者歸給 MP1 的持續性活動。**引用「它的活動代表什麼」之前要先問是哪一種。**
 - **「推動靠近」只有一條品系的證據。** Hige 2015 引 Aso 2014b；回查 Aso 2014b，它的光遺傳活化只用了 MB112C 一條。Aso 2014b 方法說單一品系的結果「只宜解讀為提示性」，圖 13 卻把它標成實心（只操作這一型就有表型），兩種標準並列沒有說明（⚠️ 單篇自身不一致）。Felsenberg 2018 引 Perisse 2016 說明它抑制 M4β′／M6。
 - **Aso 2014b 的「多巴胺讓突觸變弱」是推論。** 該篇由「活化它推動靠近、同格 DAN 寫入嫌惡記憶」推論突觸變弱「最容易解釋」；直接量到突觸變弱的是 Hige 2015。
 - **它的痕跡沒消，不等於下游沒變。** Felsenberg 2018 顯示，訓練留下的痕跡（MVP2 對 CS+ 的反應比 CS− 小）在消退後仍在，但下游 M6 的軸突反應被消退抵銷；只看這顆 MBON 會以為消退沒發生。
@@ -79,7 +83,8 @@ confidence: medium
 ## 相關
 
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]（它前饋抑制的兩型就是這兩型）、[[e-mbon-gamma2alpha1]]；相鄰的細胞體群：[[e-mbon-v2-cluster]]
+- 品系：[[e-mb112c]]（2026-12-04 開頁，九篇來源用過）
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-feedforward-inhibition]]、[[c-valence-coding]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 新增）、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]
 

@@ -758,7 +758,7 @@ Fly Bowl 的結果是：各品系的活動量與各自的 GAL4/+ 對照有高低
 - 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha2sc]]、[[e-ppl1-gamma1pedc]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-t-maze]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dtrpa1]]
 - 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-aso-2014-mb-architecture]]、[[s-burke-2012-octopamine-dopamine-reward]]；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
-- 待開頁面：[[c-valence-coding]]（價值編碼）、[[e-mbon-v2-cluster]]（2026-12-04 已開頁）、[[e-mbon-alpha3]]、[[e-mbon-alpha1]]、[[e-mbon-beta2mp]]（2026-12-04 已開頁）、[[e-mcfo]]、[[e-mb310c]]、[[c-feedforward-inhibition]]、[[c-appetitive-memory]]、`c-ethanol-reward-memory`（酒精醉態記憶）、`c-sleep-regulation`（睡眠調節）、`c-visual-conditioning`（顏色制約）、`e-mbon-gamma3`（γ3 與 γ3β′1）、`e-mb112c`、`e-mb052b`
+- 待開頁面：[[c-valence-coding]]（價值編碼）、[[e-mbon-v2-cluster]]（2026-12-04 已開頁）、[[e-mbon-alpha3]]、[[e-mbon-alpha1]]、[[e-mbon-beta2mp]]（2026-12-04 已開頁）、[[e-mcfo]]、[[e-mb310c]]、[[c-feedforward-inhibition]]、[[c-appetitive-memory]]、`c-ethanol-reward-memory`（酒精醉態記憶）、`c-sleep-regulation`（睡眠調節）、`c-visual-conditioning`（顏色制約）、`e-mbon-gamma3`（γ3 與 γ3β′1）、[[e-mb112c]]（2026-12-04 已開頁）、`e-mb052b`
 
 ## 出處
 

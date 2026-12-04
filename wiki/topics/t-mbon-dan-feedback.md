@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -336,7 +336,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 **沒有人處理的缺口：**
 
 - **活體的教學訊號只量到一條。** Huang 2024 在活的果蠅量到 PPL1-α3 的反應隨 MBON-γ1pedc>α/β 的改變而改變，但成像與行為是不同的果蠅，阻斷用的是從發育期就作用的破傷風毒素。其他各條都沒有：Felsenberg 2018 試過，被 γ5 DAN 的自發起伏擋住；Felsenberg 2017 在訓練後量到 V2 與 PPL1 的反應沒有變（那是獎賞訓練；Huang 2024 是懲罰訓練，兩者不矛盾）；Yamada 2023 在活果蠅量到的是中間神經元 SMP108 學會對預告獎賞的氣味放電，DAN 那一端只有離體腦裡的多巴胺感測器資料。
-- **直接連結沒有被生理確認。** 成蟲的電子顯微鏡資料現在有三筆：Huang 2024 的 MBON-γ1pedc>α/β → PPL1、Yamada 2023 用 hemibrain 查出 MBON-α1 到別格 DAN 的兩跳路徑、Aso 2023 數出 MBON-α1 與 MBON-α3 到 UpWiN 的突觸數；本庫先前只有 Felsenberg 2018 的 MVP2 與 M4β′、M6 之間的接點（那是 MBON 到 MBON）。但**沒有任何一條 MBON→DAN 的連結體連結被生理實驗接上**：沒有人活化某型 MBON、同時記錄那型 DAN，再把中間可能的轉接層切掉來確認是不是單突觸。Yamada 2023 的中間兩層傳遞物質還是演算法預測的，只有 SMP108 做了染色。
+- **直接連結沒有被生理確認。** 成蟲的電子顯微鏡資料現在有三筆：Huang 2024 的 MBON-γ1pedc>α/β → PPL1、Yamada 2023 用 hemibrain 查出 MBON-α1 到別格 DAN 的兩跳路徑、Aso 2023 數出 MBON-α1 與 MBON-α3 到 UpWiN 的突觸數；本庫先前只有 Felsenberg 2018 的 MVP2 與 M4β′、M6 之間的接點（那是 MBON 到 MBON；那條連線的功能正負號由 [[s-perisse-2016-feedforward-inhibition-toggle]] 以光遺傳活化加鈣成像量到，但量的是 M4β′ 的軸突段，且仍是光學層級的解剖，不是電顯）。但**沒有任何一條 MBON→DAN 的連結體連結被生理實驗接上**：沒有人活化某型 MBON、同時記錄那型 DAN，再把中間可能的轉接層切掉來確認是不是單突觸。Yamada 2023 的中間兩層傳遞物質還是演算法預測的，只有 SMP108 做了染色。
 - **上下游沒有接在同一個實驗裡。** 例如「活化 MBON-α1，同時關掉 PAM-α1」沒有做。「只關掉 γ5 的 PAM」也沒有做：Felsenberg 2018 的阻斷用的品系涵蓋 PAM 群的一大部分，作者說缺少能把 γ5 的 8 到 21 顆 DAN 再細分的遺傳工具。
 - **回饋讓突觸往哪個方向改，只有間接推論。** Ichinose 2015 沒有量 α1 的突觸（見 3.6）。※ 推論：Felsenberg 2018 的教學訊號由 CS+ 經 MBON 觸發，多巴胺必然在氣味開始之後到達，依 [[t-timing-rules]] 整理的規則屬於順向配對，應讓 KC→M6 變弱，與 Felsenberg 2018 看到的方向一致；但該篇沒有量氣味與 γ5 DAN 活動的時間差。Ichinose 2015 的「氣味不在時延長的多巴胺」則與配對學習的規則有張力：那條規則說，只有正在被氣味活化的 KC，它的突觸才會被多巴胺改寫，所以學到的東西只針對那個氣味；Ichinose 2015 卻假設沒有活動的 KC 也被改了（見 [[t-dopamine-to-plasticity]] 與 Ichinose 2015 來源頁第五節第 7 條），論文用的是「可能」，屬假說。
 - **繞路的回饋只有一條被追到底。** Yamada 2023 的 MBON-α1 → SMP353/354 → SMP108 → PAM 是庫內唯一一條隔了兩個中間神經元的回饋路徑，而它的第一段（MBON-α1 → SMP353/354）完全沒有生理量測。幼蟲的 Eschbach 2021 顯示這種繞路可能是常態而不是例外（167 型 MBON 下游中有 58 型經一層中介回到調控神經元），但那是解剖，而且是另一個發育階段。其他成蟲 MBON 有沒有這種繞路的影響力，庫內沒有資料。
@@ -352,6 +352,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-felsenberg-2018-memory-extinction]]：嫌惡記憶消退由 M4β′／M6 → γ5 PAM 提供獎賞型教學訊號，新舊記憶在 M6 相抵；活體成像量到網路被學習調歪，回饋那一環在活體量不到
 - [[s-huang-2024-dopamine-memory-dynamics]]：MBON-γ1pedc>α/β（MVP2）抑制 PPL1-α3；短期記憶讓這條抑制放鬆，PPL1-α3 才對 CS+ 放電，閘控 α3 的長期改變；活體電壓成像與行為
 - [[s-yamada-2023-second-order-conditioning]]：二階制約；α1 的一階記憶經 SMP353/354 與 SMP108 兩層興奮性中間神經元，去活化別格的獎賞型 DAN；連結體、離體多巴胺成像、活體電生理與行為阻斷俱全，獨缺「MBON-α1 推動中間神經元」這一環
+- [[s-perisse-2016-feedforward-inhibition-toggle]]：**不是 MBON→DAN，而是本頁多處引用的那條 MBON→MBON 抑制的功能出處**（MVP2 → M4β′，光遺傳活化加鈣成像）；另把 MP1 的多巴胺同時當成嫌惡教學訊號與食慾動機的門控
 - [[s-aso-2023-upwind-neurons]]：MBON-α1（抑制）與 MBON-α3（興奮）匯聚到迎風神經元 UpWiN（11 顆、5 型，其中 [[e-smp353-354]] 佔 4 顆；[[s-yamada-2023-second-order-conditioning]] 稱的「SMP353/354」是這一群的子集，不是全部）；獎賞訓練後 UpWiN 對 CS+ 的反應增強；UpWiN 全部輸出到 SMP108，再經它間接連到 DAN（引 Yamada 2023）
 - [[s-eschbach-2021-learned-innate-valence-integration]]：幼蟲；MBON 下游 167 型中約六成直接或經一層回到調控神經元，回饋的起點在 MBON 下游；只有解剖與前作的行為證據
 - [[s-li-2020-mb-connectome]]：成蟲連結體的普查——99/150 PAM ＋ 5/5 PPL1 收到直接 MBON 輸入，19/20 典型與 12/14 非典型 MBON 會接到 DAN，分同格／跨格／兩者三種模式；`※ 推論`約 50 顆 PAM 完全不收直接回饋；α1 那句「唯一」的主詞是**區室**不是 MBON 型。只有解剖，沒有功能

@@ -2,7 +2,7 @@
 title: "Activity of Defined Mushroom Body Output Neurons Underlies Learned Olfactory Behavior in Drosophila"
 citation: "Neuron 86(2):417–427 (2015). doi: 10.1016/j.neuron.2015.03.025（CC BY 4.0 開放取用）"
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [source, active, mb-learning, mbon-behavior]
 confidence: high
 ---
@@ -161,7 +161,7 @@ VT1211>GCaMP6m 在 β′ 葉末端的樹突可以量到 MCH 與 OCT 誘發的鈣
 | OCT 1:1000 | −0.67／**−0.54**／−0.78 | **−0.30** | **＋0.01** |
 | OCT 1:4000 | −0.31／−0.40／−0.42 | −0.07（**p > 0.05**，圖說明寫） | **＋0.10** |
 
-**四件要記的事。** 第一，**真正的翻盤只發生在 MCH**：1:1000 的 ＋0.14／＋0.46 與 1:4000 的 ＋0.22／＋0.07。**OCT 這一邊最多只是抹平**——最大的正值是 VT1211 在 1:4000 的 ＋0.10 與 1:1000 的 ＋0.01，而 R21D02 六格全部還是負的。論文把兩者一起寫成「impairs or reverses OCT avoidance」。第二，MCH 1:100 幾乎沒動，作者說那「反映天花板效應或側角扮演重要角色」（原文用 "We speculate"）。第三，**MCH 1:100 那一格的「顯著」在行為上微不足道**（阻斷組 −0.92、三根對照 −0.97／−0.87／−0.98，差距約 0.05）；而同一格 VT1211>shi 的 −0.84 不顯著，**原因不是天花板，而是它自己的 GAL4 對照就只有 −0.87**。第四，**OCT 1:4000 的 R21D02 那一格 p > 0.05**（圖說明寫），不能當成效果。
+**四件要記的事。** 第一，**真正的翻盤只發生在 MCH**：1:1000 的 ＋0.14／＋0.46 與 1:4000 的 ＋0.22／＋0.07。**OCT 這一邊最多只是抹平**——最大的正值是 VT1211 在 1:4000 的 ＋0.10 與 1:1000 的 ＋0.01，而 R21D02 在 OCT 測的三種稀釋（1:100、1:1000、1:4000）三格全部還是負的（−0.57／−0.30／−0.07；2026-12-04 更正，原寫「六格」——六格是 MCH 與 OCT 兩種氣味加起來的格數，R21D02 在 OCT 這一邊只有三格）。論文把兩者一起寫成「impairs or reverses OCT avoidance」。第二，MCH 1:100 幾乎沒動，作者說那「反映天花板效應或側角扮演重要角色」（原文用 "We speculate"）。第三，**MCH 1:100 那一格的「顯著」在行為上微不足道**（阻斷組 −0.92、三根對照 −0.97／−0.87／−0.98，差距約 0.05）；而同一格 VT1211>shi 的 −0.84 不顯著，**原因不是天花板，而是它自己的 GAL4 對照就只有 −0.87**。第四，**OCT 1:4000 的 R21D02 那一格 p > 0.05**（圖說明寫），不能當成效果。
 
 **只關 M6 不夠翻盤（圖 4C、4D）**：R66C08>shi 在 MCH 1:1000 是 **−0.03**（對照 −0.31、−0.50）、OCT 1:1000 是 **−0.20**（對照 −0.58、−0.67）。原文寫 "blunted the aversion but did not induce behavioral reversal"，並說 M4β′ 扮演「particularly prominent role」。**本庫要補一句：MCH 那一格的 −0.03 其實已經是幾乎完全消除躲避，只是沒有越過零線**；把它說成「只是變弱」會低估。
 
@@ -298,11 +298,11 @@ R21D02>ReaChR 的果蠅躲避亮臂，PI 約 **−0.195**（兩組對照約 −0
 
 ## 相關
 
-- 細胞與品系：[[e-mbon]]、[[e-mbon-gamma5beta2a]]、[[e-vt1211]]、[[e-kenyon-cell]]、[[e-r48b04-gal4]]、[[e-r58e02]]、[[e-dopaminergic-neuron]]
+- 細胞與品系：[[e-mbon]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-vt1211]]、[[e-r21d02-gal4]]（2026-12-04 開頁；本篇與 [[s-perisse-2016-feedforward-inhibition-toggle]] 兩篇使用）、[[e-kenyon-cell]]、[[e-r48b04-gal4]]、[[e-r58e02]]、[[e-dopaminergic-neuron]]
 - 工具：[[e-shibire-ts]]、[[e-gcamp]]、[[e-grasp]]、[[e-t-maze]]、[[e-canton-s]]（本篇用它做遺傳對照的交配對象）
 - 概念：[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-performance-index]]、[[c-acquisition-vs-retrieval]]、[[c-appetitive-memory]]
 - 主題：[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-dopamine-to-plasticity]]、[[t-innate-learned-integration]]
-- 同實驗室前後作：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-pribbenow-2022-postsynaptic-plasticity]]
+- 同實驗室前後作：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-perisse-2016-feedforward-inhibition-toggle]]（**本篇的正反面**：本篇量 M4/6 怎麼被學習改寫，該篇量壓在它上面的抑制者，並以「符號反轉」解釋本篇量到的「嫌惡學習讓 M4/6 反應變強」）、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-pribbenow-2022-postsynaptic-plasticity]]
 - 同時期的對照：[[s-aso-2014-mbon-valence]]、[[s-aso-2014-mb-architecture]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]
 - 綜述與矛盾：[[syn-contradictions]]、[[numbers]]
 

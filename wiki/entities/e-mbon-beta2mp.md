@@ -51,6 +51,7 @@ confidence: medium
 | [[s-aso-2014-mb-architecture]] | 命名與形態的原始出處（表 1、圖 14G） | MBON-03、每半腦 1 顆、推定麩胺酸、舊名 MB-M4；樹突在**對側**的 β′2mp，主軸突到同側 CRE 與 SMP |
 | [[s-aso-2014-mbon-valence]] | 只以 M4/M6 群的一員被操作：CsChrimson 活化與 shibire^ts^ 阻斷都走 MB011B（三型）、MB210B、MB002B | **活化只有三型合標的 MB011B 顯著推動「走開」**，只標子集的 MB210B、MB002B 不顯著（圖 2C）；阻斷 MB011B 損害三種獎賞記憶。**本篇的證據只到群層級**——該頁自己列出「單一型別就顯著」的名單，M4/M6 群四型都不在裡面 |
 | [[s-owald-2015-mbon-activity-behavior]] | 本庫唯一一篇把它當主角的來源。三件事：(1) VT1211（本型＋M6）或 R21D02（三型）以 shi^ts1^ 阻斷，測 3 分鐘與 24 小時記憶；(2) VT1211 驅動 GCaMP，在 β′ 葉的樹突與突觸前小結成像；(3) 阻斷未受訓果蠅的這一群，看天真氣味偏好 | **氣味驅動被制約雙向改變**：相對於假訓練組，電擊訓練把 CS+ 的反應推高、糖訓練推低，四組的效果量約 −15%、−13%、＋13%、＋15%（※ 從圖 3K、3L 判讀；假訓練組 SEM 約 ±4–5%）。**阻斷的缺陷深度與涵蓋範圍不成比例**：最深的是只關兩型的 VT1211（九格換算成「剩下幾成」為 10%／24%／12%），不是涵蓋最廣的 R21D02（46%／−11%／51%）；論文沒有對這個差距做跨品系檢定。**只關 M6 不夠翻盤**（原文 "blunted the aversion but did not induce behavioral reversal"），翻盤要把本型也關掉 |
+| [[s-perisse-2016-feedforward-inhibition-toggle]] | 不是主角，而是**被抑制的下游**。以 `R21D02-GAL4` 驅動 GCaMP6f，量 **M4β′ 軸突最腹側**那一段，同時以 CsChrimson 活化 MVP2（[[e-mbon-gamma1pedc]]）；另在補充圖 S6A 比較飢餓與餵食果蠅 | **活化 MVP2 一秒，氣味反應被壓低並在光停後恢復**（two-way RM ANOVA，OCT 與 MCH 交互作用皆 p < 0.001，n ＝ 9），三組**陰性／專一性**對照乾淨（無 retinal、無 CsChrimson、不送氣味，補充圖 S3，各 n ＝ 5；這三組都預期沒有效果，陽性對照是圖 4A 自己）。**飢餓果蠅的氣味反應明顯小於餵食果蠅**（補充圖 S6A，四種情形皆 Mann-Whitney P < 0.05，n ＝ 5–12）；**餵食那一組是重用圖 4 的資料**，不是同批收的。該篇據此主張 [[s-owald-2015-mbon-activity-behavior]] 量到的「電擊訓練推高 CS+ 反應」是 MVP2 的前饋抑制鬆開造成的表觀增強，不是突觸直接變強——**但它沒有在同一批果蠅身上同時量 MVP2 與本型**。另注意：該篇量的是**軸突**；正文說本型**樹突**區的飢餓—餵食差異看不出來，而那一項是 `data not shown` |
 | [[s-felsenberg-2018-memory-extinction]] | **用 R39A05 只量它一型的樹突與軸突**（圖 3、圖 6），比較「只訓練」與「訓練後再消退」兩組的 CS+ 與 CS− | **兩種情形下 CS+ 與 CS− 都沒有顯著差別**（該頁 3.5 的表）。同一套實驗裡，MVP2 在兩種情形下都有差別、M6 只在消退後才出現差別——**三顆細胞裡只有它全程沒動**。另外本篇把 VT1211 用在活化（連同 M6 一起活化會活化 γ5 的 PAM，圖 2B）與阻斷（圖 2F）上，那兩項分不開兩型 |
 | [[s-hige-2015-individualized-mbon-tuning]] | MB210B 或 MB002B 驅動 GCaMP5 量氣味調諧（Extended Data Table 1 把本型列為「a ＝ 單一顆神經元」等級，9 型之一） | **跨蠅相關約 0.66**（※ 從圖 3a 判讀的中位數，全 17 格由 0.97 到 0.37 的連續梯度中段）。本庫逐列核對 d 格：**樹狀圖最先分出去的一支是本型與 γ4**，而它也是只有三列掉到 0 上下的其中一列（對 γ5β′2a、β2β′2a、β′1、萼部的 r 落在 −0.15 到 +0.10）；**論文沒有點名這三列** |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 把它列在 M4/6 群內（原文列 MBON-γ5β′2a、MBON-β′2mp、MBON-β2β′2a、MBON-β′2mp bilateral）；實驗取用 M4/6 走 MB011B，基因型太複雜時改用 VT1211 | **本篇沒有單獨操作它。** 該頁另記一件事：**原文沒有指派「M4」具體指哪幾型**，只寫 M6 ＝ MBON-γ5β′2a，M4 被描述為「M4/6 群的另一型 MBON」（本庫 2026-11-26 把「M4 指 β′2mp」改標 ？待查）|
@@ -71,9 +72,9 @@ confidence: medium
 
 - 同群細胞：[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon]]；同格的教學訊號：[[e-pam-cluster]]
 - 壓住它的細胞：[[e-mbon-gamma1pedc]]（MVP2，GABA 前饋抑制，見 [[c-feedforward-inhibition]]）
-- 品系：[[e-vt1211]]、[[e-mb011b]]、[[e-split-gal4]]；工具：[[e-shibire-ts]]、[[e-cschrimson]]、[[e-gcamp]]
+- 品系：[[e-vt1211]]、[[e-r21d02-gal4]]（2026-12-04 開頁；三型都標，Perisse 2016 的成像用它）、[[e-mb011b]]、[[e-split-gal4]]；工具：[[e-shibire-ts]]、[[e-cschrimson]]、[[e-gcamp]]
 - 概念：[[c-mb-compartment]]、[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-appetitive-memory]]、[[c-performance-index]]
 - 主題：[[t-mbon-to-action]]、[[t-memory-updating]]、[[t-dopamine-to-plasticity]]、[[t-stereotypy-to-individualization]]
 - 矛盾：[[syn-contradictions]]（1.24）
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-felsenberg-2018-memory-extinction]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]
+- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-perisse-2016-feedforward-inhibition-toggle]]、[[s-felsenberg-2018-memory-extinction]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]
 - 待開頁面：`e-mbon-beta2mp-bilateral`（只有 MB011B 標到，一篇）、`e-r39a05`（只標本型的品系，一篇）、`e-mb210b`、`e-mb002b`

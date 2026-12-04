@@ -1,9 +1,9 @@
 ---
 title: 前饋抑制（feedforward inhibition）與 MBON 之間的抑制
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-04
 tags: [concept, active, mb-memory-dynamics]
-confidence: low
+confidence: medium
 ---
 
 # 前饋抑制（feedforward inhibition）與 MBON 之間的抑制
@@ -29,6 +29,7 @@ confidence: low
 |---|---|---|
 | [[s-aso-2014-mb-architecture]] | MBON→MBON（葉內） | 三型 MBON 的軸突送回葉內別格：γ4>γ1γ2（麩胺酸）、β1>α（麩胺酸）、γ1pedc>α/β（GABA）。12 型屬單層讀出，α1–α3 的讀出是四層「前饋網路」。**只有影像重疊，傳遞物質是免疫染色推定，沒有功能實驗** |
 | [[s-aso-2014-mbon-valence]] | MBON→MBON（模型） | 圖 14 假設麩胺酸 MBON 抑制 GABA 與乙醯膽鹼 MBON、GABA MBON 抑制麩胺酸 MBON；嫌惡學習讓 γ1pedc 的 GABA MBON 對 CS+ 變弱 → 麩胺酸 MBON 被放開 → 果蠅走開。**全部是假設，沒有 MBON 生理記錄** |
+| [[s-perisse-2016-feedforward-inhibition-toggle]] | MBON→MBON（**MVP2→M4/6 這一條的一手來源**） | 光遺傳活化 MVP2（CsChrimson，630 nm、0.85 mW/mm²、40 Hz、1 s）同時以 GCaMP6f 量下游：**M4β′ 軸突的氣味反應被壓低並在光停後恢復**（two-way RM ANOVA，OCT 與 MCH 交互作用皆 p < 0.001，n ＝ 9），**V2αV2α′ 幾乎不受影響**（OCT 無交互作用 p > 0.6，n ＝ 13）。三組**陰性／專一性**對照：無 retinal、無 CsChrimson、不送氣味（補充圖 S3，各 n ＝ 5，全部測在 M4/6 身上；陽性對照是圖 4A 本身）。行為上雙向：阻斷 MVP2 讓天真趨避增強、活化讓趨避減弱（圖 5，四組皆兩條驅動品系）。⚠️ 同一張圖的圖說自己列出 MCH 組有交互作用 p < 0.05、「a」點 p ＝ 0.001（方向是反應**變大**），正文與標題仍寫「no effect」 |
 | [[s-felsenberg-2018-memory-extinction]] | MBON→MBON（經典前饋抑制） | KC 同時興奮 MVP2 與 M4β′／M6，MVP2 再抑制後兩者。電顯數到 MVP2→M4β′ 47 個突觸、→M6 17（右）／16（左）個；M6 的接點集中在樹突根部，作者推論可「分流」整棵樹突。用來解釋：學習效果只在 M6 的軸突看得到、樹突看不到；消退後兩筆記憶在 M6 相抵。抑制的正負號引 Perisse 2016，不是 Felsenberg 2018 量的 |
 | [[s-aso-2016-dan-cell-type-rules]] | MBON→MBON | 用 γ1pedc（GABA）到 α 葉的前饋連線解釋兩份記憶「非線性整合」：若相加應約 −0.14，實測 −0.38。本篇沒有檢驗這條連線 |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | MBON→MBON | 離體腦加 TTX 排除了 MVP2 的去抑制；作者把它列為離體（增強）與活體（減弱）方向相反的可能原因之一 |
@@ -40,8 +41,8 @@ confidence: low
 ## 引用時的陷阱
 
 1. **「前饋」在本庫至少有四種意思，同一顆神經元會被叫成相反的名字。** (a) Felsenberg 2018：經典的前饋抑制（KC 同時驅動 MVP2 與 M6）。(b) Aso 2014a／2014b：MBON 軸突伸到別格、不回自己樹突的「前饋網路」，其中兩型是麩胺酸、不一定是抑制。(c) Yamada 2023：老師區室到學生區室的「前饋迴路」，中間兩層是乙醯膽鹼（興奮性），抑制只在第一步。(d) Huang 2024 的圖 1 把 KC→MBON 叫前饋、MBON→DAN 叫回饋，所以**同一顆 MBON-γ1pedc>α/β，在 Felsenberg 2018 與 Aso 2014a 是前饋，在 Huang 2024 是回饋**（它的軸突同時伸到別格 MBON 與別格 DAN）。引用時要寫明下游是誰。
-2. **正負號多半是推定。** 直接量到抑制的只有 Aso 2023 的電生理（MBON-α1→迎風神經元）與 Huang 2024 的受體操作；Felsenberg 2018 引用他篇，Aso 2014a 用免疫染色推定傳遞物質。「麩胺酸＝抑制」在 Yamada 2023 是條件句；[[s-ichinose-2015-reward-recurrent-circuit]] 則設想 MBON-α1 的麩胺酸回頭**興奮** PAM-α1。兩者下游不同，Yamada 2023 來源頁不列為跨篇矛盾。
-3. **鈣成像常看不到抑制。** Aso 2023 的電生理看得到 MBON-α1 的抑制，離體鈣成像單獨活化 MBON-α1 卻看不到下降；Huang 2024 也指出鈣成像抓不到放電減少。「鈣訊號沒降」不等於「沒被抑制」。
+2. **正負號多半是推定，但 MVP2→M4/6 這一條有一手的功能證據。** 直接量到抑制的有三篇：Aso 2023 的電生理（MBON-α1→迎風神經元）、Huang 2024 的受體操作，以及 **Perisse 2016 的光遺傳活化加鈣成像**（2026-12-04 收錄）。**Felsenberg 2018 說「抑制的正負號引他篇」，那個他篇就是 Perisse 2016**；在此之前本頁與 [[e-mbon-gamma1pedc]] 都只引用它的二手轉述。三者的證據類型不同：Aso 2023 量膜電位、Huang 2024 操作受體、Perisse 2016 量鈣訊號下降並以三組對照排除光的直接效應——**鈣訊號下降與抑制相符，但不等於量到抑制性電流**。**而且 Perisse 2016 的一手證據只涵蓋 M4β′**：驅動品系（R21D02）標的是 M4/6 整群，取像只取 M4β′ 軸突最腹側的一段，**M6 沒有被單獨量過**，同篇解剖還顯示 γ5 區幾乎沒有 MVP2 末梢。**所以 Felsenberg 2018 用在 M6 身上的那個「分流」機制，它引用的正負號證據其實來自另一型細胞。**Aso 2014a 用免疫染色推定傳遞物質。「麩胺酸＝抑制」在 Yamada 2023 是條件句；[[s-ichinose-2015-reward-recurrent-circuit]] 則設想 MBON-α1 的麩胺酸回頭**興奮** PAM-α1。兩者下游不同，Yamada 2023 來源頁不列為跨篇矛盾。
+3. **鈣成像常看不到抑制，但不是看不到。** Aso 2023 的電生理看得到 MBON-α1 的抑制，離體鈣成像單獨活化 MBON-α1 卻看不到下降；Huang 2024 也指出鈣成像抓不到放電減少。「鈣訊號沒降」不等於「沒被抑制」。**反例是 Perisse 2016**：它用鈣成像清楚看到 MVP2 活化壓低 M4β′ 的氣味反應。條件有三個——量**軸突**而不是樹突、在**送氣味的同時**活化（單獨活化不送氣味時量不到任何變化，補充圖 S3C）、而且活化夠強（0.85 mW/mm²、40 Hz、持續 1 s）。**所以「鈣成像看不到抑制」要加上部位與有無背景活動這兩個條件才成立。**
 4. **解除抑制與突觸增強在讀數上分不開。** 下游反應變大，可以是抑制者變安靜，也可以是下游自己的突觸變強。Aso 2023 承認 β1 區室的可塑性也可能有貢獻；Felsenberg 2018 的「分流」是由接點位置推論，沒有電生理驗證。
 5. **APL 不屬於本頁。** APL 是對 KC 的抑制性**回饋**（[[e-apl-neuron]]），本庫來源沒有把它當成 KC→MBON 的前饋抑制使用；Minnick 2026 的連結體模型還把它判成興奮性（見 [[c-sparse-coding]] 陷阱 3）。
 
@@ -49,5 +50,6 @@ confidence: low
 
 - 主題：[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]、[[t-innate-learned-integration]]
 - 概念：[[c-valence-coding]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-second-order-conditioning]]
-- 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-hemibrain]]、[[e-catmaid]]
+- 來源：2026-12-04 新增 [[s-perisse-2016-feedforward-inhibition-toggle]]（MVP2→M4/6 這一條的一手來源）
+- 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mb112c]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-hemibrain]]、[[e-catmaid]]
 - 待開頁面：[[e-mbon-beta2mp]]（2026-12-04 已開頁）、[[e-smp108]]（2026-12-04 已開頁）、[[c-convergence-neuron]]（2026-12-04 已開頁）
