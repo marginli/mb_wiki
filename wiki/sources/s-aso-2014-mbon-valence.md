@@ -2,7 +2,7 @@
 title: "Mushroom body output neurons encode valence and guide memory-based action selection in Drosophila"
 citation: "eLife 3, e04580 (2014). doi: 10.7554/eLife.04580 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4273436/)"
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-05
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: medium
 ---
@@ -755,7 +755,7 @@ Fly Bowl 的結果是：各品系的活動量與各自的 GAL4/+ 對照有高低
 - 主題：[[t-mbon-dan-feedback]]（MBON 末梢落在別格 DAN 樹突的解剖觀察；「與 DAN 相反」通則是各篇回饋模型的前提）、[[t-timing-rules]]（「突觸變弱或變強對行為的意義」表的方向全部引自本篇）、[[t-dopamine-to-plasticity]]（本篇推論多巴胺讓 KC→MBON 變弱）、[[t-memory-updating]]（多層前饋網路處理新舊記憶衝突的提議；酒精記憶由嫌惡轉獎賞）
 - 主題：[[t-stereotypy-to-individualization]]（本篇提供「重建出來的秩序長什麼樣」：21 型 MBON 的固定分工，以及「學習只改讀出、不改 KC 的代碼」這個框架）
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-us-substitution]]、[[c-performance-index]]、[[c-spaced-training]]
-- 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha2sc]]、[[e-ppl1-gamma1pedc]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-t-maze]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dtrpa1]]
+- 實體：[[e-mbon]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma2alpha1]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha2sc]]、[[e-ppl1-gamma1pedc]]、[[e-dopaminergic-neuron]]、[[e-split-gal4]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-t-maze]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dtrpa1]]、[[e-ito-shock-grid]]（顏色記憶實驗的透明電擊格柵，2026-12-05 開頁）
 - 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-aso-2014-mb-architecture]]、[[s-burke-2012-octopamine-dopamine-reward]]；新開的主題頁：[[t-mbon-to-action]]（MBON 學到的價值怎麼變成動作）、[[t-innate-learned-integration]]（先天與習得價值在哪裡整合）
 - 待開頁面：[[c-valence-coding]]（價值編碼）、[[e-mbon-v2-cluster]]（2026-12-04 已開頁）、[[e-mbon-alpha3]]、[[e-mbon-alpha1]]、[[e-mbon-beta2mp]]（2026-12-04 已開頁）、[[e-mcfo]]、[[e-mb310c]]、[[c-feedforward-inhibition]]、[[c-appetitive-memory]]、`c-ethanol-reward-memory`（酒精醉態記憶）、[[c-sleep-regulation]]（睡眠調節，2026-12-04 已開頁）、`c-visual-conditioning`（顏色制約）、`e-mbon-gamma3`（γ3 與 γ3β′1）、[[e-mb112c]]（2026-12-04 已開頁）、`e-mb052b`

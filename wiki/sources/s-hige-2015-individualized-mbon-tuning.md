@@ -2,7 +2,7 @@
 title: "Plasticity-driven individualization of olfactory coding in mushroom body output neurons"
 citation: "Nature 526(7572):258–262 (2015). doi: 10.1038/nature15396 [全文（PMC 作者稿，免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4860018/)"
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-05
 tags: [source, active, mb-odor-coding, mb-learning]
 confidence: high
 ---
@@ -367,7 +367,7 @@ MBON 普遍對多數氣味都有反應，只有四個例外（α2p3p、β′1、
 - 主題：[[t-stereotypy-to-individualization]]（本篇是這條線的終點，也是該頁長期點名欠缺的一篇）、[[t-mbon-to-action]]、[[t-dopamine-to-plasticity]]
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
 - [[numbers]] — 本篇貢獻了 17 型／19 型的涵蓋率、分類正確率三個數、各型的跨蠅相關排序、24 對的連結機率，以及 `rut` 實驗的四個中位數
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]（同年同組人的另一面）、[[s-aso-2014-mb-architecture]]（工具與命名）、[[s-aso-2014-mbon-valence]]（族群分工的刻板性）、[[s-takemura-2017-alpha-lobe-connectome]]（同一個突觸的解剖）、[[s-caron-2013-random-convergence]]（上游抽籤）、[[s-li-2020-mb-connectome]]
+- 來源：[[s-manna-2026-learning-individuality]]（**本篇在行為層次的對照實驗**：本篇量到個體化卻從未訓練過果蠅，該篇證明學習會持續擴大行為的個體差異卻從未量過神經元；兩篇合起來的那個實驗沒有人做過，見 [[syn-contradictions]]）、[[s-hige-2015-heterosynaptic-plasticity]]（同年同組人的另一面）、[[s-aso-2014-mb-architecture]]（工具與命名）、[[s-aso-2014-mbon-valence]]（族群分工的刻板性）、[[s-takemura-2017-alpha-lobe-connectome]]（同一個突觸的解剖）、[[s-caron-2013-random-convergence]]（上游抽籤）、[[s-li-2020-mb-connectome]]
 - 待開頁面：`e-mz160-gal4`、`e-mecamylamine`、`c-lifetime-sparseness`、[[e-lateral-horn]]（2026-12-03 已開頁；該頁開頭即記下「開頁門檻早已達到」這件事）、`c-population-coding`
 
 ## 出處

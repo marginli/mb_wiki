@@ -2,7 +2,7 @@
 title: "Shared mushroom body circuits underlie visual and olfactory memories in *Drosophila*"
 citation: "eLife 3, e02395 (2014). doi: 10.7554/eLife.02395 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4135349/)"
 created: 2026-11-21
-updated: 2026-12-03
+updated: 2026-12-05
 tags: [source, active, visual-learning, mb-learning]
 confidence: medium
 ---
@@ -616,7 +616,7 @@ DopR 失效突變 *dumb²* 的兩種視覺記憶幾乎歸零（糖 ≈ −0.01�
 - [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了電壓—記憶曲線、八張圖的全部學習指數與 n、表 1 的全部反射性反應、顏色與電擊的物理參數（452/456 nm、520 nm、14.1／70.7 cd m⁻²s⁻¹、AC 60 V、ITO 格柵 1.6/0.1 mm），以及五條 split-GAL4 的完整構築式
 - 主題：[[t-dopamine-to-plasticity]]（把 DopR 的作用點定在 KC 上，但只到「蕈狀體」這一層；本篇沒有碰 cAMP 或任何第二傳訊者）、[[t-timing-rules]]（本篇只切「訓練 vs 測驗」兩段，沒有任何 CS–US 時間差的操作，是這條線上解析度最低的一篇）、[[t-mbon-to-action]]（本篇完全沒有 MBON，但它指出顏色記憶需要 γ 葉，為該線留下「顏色記憶走哪條輸出路徑」的開口）
-- 概念：[[c-performance-index]]（本篇的學習指數公式未寫，且與嗅覺指數的刻度差六倍）、[[c-us-substitution]]（dTrpA1 熱活化取代糖與電擊）、[[c-appetitive-memory]]、[[c-valence-coding]]、[[c-mb-compartment]]（本篇只做到「葉」，沒有做到區室）、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-nonassociative-learning]]（本篇沒有非聯結對照）
+- 概念：[[c-operant-conditioning]]（本篇第 4 套）、[[c-performance-index]]（本篇的學習指數公式未寫，且與嗅覺指數的刻度差六倍）、[[c-us-substitution]]（dTrpA1 熱活化取代糖與電擊）、[[c-appetitive-memory]]、[[c-valence-coding]]、[[c-mb-compartment]]（本篇只做到「葉」，沒有做到區室）、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-nonassociative-learning]]（本篇沒有非聯結對照）
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mb504b]]（本篇是它的原始描述）、[[e-r58e02]]、[[e-th-gal4]]、[[e-c305a-gal4]]、[[e-split-gal4]]、[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-dopamine-receptor]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]、[[e-mbon-gamma1pedc]]
 - **同一批一起收錄、直接相關的兩篇：** [[s-ofstad-2011-visual-place-learning]]（*Nature* 474, 204–207；視覺**位置**學習不需要蕈狀體，必要節點在橢球體的 R1 環〔[[e-ellipsoid-body]]〕。本篇在討論中點名了它，歸因於典範差異並明說「任何其他差異都可能造成腦區需求的不同」；**但本篇把它歸進「flight simulator」那一類並不準確——它用的是走路的、群體自由的熱—視覺競技場**）、[[s-ganguly-2024-visual-inputs-to-kc]]（*Nat Commun* 15, 5698；在 FlyWire 全腦連結體裡逐顆數出視覺訊息怎麼進蕈狀體，填上本篇最大的空白〔本篇圖 9 的問號〕的**供給面**那一半——但它完全沒有測功能，所以「γ 葉代表視覺訊息」仍然沒有量測支持）
 - ⚠️ **矛盾 1.13｜視覺記憶需不需要蕈狀體｜未裁決**：本篇與 Ofstad 2011 的兩邊協定（作業類型、蕈狀體操作涵蓋哪些 KC、工具的時間解析度、訓練強度、讀數刻度）逐項對照，以及「什麼條件下算解決」，見 [[syn-contradictions]] 1.13
@@ -624,7 +624,7 @@ DopR 失效突變 *dumb²* 的兩種視覺記憶幾乎歸零（糖 ≈ −0.01�
 - 同一套顏色制約協定的另一篇：[[s-aso-2014-mbon-valence]]（Vogt 與 Schnaitmann 負責該篇的顏色記憶部分；LED 波長、亮度、12 × 1 s AC 60 V、2 M 蔗糖、四回合、33 °C 都相同）。本篇做到「葉」，該篇做到「MBON 型別」，兩篇可以直接接起來
 - 品系的來源：[[s-aso-2014-mb-architecture]]（本篇正文稱的「Aso et al., in preparation」）
 - 矛盾與空缺：見 [[syn-contradictions]]。本篇不與庫內任何既有頁面直接牴觸；它提供的是一個新的比較軸（感覺模態），以及對 [[e-mb504b]] 標記範圍的第四份獨立描述
-- 待開頁面：`e-201y-gal4`、[[e-mb247-gal4]]（2026-11-21 已開頁）、`e-mb247-gal80`、`e-17d-gal4`、`e-mb009b`、`e-mb010b`、[[e-mb008b]]（2026-11-21 已開頁）、`e-mb186b`、`e-ddc-gal4`、[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-dumb2]]（2026-11-21 已開頁）、`e-ito-shock-grid`（透明電擊格柵）、[[e-color-conditioning-arena]]（四象限顏色制約場地，2026-11-21 已開頁）、`c-visual-learning`（視覺聯結學習）、`c-cross-modal-memory`（跨模態記憶）、`c-operant-vs-classical`（操作式與古典式制約）、`c-context-generalization`（情境類化）、[[c-acquisition-vs-retrieval]]（獲得與提取的時段拆分，2026-11-21 已開頁）、`c-mb-lobe`（葉這一層的分法）
+- 待開頁面：`e-201y-gal4`、[[e-mb247-gal4]]（2026-11-21 已開頁）、`e-mb247-gal80`、`e-17d-gal4`、`e-mb009b`、`e-mb010b`、[[e-mb008b]]（2026-11-21 已開頁）、`e-mb186b`、`e-ddc-gal4`、[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-dumb2]]（2026-11-21 已開頁）、[[e-ito-shock-grid]]（透明電擊格柵，2026-12-05 已開頁）、[[e-color-conditioning-arena]]（四象限顏色制約場地，2026-11-21 已開頁）、`c-visual-learning`（視覺聯結學習）、`c-cross-modal-memory`（跨模態記憶）、`c-operant-vs-classical`（操作式與古典式制約——**2026-12-05 由 [[c-operant-conditioning]] 承接**，本篇第 4 套是庫內兩筆明寫為 operant 的協定之一）、`c-context-generalization`（情境類化）、[[c-acquisition-vs-retrieval]]（獲得與提取的時段拆分，2026-11-21 已開頁）、`c-mb-lobe`（葉這一層的分法）
 
 ## 出處
 

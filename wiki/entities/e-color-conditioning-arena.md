@@ -1,7 +1,7 @@
 ---
 title: 四象限顏色制約場地（colour conditioning arena）
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-05
 tags: [entity, active, visual-learning]
 confidence: medium
 ---
@@ -59,5 +59,6 @@ confidence: medium
 - 其他行為裝置：[[e-t-maze]]（氣味二選一）、[[e-olfactory-arena]]（氣味四象限）
 - 工具：[[e-shibire-ts]]、[[e-dtrpa1]]
 - 概念：[[c-performance-index]]、[[c-appetitive-memory]]、[[c-us-substitution]]、[[c-nonassociative-learning]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-aso-2014-mbon-valence]]
-- 待開頁面：`e-ito-shock-grid`（透明的氧化銦錫電擊格柵，本庫只有 Vogt 2014 描述過它的規格）
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-aso-2014-mbon-valence]]；電擊格柵這個零件另見 [[s-tumkaya-2025-synthetic-memory-inception]] 與 [[s-manna-2026-learning-individuality]]（兩者的場地幾何完全不同，見 [[e-ito-shock-grid]]）
+- 實體：[[e-ito-shock-grid]]（透明的氧化銦錫電擊格柵，本座場地的地板；**2026-12-05 開頁**，因 [[s-manna-2026-learning-individuality]] 使庫內用過它的來源達到四篇，而該篇是唯一寫出鍍層厚度與面電阻的一篇）
+- 概念：[[c-operant-conditioning]]（Vogt 2014 的第 4 套協定在本座場地上做的就是操作型版本）

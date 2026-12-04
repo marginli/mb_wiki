@@ -2,7 +2,7 @@
 title: "Visual place learning in Drosophila melanogaster"
 citation: "Nature 474(7350), 204–207 (2011). doi: 10.1038/nature10131 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC3169673/)"
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-12-05
 tags: [source, active, visual-learning]
 confidence: medium
 ---
@@ -503,6 +503,7 @@ R15B07（圖說標為投射到 R1 與 R4）與 R28D01（標為只到 R1）靜音
 - [[e-canton-s]]（本篇用的是 DL 野生型，**不是** Canton-S；該頁列出庫內各篇的野生型差異）
 - [[numbers]] — 本篇貢獻的數字：競技場與刺激參數（64 塊 1 吋 Peltier 模組、地板 36 °C／涼磚 25 °C／鋁環 >50 °C、24 × 192 LED、條紋 15°）、行為協定（10 × 5 分鐘＋第 11 次探測、每次 15 隻、第 1 次試驗 94% 成功）、三組 n（33/495、21/315、23/345）、四張圖的判讀值與本頁推算（目標佔地板 2.0%、探測指數改用 Q3 為 0.39、七條品系的靜音降幅）
 - 主題：[[t-visual-learning-circuits]] — 本篇是這條線的一端（視覺位置學習不需要蕈狀體）
+- 概念：[[c-operant-conditioning]] — **本篇的熱—視覺作業被本庫歸為操作型（論文沒有用這個詞）**：果蠅要自己走到涼磚上才脫離熱，而同一篇的嗅覺對照用的是 T 迷宮古典制約，兩套讀數因此不可比
 - **同一批一起收錄、直接相關的兩篇：** [[s-vogt-2014-shared-visual-olfactory-circuits]]（*eLife* 3, e02395；走路式的顏色制約**需要**蕈狀體 γ 葉的 KC 輸出，與本篇的「看不到蕈狀體參與的證據」構成本庫的待裁決矛盾 1.13。該篇在討論中點名了本篇，並歸因於典範差異；**但它把本篇歸進「flight simulator」那一類是不準確的，本篇用的是走路的、群體自由的競技場**）、[[s-ganguly-2024-visual-inputs-to-kc]]（*Nat Commun* 15, 5698；在 FlyWire 全腦連結體裡逐顆數出視覺訊息怎麼進蕈狀體，該篇引本篇〔其文獻 38〕來說明位置學習靠的是中央複合體而不是蕈狀體，用以界定蕈狀體視覺功能的邊界；它完全沒有測功能，所以不能裁決 1.13）
 - ⚠️ **矛盾 1.13｜視覺記憶需不需要蕈狀體｜未裁決**：本篇與 Vogt 2014 的兩邊協定、蕈狀體操作範圍、訓練強度與讀數刻度逐項對照，以及「什麼條件下算解決」，見 [[syn-contradictions]] 1.13。相關的 1.14（視覺 Kenyon 細胞有幾顆）也直接卡住本條的裁決
 - [[s-tully-1985-classical-conditioning]] — 本篇的嗅覺制約協定明寫依它的高架 T 迷宮改成以熱為非條件刺激

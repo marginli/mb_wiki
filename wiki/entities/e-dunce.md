@@ -1,7 +1,7 @@
 ---
 title: dunce 基因（dunce, dnc）
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-05
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -45,6 +45,7 @@ confidence: medium
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
 | [[s-tully-1985-classical-conditioning]] | 整隻果蠅的 T 迷宮古典制約：學習分數與 0–24 h 記憶保留；與 *rut*、*amnesiac* 突變株及雙突變株比較 | *dnc*^M11 Λ ＝ 0.34 ± 0.04（同日 C-S 0.84，約為正常的 0.40）；雙突變 0.16（約為正常的 0.19）；記憶保留 *dnc* 突變 1 h ≈ 0.12，同圖正常果蠅 1 h ≈ 0.82（※ 從圖判讀）。作者據此指出：*dnc* 與 *rut* 突變方向相反卻缺陷相似；雙突變一個讓 cAMP 變多、一個讓它變少，全身 cAMP 互相抵銷到接近正常，學得卻更差 |
+| [[s-manna-2026-learning-individuality]] | **視覺的操作型制約**（Y 迷宮，綠臂配電擊）的陽性對照，與野生型 DGRP-362 及失明的 *norpA*^EE5^ 並列；每型 64 隻。另在 88 品系的模型比較裡當成第 90 個基因型 | 制約組 T~shocked~ ＝ **27.8%**、對照組 **30.8%**，t 檢定 **p ＝ 0.20**（野生型同時是 10.5% 對 32.5%，p ＝ 2.52e–10）。**這是庫內第一筆 *dunce* 在非嗅覺、非古典制約作業上失效的證據。** 但該篇沒有測 *dnc*¹ 的視覺或電擊感覺是否正常（只引 Dudai et al. 1976 說牠感覺得到電擊），所以一般性的感覺或運動缺陷沒有被排除。※ 另見該來源頁 3.6 節：在圖 4A 的模型後驗裡，*dnc*¹ 的行為序列仍由**含學習**的模型勝出 |
 | [[s-gervasi-2010-pka-dynamics]] | 活體 KC 內 PKA 成像：給 forskolin、IBMX、多巴胺、章魚胺，比較 *dnc1* 與對照；另測 2 h 記憶 | forskolin 反應只在三個葉比對照大（約 1.19–1.39 倍；少了 Dunce，製造出來的 cAMP 沒被分解），萼部不變；IBMX 在 *dnc1* 中幾乎無作用（約 0–0.6%，對照約 6.4–7.7%）——IBMX 擋的是 PDE，Dunce 不在時它幾乎沒有東西可擋，表示 Dunce 就是主要的 PDE；浴灌多巴胺在對照只打開 α 葉，在 *dnc1* 打開所有葉與萼部（β、γ 葉由約 0 升到約 5%）；章魚胺不受影響；2 h 記憶 PI 約 14.5，對照約 43.5（以上 ※ 從圖判讀） |
 
 > 數值見 [[numbers]]。
@@ -56,13 +57,13 @@ confidence: medium
 3. **全身、全發育期的突變。** 兩篇用的都是全身突變。Gervasi 2010 的「Dunce 把多巴胺訊號圈在 α 葉」，也可能是 KC 在發育中長期缺 PDE、改變了其他成分的結果；該篇沒有在成蟲期急性擋住 Dunce 後再給多巴胺。
 4. **「只在軸突」沒有交互作用檢定。** Gervasi 2010 說 *dnc1* 只改變葉的 forskolin 反應，依據是「葉顯著、萼部不顯著」兩個分開的檢定，沒有直接檢定「突變的效果在葉與萼部是否不同」。不過萼部的突變組與對照組幾乎相同（約 7.7 對 7.7），所以這個結論大致可信。
 5. **萼部的一個未解問題（※ 推論，論文沒有點出）。** 在 *dnc1* 中，萼部對 IBMX 也幾乎沒有反應，表示萼部平時的 cAMP 也是 Dunce 在清；照理拿掉 Dunce，萼部對 forskolin 的反應應該變大，實際上卻不變。Gervasi 2010 沒有解釋。
-6. **不同等位基因、不同測驗。** Tully 1985 的學習分數用 *dnc*^M11、保留曲線用 *dnc*¹；Gervasi 2010 用 *dnc1*、只測 2 h。兩篇的分數刻度也不同（0–1 對 0–100）。
+6. **不同等位基因、不同測驗。** Tully 1985 的學習分數用 *dnc*^M11、保留曲線用 *dnc*¹；Gervasi 2010 用 *dnc1*、只測 2 h。兩篇的分數刻度也不同（0–1 對 0–100）。　**Manna 2026 用的也是 *dnc*¹（BDSC:6020），但讀數是第三種刻度**——「待在電擊臂的時間比例」，值域 0–1 而愈小愈好，與前兩者的方向相反。三篇的分數不可互換，見 [[c-performance-index]]。
 
 ## 相關
 
 - 實體：[[e-rutabaga]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-t-maze]]、[[e-238y-gal4]]
-- 概念：[[c-camp-signaling]]、[[c-performance-index]]、[[c-coincidence-detection]]
+- 概念：[[c-camp-signaling]]、[[c-performance-index]]、[[c-coincidence-detection]]、[[c-operant-conditioning]]
 - 主題：[[t-dopamine-to-plasticity]]
 - 綜述：[[syn-contradictions]]（3.9 突變株的兩段式記憶衰減、3.11 *dunce* 與 *rutabaga* 突變為何缺陷相似）
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-gervasi-2010-pka-dynamics]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-gervasi-2010-pka-dynamics]]、[[s-manna-2026-learning-individuality]]
 - 待開頁面：`e-amnesiac`

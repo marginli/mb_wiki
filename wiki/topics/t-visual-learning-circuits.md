@@ -1,7 +1,7 @@
 ---
 title: 果蠅用哪一塊腦記住看到的東西
 created: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-05
 tags: [topic, active, visual-learning]
 confidence: medium
 ---
@@ -101,18 +101,23 @@ confidence: medium
 
 **最大的缺口是中間那一段。** 供給面有了（哪些細胞把視覺訊息送進蕈狀體），需求面有了（哪一葉的輸出是記憶所需），**兩端之間沒有任何一筆資料把它們接起來**：沒有人量過被接線圖指認出來的那些輸入會不會真的讓 KC 放電，也沒有人在顏色制約前後量過同一群 KC。往下游走也是斷的：顏色記憶被叫出來之後走哪一條動作通路，本庫一篇都沒有（[[t-mbon-to-action]] 的全部動作讀數都用氣味）。
 
+**第四個缺口是作業的類型，而它 2026-12-05 才被看見。** 這條線上的三個視覺作業——找涼磚、兩色配電擊、Y 迷宮裡躲綠色——有兩個其實是**操作型**的：後果由果蠅自己的腳決定，而不是實驗者按表發放（見 [[c-operant-conditioning]]）。[[s-manna-2026-learning-individuality]] 把這件事推到極端：64 隻果蠅各自在一塊獨立通電的地板上，誰走進綠臂誰才被電，於是**每一隻經歷的刺激序列從第一個決定起就不同**。這對本頁的矛盾 1.13（視覺記憶需不需要蕈狀體）有一個直接的後果：[[s-ofstad-2011-visual-place-learning]]（操作型）與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 的主協定（古典）除了「地點 vs 特徵」這個已知的差別之外，**還差在 US 由誰決定**——而 Vogt 2014 自己做過的那一套操作型對照（圖 5B）只有顏色、只有一張圖，不足以把這個變數排掉。本庫因此多了一個對照需求，而不是多了一個答案。
+
+**Manna 2026 對本條線的直接貢獻只有一筆，但它是跨模態的：*dunce* 在視覺的操作型作業上也失效**（制約組 27.8% 對對照組 30.8%，p = 0.20，而同場的野生型是 10.5% 對 32.5%，p = 2.52e–10）。本庫原本關於 *dunce* 的全部證據都來自嗅覺古典制約與 KC 內的成像（見 [[e-dunce]]）。這是一條獨立於腦區定位的線索：cAMP 這條路在視覺作業上也是必需的。**但它不能用來裁決 1.13**——該篇沒有做任何腦區操作，也沒有測 *dnc*¹ 的視覺與電擊感覺是否正常。
+
 **第三個缺口是時間。** 顏色記憶本庫最長只量到 30 分鐘，而嗅覺側已經有 0／2／24 小時的完整曲線。位置記憶量到 8 小時，但量的是行為分數，沒有任何細胞層級的對應。**所以「視覺記憶的鞏固」在本庫是一整段空白**，而嗅覺側正是靠這一段才分出短期與長期記憶的機制。
 
 ## 相關
 
 - [[s-ofstad-2011-visual-place-learning]] — 視覺位置學習：橢球體 R1 環必需、蕈狀體不必需；雙向的雙重分離，但完全沒有細胞層級的量測
+- [[s-manna-2026-learning-individuality]] — 64 座 Y 迷宮的視覺操作型制約，88 個 DGRP 品系、近五十萬次決定：學習會持續擴大基因完全相同個體之間的行為分歧；*dunce* 在這個視覺作業上也失效。**完全沒有任何神經層次的量測**，對本條線的腦區爭點不提供證據
 - [[s-vogt-2014-shared-visual-olfactory-circuits]] — 顏色記憶與嗅覺記憶共用蕈狀體迴路：同一批 DAN、同一個受體、γ 葉；只做到「葉」，沒有生理記錄
 - [[s-ganguly-2024-visual-inputs-to-kc]] — 視覺訊息怎麼進蕈狀體：名單固定、通道很窄、連法與隨機取樣相符；完全沒有測功能
 - [[s-li-2020-mb-connectome]] — 成蟲連結體上第一份完整名單：約 8% 的 KC 以視覺為主（161 顆＝99 KCγd ＋ 60 KCα/βp ＋ 1 KCγs1），腹側與背側副萼走直接與間接兩條相反路線（46.1%／24.6% 對 9.8%／57.8%）；與 Ganguly 2024 在背側副萼的直接路佔比上交叉驗證（14.5% 對 16%），但在 KCγ-d 的突觸形態上牴觸（[[syn-contradictions]] 1.15）；一隻果蠅、右半腦、沒有測功能
 - [[s-basnak-2025-head-direction-cue-learning]] — 中央複合體的頭向細胞在視覺與風的經驗下幾分鐘內重新對準；本庫第一筆中央複合體的活動資料，但只量 EPG、可塑性在模型裡、未指明環狀神經元型別、沒有碰蕈狀體
 - [[s-aso-2014-mbon-valence]] — 把顏色記憶的需求定位到 MBON 型別（嫌惡顏色記憶需要 MBON-γ1pedc，與嫌惡氣味記憶同一型），與 Vogt 2014 同一套裝置
 - [[s-aso-2014-mb-architecture]] — 蕈狀體的解剖圖譜，視覺 KC（γd）顆數的另一個來源
-- 概念：[[c-sparse-coding]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-acquisition-vs-retrieval]]、[[c-valence-coding]]、[[c-neurotransmitter-prediction]]、[[c-nonassociative-learning]]
-- 實體：[[e-ring-neuron]]、[[e-trackball-assay]]、[[e-visual-projection-neuron]]（VPN）、[[e-lvin]]（LVIN，名詞首見於 Li 2020）、[[e-accessory-calyx]]（三個副萼）、[[e-ellipsoid-body]]、[[e-color-conditioning-arena]]、[[e-kir2-1]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-hemibrain]]、[[e-mb504b]]、[[e-r58e02]]、[[e-dumb2]]、[[e-mb247-gal4]]、[[e-mb008b]]、[[e-c305a-gal4]]
+- 概念：[[c-operant-conditioning]]（本條線三個視覺作業有兩個是操作型）、[[c-sparse-coding]]、[[c-performance-index]]、[[c-us-substitution]]、[[c-acquisition-vs-retrieval]]、[[c-valence-coding]]、[[c-neurotransmitter-prediction]]、[[c-nonassociative-learning]]
+- 實體：[[e-ring-neuron]]、[[e-trackball-assay]]、[[e-visual-projection-neuron]]（VPN）、[[e-lvin]]（LVIN，名詞首見於 Li 2020）、[[e-accessory-calyx]]（三個副萼）、[[e-ellipsoid-body]]、[[e-color-conditioning-arena]]、[[e-ito-shock-grid]]、[[e-dunce]]、[[e-kir2-1]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-hemibrain]]、[[e-mb504b]]、[[e-r58e02]]、[[e-dumb2]]、[[e-mb247-gal4]]、[[e-mb008b]]、[[e-c305a-gal4]]
 - 矛盾與空缺：[[syn-contradictions]]（1.13、1.14 與相關空缺條目）
 - 待開頁面：`c-visual-place-learning`、`c-probe-trial`、`c-double-dissociation`、[[e-flywire]]、`e-optic-lobe`、`c-cross-modal-memory`（[[e-visual-projection-neuron]]、[[e-lvin]]、[[e-accessory-calyx]] 已開頁，移到「實體」一列）

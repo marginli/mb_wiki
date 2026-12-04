@@ -1,7 +1,7 @@
 ---
 title: 矛盾、未解問題與本庫自身的不確定性
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-05
 tags: [synthesis, active]
 confidence: medium
 ---
@@ -585,8 +585,9 @@ Aso 2016 讓這一條更難直接裁決，而不是更容易。它用的 DAN 與
 | [[s-perisse-2016-feedforward-inhibition-toggle]] | **共 5 項。** (a) **最重的一項**：補充圖 S2 的標題寫「does **not** disrupt 30 min aversive memory performance at the permissive temperature」、正文寫「did not reveal significant differences」，而同一張圖的圖說自己列出 **S2A 的 MB112C 組 ANOVA，n ＝ 10–12，P < 0.01**、**S2B 的 R83A12 組 ANOVA，n ＝ 8–10，P ＝ 0.03**；補充圖 S4 同型（標題寫 does not alter，而 **S4B 的 R83A12 組 ANOVA，n ≥ 16–20，P < 0.05**，同句的 MB112C 寫成「P > 0.01」，閾值也與全篇其餘處用的 0.05 不一致）。本庫以 150 dpi 渲染檢視過圖面，**三格柱狀圖上都沒有星號**，而柱高方向與主圖相同。**影響：圖 2G 與圖 5B 的 R83A12／MB112C 組在這三格失去許可溫度對照的排除作用。** (b) 圖 4B 的 MCH 組，圖說自己列出交互作用 **p < 0.05**、「a」點 LED OFF 對 LED ON **p ＝ 0.001**（方向是 LED ON 的反應**較大**），而圖標題與正文一律寫「no effect was evident in V2αV2α′ responses」；補充圖 S6B 以曲線下面積重測同組則 P > 0.7。(c) 圖 6C（3 小時食慾記憶）**只有 R83A12 一條驅動品系**（11 格行為實驗中唯一一格），正文卻概括為「at every time point」。(d) 圖 5 的圖例把 `dTrpA1;R83A12` 印成 **`dTrpA1;R83A21`**，補充圖 S4 沿用同一個誤植。(e) 圖 7 的圖說在 (A) 寫「MP1 and **V1** DANs」、在 (B) 寫「phasic MP1 and **MV1**-released dopamine」，同一顆細胞在同一張圖的圖說裡兩種寫法。 | 來源頁「五、問題與限制」第 8、9 條，以及 3.3、3.5、圖 4 與圖 7 的解讀 |
 | [[s-toshima-2026-individual-dan-multifunction]] | **共 6 項**（(f) 為 2026-12-04 驗收輪補上）。 (a) 正文說光造成的嫌惡效果在圖 2B 與 2C「只是不顯著的趨勢」，而圖 2C 的效應對照在亮光下盒下有星號（**方向錯了**：不是沒顯著，是顯著卻被寫成趨勢）；(b) 同一批 DAN-g1 動物的樣本數，圖 9I 印 60／53／73、圖 9K 印 85／98／58，而前者與圖 9B（DAN-d1）完全相同（※ 推論為誤抄）；(c) 圖 8A 的圖說寫「與對照的平均**差值**」，圖面畫的是五個基因型的絕對值，而且圖例含對照自己（相同句子用在圖 5A 是正確的，※ 推論為沿用未改）；(d) 正文寫 `R58E02` 組「more approach」，圖 7C 圖說寫「less light avoidance」，而該組中位數仍為負（約 −0.20）；(e) 方法節把圖 7 列入 1000 µW/cm²（本篇自稱 strong），圖 7 圖說寫 weak blue light；同一份清單裡的「圖 2—圖補充 3C」又與正文所說的「圖 2—圖補充 2C」對不上。(f) **圖 8B 的圖說把兩個帶 *ple*-dsRNA 基因型的基線彎曲增加判讀為「遺傳背景效應」，正文同一段卻判讀為「TH 敲低確實有效地改變了行為」**——同一組資料，兩個相反的意涵。另有一處排版瑕疵（圖 6G 格內標籤印成「Upaired training」），不計入。 | 來源頁「五、問題與限制」第 6 條 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **共 29 項，庫內登記最多的一篇**（2026-12-04 以 `grep -rn '單篇自身不一致' wiki/sources/` 清點，次多為 Franke 2026 的 13 項；收錄時 14 項，驗收輪補 15 項）。**四項直接推翻正文的結論句**：(1) 正文寫睡眠剝奪後 CaLexA 訊號「增加」，圖 5H／5K 與討論節兩處都是「減少」；(2) 正文列 Oamb／Octβ1R／Octβ2R 三個睡眠增加的突變株，圖 7A／7C 標星的是 Octβ1R-2、Octα2R、Octβ2R、OAMB（正文完全沒提 Octα2R）；(3) 正文寫 Oamb 與 Octβ2R 的 P(wake) 下降，圖 7F 的 OAMB 無標記；(5) 正文寫 DAN 敲低「全部四種受體」都增加睡眠，而圖 8H（Octβ3-IR）只有 γKC 欄有標記。**另一項（4）讓結論句的名單少掉一個受體**：正文寫 MBON5 敲低 Octβ2R、Octβ3R、Oamb 三者都增加睡眠，圖上 MBON5 欄被 `***` 橫槓涵蓋的只有 Octβ2R 的兩條 RNAi 之一（圖 8F 第一組）與 Oamb（圖 8G），Octβ3R 沒有（**2026-12-04 以像素量測更正，原登記為「四張圖全部無標記」**）。其餘九項：34 vs 33 條 GAL4 收集；7 vs 八條促醒品系；圖 7 圖說「5 個章魚胺受體」卻列六個；FB6C（hemibrain／結果節）vs FB6D（FAFB／討論節）；Leica SP8 vs TCS SP5；nc82 1:30 vs 1:50；Prism 6 vs Prism 8；「未產生新程式碼」卻給兩份 MATLAB；圖 5／2／3 圖說五處與圖面不符；**驗收輪另補七項**——圖 7 圖說把 E、F 兩格的 P(doze)／P(wake) 順序寫反（而那正是推翻正文的那一格）、圖 7 軸標把 Octα2R 印成 OctαR、圖 6 的對照組名稱在圖面／正文／圖說三處各不相同、GRASP 的 dFB 驅動在結果節寫 `23E10-GAL4` 而圖 9 寫 `23E10-LexA`、雌蠅受性的三項指標方法節與結果節列得不一樣、關鍵資源表把 BDSC 38558 同時給了兩條不同基因型、**討論節說訊號量在「補眠之後」而方法節說腦是離開剝奪裝置 30 分鐘內解剖的**；2026-12-04 的補做驗收另補八項——資料與試劑聲明說「未產生新試劑」而結果節說做了新品系 `SS46603`、RNAi 驗效範圍結果節寫三個受體而方法節只測兩個、喚醒頻率方法節寫 50–200 Hz 而圖上只有四個頻率、圖 7G 圖例寫 null 而正文寫雜合、泛神經元 RNAi 正文寫三個基因而圖 8A 圖說列五個、圖 2 圖說的統計敘述漏掉 (H) 與 (I) 兩格、圖 5A 圖說寫 "sleep amount" 而圖面縱軸寫 "change in sleep"、GRASP 的結論措辭（結果節 "direct synapses"、討論節 "synaptic contacts"）超出 CD4-spGFP 所能支持 | 來源頁「單篇自身不一致（29 項）」表 |
+| [[s-manna-2026-learning-individuality]] | **共 5 項。** (a) **最重的一項：圖 2G 的圖說與面板相反。** 圖說寫「連接同一基因型在兩種處理下數值的線，表示制約組與對照組的平均作業表現之間有**顯著**相關」（原文 "indicate a significant correlation"），而面板右上角印的是 **r ＝ 0.014、p ＝ 0.895**。本庫依面板。**方向很重要：不相關才是支持本篇論點的那個結果**，所以 ※ 推論為圖說寫反。(b) 正文寫「不同品系的個體作業表現分布寬窄不同（**Figures 1E**, F, and 2A…）」，而**圖 1E 是 64 座迷宮平台的俯視照片**，上面沒有任何分布。(c) 兩個不同的值共用同一個下標：「mean Hellinger~replicates~ ＝ 0.06, mean Hellinger~replicates~ ＝ 0.05, respectively」，讀者只能靠語序判斷哪個是制約組。(d) **圖 3E 的圖說寫 `H~resid~ Start`，而面板的 x 軸與正文都寫 `ΔH~resid~ Start`**——前者是一個分布的熵、後者是兩個分布之間的散度，不是同一個量。(e) **圖 4A 只有三個模型（No individuality／Individuality／No learning），圖 4B 與正文有四個**（多 No genetics），圖 4A 的圖說沒有說明為何少一欄，所以 A 與 B 不能逐欄對照著讀。另有三項不列入本節、改記為本庫稽核：三個樣本數彼此對不上（見空缺 3.62 與來源頁限制 9）、ΔT~shocked~ 從未被定義、重抽樣的 p 值寫成等號而非小於號 | 來源頁「五、問題與限制」第 7、8 條與圖 2、3、4 的解讀 |
 
-## 三、沒有人處理的空缺（59 條；編號到 3.61，其中 3.5 已於 2026-11-12 轉為矛盾 1.8、3.45 已於 2026-12-02 併入 3.30，編號均保留不重排。**2026-12-02 起與第一節採同一種算法：報「仍然成立的條數」，已轉出或已查證的不計入**）
+## 三、沒有人處理的空缺（60 條；編號到 3.62，其中 3.5 已於 2026-11-12 轉為矛盾 1.8、3.45 已於 2026-12-02 併入 3.30，編號均保留不重排。**2026-12-02 起與第一節採同一種算法：報「仍然成立的條數」，已轉出或已查證的不計入**）
 
 ### 3.1 KC 內部的訊號與 KC 的輸出，從未在同一隻果蠅裡同時量
 
@@ -1300,11 +1301,25 @@ Hige 2015 用 R25D01 這段調控序列標記一顆叫 MBON-γ2α′1 的輸出�
 **2026-11-21 收錄 [[s-vogt-2014-shared-visual-olfactory-circuits]] 後的進展（部分解決）。** 該篇是 MB504B 的**原始發表**（正文「MB504B is a Split GAL4 line we generated…」），正文直接點名四顆：MB-MP1、MB-MV1、MB-V1，以及投射到 α 葉尖端者。依 [[s-aso-2014-mb-architecture]] 表 1 的新舊名對照，前三者 ＝ PPL1-γ1pedc、γ2α′1、α′2α2；第四者依其投射位置 ＝ PPL1-α3（※ 推論：該篇沒有用新名，「α 葉尖端」對應 α3 是依該表的投射描述推得）。**於是「MB504B 標到哪四型」有了兩份獨立來源，而且其中一份是原始描述**，[[e-mb504b]] 原本寫「仍只能靠 Felsenberg 2017 的延伸圖 6c」已據此更正（登記於 [[syn-changelog]] 丙類）。Huang 2024 只點名三型、沒說它不標第四型，不構成反證。**未完全解決的是**：兩份依據都只是文字陳述，沒有逐顆計數或逐型確認的影像資料。
 
 **算解決：** 收錄一篇蕈狀體細胞型命名的參考資料（例如兩篇都引用的 Aso et al. 2014a），或在補充資料中找到兩篇的品系對照；MB504B 那一半則要一份逐顆計數或逐型確認的影像資料（例如 Aso 2014a 的品系評估補充資料）。
+### 3.62 神經層次的個體化與行為層次的個體化，沒有人在同一批果蠅身上同時量過（2026-12-05 提出）
+
+本庫有兩篇從相反的兩端逼近同一個主張，而中間那一步沒有人做。
+
+**神經那一端：** [[s-hige-2015-individualized-mbon-tuning]] 量到可唯一指認的 MBON（尤其 α2sc）在不同果蠅身上的氣味反應曲線幾乎不相干，而**同一隻果蠅左右兩側的同一顆細胞幾乎相同**；在 `rutabaga` 突變果蠅裡這種個體差異大幅消失，所以作者主張個體化是一個主動的、與學習機制有關的過程。**但該篇從未訓練過任何一隻果蠅**，也沒有量過行為——「個體差異來自個體經歷」在那裡是推論（已記在該頁問題第 4 條）。
+
+**行為那一端：** [[s-manna-2026-learning-individuality]] 讓基因完全相同、同時出生、**同時受測**的果蠅去學一件視覺的操作型作業，證明能學的那一半行為分布的形狀持續地變得更分歧，而且分歧可追溯到第一個決定的隨機起點。**但該篇一個神經元都沒有量過**，用到的遺傳工具只有 *dnc*¹ 與 *norpA*^EE5^ 兩個陽性／陰性對照。
+
+**這不是矛盾，因為兩端沒有共同的量可以比。** 它是一個空缺，而且需要的每一個零件在庫內都已經各自存在：split-GAL4 逐型標記 MBON（[[e-mbon-alpha2sc]]、[[e-split-gal4]]）、全細胞記錄（[[c-whole-cell-patch-clamp]]）、左右對照的作法（Hige 2015 已示範）、以及古典與操作型兩種訓練協定（[[e-t-maze]]、[[c-operant-conditioning]]）。
+
+**為什麼值得做。** 若學習那一半的 MBON 個體間差異確實變大，Hige 2015 的推論就變成結果，而「學習製造個體差異」這句話就有了細胞層次的位址；若沒有變大，那表示 MBON 的個體化在天真果蠅身上就已經飽和，`rutabaga` 的角色要重新解釋。**兩種結果對本庫的影響相反，而目前沒有任何證據偏向其中一邊。**
+
+**算填上：** 在同一批果蠅身上同時取得 (a) 一半受訓、一半不受訓（同時受測）、(b) 訓練後逐隻量同一型 MBON 的反應曲線、(c) 報告兩組的個體間差異（相關係數或任一形狀距離），並說明該量與 Hige 2015 的梯度刻度如何對齊。**附帶條件：Manna 2026 的對照組果蠅並不是「沒有經歷」的果蠅**（牠們在同一台機器裡走了 20 分鐘、看了同樣的顏色，只是沒有後果），所以這個實驗的對照組也必須給同樣的感覺輸入而不給增強訊號，否則測到的會是「有沒有刺激」而不是「有沒有學習」。
+
 ---
 
 ## 相關
 
 - 主題：[[t-timing-rules]]、[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]、[[t-visual-learning-circuits]]
-- 概念：[[c-cs-us-timing]]、[[c-camp-signaling]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-presynaptic-calcium]]、[[c-nonassociative-learning]]、[[c-second-order-conditioning]]、[[c-sparse-coding]]、[[c-acquisition-vs-retrieval]]、[[c-neurotransmitter-prediction]]、[[c-larval-chemotaxis]]
+- 概念：[[c-operant-conditioning]]、[[c-cs-us-timing]]、[[c-camp-signaling]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-presynaptic-calcium]]、[[c-nonassociative-learning]]、[[c-second-order-conditioning]]、[[c-sparse-coding]]、[[c-acquisition-vs-retrieval]]、[[c-neurotransmitter-prediction]]、[[c-larval-chemotaxis]]
 - 實體：[[e-split-gal4]]、[[e-r58e02]]、[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]、[[e-ellipsoid-body]]、[[e-kir2-1]]、[[e-mb504b]]、[[e-kenyon-cell]]、[[e-larval-l1-connectome]]
 - 本庫的更新履歷：[[syn-changelog]]
