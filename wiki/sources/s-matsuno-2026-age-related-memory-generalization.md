@@ -2,7 +2,7 @@
 title: "Aberrant dopaminergic activity during consolidation causes age-related memory generalization in Drosophila"
 citation: "PLoS Biology 24(4):e3003752 (2026). doi: 10.1371/journal.pbio.3003752 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13065333/)"
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [source, active, mb-memory-dynamics, mb-learning]
 confidence: medium
 ---
@@ -410,7 +410,7 @@ flowchart TD
 ## 相關
 
 - 概念：[[c-odor-generalization]]（本篇是第五筆，也是唯一不依相似度的一筆）、[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-mb-compartment]]
-- 實體：[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]、[[e-mbon-alpha2sc]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha3prime]]、[[e-ppl1-gamma2alpha1]]、[[e-mb060b]]、[[e-gal80ts]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-th-gal4]]、[[e-r58e02]]、[[e-ok107-gal4]]、[[e-mb247-gal4]]
+- 實體：[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]、[[e-3iy]]（**2026-12-04 開頁**，與 [[s-toshima-2026-individual-dan-multifunction]] 湊到兩篇，而且餵食濃度相同）、[[e-mbon-alpha2sc]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha3prime]]、[[e-ppl1-gamma2alpha1]]、[[e-mb060b]]、[[e-gal80ts]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-th-gal4]]、[[e-r58e02]]、[[e-ok107-gal4]]、[[e-mb247-gal4]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]
 - 綜述：[[syn-contradictions]]（新增矛盾 1.23 與空缺 3.43）、[[syn-changelog]]
 - [[numbers]] — 本篇貢獻了老化相關類化的全套行為與成像數值，以及「本篇沒有做檢定力分析」這一條

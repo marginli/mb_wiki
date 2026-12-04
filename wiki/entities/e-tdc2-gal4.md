@@ -1,7 +1,7 @@
 ---
 title: Tdc2 驅動品系（Tdc2-GAL4 / Tdc2-LexA）
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -43,7 +43,7 @@ confidence: medium
 ## 相關
 
 - 概念：[[c-octopamine-reward-signal]]、[[c-us-substitution]]、[[c-appetitive-memory]]
-- 實體：[[e-split-gal4]]、[[e-r58e02]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-kir2-1]]、[[e-tnt]]、[[e-grasp]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
+- 實體：[[e-split-gal4]]、[[e-r58e02]]、[[e-chr2-xxl]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-kir2-1]]、[[e-tnt]]、[[e-grasp]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
 - 主題：[[t-dopamine-to-plasticity]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-franke-2026-octopamine-tunes-dan]]
-- 待開頁面：`e-chop2xxl`、`e-tbh`、`e-tyramine`
+- 待開頁面：`e-tbh`、`e-tyramine`

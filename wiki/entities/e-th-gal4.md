@@ -1,7 +1,7 @@
 ---
 title: TH-GAL4 與 TH＋DDC 驅動（TH-GAL4 and TH/DDC drivers）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -62,6 +62,7 @@ confidence: medium
 數值見 [[numbers]]。
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光抑制）與 CsChrimson（紅光活化）；另有 TH-GAL80（扣除版） | 當成 PPL1 的代表：抑制 TH 神經元本身不寫下任何記憶，但與 0273 神經元同時抑制，會抹掉單獨抑制 0273 所寫下的嫌惡記憶（圖 3b）；活化 TH 神經元不影響天真電擊迴避（延伸資料圖 5a）。TH-GAL80 則同時減少 0273-GAL4 在 PAM 與 PAL 群的標記，並削弱獎賞追求（延伸資料圖 2b、2c） |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成「多巴胺神經元」的代表（圖 3A） | **敲低顯著降低 24 小時記憶（`**`）**，與 PPL1 專一品系 MB060B（`**`）同方向，而 PAM 專一的 [[e-r58e02]] 不顯著。**所以這一組的 TH-GAL4 效果，依庫內既有的品系比較，較可能來自 PPL1 那一側**（※ 推論：TH-GAL4 不標大部分 PAM，見本頁「版本與規模」）。該篇沒有用它做任何成像或操作，只用於這一張篩選圖 |
+| [[s-toshima-2026-individual-dan-multifunction]] | BDSC 8848，配 [[e-chr2-xxl]]（藍光）或 [[e-cschrimson]]（紅光）做**幼蟲**的取代學習、爬行分析與光偏好；效應對照改用 `w1118` | **本庫目前對這條品系「標到腦外哪些細胞」最直接的一筆影像證據**：圖 1E 以光片顯微鏡拍全身，看到它在**體節交界處製造黑色素的細胞與前胃（proventriculus）**有強表現，而四條 split-GAL4 在身體其餘部位完全沒有額外細胞。作者自己寫「任何用 `TH-Gal4` 的遺傳操作都可能影響中樞神經系統以外的細胞」。**⚠️ 但同一篇圖 10A 的總表把它與只標兩顆細胞的 `MB054B` 併成一欄**（欄名「DAN-f1, g1 (or *TH-Gal4*)」），那句警告在表上消失了 |
 
 ## 已知的問題
 

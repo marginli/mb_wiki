@@ -1,7 +1,7 @@
 ---
 title: 多巴胺神經元（dopaminergic neuron, DAN）
 created: 2026-10-25
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -51,6 +51,7 @@ confidence: medium
 | [[s-matsuno-2026-age-related-memory-generalization]] | 以 MB060B（四型 PPL1）表現螢光素酶與 GCaMP，量**自由活動**果蠅訓練後 20 小時的活動，以及鈣振盪的功率頻譜；再以 DREADD 雙向操作 | **PPL1 群的活動在老果蠅間隔訓練後升高，而這個升高是有害的。** 螢光素酶：老年受訓組在訓練後 4、5、6、8、12 小時顯著高於年輕受訓組（圖 4A，本庫逐點判讀；正文寫「3–6 小時」）。鈣振盪：< 0.05 Hz 功率老年受訓約 3.2、年輕受訓約 0.2。訓練後抑制 PPL1 救回老果蠅、刺激 PPL1 讓年輕果蠅出現類化。**庫內第三筆「PPL1 在訓練後的活動有害」**（另兩筆是 Wang 2023、Takemura 2017 一線的提取與遺忘），也是第一筆用頻率維度描述 DAN 活動的來源 |
 | [[s-franke-2026-octopamine-tunes-dan]] | 不給多巴胺，而是浴灌**章魚胺與酪胺**看多巴胺神經元怎麼被調節；另以光活化（chop2^XXL^）與 `reaper` 切除做行為實驗 | **幼蟲**：pPAM 四顆（DAN-h1、i1、j1、k1，`R58e02-GAL4` 只涵蓋前三顆）與 DL1 的 DAN-f1、g1（`MB054B`）。獎賞型被章魚胺興奮（經 Octβ3R）、嫌惡型被壓低 |
 | [[s-ullah-2025-contradictory-memory]] | **沒有量任何 DAN 的活動。** 以 [[e-shibire-ts]] 阻斷輸出或 [[e-dtrpa1]] 升溫活化，時間窗設在訓練後 0–3 小時、2 小時或訓練後 3–6 小時 | **PPL1-γ1pedc**（MB320C，見 [[e-ppl1-gamma1pedc]]）：抑制 3 小時使 24 小時記憶更偏趨近（R + P 圖 6A P ＝ 0.034、0.020；P + R 圖 6B P ＝ 0.029），**活化全部不顯著**（0.885、0.999、0.999），作者自承無法排除過度刺激的非專一效應；**四型 PPL1**（MB504B，見 [[e-mb504b]]）：阻斷 2 小時使記憶提早變成蛋白質合成依賴（圖 6D）；**PPL1-α′3**（MB304B，見 [[e-ppl1-alpha3prime]]）：不在 MB504B 的範圍內，阻斷後記憶「largely unaffected」（補充圖 S6I，本庫未取得該圖） |
+| [[s-toshima-2026-individual-dan-multifunction]] | **沒有量任何 DAN 的活動。** 以 [[e-chr2-xxl]]（藍光）或 [[e-cschrimson]]（紅光）逐顆活化，另以 TH-RNAi（*ple* dsRNA）與 [[e-3iy]] 壓低多巴胺合成 | **幼蟲**：DL1 群的 DAN-d1、f1、g1（每半腦各一顆）與 pPAM（`R58E02`，3 顆）。**本篇把「聯結記憶」與「即時爬行」兩類功能放在同一組細胞上逐顆測**（庫內另有 [[s-jovanoski-2023-reward-seeking-despite-punishment]] 在成蟲身上同時測聯結記憶與先天迴避，作業與層次都不同，不可並比），結論是每一顆的功能組合不同而互有重疊（圖 10A 的 5×5 總表）。**本頁要記的限制**：對**逐顆**的 DL1 三顆，兩類功能來自互斥的光強度（學習 120 µW/cm²、爬行 1000 µW/cm²），而該篇報告 DAN-d1 在十倍強光下做不出記憶、逐顆 DAN 在弱光下做不出爬行效果——**所以「單一顆細胞同時兼任兩職」沒有在任何單一條件下被驗證過**（見 [[syn-contradictions]] 空缺 3.57）。**整群的 `TH-Gal4` 與 `R58E02` 不受此限**：該篇用 120 µW/cm² 重做了整群的爬行實驗，並以一整節（圖 6）處理「活化這群細胞會停止前進，幼蟲怎麼還能趨近或迴避氣味」這個張力。機制層面全無：為什麼一顆細胞能做這麼多事，作者明言未解 |
 
 品系的專一性問題見 [[e-split-gal4]]。
 

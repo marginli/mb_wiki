@@ -75,6 +75,24 @@
 - [s-takemura-2017-alpha-lobe-connectome](wiki/sources/s-takemura-2017-alpha-lobe-connectome.md)：Takemura 2017, *eLife*
 - [s-frances-2026-sugar-sensor-ltm](wiki/sources/s-frances-2026-sugar-sensor-ltm.md)：Frances 2026, *Nature*
 - [s-yan-2026-pam-dpm-sleep-ltm](wiki/sources/s-yan-2026-pam-dpm-sleep-ltm.md)：Yan 2026, **eLife**
+- [s-caron-2013-random-convergence](wiki/sources/s-caron-2013-random-convergence.md)：Caron 2013, *Nature*
+- [s-hige-2015-individualized-mbon-tuning](wiki/sources/s-hige-2015-individualized-mbon-tuning.md)：Hige 2015, *Nature*
+- [s-owald-2015-mbon-activity-behavior](wiki/sources/s-owald-2015-mbon-activity-behavior.md)：Owald 2015, *Neuron*
+- [s-perisse-2016-feedforward-inhibition-toggle](wiki/sources/s-perisse-2016-feedforward-inhibition-toggle.md)：Perisse 2016, *Neuron*
+- [s-bennett-2021-rpe-model](wiki/sources/s-bennett-2021-rpe-model.md)：Bennett 2021, *Nature Communications*
+- [s-jiang-2021-heterogeneous-dopamine-model](wiki/sources/s-jiang-2021-heterogeneous-dopamine-model.md)：Jiang 2021, *PLoS Computational Biology*
+- [s-gkanias-2022-incentive-circuit](wiki/sources/s-gkanias-2022-incentive-circuit.md)：Gkanias 2022, *eLife*
+- [s-wang-2023-forgotten-memory-retrieval](wiki/sources/s-wang-2023-forgotten-memory-retrieval.md)：Wang 2023, *Nature Communications*
+- [s-jones-2025-memory-transcriptome-time-course](wiki/sources/s-jones-2025-memory-transcriptome-time-course.md)：Jones 2025, **Nature Communications**
+- [s-ullah-2025-contradictory-memory](wiki/sources/s-ullah-2025-contradictory-memory.md)：Ullah 2025, *Science Advances*
+- [s-franke-2026-octopamine-tunes-dan](wiki/sources/s-franke-2026-octopamine-tunes-dan.md)：Franke 2026, *PNAS*
+- [s-hiramatsu-2026-vesicle-pool-retrograde-amnesia](wiki/sources/s-hiramatsu-2026-vesicle-pool-retrograde-amnesia.md)：Hiramatsu 2026, **PNAS**
+- [s-matsuno-2026-age-related-memory-generalization](wiki/sources/s-matsuno-2026-age-related-memory-generalization.md)：Matsuno 2026, *PLoS Biology*
+- [s-poppinga-2026-no-memory-through-metamorphosis](wiki/sources/s-poppinga-2026-no-memory-through-metamorphosis.md)：Poppinga 2026, **Biology Open**
+- [s-roussel-2026-nadph-flim-metabolism](wiki/sources/s-roussel-2026-nadph-flim-metabolism.md)：Roussel 2026, **eLife**
+- [s-toshima-2026-individual-dan-multifunction](wiki/sources/s-toshima-2026-individual-dan-multifunction.md)：Toshima 2026, **eLife**
+- [s-yamagata-2026-nachr-dan-odor-choice](wiki/sources/s-yamagata-2026-nachr-dan-odor-choice.md)：Yamagata 2026, **PLoS Genetics**
+- [s-zimmerman-2026-larval-mb-laterality](wiki/sources/s-zimmerman-2026-larval-mb-laterality.md)：Zimmerman 2026, *Sci Adv*
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -101,6 +119,15 @@
 - [c-second-order-conditioning](wiki/concepts/c-second-order-conditioning.md)：二階制約（second-order conditioning）
 - [c-sparse-coding](wiki/concepts/c-sparse-coding.md)：稀疏編碼（sparse coding）
 - [c-valence-coding](wiki/concepts/c-valence-coding.md)：價值編碼（valence coding）
+- [c-active-forgetting](wiki/concepts/c-active-forgetting.md)：主動遺忘（active forgetting）
+- [c-arm-asm](wiki/concepts/c-arm-asm.md)：麻醉敏感記憶與抗麻醉記憶（ASM / ARM）
+- [c-blocking](wiki/concepts/c-blocking.md)：阻斷效應（blocking）
+- [c-connectome-model](wiki/concepts/c-connectome-model.md)：連結體導出的計算模型（connectome-constrained model）
+- [c-convergence-neuron](wiki/concepts/c-convergence-neuron.md)：匯聚神經元（convergence neuron, CN）
+- [c-eligibility-trace](wiki/concepts/c-eligibility-trace.md)：適任痕跡（eligibility trace）
+- [c-energy-metabolism-memory](wiki/concepts/c-energy-metabolism-memory.md)：記憶形成的能量代謝（energy metabolism of memory formation）
+- [c-larval-chemotaxis](wiki/concepts/c-larval-chemotaxis.md)：幼蟲的循氣味導航（larval chemotaxis）
+- [c-memory-engram](wiki/concepts/c-memory-engram.md)：記憶痕跡細胞（memory engram cell）
 
 **實體**
 - [e-c739-gal4](wiki/entities/e-c739-gal4.md)：c739-GAL4 驅動品系（c739-GAL4）
@@ -168,6 +195,30 @@
 - [e-mb310c](wiki/entities/e-mb310c.md)：MB310C 驅動品系（MB310C split-GAL4）
 - [e-ring-neuron](wiki/entities/e-ring-neuron.md)：環狀神經元（ring neuron, ER neuron）
 - [e-trackball-assay](wiki/entities/e-trackball-assay.md)：頭固定的浮球行為裝置（trackball／spherical treadmill）
+- [e-3iy](wiki/entities/e-3iy.md)：3IY（3-碘-L-酪胺酸，酪胺酸羥化酶抑制劑）
+- [e-canton-s](wiki/entities/e-canton-s.md)：Canton-S（實驗室野生型品系）
+- [e-chr2-xxl](wiki/entities/e-chr2-xxl.md)：ChR2-XXL（藍光活化通道；亦寫作 Chr2XXL、chop2^XXL^）
+- [e-larval-l1-connectome](wiki/entities/e-larval-l1-connectome.md)：一齡幼蟲（L1）電子顯微鏡連結體
+- [e-lateral-horn](wiki/entities/e-lateral-horn.md)：側角（lateral horn, LH）
+- [e-mb011b](wiki/entities/e-mb011b.md)：MB011B 驅動品系（M4/M6 群麩胺酸 MBON）
+- [e-mb054b](wiki/entities/e-mb054b.md)：MB054B（幼蟲 DAN-f1 ＋ DAN-g1 的 split-GAL4）
+- [e-mb060b](wiki/entities/e-mb060b.md)：MB060B（PPL1 的 split-GAL4 驅動品系）
+- [e-mb112c](wiki/entities/e-mb112c.md)：MB112C 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
+- [e-mbon-beta2mp](wiki/entities/e-mbon-beta2mp.md)：MBON-β′2mp（舊名 MB-M4、M4β′）
+- [e-mbon-v2-cluster](wiki/entities/e-mbon-v2-cluster.md)：V2 群 MBON（V2 cluster MBONs）
+- [e-nachr](wiki/entities/e-nachr.md)：菸鹼型乙醯膽鹼受體（nAChR）
+- [e-pa-gfp](wiki/entities/e-pa-gfp.md)：PA-GFP（光活化綠螢光蛋白）
+- [e-pam-cluster](wiki/entities/e-pam-cluster.md)：PAM 群多巴胺神經元
+- [e-r13f02](wiki/entities/e-r13f02.md)：R13F02 驅動序列（R13F02-GAL4／-LexA／split-GAL4 的一半）
+- [e-r14h06-gal4](wiki/entities/e-r14h06-gal4.md)：R14H06 驅動品系（R14H06-GAL4／GMR14H06）
+- [e-r16a06-gal4](wiki/entities/e-r16a06-gal4.md)：R16A06-GAL4 驅動品系（KCγ）
+- [e-r21d02-gal4](wiki/entities/e-r21d02-gal4.md)：R21D02 驅動品系（R21D02-GAL4／-LexA）
+- [e-ricin-cs](wiki/entities/e-ricin-cs.md)：冷敏感蓖麻毒素 A 鏈（RICIN^CS^ / Ricin^cs^）
+- [e-smp108](wiki/entities/e-smp108.md)：SMP108（蕈狀體外的乙醯膽鹼中繼神經元）
+- [e-smp353-354](wiki/entities/e-smp353-354.md)：SMP353／SMP354（MBON 下游的第一層匯聚神經元）
+- [e-tdc2-gal4](wiki/entities/e-tdc2-gal4.md)：Tdc2 驅動品系（Tdc2-GAL4 / Tdc2-LexA）
+- [e-vt30604-gal4](wiki/entities/e-vt30604-gal4.md)：VT30604-GAL4 驅動品系（KCα′β′）
+- [e-vt49246-gal4](wiki/entities/e-vt49246-gal4.md)：VT49246-GAL4 驅動品系（KCαβ）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性
