@@ -2,7 +2,7 @@
 title: "Layered reward signaling through octopamine and dopamine in *Drosophila*"
 citation: "Nature 492(7429), 433–437 (2012). doi: 10.1038/nature11614 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC3528794/)"
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [source, active, mb-learning]
 confidence: medium
 ---
@@ -577,7 +577,7 @@ flowchart TD
 - 相關來源：[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]（兩篇把章魚胺直接施加在 KC 上）、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-tumkaya-2025-synthetic-memory-inception]]（兩篇引用本篇作為「章魚胺在 PAM 上游」的依據）
 - 矛盾：[[syn-contradictions]] 1.7、1.8 的背景改變了，但本篇**不裁決**這兩條（見第五節第 8 點）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-hige-2015-heterosynaptic-plasticity]]
-- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：[[e-grasp]]、[[e-tdc2-gal4]]（2026-12-03 已開頁）、`e-tbh`、`e-oamb`、`e-octbeta2r`、[[e-pam-cluster]]、[[c-appetitive-memory]]、`c-sweet-vs-nutrient`
+- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：[[e-grasp]]、[[e-tdc2-gal4]]（2026-12-03 已開頁）、`e-tbh`、[[e-octopamine-receptor]]（六個章魚胺受體合一頁，2026-12-04 已開頁；原列的 `e-oamb`、`e-octbeta2r` 併入該頁）、[[e-pam-cluster]]、[[c-appetitive-memory]]、`c-sweet-vs-nutrient`
 
 ## 出處
 

@@ -2,8 +2,8 @@
 title: "Brief disruption of activity in a subset of dopaminergic neurons during consolidation impairs long-term memory by fragmenting sleep"
 citation: "*eLife* 14:RP104862 (2025；正式版 Version of Record 2026-09-23；eLife 的 RP 編號沒有卷期頁). doi: 10.7554/eLife.104862 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600697/)"
 created: 2026-11-30
-updated: 2026-11-30
-tags: [source, active, mb-memory-dynamics]
+updated: 2026-12-04
+tags: [source, active, mb-memory-dynamics, sleep-arousal]
 confidence: medium
 ---
 <!-- 本機 PDF：papers/2026-Brief%20disruption%20of%20activity%20in%20a%20subset%20of%20dopaminergic%20neurons%20during%20consolidation%20impairs%20long-term%20memory%20by%20fragmenting%20sleep.pdf -->
@@ -504,7 +504,7 @@ A 格有一個細節：在 DP1 期間，活化組（藍）的睡眠量看起來�
 - 工具：[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-p2x2]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-epac-camp-sensor]]、[[e-grasp]]、[[e-t-maze]]
 - 連結體：[[e-hemibrain]]、[[e-neuprint]]
 - 綜述：[[syn-contradictions]]（新增矛盾 1.18、1.19 與空缺 3.32、3.33）、[[numbers]]
-- 待開頁面：`e-mb299b`、`e-mb043b`、`e-vt064246-gal4`、`e-tric-luc`、`e-dam-system`、`e-trans-tango`、`e-thip`、`c-sleep`、`c-sleep-fragmentation`
+- 待開頁面：`e-mb299b`、`e-mb043b`、`e-vt064246-gal4`、`e-tric-luc`、`e-dam-system`、`e-trans-tango`、`e-thip`、[[c-sleep-regulation]]（2026-12-04 已開頁，原列的 `c-sleep` 併入該頁）、`c-sleep-fragmentation`
 
 ## 出處
 

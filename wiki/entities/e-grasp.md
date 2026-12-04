@@ -1,7 +1,7 @@
 ---
 title: 跨突觸夥伴 GFP 重組（GFP Reconstitution Across Synaptic Partners, GRASP）
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -29,6 +29,7 @@ confidence: medium
 | [[s-ichinose-2015-reward-recurrent-circuit]] | R72D01-LexA（PAM-α1）配 MB310C（MBON-α1），共軛焦影像用 Olympus FV1200 | SIP、SLP 與 α1 區室都有訊號（圖 2F），支持 PAM-α1 與 MBON-α1 有接觸 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | R58E02-GAL4／-LexA（PAM）配 L0111-LexA 或 eyeless-GAL80;MB-GAL80;c316-GAL4（DPM）；同時做一般 GRASP 與活性依賴 GRASP（nSyb-spGFP1-10） | 兩種 GRASP 都在蕈狀體水平葉出現斑點訊號。本篇另以 restricted *trans*-Tango 補上方向性——**GRASP 只說「貼得夠近」，方向與極性要靠別的實驗** |
 | [[s-owald-2015-mbon-activity-behavior]] | VT1211-GAL4 配 R48B04-LexA（另一組：R66C08-GAL4 配 R58E02-LexA，見圖 S1B，本機 PDF 缺）。只寫「performed as described」（引 Gordon & Scott 2009、Pitman 2011），**無參數** | **兩處訊號**：葉末端（M4/6 樹突 ↔ PAM 軸突）與 **SMP**（M4/6 軸突 ↔ 多巴胺神經元**樹突**）。作者自陳「GRASP is most reliably a proximity marker」，但指出 SMP 的訊號偏好標在末梢而非非突觸性神經突，所以可能真的是突觸 |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | `23E10-LexA`（扇形體背層）配 `24E06-GAL4`（章魚胺神經元 VPM3/4），CD4-spGFP11 ／ CD4-spGFP1-10；**非活性依賴版本**，方法節未給參數 | 重組訊號落在**扇形體第 6 層**，作者據此說 dFB 與 OA-VPM3 有直接突觸。**同篇另以鈣成像補上方向與極性**（刺激 dFB 使 VPM3 的鈣下降），所以 GRASP 在這裡只負責「貼得夠近」那一半——與本頁 [[s-yan-2026-pam-dpm-sleep-ltm]] 一列同樣的分工 |
 
 兩篇都只用它做解剖支持，都沒有接著用電顯確認突觸。
 

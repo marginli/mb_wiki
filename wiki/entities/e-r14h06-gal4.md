@@ -1,7 +1,7 @@
 ---
 title: R14H06 驅動品系（R14H06-GAL4／GMR14H06）
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -28,6 +28,7 @@ R14H06 是 Janelia GAL4 收藏（Rubin 系列）裡的一段增強子片段，�
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲**；GMR14H06-LexA 表現 TNTe（阻斷）或 CsChrimson（活化）；GMR14H06-GAL4 表現 [[e-kir2-1]]（慢性抑制） | 把 KC 整批關掉或整批打開，看下游 MBON-m1 與 CN-33 的鈣還剩什麼——用來拆開「學到的」與「天生的」兩條價性通路 | 只寫 KC。紅光同時活化**全部** KC（該篇引 Honegger 2011 說自然氣味只活化約 5%）。**沒有給顆數** |
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲**；R14H06-GAL4 驅動 GCaMP6m | 量蕈狀體葉裡 KC 軸突的**整體（bulk）**鈣，不分區室；庫內唯一一筆分「同側／對側」量 KC 的來源 | 方法節的表 1 列為「Kenyon 細胞」。該頁已註明與 Eschbach 2021 的 `GMR14H06` 是同一條。**沒有給顆數** |
 | [[s-jones-2025-memory-transcriptome-time-course]] | **成蟲**；(1) 驅動 `UAS-Unc84::2xGFP` 做 INTACT 細胞核純化；(2) 驅動 RNAi 做 48 個候選基因的功能篩選，需避開發育期時搭 [[e-gal80ts]] | (1) 把蕈狀體的細胞核從一整顆頭裡撈出來定序；(2) 成蟲期專一剔除 *Hr38*、*sr* 等基因後測求偶長期記憶 | 正文寫 **a mushroom body-specific enhancer of *Adcy1***。篩選中與 [[e-mb247-gal4]] 混用（補充圖 S8 的八個子圖各用不同驅動品系）。**沒有給顆數，也沒有說涵蓋哪幾類 KC** |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲**；`14H06-GAL4` 驅動 `UAS-Shi^ts1^`，或驅動四種章魚胺受體的 RNAi | (1) 在 31 °C 關掉輸出，同時活化章魚胺神經元 VPM3（n ＝ 138）；(2) 在同一批細胞敲低 Octβ1R、Octβ2R、Octβ3R、Oamb 並量睡眠 | 該篇一律稱它為「γ KCs」。(1) 阻斷部分壓抑了 VPM3 造成的夜間失眠（圖 6F，`***`）；(2) 敲低 Octβ2R（兩條 RNAi）、Oamb 與 Octβ3R 都增加睡眠（圖 8F–8H）。**同樣沒有給顆數，也沒有說涵蓋哪幾類 γ KC** |
 
 **三篇都沒有量它標了幾顆 KC，也都沒有說它涵蓋 α/β、α′/β′、γ 哪幾類**：？待查。數值見 [[numbers]]。
 

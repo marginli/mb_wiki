@@ -1,7 +1,7 @@
 ---
 title: 章魚胺訊號與獎賞假說（octopamine reward signal）
 created: 2026-11-12
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -67,10 +67,14 @@ confidence: medium
 
 9. **「章魚胺壓低嫌惡型多巴胺神經元」目前只有一筆，而且是浴灌。** Franke 2026 的圖 4K、4L 是庫內唯一一筆「章魚胺讓某型 DAN 的活動下降」的量測；它的軸名是標準化**最小** ΔF/F₀，載體對照本身已在約 −0.2，實驗組約 −0.5。引用「章魚胺抑制懲罰路徑」時要連同這三件事一起引：是浴灌、是離體、是單一濃度。
 
+10. **同一組受體長在同一組細胞上，做的不是同一件事（2026-12-04 加入）。** [[s-reyes-2026-vpm3-sleep-arousal]] 在成蟲的 γ Kenyon 細胞、多巴胺神經元（`Th;58E02`）與 MBON5 上分別敲低 Oamb、Octβ1R、Octβ2R、Octβ3R，讀數是**睡眠**：多數組合會讓睡眠增加。**所以「某型細胞上有功能性章魚胺受體」不能當成它參與獎賞的證據**——Burke 2012 指認的 OAMB（在 PAM 上）與 Octβ2R，在該篇是睡眠迴路的一部分，而該篇全篇不做任何學習實驗。引用本頁第 8 條那場受體身分之爭（矛盾 1.25）時要記得，現在同一批受體名字下至少有三種讀數：成蟲獎賞記憶、幼蟲獎賞記憶、成蟲睡眠。受體細節見 [[e-octopamine-receptor]]。
+   ⚠️ **但該篇的受體敲低資料本身有一處自身不一致**：正文寫 MBON5 上敲低 Octβ2R、Octβ3R、Oamb 都增加睡眠，而圖 8E–8H 的 MBON5 欄一次都沒有被標記（見該來源頁的不一致表第 4 條）。本頁引用的「多數組合會讓睡眠增加」只採圖上被標記的那些。
+
 ## 相關
 
 - 概念：[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-us-substitution]]、[[c-mb-compartment]]
 - 實體：[[e-tdc2-gal4]]、[[e-kenyon-cell]]、[[e-rutabaga]]、[[e-dunce]]、[[e-238y-gal4]]、[[e-epac-camp-sensor]]、[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-gcamp]]、[[e-shibire-ts]]
 - 主題：[[t-dopamine-to-plasticity]]
 - 綜述：[[syn-contradictions]]
+- 概念（睡眠讀數）：[[c-sleep-regulation]]；實體：[[e-octopamine-receptor]]
 - 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-franke-2026-octopamine-tunes-dan]]；另見 [[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2014-mb-architecture]]（只有解剖層次的提及，見用法表下的說明）

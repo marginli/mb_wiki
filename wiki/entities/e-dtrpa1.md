@@ -47,6 +47,7 @@ confidence: medium
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | PAM 群（R58E02-GAL4）、PAM-α1（MB299B、MB043B）、DPM（c316-GAL4）、MBON-α1（MB310C） | 30 °C、1 小時，訓練後。活化 PAM 群、PAM-α1（兩條品系）與 MBON-α1 都傷 24 h 趨向記憶；活化 DPM 增加睡眠但不傷記憶。**活化 MBON-α1 完全不改變睡眠**，是本篇四個「睡眠與記憶脫鉤」的例子之一 |
 | [[s-bennett-2021-rpe-model]] | **不活化真細胞，而是把 dTrpA1 當成「被模擬的對象」。**（庫內另一篇模型 [[s-gkanias-2022-incentive-circuit]] 也以同一批 92 個干預實驗做過同樣的事，只是晚一年發表；本表沒有它那一列。） 模型裡的 D~+~、D~−~、M~+~、M~−~ 四者之一，依協定在指定階段被加上一個常數電流（放電率 *y* → *y* ＋ 5） | 以此重現 27 種基因干預、共 92 個比較點。**模擬只動放電率，不模擬溫度、不模擬表現量、不模擬非目標細胞的漏表現**，所以本頁「已知的問題」列的幾項（升溫本身的效應、品系特異性）在模型裡全部不存在——這是把模型 Δ*f* 與實驗 Δ*f* 並列時要先知道的事 |
 | [[s-ullah-2025-contradictory-memory]] | PPL1-γ1pedc（MB320C）；KCγ（R16A06）；MBON-β′1（MB057B） | 31 °C。**三組活化裡只有兩組有效，而最關鍵的那一組無效**：活化 PPL1-γ1pedc 3 小時對 24 小時牴觸記憶完全沒有影響（三個 P 值 0.885、0.999、0.999），而同一條品系接 shi^ts^ 的抑制組有效——作者自陳無法排除「過度刺激多巴胺神經元」的非專一效應。有效的兩組：活化 KCγ 使蛋白質合成依賴的記憶提早在 8 小時出現（圖 S5A），對 KCα′β′ 做同樣操作則無效（圖 S5B）；活化 MBON-β′1 在提取時加強對 CS+ 的偏好（圖 S4D） |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | 章魚胺神經元 VPM3（`SS46630`）與 VPM3＋VPM4（`24E06`、`MB022B` 等六條品系）；另以 `LexAop-dTRPA1` 搭 `24E06-LexA` 做上位實驗 | **讀數是睡眠（[[c-sleep-regulation]]），不是記憶。** 29 °C 活化一天使夜間睡眠由約 580 降到約 150 分鐘，白天不顯著。**該篇的圖 4B 提供了庫內最直接的一筆「升溫本身改變睡眠」的數字**：空白 split-GAL4 對照在活化日的夜間睡眠自己就掉了 132 與 154 分鐘，所以 VPM3 活化獨有的損失約 164 分鐘（本庫扣除），不是 307 分鐘。上位實驗改用 31 °C，因為同一批果蠅還要同時驅動 shibire^ts1^ |
 
 數值見 [[numbers]]。
 
@@ -67,4 +68,4 @@ confidence: medium
 - 概念：[[c-us-substitution]]、[[c-octopamine-reward-signal]]、[[c-appetitive-memory]]、[[c-valence-coding]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]、[[t-visual-learning-circuits]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
-- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]、`e-mb438b`、`c-sleep-regulation`
+- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]、`e-mb438b`、[[c-sleep-regulation]]（2026-12-04 已開頁）

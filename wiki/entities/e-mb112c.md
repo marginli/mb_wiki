@@ -55,6 +55,7 @@ confidence: medium
 | [[s-wang-2023-forgotten-memory-retrieval]] | 90 V 訓練期間與訓練後 3 小時阻斷 | 阻斷會毀掉八天後才被叫回來的「忘掉的記憶」（p ＝ 0.0011、0.0003，N ＝ 5）。**只測了這一個時間窗** |
 | [[s-ullah-2025-contradictory-memory]] | 只在測驗時（31 °C）阻斷 | 24 小時 R + P（先糖後電）記憶的提取受損（n ＝ 6 與 6，P ＝ 0.004）。⚠️ 這一格只有「只帶 UAS」一個對照 |
 | [[s-gkanias-2022-incentive-circuit]] | 不做實驗，只在附錄的對照表引用 | 把模型中的 s_at 單元對應到這一型 |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（n ＝ 50） | **阻斷它沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`）**，而該篇的電顯資料把 MBON11 列為 VPM3 的下游——庫內第一筆用這條品系做出的「解剖上接得到、功能上用不到」 |
 
 ## 引用時的陷阱
 

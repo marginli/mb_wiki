@@ -1,7 +1,7 @@
 ---
 title: Canton-S（實驗室野生型品系）
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -38,6 +38,7 @@ confidence: medium
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **電顯樣本的親本之一**（Canton S G1 × *w^1118^*） | 孵化約 6 小時的雌性一齡幼蟲全中樞神經系統，連續切片穿透式電顯 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | **電顯樣本的親本之一**（CantonS ♀ × *w^1118^* ♂ 的子代） | 5 日齡雄蠅，α 葉的 FIB-SEM 重建 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | **不是純 Canton-S**：院內自製的 **Canton-S／Oregon-R 混合背景**「Nijmegen wild type」 | 列在這裡是為了提醒：寫著「野生型」的那一欄，不一定是 Canton-S |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | **求偶測驗的對象，不是實驗對象**：4–8 日齡、群養且交配過的野生型 CS 雌蠅當成雄蠅求偶的目標；女性受性測驗則用野生型 CS 雄蠅當測試者 | 列在這裡是為了提醒：求偶類實驗的「對象」基因型與「受測」基因型不同，而對象那一側的背景會影響結果。該篇沒有說明 CS 品系的來源 |
 
 > **用的不是 Canton-S 的來源**：[[s-ofstad-2011-visual-place-learning]] 用的是 **DL 野生型**（1995 年由數十條野外單雌系雜交建立，由 Michael Dickinson 實驗室維持），該頁明寫「不是常見的 Canton-S 或 Berlin」——**該頁陳述的是事實，沒有說這是刻意迴避**（2026-12-03 驗收輪措辭更正）。**庫內因此至少有三種不同的「野生型」。**
 

@@ -1,7 +1,7 @@
 ---
 title: R48B04 驅動品系（R48B04 driver lines）
 created: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-04
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -41,6 +41,7 @@ confidence: medium
 | [[s-felsenberg-2018-memory-extinction]] | R48B04-GAL4 驅動 GCaMP6f（離體腦成像） | 活化 M4β′／M6 時量 PAM 末梢的反應：γ5 的 ΔF/F₀ 約 +1.75（5 顆腦，從圖判讀），γ4 無反應，β′2p／β′2m 輕微抑制 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | R48B04-GAL4 驅動 dTrpA1（熱活化 1 小時） | 當成「短期記憶 PAM」的對照組：訓練後活化它**不**損害 24 小時記憶，而活化 R15A04-GAL4（長期記憶 PAM）會。兩條品系的對比是該篇把責任縮到 α1 的第一步 |
 | [[s-owald-2015-mbon-activity-behavior]] | **R48B04-LexA**（不是 GAL4），當 GRASP 的一半，配 VT1211-GAL4 | 在葉末端與 SMP 兩處看到 GRASP 訊號。**本篇用它代表「獎賞型多巴胺神經元」**，引 Lin et al. 2014；表現圖樣見圖 S1A（本機 PDF 缺） |
+| [[s-reyes-2026-vpm3-sleep-arousal]] | `R48B04-GAL4` 驅動 `UAS-Shi^ts1^`（上位實驗，n ＝ 99） | 在 31 °C 關掉輸出、同時活化章魚胺神經元 VPM3：阻斷部分壓抑了夜間失眠（圖 6F，`***`）。**該篇另外指出一件本頁先前沒有記錄的事**：這條品系含 **OAMB（章魚胺受體）的順式調控模組**，出自 Watanabe 等 2017 為四個章魚胺受體基因建立的 34 條 GAL4 收集。**所以它的表現樣式是由受體基因的調控區決定的**，用它代表「PAM」時要記得這一點（見 [[e-octopamine-receptor]]） |
 
 數值見各來源頁與 [[numbers]]。
 
