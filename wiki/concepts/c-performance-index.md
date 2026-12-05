@@ -1,7 +1,7 @@
 ---
 title: 表現指數（performance index, P.I.）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -46,6 +46,7 @@ confidence: medium
 | Kaldun 2025 | T 迷宮（0、2 h 與 24 h 獎賞）；Y 迷宮（24 h 嫌惡） | **同一篇兩個公式。** T 迷宮：PREF＝(一臂隻數 − 另一臂隻數) × 100 ÷ 總數（原文沒有指明哪一臂當被減數），LI＝兩次互換氣味制約的 PREF 平均；Y 迷宮：LI＝(未受訓氣味隻數 − 受訓氣味隻數) × 100 ÷ 總數，只做一次、不互換。兩者刻度都是 −100 到 +100 | 兩者都是正值＝學到了（躲開配過電擊的氣味、趨向配過糖的氣味）；LI＝0＝沒有偏好（※ 推論，依據是互換設計） |
 | Franke 2026 | **幼蟲**的平皿二選一（直接在洋菜膠平皿上放兩個氣味容器，5 分鐘後數兩側的幼蟲） | **方法逐字寫出**：偏好指數 ＝（一側的幼蟲數 − 另一側的幼蟲數）÷ 幼蟲總數（原文沒有指明哪一側當被減數）；**學習指數 ＝ 兩次互易實驗的偏好指數平均**（兩個氣味各當一次 CS+）。刻度 −1 到 +1 | 趨近配過糖或配過光的 CS+；**嫌惡記憶為負值**。注意本篇同時用「CS1 學習／CS2 學習」把同一批資料再拆一次，拆的依據是 US 配在第一個還是第二個氣味，不是分數的算法 |
 | Hiramatsu 2026 | T 迷宮 | **LI ＝ (N_CS− − N_CS+)/(N_CS− + N_CS+)**，兩個互換訓練組取平均 | 躲開 CS+ |
+| Manna 2026 | 64 座並行的 Y 迷宮，閉迴路操作型制約（[[e-ito-shock-grid]] 的 64 塊獨立電擊墊） | **不是二選一指數。** 作業表現 T~shocked~ ＝ 單隻果蠅待在制約臂的時間 ÷ 整場 20 分鐘，值域 0 到 1；**一隻果蠅就是一個值**，不互換、不取群體平均。另有學習分數 LS（見下表） | **沒有正負方向，愈小愈成功**（待在會被電的那一臂愈久＝愈差）。偶然期望值畫在 1/3，但三臂的時間比例加總小於 1（中央交會處不計入），※ 推論：真正的虛無基準應低於 1/3 |
 
 ## 庫內的用法
 
@@ -88,6 +89,7 @@ confidence: medium
 | [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | 標準 T 迷宮 LI，與庫內主流算法同型（可並比）。以訓練後的冷休克把分數拆成 ARM 與 **ASM ＝ 總記憶 − ARM**（見 [[c-arm-asm]]） | **⚠️ 庫內第一筆「指標本身是兩個組平均之差」的用法**：ASM 沒有逐群果蠅的值，所以該篇圖 3C、3M、4J、5G 的堆疊長條沒有誤差棒，而標在上面的星號檢的是**同一基因型內部**「總記憶 vs ARM」，不是基因型之間的 ASM。**另：同篇三張行為圖的對照組基線差將近一倍**（LI 約 0.45、0.42–0.53、0.78–0.83），不可跨圖並比 |
 | [[s-yamagata-2026-nachr-dan-odor-choice]] | 標準 T 迷宮糖獎賞 LI，由兩個互換組的偏好指數算出，與庫內主流算法同型。**本篇的貢獻不在算法，而在它同時跑了四種作業結構**：CS+ 對 CS−（二選一）、單一氣味對空氣（無選擇）、CS+ 對新氣味（二選一）、相似氣味混合（類化）。Dα1 敲低只在**兩個二選一**的作業裡造成缺損（0.408→0.249、0.505→0.282），在兩個無選擇作業裡測不到。**並附補充表 S1 給出無選擇作業的平均差、95% CI 與 Cohen's d** |
 | [[s-ullah-2025-contradictory-memory]] | 標準 T 迷宮，兩個互補實驗（兩種氣味各當一次 CS+）取平均得最終 PI，刻度為 ±70（圖上）。**⚠️ 方法節寫的公式方向與圖上的正負號相反**：原文「subtracting the number of flies choosing the CS+ odor from those choosing the CS− odor and then dividing by the total number of flies」照字面是（選 CS− − 選 CS+）÷ 總數，會讓獎賞記憶變負值，而圖 1B、1C 的縱軸明寫「Avoidance ←→ approach」且獎賞組為正。公式的值域是 ±1，圖上到 ±70，中間少了乘 100 的說明 | **庫內第一個把 PI 用在「同一個氣味同時帶正負兩種價值」的來源。** 這讓 PI 的既有讀法多一層歧義：牴觸訓練後 PI 接近零可能是兩筆記憶相抵，也可能是兩筆都沒寫成。該篇用「與兩個單一訓練組都顯著不同」來排除後者，但沒有獨立的讀數 |
+| [[s-manna-2026-learning-individuality]] | **⚠️ 庫內唯一不是「群體二選一」的學習讀數。** 作業表現 T~shocked~ ＝ **單隻**果蠅待在制約（綠）臂的時間佔整場 20 分鐘的比例，**值愈小表示愈成功**；一隻果蠅就是一個值，不需要互換氣味的兩組平均。而且它量的是**訓練期間本身**的行為，訓練與測驗不分開（操作型制約，見 [[c-operant-conditioning]]）。同篇另有一個學習分數 LS：20 分鐘切成 10 個 2 分鐘區段，取兩個 Spearman 等級相關（區段序號 vs 待在電擊臂的相對時間、區段序號 vs 進入電擊臂的相對次數）的平均再取負號 | 主實驗 88 個 DGRP 品系、過濾後 5,239 隻：制約組平均 **23.3%**、對照組 **29.9%**（t 檢定 p < 2.2e–16）。驗證用的 DGRP-362 是 **10.5%** 對 **32.5%**（p ＝ 2.52e–10），而 *dnc*¹ 為 27.8% 對 30.8%（p ＝ 0.20）、失明的 *norpA*^EE5^ 為 25.4% 對 25.0%（p ＝ 0.90）。**DGRP-362 的 22.0 個百分點是主實驗平均 6.6 的 3.3 倍，圖 1G 顯示它是 90 個基因型中的極端值**。圖 1F 把偶然期望值畫在 1/3，但中央交會處的時間不計入任何一臂（※ 推論，見該來源頁 3.1 節），所以這條虛線可能不是正確的虛無基準 |
 | [[s-toshima-2026-individual-dan-multifunction]]（幼蟲） | **記憶分數 ＝（配對組的氣味偏好 − 非配對組的氣味偏好）÷ 2**，其中氣味偏好 ＝（氣味側隻數 − 另一側隻數）÷ 全部隻數（中央 1 cm 帶上的也算進分母）。負值＝嫌惡聯結。**所以它不是同一群果蠅的前後差，也不是互換組的平均，而是兩個獨立組的差再除二** | **本頁最乾淨的一個「分數會藏住兩種相反情形」的實例，而且是論文自己發現的。** 同一個記憶分數可以來自「配對後偏好下降」（懲罰記憶）或「非配對後偏好上升」（安全記憶）。該篇圖 2 用記憶分數找到三顆 DAN 都有嫌惡記憶，圖 3 改看偏好本身，才發現三顆**單獨活化時只有安全記憶那一半**。見陷阱 19 |
 
 ## 引用時的陷阱
@@ -122,15 +124,17 @@ confidence: medium
 
 17. **「差值型指標」不能當成每一群果蠅都有的分數。** [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] 的 ASM ＝ 總記憶 − ARM 的組集中量數之差（**該篇圖 3C、3M 的 y 軸是 Mean LI，而圖 4J、5G 是 Median LI，圖說本文卻一律寫 mean**），亦即兩個組平均，[[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 也是前後兩個分數之差（見陷阱 8）。**這類量沒有個別樣本，所以沒有誤差棒，也不能直接做跨組檢定**——要比較它們，必須另以自助法、或把它改寫成「處理 × 組別」的交互作用來檢驗。**庫內兩篇都沒有這樣做**，而 Hiramatsu 2026 的核心主張（某個基因只傷 ASM／只傷 ARM）正是建立在這個量上。
 
-18. **⚠️ 二選一的分數低，不等於「記得比較少」——也可能是「在競爭中選得比較差」，而標準的 T 迷宮分不開這兩件事。** [[s-yamagata-2026-nachr-dan-odor-choice]] 把同一批操作放進四種作業結構，發現 Dα1 敲低只在果蠅必須**在兩個氣味之間選**時才有缺損（CS+ 對 CS− 0.408→0.249；CS+ 對新氣味 0.505→0.282），而在「單一氣味對空氣」的追逐作業裡測不到。**庫內幾乎每一條以 PI／LI 為依據的結論，用的都是二選一的版本**，因此「某個操作損害記憶」這句話在原則上都可以改讀成「某個操作損害競爭條件下的選擇」。**要分開這兩者，唯一的辦法是補一個不需要比較的測驗。** 庫內已有**五篇**用「單一氣味對空氣」做過這種拆解，但各自問的問題不同：[[s-tully-1985-classical-conditioning]]（發現對照程序讓兩個氣味的躲避同等下降，而差值看不出來）、[[s-yamada-2023-second-order-conditioning]]（量一階記憶）、[[s-matsuno-2026-age-related-memory-generalization]]（把「學得少」與「學得浮濫」分開）、[[s-takemura-2017-alpha-lobe-connectome]]（圖 B：單一氣味 3-辛醇對空氣、訓練 3 次，與同表的二選一 PI 並排）、以及 [[s-yamagata-2026-nachr-dan-odor-choice]]（把「記得住」與「選得好」分開）。（2026-12-03 驗收輪更正，原寫四篇、漏掉 Takemura 2017。）**但要用這一招否定什麼，單一氣味那一組的樣本數必須夠**：[[s-yamagata-2026-nachr-dan-odor-choice]] 的四個無選擇比較裡，**只有一個比較的 95% 信賴區間裝得下該篇二選一作業的較小那個缺損（−0.159）**，而兩個缺損中較大的（−0.224）四個區間全都排除得掉（2026-12-03 驗收輪更正，原寫「兩個的信賴區間寬到裝得下整個缺損」）——這一條的教訓因此是：**要用這一招否定什麼，得先算出那一組能排除多大的效果**，而不是整個缺損（見該頁限制 2）。
+18. **⚠️ 二選一的分數低，不等於「記得比較少」——也可能是「在競爭中選得比較差」，而標準的 T 迷宮分不開這兩件事。** [[s-yamagata-2026-nachr-dan-odor-choice]] 把同一批操作放進四種作業結構，發現 Dα1 敲低只在果蠅必須**在兩個氣味之間選**時才有缺損（CS+ 對 CS− 0.408→0.249；CS+ 對新氣味 0.505→0.282），而在「單一氣味對空氣」的追逐作業裡測不到。**庫內幾乎每一條以 PI／LI 為依據的結論，用的都是二選一的版本**，因此「某個操作損害記憶」這句話在原則上都可以改讀成「某個操作損害競爭條件下的選擇」。**要分開這兩者，唯一的辦法是補一個不需要比較的測驗。** 庫內已有**五篇**用「單一氣味對空氣」做過這種拆解，但各自問的問題不同：[[s-tully-1985-classical-conditioning]]（發現對照程序讓兩個氣味的躲避同等下降，而差值看不出來）、[[s-yamada-2023-second-order-conditioning]]（量一階記憶）、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-manna-2026-learning-individuality]]（把「學得少」與「學得浮濫」分開）、[[s-takemura-2017-alpha-lobe-connectome]]（圖 B：單一氣味 3-辛醇對空氣、訓練 3 次，與同表的二選一 PI 並排）、以及 [[s-yamagata-2026-nachr-dan-odor-choice]]（把「記得住」與「選得好」分開）。（2026-12-03 驗收輪更正，原寫四篇、漏掉 Takemura 2017。）**但要用這一招否定什麼，單一氣味那一組的樣本數必須夠**：[[s-yamagata-2026-nachr-dan-odor-choice]] 的四個無選擇比較裡，**只有一個比較的 95% 信賴區間裝得下該篇二選一作業的較小那個缺損（−0.159）**，而兩個缺損中較大的（−0.224）四個區間全都排除得掉（2026-12-03 驗收輪更正，原寫「兩個的信賴區間寬到裝得下整個缺損」）——這一條的教訓因此是：**要用這一招否定什麼，得先算出那一組能排除多大的效果**，而不是整個缺損（見該頁限制 2）。
 
 19. **⚠️ 「配對減非配對」的分數，與「CS+ 減 CS−」的分數藏著不同的東西——而兩者在庫內都被叫做學習分數。** [[s-toshima-2026-individual-dan-multifunction]] 的記憶分數是兩個**獨立組**的偏好之差（配對組減非配對組，再除二）。這個量為負，可以是因為配對組的偏好掉下去（**懲罰記憶**），也可以是因為非配對組的偏好升上去（**安全記憶**），兩者在分數上完全分不開。該篇圖 2 以記憶分數測得 DAN-d1、f1、g1 三顆單獨活化都有嫌惡記憶；圖 3 改看兩組的偏好本身，才發現**三顆都只有安全記憶那一半，沒有懲罰記憶那一半**。**所以這一類分數的「方向」不等於「哪一側動了」，而庫內以 CS+ 減 CS− 算出的分數有同型的問題**（見陷阱 5：「降到 0」有兩種讀法）。**要分開，唯一的辦法是把兩組的原始偏好分別畫出來**，而庫內多數來源只畫差值。
+
+20. **⚠️ 個體層次的讀數與本頁其餘各列不同類，三個維度都不能換算。** [[s-manna-2026-learning-individuality]] 的 T~shocked~ 是**一隻**果蠅待在制約臂的時間佔比：(a) **統計單位是隻，不是群**——本頁其餘各列的一個分數都由一群果蠅（T 迷宮約 50–150 隻、競技場約 20 隻）算出，所以那些分數本身沒有個體差異可言，個體差異只存在於同一群的重複之間；(b) **不互換**——沒有「兩種氣味各當一次 CS+」的對稱設計可以抵銷天生偏好，天生偏好留在分數裡，要靠另一組不被電的果蠅去扣；(c) **量的是訓練期間本身**，不是訓練後的測驗，所以同一個數字混著天生偏好、剛學到的迴避、以及對當下電擊的即時反應（見 [[c-operant-conditioning]]）。**因此「制約組 23.3% vs 對照組 29.9%」這一對數字與本頁任何 PI／LI 都不可並排比大小**，連「效果量只有 6.6 個百分點所以很弱」這種判斷都要先問分母是什麼。
 
 ## 相關
 
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
 - 概念：[[c-cs-us-timing]]、[[c-us-substitution]]、[[c-memory-extinction]]、[[c-odor-generalization]]
 - 實體：[[e-t-maze]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-cschrimson]]、[[e-shibire-ts]]、[[e-kir2-1]]
-- 來源：本頁的「庫內的用法」表共 **31 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26。2026-12-04 第三次更正：Hiramatsu 2026、Yamagata 2026、Ullah 2025 三列加入後數字仍留在 29**，本次連同 Toshima 2026 一併重數為 31——**同一類漏改在同一頁發生三次**，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
+- 來源：本頁的「庫內的用法」表共 **32 列**（一列一篇；2026-12-02 更正：原寫 22 列，在 Gkanias 2022 與 Bennett 2021 兩列加入後沒有跟著改，同日加入 Matsuno 2026 與 Owald 2015 兩列。**2026-12-03 再更正一次：Franke 2026 那列加入後數字仍留在 26。2026-12-04 第三次更正：Hiramatsu 2026、Yamagata 2026、Ullah 2025 三列加入後數字仍留在 29**，本次連同 Toshima 2026 一併重數為 31。**2026-12-05 加入 Manna 2026 一列後重數為 32 列**——**同一類漏改在同一頁發生三次**，見 [[syn-changelog]] 庚類）；另見 [[s-tumkaya-2025-synthetic-memory-inception]] 的 ΔPI 與半 PI、[[s-owald-2015-mbon-activity-behavior]]（庫內多篇所引的 PI 算法出處）
 - 來源：[[s-toshima-2026-individual-dan-multifunction]]、[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 

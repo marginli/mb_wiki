@@ -1,7 +1,7 @@
 ---
 title: ITO 透明電擊格柵（indium tin-oxide shock grid）
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -23,7 +23,7 @@ confidence: medium
 
 本庫的嗅覺制約來源幾乎都用 T 迷宮（[[e-t-maze]]）那種塑膠管內襯的金屬電擊格柵，因為氣味從管子兩端送進來，地板透不透光無所謂。換成視覺制約就不行了：顏色刺激要大面積、均勻地呈現在果蠅的視野裡，最簡單的作法是從底下打光，而金屬格柵會把光整片擋掉。[[s-vogt-2014-shared-visual-olfactory-circuits]] 在引言裡明寫，在它之前**沒有一套成熟的嫌惡視覺學習測驗，能像嫌惡嗅覺制約那樣使用電擊這個被廣泛使用的強力懲罰訊號**；同組原有的嫌惡視覺制約用的懲罰是酸。它的解法是把 ITO 鍍在玻璃上、雷射蝕出交錯的電極，於是「給電擊」與「從下方給顏色」第一次能同時做到。
 
-**這個零件後來被用在三種完全不同的裝置上**，而三者的幾何差異大到不能互相類比（見下表）：鋪滿一整座圓形場地的地板（Vogt 2014、[[s-aso-2014-mbon-valence]]）、印在線形通道的**天花板**上（[[s-tumkaya-2025-synthetic-memory-inception]]）、以及切成 64 塊彼此絕緣的小方塊、讓每一隻果蠅各自被獨立通電（[[s-manna-2026-learning-individuality]]）。**最後一種是本庫唯一能對單一個體施加閉迴路電擊的裝置**，也是「操作型制約」（[[c-operant-conditioning]]）在本庫能做到個體層次的硬體前提。
+**這個零件後來被用在三種完全不同的裝置上**，而三者的幾何差異大到不能互相類比（見下表）：鋪滿一整座圓形場地的地板（Vogt 2014、[[s-aso-2014-mbon-valence]]）、印在線形通道的**天花板**上（[[s-tumkaya-2025-synthetic-memory-inception]]）、以及切成 64 塊彼此絕緣的小方塊、讓每一隻果蠅各自被獨立通電（[[s-manna-2026-learning-individuality]]）。**最後一種是本庫唯一能對單一個體施加閉迴路電擊的裝置**，也是「操作型制約」（[[c-operant-conditioning]]）在本庫能做到個體層次的硬體前提。（查核範圍：庫內另有兩篇用閉迴路——[[s-handler-2019-dopamine-receptor-timing]] 的閉迴路氣味與 [[s-basnak-2025-head-direction-cue-learning]] 的閉迴路視覺加風，但兩者給的都不是電擊，而且果蠅的頭是固定的。）
 
 ## 版本與規格
 
