@@ -2,7 +2,7 @@
 title: "A connectome of a learning and memory center in the adult Drosophila brain"
 citation: "eLife 6, e26975 (2017). doi: 10.7554/eLife.26975 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5550281/)"
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: high
 ---
@@ -465,6 +465,8 @@ MBON-β1>α（麩胺酸；來自獎賞記憶的 β1）與 MBON-γ1pedc>α/β（G
 ---
 
 ## 相關
+
+- [[e-mecamylamine]]（2026-12-06 開頁）：本篇用的菸鹼型拮抗劑；庫內四篇的濃度與阻斷程度整理在那一頁
 
 - [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻 α 葉的細胞數（983、949、78）、突觸總數（89,406／224,697）、KC→MBON、DAN→KC、KC→DAN、DAN→MBON 各表的加總與比例、DCV 直徑、生理與行為的 n 與參數

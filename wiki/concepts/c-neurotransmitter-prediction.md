@@ -1,7 +1,7 @@
 ---
 title: 傳遞物質預測（neurotransmitter prediction）
 created: 2026-11-21
-updated: 2026-11-30
+updated: 2026-12-06
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -42,7 +42,8 @@ confidence: medium
 3. **同一份連結體裡可能有兩個互相衝突的欄位，而選哪一欄是作者的決定。** APL 的例子（自動預測欄寫膽鹼性、註記欄寫「已驗證 GABA」）顯示這不是理論上的風險：[[s-minnick-2026-untrained-connectome]] 選了預測欄，結果模型裡的抑制回饋變成興奮回饋。**查一顆細胞的傳遞物質時，先問這個值來自哪一欄。**
 4. **逐突觸的準確率不是逐細胞的信心。** 88% 指的是「隨機抽一個突觸，判對的機率」。一顆細胞有數千個突觸，多數決之後的細胞層級準確率通常更高——但高多少，庫內沒有來源說過：？待查。反過來，突觸數很少的細胞（[[s-ganguly-2024-visual-inputs-to-kc]] 的 LVIN 中位數只有 11 個突觸接到視覺 KC）就沒有這份保障。
 5. **預測只給傳遞物質，不給受體。** 同一種傳遞物質對不同的下游可以有相反的淨效果：[[s-yamada-2023-second-order-conditioning]] 的 MBON-α1 放麩胺酸，該篇需要它對 SMP353/354 是抑制，而 [[s-ichinose-2015-reward-recurrent-circuit]] 的迴圈需要它對同格的 PAM-α1 是淨興奮。**「這顆細胞是抑制性的」這句話沒有指定下游時，是不完整的。**
-6. **六類之外的東西預測不出來。** 共同傳遞物（[[s-aso-2019-nitric-oxide-cotransmitter]] 的一氧化氮）、神經胜肽都不在六類裡，所以預測值說「這顆是膽鹼性」並不排除它同時放別的東西。
+6. **庫內現在有一個可以拿來對照的實測點，而且它正好是最常被預測的那一類。** [[s-barnstedt-2016-kc-cholinergic]] 用免疫染色、藥理與遺傳三路證明 Kenyon 細胞是膽鹼性的——而連結體各篇預測 KC 與 KC 下游時，壓倒性地把它們判為乙醯膽鹼。**所以在 KC 這一格，預測與實測是一致的。** 但這不是對預測準確率的獨立檢驗：Eckstein 等人的訓練資料本來就以既有的傳遞物質知識為標籤，而本篇正是那份知識的一部分。**可以寫「KC 的膽鹼性身分有實測支持」，不可以寫「這證明了分類器準」。**
+7. **六類之外的東西預測不出來。** 共同傳遞物（[[s-aso-2019-nitric-oxide-cotransmitter]] 的一氧化氮）、神經胜肽都不在六類裡，所以預測值說「這顆是膽鹼性」並不排除它同時放別的東西。
 
 ## 相關
 
@@ -50,4 +51,5 @@ confidence: medium
 - 細胞：[[e-apl-neuron]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
 - 概念：[[c-sparse-coding]]、[[c-valence-coding]]
 - 來源：[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-yamada-2023-second-order-conditioning]]、[[s-aso-2023-upwind-neurons]]、[[s-minnick-2026-untrained-connectome]]、[[s-li-2020-mb-connectome]]（預測在 FAFB 上跑）
+- 實測的對照點：[[s-barnstedt-2016-kc-cholinergic]]（Kenyon 細胞的膽鹼性身分）、[[e-nachr]]、[[e-mecamylamine]]
 - 待開頁面：[[e-flywire]]、`e-codex`（[[e-fafb]]、[[e-neuprint]] 已開頁，移到上面）

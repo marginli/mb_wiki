@@ -1,7 +1,7 @@
 ---
 title: R21D02 驅動品系（R21D02-GAL4／-LexA）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -44,6 +44,7 @@ confidence: medium
 | [[s-perisse-2016-feedforward-inhibition-toggle]] | 以 R21D02-GAL4 驅動 GCaMP6f，量氣味反應，同時以 CsChrimson 活化 MVP2（[[e-mbon-gamma1pedc]]）（圖 4A） | 活化 MVP2 一秒，氣味反應被壓低並在光停後恢復（two-way RM ANOVA，OCT 與 MCH 的交互作用皆 p < 0.001，n ＝ 9）。**但取像只取 M4β′ 軸突最腹側那一段**（圖說明寫），M6 沒有被單獨量過 |
 | [[s-perisse-2016-feedforward-inhibition-toggle]] | 以 R21D02-LexA 與 MVP2 共標，看兩者的分枝關係（圖 3A–3C） | MVP2 的突觸前末梢大多落在 M4/6 樹突場**之外**，集中在 M4/6 離開蕈狀體葉的那一段軸突（β′2 層面）；**γ5 層面（M6 的樹突）幾乎沒有 MVP2 的訊號** |
 | [[s-perisse-2016-feedforward-inhibition-toggle]] | 同一套成像，比較飢餓與自由取食的果蠅（補充圖 S6A） | 飢餓果蠅的氣味反應明顯較小（四種情形皆 Mann-Whitney P < 0.05，n ＝ 5–12）。**餵食那一組是「data from Figure 4」的重用資料**，不是與飢餓組同批收的 |
+| [[s-barnstedt-2016-kc-cholinergic]] | 全篇的鈣成像主力：離體腦噴藥（圖 2、圖 3 的對照、圖 6）、光遺傳配拮抗劑（圖 4A–4F）、活體氣味反應配 nAChR RNAi（圖 5A、5B） | 確立 M4/6 由乙醯膽鹼經菸鹼型受體驅動。**要注意本篇在圖 5 換過品系**：生理（5A、5B）用這一條（三型），行為（5C）改用 [[e-vt1211]]（兩型），正文與圖說都沒有提到這次更換 |
 
 數值見 [[numbers]]。
 

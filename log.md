@@ -2,6 +2,20 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-06] ingest | Barnstedt et al. 2016（每日自動收錄第 2 篇）
+
+- 起因：`intake.md` 無可續做的「處理中」（唯一一列 Haynes 2015 標「被擋」，依規則跳過），改依 `STATE.md` 點名的下一篇。開工對帳：`scan.py` 異常 0（疑似重複 2 組皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0。
+- 新開來源頁 [[s-barnstedt-2016-kc-cholinergic]]（14,350 中文字，六張主圖、三張表）。**本篇是庫內「KC→MBON 突觸是膽鹼性的」這個前提的一手出處**，收錄前已被 7 頁共 35 處提到。
+- **CC BY-NC-ND 4.0，六張圖一律整張原樣重製**（300 dpi 渲染後裁出整張圖，不裁分格、不改色、不加標註），逐圖標出處與授權。
+- **本篇 PDF 的文字層把 µ 抽成 m**：所有濃度（TTX 1 µM、mecamylamine 250／100 µM、菸鹼 1／10／100 µM、ACh 1 mM 與 100 µM、KCl 500 mM、Mg²⁺ +10 mM、儲備液 100 mM）逐一以 300 dpi 整頁渲染目視確認過，已寫進 `numbers.md` 的導言。
+- **回答了 [[syn-contradictions]] 1.24 的待查項**：該條明寫「若 Barnstedt 2016 在 M6 單獨操弄上有翻盤的證據，這一條就不是過度簡化，而是本庫漏讀」。逐處 `grep` `R66C08`／`VT1211`／`avoidance`／`approach` 並以 300 dpi 確認圖 5C 的基因型標示，結果是**本篇沒有做過任何只操弄 M6 的行為實驗**——R66C08 只用於圖 3C 的離體成像。1.24 已改寫，待查項劃掉，仍待使用者裁決。
+- **新開 [[e-mecamylamine]]**：四篇來源實際使用（本篇、Takemura 2017、Hige 2015b、Eschbach 2021），門檻早已達到（原在 Hige 2015b 的「待開頁面」清單裡）。該頁的核心是**濃度分兩派**——本篇測到 250 µM 廢除 KC→MBON 傳遞、100 µM 只造成強烈但不完全的下降，而庫內有兩篇用 100 µM。
+- 改寫既有頁 20 個：[[e-nachr]]（用法表由兩列增為三列，問題 1、2、3、4、5 全部重寫，新增第 6 條「五條 RNAi 品系與 Pribbenow 2022 重疊」）、[[c-neurotransmitter-prediction]]（新增陷阱 6：KC 這一格有實測對照，但不是對分類器的獨立檢驗）、[[t-dopamine-to-plasticity]]（第四環開頭新增三段）、[[t-mbon-to-action]]（「關掉一條通道」之後新增「第三種作法：切輸入」三段）、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-performance-index]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-vt1211]]、[[e-r21d02-gal4]]、[[e-ok107-gal4]]、[[e-r13f02]]、[[e-gcamp]]、[[e-cschrimson]]、[[e-mb112c]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-alpha2sc]]、[[e-t-maze]]、[[e-canton-s]]，以及 `index.md`、`numbers.md`、[[syn-changelog]]。
+- **本頁稽核出來、論文自己沒處理的幾條**：(1) 微陣列的「not lower than elsewhere」是以 p > 0.05 支持的，而 αβ 的 ChAT 6.74 對 rest 8.86、VAChT 5.89 對 7.00 都是四欄最低；(2) 圖 2E 的「10 mM 足以產生最大訊號」在實測與擬合兩種讀法下都成立（10⁻² M 就是 10 mM，既是實測最高點也高於擬合平台），**沒有被討論的是更高的 10⁻¹ M 反而回落**，且未報 EC50；(3) 正文把 GCaMP5 量的乙醯膽鹼與 GCaMP6f 量的菸鹼並排比強弱；(4) 圖 5 的生理用 R21D02（三型）、行為用 VT1211（兩型），正文與圖說都沒提更換；(5) 四個有效次單元的生理下降相差近兩倍而行為位移幾乎相同（行為已飽和）；(6) 「部分缺陷來自殘餘活性」的解釋與它引的 Greenspan 1980「只需 8% ChAT 活性」互相拉扯，而本篇沒量酵素活性。
+- **單篇自身不一致 3 項**（不需裁決）：圖 5C 圖說與正文寫「clean air」而方法節寫「礦物油氣流」；圖 4 圖說把比例尺寫成「5 µM」；方法節只給 100 mM 儲備濃度而圖說用 1 mM／100 µM，稀釋方式未述。另記圖 2D 圖說多一個右括號。
+- **跨來源矛盾 0 條新增。**
+- 收工：`scan.py` 與 `links.py` 皆乾淨；`build_site.py` 完整重建（新增 6 張圖）。**沒有 commit、沒有 push**（依排程流程）。
+
 ## [2026-12-06] ingest | Manna et al. 2026（每日自動收錄第 1 篇，續做 12-05 的中斷）
 
 - 起因：`intake.md` 第 106 列狀態為「處理中」、備註無「被擋」，依流程優先續做。開工對帳：`scan.py` 異常 0（疑似重複 2 組皆已判定）、`links.py` 乾淨。

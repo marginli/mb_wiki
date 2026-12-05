@@ -46,12 +46,12 @@
 - 概念：[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-prediction-error]]、[[c-connectome-model]]
 - 2026-12-02 因 Bennett 2021 新開：[[c-blocking]]
 - 2026-12-02 因 Jiang 2021 新開：[[c-eligibility-trace]]（與 [[s-minnick-2026-untrained-connectome]] 兩篇實際使用）
-- 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-epac-camp-sensor]]
+- 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-epac-camp-sensor]]、[[e-nachr]]、[[e-mecamylamine]]（2026-12-06 因 Barnstedt 2016 開頁）
 - 概念（第二批）：[[c-presynaptic-calcium]]、[[c-ex-vivo-explant]]、[[c-whole-cell-patch-clamp]]、[[c-odor-generalization]]
 - 實體（第二批）：[[e-dopamine-receptor]]、[[e-mbon-gamma4]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]
 - 實體（2026-10-26）：[[e-rutabaga]]
 - 2026-11-12 因 Gervasi 2010 新開：[[e-dunce]]、[[e-238y-gal4]]、[[c-octopamine-reward-signal]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-minnick-2026-untrained-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-perisse-2016-feedforward-inhibition-toggle]]（符號反轉：某一格量到的增強可能來自別格的可塑性）、[[s-toshima-2026-individual-dan-multifunction]]（行為端撞上 DAN→MBON 這個入口：提取時需不需要再活化同一顆 DAN；另提供一筆活化越強效果越小的劑量反例）
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-minnick-2026-untrained-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-yamada-2023-second-order-conditioning]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-barnstedt-2016-kc-cholinergic]]（這條線上所有「突觸變強變弱」講的是哪一種傳遞物質，由這一篇定下來）、[[s-perisse-2016-feedforward-inhibition-toggle]]（符號反轉：某一格量到的增強可能來自別格的可塑性）、[[s-toshima-2026-individual-dan-multifunction]]（行為端撞上 DAN→MBON 這個入口：提取時需不需要再活化同一顆 DAN；另提供一筆活化越強效果越小的劑量反例）
 
 ---
 
@@ -97,7 +97,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 
 - 實體：[[e-smp353-354]]、[[e-smp108]]（兩層讀出 MBON 訊號的蕈狀體外神經元，2026-12-04 開頁）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]（M4β′ 與 V2 群，2026-12-04 開頁）、[[e-lateral-horn]]
 - 概念：[[c-convergence-neuron]]（幼蟲用「同時收 MBON 與側角輸入」定義的讀出層，2026-12-04 開頁）
-- 來源：[[s-aso-2014-mbon-valence]]、[[s-aso-2023-upwind-neurons]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-perisse-2016-feedforward-inhibition-toggle]]、[[s-yamada-2023-second-order-conditioning]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-tully-1985-classical-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-li-2020-mb-connectome]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-toshima-2026-individual-dan-multifunction]]
+- 來源：[[s-aso-2014-mbon-valence]]、[[s-aso-2023-upwind-neurons]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-barnstedt-2016-kc-cholinergic]]（不關掉 MBON 的輸出，而是切掉它的輸入：降低 M4/6 的菸鹼型受體次單元，天真躲避同樣翻成趨近）、[[s-perisse-2016-feedforward-inhibition-toggle]]、[[s-yamada-2023-second-order-conditioning]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-tully-1985-classical-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-li-2020-mb-connectome]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-toshima-2026-individual-dan-multifunction]]
 
 ### [[t-innate-learned-integration]]｜先天與習得的價值在哪裡整合
 
@@ -168,6 +168,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[e-tbh]]：把酪胺變成章魚胺的酵素（2026-12-04 開頁）。**敲掉它不只少了章魚胺，還會讓酪胺堆積**，所以「Tβh 缺陷」的表現型不等於「缺章魚胺」的表現型——庫內兩篇用它的來源都沒有量過酪胺
 - [[e-tdc2-gal4]]：標記章魚胺與酪胺神經元的驅動品系。它標的是**兩類**細胞（酪胺是章魚胺的前驅物），所以「活化 Tdc2 神經元」等於同時動兩種傳遞物；成蟲與幼蟲版本涵蓋的細胞數不同，不能互相代入
 - [[e-ito-shock-grid]]：鍍在玻璃上的透明電擊格柵（2026-12-05 開頁）。它讓「從地板給電擊」與「從地板給顏色」第一次能同時做到，是庫內全部視覺制約裝置的共同零件。庫內四篇用過它，**而四篇的電壓不可互比**——交流對直流、脈衝對恆定、電極縫 0.1 mm 對 20 µm；只有一篇報告了電流
+- [[e-mecamylamine]]：非選擇性的菸鹼型乙醯膽鹼受體拮抗劑（2026-12-06 開頁）。因為 Kenyon 細胞的輸出是膽鹼性的，它實際上就是「關掉 KC→下游」的開關。庫內四篇用它，**而濃度分兩派**：250 µM 能廢除 KC→MBON 的傳遞，100 µM 只造成強烈但不完全的下降——所以用 100 µM 的那兩篇拿掉的是大部分而非全部的膽鹼性興奮
 - [[e-p2x2]]：遇到 ATP 就打開的通道，用化學方法活化神經元
 - [[e-tnt]]：破傷風毒素輕鏈，永久阻斷神經元的化學傳遞（發育期就開始，不能只在某段時間關掉）
 - [[e-dtrpa1]]：升溫時打開的通道，用加熱活化神經元，常用來以熱代替電擊或糖
@@ -229,6 +230,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-hige-2015-heterosynaptic-plasticity]] — Hige et al., *Neuron*：活體記錄到多巴胺讓 KC→MBON 突觸長期抑制，區室專一、依賴順序 · 2026-10-25
 - [[s-cohn-2015-coordinated-neuromodulation]] — Cohn, Morantte & Ruta, *Cell*：多巴胺神經元整群協調活動；同一條 KC 軸突在各格的末梢鈣不同；沒有氣味時活化多巴胺神經元讓突觸變強 · 2026-10-25
 - [[s-ichinose-2015-reward-recurrent-circuit]] — Ichinose et al., *eLife*：MBON-α1 與 PAM-α1 形成迴圈，訓練後第一小時需要它，獎賞的長期記憶才會形成 · 2026-10-25
+- [[s-barnstedt-2016-kc-cholinergic]] — Barnstedt et al., *Neuron*（CC BY-NC-ND）：**庫內多頁把「KC→MBON 突觸是膽鹼性的」當前提在用，而這一篇就是那個前提的出處**，收錄前已被七頁共 35 處提到。Kenyon 細胞表現 ChAT 與 VAChT，壓低它們會損及氣味記憶；對 MBON 樹突噴六種候選傳遞物質，只有乙醯膽鹼有反應，而且走菸鹼型受體（菸鹼可模擬、蕈毒鹼不行、三種拮抗劑可阻斷）；直接點亮 KC 引起的 MBON 反應被 250 µM mecamylamine 廢除，也被 KC 的 VAChT 敲低削弱過半；在 MBON 裡降低 Dα1、Dα4、Dα5、Dα6 四個次單元，氣味反應變弱、天真氣味躲避翻成趨近。**它也回答了 [[syn-contradictions]] 1.24 的待查項：本篇沒有做過任何只操弄 M6 的行為實驗** · 2026-12-06
 - [[s-aso-2016-dan-cell-type-rules]] — Aso & Rubin, *eLife*：各型多巴胺神經元寫入與更新記憶的規則不同；同一型依時序寫入相反的記憶 · 2026-10-25
 - [[s-perisse-2016-feedforward-inhibition-toggle]] — Perisse et al., *Neuron*（CC BY）：**本庫「前饋抑制」這個詞的一手來源，被庫內八個頁面引用了一個多月才收錄。** γ1pedc 格那顆放 GABA 的輸出神經元（MVP2／MBON-γ1pedc>α/β）一邊收 Kenyon 細胞的輸入、一邊壓住水平葉那群推動「走開」的輸出神經元：嫌惡學習把它對受訓氣味的反應壓低，壓在下游的手跟著鬆開——**所以同一條規則（多巴胺讓突觸變弱）作用在相鄰兩格，一格表現為壓低、另一格表現為表觀增強**（作者稱為符號反轉）。飢餓則整體抬高它的反應，活化它能讓吃飽的果蠅表現出糖記憶。**但「MVP2 抑制 M4/6」的一手證據只涵蓋 M4β′ 一型、一段軸突**，而補充圖 S2／S4 有三個達顯著的 P 值被標題與正文寫成「不影響」 · 2026-12-04
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]] — Dylla et al., *Front Neural Circuits*：痕跡制約中 KC 與 DAN 的鈣反應改變，配對差異多來自不配對組下降 · 2026-11-13

@@ -1,7 +1,7 @@
 ---
 title: 學到的價值怎麼變成動作：MBON 下游的讀出
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -65,6 +65,12 @@ confidence: medium
 **而且這一篇不只量行為，它把中間那一步也量了。** 用紅光活化 MVP2、同時以鈣指示劑看下游：M4β′ 軸突對氣味的反應被壓低，光一停就回來（two-way RM ANOVA，兩種氣味的交互作用都 p < 0.001，n ＝ 9）；作為陰性對照的 V2 群 MBON 幾乎不動（OCT 無交互作用，p > 0.6，n ＝ 13）。**但量到的範圍比論文的標題窄**：驅動品系（R21D02）標的是 M4/6 整群，取像卻只取 M4β′ 軸突最腹側的一段，**M6 沒有被單獨量過**；而同篇的解剖顯示 γ5 區（M6 的樹突所在）幾乎沒有 MVP2 的末梢。所以「MVP2 抑制 M4/6」這句話的直接證據只涵蓋 M4β′。**本庫在此之前所有「某型 MBON 抑制另一型」的說法都是從傳遞物質推定或引他篇轉述來的，這是第一筆一手的功能證據**（見 [[c-feedforward-inhibition]] 陷阱 2）。
 
 **代價有三點。** 第一，阻斷與活化是兩套不同條件的實驗（果蠅 4–8 日齡／25 °C 飼養對 8–11 日齡／20 °C，升溫 30 分鐘對 15 分鐘），基線趨避強度差很多（圖 5A 的野生型約 −0.28，圖 5C 約 −0.61，※ 從圖判讀），**所以「增強」與「減弱」各自成立，兩者的幅度卻不能相減**。第二，同一張圖裡「只帶 UAS-shi<sup>ts1</sup>」這個對照出現兩次，數值可差約 0.20（圖 5B 約 −0.27 與約 −0.47，※ 從圖判讀），**與作者宣稱的效果量同一個量級**；作者的統計是每條驅動品系各自跟自己那一側的對照比，結論不受影響，但跨組看絕對值會出錯。第三 ⚠️，補充圖 S4B 的圖說自己列出 R83A12 在**許可溫度**下就有差異（ANOVA，n ≧ 16–20，P < 0.05），而該圖標題與正文都寫「許可溫度下不改變氣味趨避」——**圖 5B 的 R83A12 那一組因此失去了它的排除對照**（屬單一來源自身不一致，詳見該來源頁限制第 8 條）。
+
+**第三種作法：不關輸出，改切輸入。** [[s-barnstedt-2016-kc-cholinergic]]（2026-12-06 收錄）用的是第三個入口——既然 KC 經乙醯膽鹼、作用在 MBON 的菸鹼型受體上驅動這群細胞，那就把受體降低。在 M4β′ 與 M6 兩型裡逐一降低 Dα1、Dα4、Dα5、Dα6 四個次單元，**未受訓果蠅對 MCH 的躲避同樣翻成趨近**（偏好指數由約 −0.195 翻到 +0.125 至 +0.235，※ 從圖判讀；n ＝ 18–38，p < 0.001），而降低 Dα3 則不顯著。這與 Owald 2015 用 shibire 關掉輸出得到的方向一致，**但兩篇的操作位置相反**：一個切進來的、一個切出去的。
+
+**這一筆同時替上面那個分寸補了一塊。** 本篇全部的行為實驗都用 VT1211-GAL4，也就是 M4β′＋M6 兩型一起；**它沒有做過任何只操弄 M6 的行為實驗**（R66C08 在本篇只用於離體成像）。所以到目前為止，庫內兩篇用不同手段得到同一個結論：**翻盤需要 M4β′ 參與，只有 M6 不夠**（登記於 [[syn-contradictions]] 1.24）。
+
+**另外有一件事值得留意：生理的下降是部分的，行為卻是整個翻轉。** 四個有效次單元讓 M4/6 的氣味反應下降 27% 到 47%（相差近兩倍），而四者造成的行為位移卻幾乎相同（+0.30 到 +0.33，本庫換算）。**也就是說，行為在這個區間已經飽和**——這一條直接呼應本頁第三個難題：「分數一樣高，動作卻不一樣」的反面是「輸入差很多，分數卻一樣」。
 
 ## 第二個難題：誰把多型 MBON 的票加起來
 
@@ -200,8 +206,9 @@ confidence: medium
 - [[s-aso-2014-mb-architecture]] — MBON 末梢在葉外神經氈重疊的解剖
 - [[s-huang-2024-dopamine-memory-dynamics]] — MBON-α3 的長期可塑性，UpWiN 懲罰側的待測預測
 - [[s-vogt-2014-shared-visual-olfactory-circuits]] — 顏色記憶需要 γ 葉 KC 的輸出（提取時尤其明確）；本篇沒有 MBON 資料
+- [[s-barnstedt-2016-kc-cholinergic]] — 第三個入口：切掉 M4/6 收訊號的菸鹼型受體，天真躲避同樣翻成趨近；**生理下降 27–47% 卻給出幾乎相同的行為位移**，所以行為在這個區間已飽和
 - 主題：[[t-innate-learned-integration]]（下游同時收先天訊號的問題）、[[t-mbon-dan-feedback]]（MBON 的另一個出口：回頭指揮 DAN）、[[t-visual-learning-circuits]]（蕈狀體以外的讀出，以及顏色記憶的動作通路空缺）
 - 概念：[[c-performance-index]]、[[c-larval-chemotaxis]]、[[c-valence-coding]]、[[c-second-order-conditioning]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-acquisition-vs-retrieval]]、[[c-convergence-neuron]]
-- 實體：[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]、[[e-mbon-gamma1pedc]]、[[e-hemibrain]]、[[e-tnt]]、[[e-cschrimson]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ellipsoid-body]]
+- 實體：[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-mbon-gamma4]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]、[[e-mbon-gamma1pedc]]、[[e-hemibrain]]、[[e-tnt]]、[[e-cschrimson]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-t-maze]]、[[e-olfactory-arena]]、[[e-ellipsoid-body]]、[[e-nachr]]、[[e-vt1211]]
 - 矛盾與空缺：[[syn-contradictions]]（1.5）
 - 待開頁面：`c-upwind-locomotion`、[[e-smp353-354]]（2026-12-04 已開頁）、[[e-smp108]]（2026-12-04 已開頁）、[[e-mb310c]]、[[e-mb112c]]（2026-12-04 已開頁）、[[c-convergence-neuron]]（2026-12-04 已開頁）

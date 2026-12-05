@@ -2,7 +2,7 @@
 title: "Plasticity-driven individualization of olfactory coding in mushroom body output neurons"
 citation: "Nature 526(7572):258–262 (2015). doi: 10.1038/nature15396 [全文（PMC 作者稿，免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4860018/)"
 created: 2026-12-02
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [source, active, mb-odor-coding, mb-learning]
 confidence: high
 ---
@@ -330,7 +330,7 @@ MBON 普遍對多數氣味都有反應，只有四個例外（α2p3p、β′1、
 
 **d 格四個括號裡的數字就是本篇的結論，而它們可以驗算**：直接興奮 5/24 ＋ 直接或間接興奮 2/24 ＋ 無連結 16/24 ＋ 直接或間接抑制 1/24 ＝ **24 ✓**。正文的「7 對有興奮性連結」＝ 5 ＋ 2 ✓；方法節的「24 對中 8 對達統計顯著」＝ 7 ＋ 1（抑制那一對）✓。**連結機率 < 30% 即 7/24 ＝ 29.2%（本庫計算）。**
 
-**要注意 c2 與 c3 的縱軸尺度：單一個 EPSP 只有約 0.2 mV。** c3 的比例尺是 0.2 mV / 5 ms，而 c2 的平均 PSP 全幅約 1 mV（比例尺 0.5 mV）。**也就是說，本篇判定「有連結」靠的是零點幾毫伏的訊號，而這是在每一對記 51 ± 4 次試驗、並以 mecamylamine 把網路活動壓下去之後才看得見的。** 「無連結」那一類（16/24）的疊圖在 1 mV 尺度下是一片平坦的噪音——**本篇對弱連結的偵測極限因此就在這個量級，論文自己也承認可能漏掉極弱的連結。**
+**要注意 c2 與 c3 的縱軸尺度：單一個 EPSP 只有約 0.2 mV。** c3 的比例尺是 0.2 mV / 5 ms，而 c2 的平均 PSP 全幅約 1 mV（比例尺 0.5 mV）。**也就是說，本篇判定「有連結」靠的是零點幾毫伏的訊號，而這是在每一對記 51 ± 4 次試驗、並以 mecamylamine 把網路活動壓下去之後才看得見的。** **（2026-12-06 補：本篇用的是 100 µM，而 [[s-barnstedt-2016-kc-cholinergic]] 在成蟲離體腦上測到 100 µM mecamylamine 並不廢除 KC→MBON 的傳遞、只造成強烈且可逆的下降。※ 推論：既然 KC→MBON 本身就是膽鹼性的，本篇量到的 EPSP 振幅應該被讀成未受藥時的下界而非真值；兩篇的製備不同（活體全細胞 vs 離體鈣成像），所以下降的比例不能直接搬過來。兩篇原文都沒有討論這一點。見 [[e-mecamylamine]]。）** 「無連結」那一類（16/24）的疊圖在 1 mV 尺度下是一片平坦的噪音——**本篇對弱連結的偵測極限因此就在這個量級，論文自己也承認可能漏掉極弱的連結。**
 
 **d 格最後一類（抑制，1/24）是一個獨立的發現，而論文把它放在方法節。** 那一對的反應幅度明顯大於任何興奮性反應（**本庫以 1 mV 比例尺量得約 −2.3 至 −2.4 mV**，而直接興奮類的峰值約 0.7–1.9 mV，所以是其平均的兩倍以上），**但延遲太長，不像離子型單突觸**，所以作者判為「強力的前饋抑制」。**庫內處理 KC 與 MBON 之間前饋抑制的來源是 [[c-feedforward-inhibition]] 與 [[e-apl-neuron]]**，而 α2sc 收到的這一條抑制走的是誰，本篇沒有查（`？待查`）。
 
@@ -368,7 +368,7 @@ MBON 普遍對多數氣味都有反應，只有四個例外（α2p3p、β′1、
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
 - [[numbers]] — 本篇貢獻了 17 型／19 型的涵蓋率、分類正確率三個數、各型的跨蠅相關排序、24 對的連結機率，以及 `rut` 實驗的四個中位數
 - 來源：[[s-manna-2026-learning-individuality]]（**本篇在行為層次的對照實驗**：本篇量到個體化卻從未訓練過果蠅，該篇證明學習會持續擴大行為的個體差異卻從未量過神經元；兩篇合起來的那個實驗沒有人做過，見 [[syn-contradictions]]）、[[s-hige-2015-heterosynaptic-plasticity]]（同年同組人的另一面）、[[s-aso-2014-mb-architecture]]（工具與命名）、[[s-aso-2014-mbon-valence]]（族群分工的刻板性）、[[s-takemura-2017-alpha-lobe-connectome]]（同一個突觸的解剖）、[[s-caron-2013-random-convergence]]（上游抽籤）、[[s-li-2020-mb-connectome]]
-- 待開頁面：`e-mz160-gal4`、`e-mecamylamine`、`c-lifetime-sparseness`、[[e-lateral-horn]]（2026-12-03 已開頁；該頁開頭即記下「開頁門檻早已達到」這件事）、`c-population-coding`
+- 待開頁面：`e-mz160-gal4`、[[e-mecamylamine]]（2026-12-06 已開頁）、`c-lifetime-sparseness`、[[e-lateral-horn]]（2026-12-03 已開頁；該頁開頭即記下「開頁門檻早已達到」這件事）、`c-population-coding`
 
 ## 出處
 

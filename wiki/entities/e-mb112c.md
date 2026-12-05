@@ -1,7 +1,7 @@
 ---
 title: MB112C 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -56,6 +56,7 @@ confidence: medium
 | [[s-ullah-2025-contradictory-memory]] | 只在測驗時（31 °C）阻斷 | 24 小時 R + P（先糖後電）記憶的提取受損（n ＝ 6 與 6，P ＝ 0.004）。⚠️ 這一格只有「只帶 UAS」一個對照 |
 | [[s-gkanias-2022-incentive-circuit]] | 不做實驗，只在附錄的對照表引用 | 把模型中的 s_at 單元對應到這一型 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（n ＝ 50） | **阻斷它沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`）**，而該篇的電顯資料把 MBON11 列為 VPM3 的下游——庫內第一筆用這條品系做出的「解剖上接得到、功能上用不到」（2026-12-04 清點本表各列；讀數是睡眠而不是記憶，與 [[s-perisse-2016-feedforward-inhibition-toggle]] 那一筆「解剖鄰接但功能無連線」不是同一種否證，後者量的是離體鈣訊號） |
+| [[s-barnstedt-2016-kc-cholinergic]] | 以 MB112C 驅動 GCaMP6f，在離體腦對 MVP2 的樹突噴 1 mM 乙醯膽鹼（圖 3F） | MVP2 對乙醯膽鹼有反應（三個腦，無定量、無統計）。**意義在於 KC 的膽鹼訊號同時推動興奮性與抑制性的輸出**；本圖不說明兩者的相對權重 |
 
 ## 引用時的陷阱
 

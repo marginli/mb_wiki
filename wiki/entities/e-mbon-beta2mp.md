@@ -1,7 +1,7 @@
 ---
 title: MBON-β′2mp（舊名 MB-M4、M4β′）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ confidence: medium
 | [[s-felsenberg-2018-memory-extinction]] | **用 R39A05 只量它一型的樹突與軸突**（圖 3、圖 6），比較「只訓練」與「訓練後再消退」兩組的 CS+ 與 CS− | **兩種情形下 CS+ 與 CS− 都沒有顯著差別**（該頁 3.5 的表）。同一套實驗裡，MVP2 在兩種情形下都有差別、M6 只在消退後才出現差別——**三顆細胞裡只有它全程沒動**。另外本篇把 VT1211 用在活化（連同 M6 一起活化會活化 γ5 的 PAM，圖 2B）與阻斷（圖 2F）上，那兩項分不開兩型 |
 | [[s-hige-2015-individualized-mbon-tuning]] | MB210B 或 MB002B 驅動 GCaMP5 量氣味調諧（Extended Data Table 1 把本型列為「a ＝ 單一顆神經元」等級，9 型之一） | **跨蠅相關約 0.66**（※ 從圖 3a 判讀的中位數，全 17 格由 0.97 到 0.37 的連續梯度中段）。本庫逐列核對 d 格：**樹狀圖最先分出去的一支是本型與 γ4**，而它也是只有三列掉到 0 上下的其中一列（對 γ5β′2a、β2β′2a、β′1、萼部的 r 落在 −0.15 到 +0.10）；**論文沒有點名這三列** |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 把它列在 M4/6 群內（原文列 MBON-γ5β′2a、MBON-β′2mp、MBON-β2β′2a、MBON-β′2mp bilateral）；實驗取用 M4/6 走 MB011B，基因型太複雜時改用 VT1211 | **本篇沒有單獨操作它。** 該頁另記一件事：**原文沒有指派「M4」具體指哪幾型**，只寫 M6 ＝ MBON-γ5β′2a，M4 被描述為「M4/6 群的另一型 MBON」（本庫 2026-11-26 把「M4 指 β′2mp」改標 ？待查）|
+| [[s-barnstedt-2016-kc-cholinergic]] | R39A05-GAL4 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼（圖 3A）；另以 VT1211、R21D02 整群操弄 | 圖 3A 三個腦的峰值差距最大（約 70%、15%、不到 5% ΔF/F₀，※ 從圖判讀），是六格中跨腦差異最明顯的一格 |
 
 數值見 [[numbers]]。[[s-takemura-2017-alpha-lobe-connectome]] 與 [[s-handler-2019-dopamine-receptor-timing]] 各只提到它一次，且都是轉述他人（前者引 Perisse 2016「MBON-γ1pedc>α/β 調控 β′2mp 的輸出而非樹突反應」，後者是本庫在該頁回查 MB011B 標記範圍時提到），兩篇都沒有操作或量它，不列入表。
 

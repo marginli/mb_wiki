@@ -2,7 +2,7 @@
 title: "Circuits for integrating learned and innate valences in the insect brain"
 citation: "eLife 10, e62567 (2021). doi: 10.7554/eLife.62567 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8616581/)"
 created: 2026-11-13
-updated: 2026-11-26
+updated: 2026-12-06
 tags: [source, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -630,6 +630,8 @@ CN-33 的品系 SS02108 每側標兩顆形態相似的神經元（CN-33 與 MB2O
 ---
 
 ## 相關
+
+- [[e-mecamylamine]]（2026-12-06 開頁）：本篇用的菸鹼型拮抗劑；庫內四篇的濃度與阻斷程度整理在那一頁
 
 - [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了 MBON 價值分類的型數、MB2ON／LHN／CN 的數目與組成、側向抑制的處數、鈣成像與行為的樣本數與從圖判讀的反應值、電顯偽陽性率與可靠連結門檻

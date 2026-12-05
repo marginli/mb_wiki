@@ -1,7 +1,7 @@
 ---
 title: CsChrimson（紅光活化通道）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -64,6 +64,7 @@ confidence: high
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲；活化的不是 DAN**：三型 MBON（`SS00894` h1/h2、`SS02163` m1、`SS01417` a2）與 42a／42b 嗅覺受體神經元。**關鍵在隨機標記**——MBON 用熱休克 FLP ＋ `UAS-FRT-stop-FRT-CsChrimson::mVenus`，ORN 用 `UAS-SPARC2-D-CsChrimson::tdTomato`；行為側錄完再逐隻看共軛焦影像、數出標到 0／1／2 顆。DLP 投影機光，5 µW mm⁻²；濾片波長方法節寫 **600 nm**、圖 4A 圖說寫 **cut-on 610 nm**（單篇自身不一致）；酵母糊加全反式視黃醛 **100 mM**（原文如此） | (1) 只點亮左右一對 MBON 當中的一顆，測轉彎的左右偏向（圖 4D）；(2) 用紅光梯度代替氣味梯度當虛擬嗅覺刺激，比較「同側兩顆」（cis）與「一邊一顆」（trans）的趨化分數（圖 5，見 [[c-larval-chemotaxis]]） |
 | [[s-toshima-2026-individual-dan-multifunction]] | **幼蟲**：`20xUAS-CsChrimson-mVenus`（BDSC 55134）配同一批 DAN 驅動品系，紅光 630 nm、430 µW/cm²；培養基加 **400 µM** 全反式視黃醛 | **它在本篇的角色是對照另一種效應器，而結論是兩者不可互換**：用 [[e-chr2-xxl]] 時，DAN-d1／f1 的嫌惡記憶只在測驗時也給光才提取得到；換成 CsChrimson 之後，**同一種記憶在黑暗中也提取得到**（圖 2—圖補充 3，複製 Eschbach 等 2020，本庫未取得該圖）。作者因此寫下「這些結果呼籲，不要把不同的光遺傳效應器當成可互換的工具」。另一處：`R58E02` 以 CsChrimson 做出**正的**光偏好，而 ChR2-XXL 版本仍為負（圖 7—圖補充 1A，本庫未取得） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲；活化的不是 DAN 也不是 MBON**：`23E10-LexA` 驅動 `13XLexAop2-IVS-CsChrimson.mVenus`（BDSC 55139），標的是扇形體背層神經元；633 nm LED，離體腦製備 | 刺激 dFB、同時以 `24E06-GAL4>GCaMP6s` 量章魚胺神經元 VPM3 在 FB6 層的鈣：ΔF/Fo 最低點約 −15.8%，對照（缺 `23E10-LexA`，因此沒有 CsChrimson）約 +3.8%（p ＝ 0.014，n ＝ 8 個腦）。**對照設計排除了光漂白與紅光本身的假影**，是本頁各列裡對照最乾淨的一筆 |
+| [[s-barnstedt-2016-kc-cholinergic]] | **不是 DAN，是 KC**：247-LexA::VP16 驅動 lexAop-CsChrimson，或 R13F02-GAL4 驅動 UAS-CsChrimson | 直接點亮 KC，在 M4/6 突觸前末梢量鈣，證明 KC 引起的反應走菸鹼型受體（250 µM mecamylamine 廢除）並依賴 KC 的 VAChT。630 nm、0.85 mW/mm²、40 Hz × 10 ms 共 200 ms；餵 1 mM 視黃醛 1–3 天。**以雙光子取像以降低成像光對通道蛋白的非專一活化** |
 
 ## 已知的問題
 
