@@ -8,7 +8,9 @@ confidence: medium
 
 # Canton-S（實驗室野生型品系）
 
-**庫內最常見的「野生型」：14 篇來源提到它，其中 12 篇實際用它**（另兩篇是 [[s-jones-2025-memory-transcriptome-time-course]] 的混合背景與 [[s-ofstad-2011-visual-place-learning]] 的「不是 Canton-S」）。但它在這十二篇裡扮演的**不是同一個角色**，而且**沒有任何一篇給出品系編號**——所以本庫無法確認不同來源的「Canton-S」是不是同一批果蠅。
+**庫內最常見的「野生型」：17 篇來源提到它，其中 16 篇實際用它**（另一篇是 [[s-ofstad-2011-visual-place-learning]]，它明寫自己用的「不是 Canton-S」，所以不在下面的用法表裡；用法表裡的 [[s-jones-2025-memory-transcriptome-time-course]] 用的是 Canton-S／Oregon-R 混合背景，算提到也算用到，但那不是純 Canton-S）。**2026-12-06 重數**：用法表已有 16 列，而本句的數字停在「14 篇／12 篇」——Reyes 2026（12-04）、Barnstedt 2016（12-06）兩列加入後都沒有跟著改，見 [[syn-changelog]] 庚類。但它在這十六篇裡扮演的**不是同一個角色**，而且**在 2026-12-06 之前，沒有任何一篇給出品系編號**——所以本庫無法確認不同來源的「Canton-S」是不是同一批果蠅。
+
+> **2026-12-06 更正：上面那句話原本寫成「沒有任何一篇給出品系編號」，是一個全稱斷言，而它已被第十六篇推翻。** [[s-stea-2026-choice-dynamics]] 的方法節逐一列出三個品系的編號，包括 **Canton-S：RRID:BDSC_64349**（同篇另給 *w^1118^* BDSC_3605、*dunce* BDSC_6020）。所以正確的說法是：**庫內十六篇用到 Canton-S 的來源裡，只有一篇給了品系編號**，其餘十五篇仍然無法互相核對。見 [[syn-changelog]] 的更正清單。
 
 **四種角色要分清楚，混在一起讀會出錯：**
 
@@ -38,6 +40,7 @@ confidence: medium
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **電顯樣本的親本之一**（Canton S G1 × *w^1118^*） | 孵化約 6 小時的雌性一齡幼蟲全中樞神經系統，連續切片穿透式電顯 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | **電顯樣本的親本之一**（CantonS ♀ × *w^1118^* ♂ 的子代） | 5 日齡雄蠅，α 葉的 FIB-SEM 重建 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | **不是純 Canton-S**：院內自製的 **Canton-S／Oregon-R 混合背景**「Nijmegen wild type」 | 列在這裡是為了提醒：寫著「野生型」的那一欄，不一定是 Canton-S |
+| [[s-stea-2026-choice-dynamics]] | 實驗用野生型，**唯一給出品系編號的一篇（RRID:BDSC_64349）**；同時是 *dunce* 實驗的遺傳對照 | 全為雄性、3–5 日齡、飢餓 24 h。該篇的另一個背景 *w^1118^*（BDSC_3605）與 Canton-S 做了完全平行的六組實驗，**兩個背景的記憶都成立，但效應量差數倍**（例如離氣味出口的距離差，Canton-S 約 0.9 cm、*w^1118^* 約 0.25 cm，※ 從圖判讀） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **求偶測驗的對象，不是實驗對象**：4–8 日齡、群養且交配過的野生型 CS 雌蠅當成雄蠅求偶的目標；女性受性測驗則用野生型 CS 雄蠅當測試者 | 列在這裡是為了提醒：求偶類實驗的「對象」基因型與「受測」基因型不同，而對象那一側的背景會影響結果。該篇沒有說明 CS 品系的來源 |
 | [[s-barnstedt-2016-kc-cholinergic]] | 野生型對照（方法節逐字「Canton-S flies were the wild-type control」） | 但**全部主圖的對照都是遺傳對照**（GAL4/+ 與 UAS/+），Canton-S 在六張主圖的圖說裡一次都沒有出現；它用在哪一張圖，論文沒有說明：`？待查` |
 
@@ -45,7 +48,7 @@ confidence: medium
 
 ## 已知的問題
 
-1. **⚠️ 庫內沒有任何一篇給出 Canton-S 的品系編號或來源實驗室。** 其他品系（R13F02、GMR71G10 等）多半附了 BDSC 編號，Canton-S 一次都沒有。**所以本庫無法確認這十二篇的 Canton-S 是不是同一批果蠅**——而 [[s-tully-1985-classical-conditioning]] 自己量出來的野生型品系間差異（0.90 對 0.52）正好說明這件事為什麼重要：`？待查`。
+1. **⚠️ 庫內十六篇用到 Canton-S 的來源裡，只有一篇給出品系編號或來源實驗室。** 其他品系（R13F02、GMR71G10 等）多半附了 BDSC 編號，Canton-S 只有 [[s-stea-2026-choice-dynamics]] 給了（RRID:BDSC_64349；**2026-12-06 更正，本條原寫「沒有任何一篇」**）。**所以本庫仍無法確認其餘十五篇的 Canton-S 是不是同一批果蠅，也無法確認牠們與 BDSC_64349 是不是同一批**——而 [[s-tully-1985-classical-conditioning]] 自己量出來的野生型品系間差異（0.90 對 0.52）正好說明這件事為什麼重要：`？待查`。
 2. **「野生型對照」這個詞在庫內指四種不同的東西**（見上表的四種角色）。引用某篇的「野生型數值」之前，要先回該頁確認它是哪一種。
 3. **數值不可跨篇並比。** 各篇的訓練強度、裝置、日齡、禁食條件都不同；Canton-S 相同不代表基線相同。
 

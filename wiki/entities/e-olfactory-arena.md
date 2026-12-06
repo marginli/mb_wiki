@@ -72,7 +72,7 @@ Hige 2015 的行為參數（光強、流程、PI 公式）都在補充資料：�
 - **PI 與迎風位移是兩種讀數，排序可以不同。** 同一批果蠅、同一個場地：γ5β′2a 組的 PI 約 0.78，與 α1 組的約 0.75 不相上下，但只有 α1 組明顯迎風（[[s-aso-2023-upwind-neurons]] 圖 1H、1J）。見 [[c-performance-index]] 陷阱 11。
 - **「氣味開始」的零點各篇取法不同。** Aso 2023 明寫取閥門切換後 **3.5 s**（氣味到達約 2 s、充滿再約 3 s）；Aso 2016 只寫「氣味遞送開始」，沒說是閥門開啟還是氣味到達（見上一條與 [[c-cs-us-timing]]）。
 - **限制溫度下果蠅不迎風。** [[s-aso-2023-upwind-neurons]] 的 [[e-shibire-ts]] 實驗升到 32 °C 時，連對照組都不出現迎風移動（資料未示），所以那組實驗只能用 PI 判讀。要在這個場地裡做溫度阻斷實驗，先確認讀數在限制溫度下還成立。
-- **同形狀的場地不一定是同一種場地。** 本庫另有兩座四象限的圓形場地，與本頁這一座不可互換：[[e-color-conditioning-arena]]（地板下方的藍／綠 LED 加透明 ITO 電擊格柵，刺激是**顏色**，見 [[s-vogt-2014-shared-visual-olfactory-circuits]] 與 [[s-aso-2014-mbon-valence]]）；以及 [[s-ofstad-2011-visual-place-learning]] 的熱—視覺競技場（8×8 塊可逐格控溫的 Peltier 地板加一圈 LED 全景，刺激是**地點**，果蠅要找唯一一塊涼磚）。後者與本庫其他裝置一對一（只有那一篇用），所以沒有另開實體頁，參數記在該來源頁與 [[numbers]]。**三座場地的分數刻度互不相通**（見 [[c-performance-index]]）。
+- **同形狀的場地不一定是同一種場地。** 本庫另有兩座四象限的圓形場地，與本頁這一座不可互換：[[e-color-conditioning-arena]]（地板下方的藍／綠 LED 加透明 ITO 電擊格柵，刺激是**顏色**，見 [[s-vogt-2014-shared-visual-olfactory-circuits]] 與 [[s-aso-2014-mbon-valence]]）；以及 [[s-ofstad-2011-visual-place-learning]] 的熱—視覺競技場（8×8 塊可逐格控溫的 Peltier 地板加一圈 LED 全景，刺激是**地點**，果蠅要找唯一一塊涼磚）。後者與本庫其他裝置一對一（只有那一篇用），所以沒有另開實體頁，參數記在該來源頁與 [[numbers]]。**三座場地的分數刻度互不相通**（見 [[c-performance-index]]）。**2026-12-06 新增第四座**（查核方式：`grep -ln '圓形\|競技場\|arena' wiki/sources/*.md` 命中 17 篇，逐篇看過後其餘命中都是圖例形狀或模型示意圖，不是實體場地；果蠅行為場地在庫內另有 Y 迷宮與 T 迷宮兩類，不是圓形，見 [[e-t-maze]] 與 [[e-ito-shock-grid]]）**：**[[s-stea-2026-choice-dynamics]] 的開放式二選一場地——**圓形但不分象限**，相對的兩側各一個氣味進氣口、沿中線抽氣，一次 10 隻果蠅，以每秒 30 幀逐隻追蹤 135 秒。它與本頁這一座的三個關鍵差別是：**(1) 兩側而非四象限**（所以沒有「對角象限吹同一氣味」這個抵銷側別偏差的設計，改以每次測驗對調配對氣味來抵銷）；**(2) 不照光、沒有光遺傳**（全暗，以紅外線錄影）；**(3) 讀數是連續的**，群體 PI 逐幀計算、另有每隻果蠅的個體 PI 與五個行為指標。該裝置與該篇一對一，依開頁門檻的但書不另開實體頁，參數記在該來源頁與 [[numbers]]。
 - **本庫各篇在這個場地裡的「果蠅狀態」常常沒交代齊。** Aso 2016 圖 2、3 的獎賞型品系是否先餓，PDF 沒說（見上一條）；Aso 2023 沒寫競技場的溫度與濕度；Aso 2023 的電生理段落沒寫果蠅性別與是否飢餓。
 
 ## 相關
@@ -80,4 +80,4 @@ Hige 2015 的行為參數（光強、流程、PI 公式）都在補充資料：�
 - 工具：[[e-cschrimson]]、[[e-split-gal4]]、[[e-t-maze]]、[[e-color-conditioning-arena]]、[[e-shibire-ts]]
 - 概念：[[c-performance-index]]、[[c-us-substitution]]、[[c-cs-us-timing]]、[[c-odor-generalization]]、[[c-memory-extinction]]、[[c-mb-compartment]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 來源：[[s-stea-2026-choice-dynamics]]（另一座圓形場地，不是本頁這一座）、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]

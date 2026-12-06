@@ -26,7 +26,7 @@ confidence: medium
 
 ## 是什麼
 
-*dunce*（簡寫 *dnc*）是果蠅 X 染色體上的學習基因，製造一種專門分解 cAMP 的磷酸二酯酶。它是最早篩出的學習突變之一（Dudai et al. 1976，兩篇來源都引用）。庫內兩篇的描述：
+*dunce*（簡寫 *dnc*）是果蠅 X 染色體上的學習基因，製造一種專門分解 cAMP 的磷酸二酯酶。它是最早篩出的學習突變之一（Dudai et al. 1976，庫內四篇來源都引用）。庫內對它的機制描述有兩篇：
 
 - **Tully 1985（1985 年的狀態）**：*dunce* 突變缺第二型磷酸二酯酶（引 Byers et al. 1981），全身 cAMP 偏高；與 *rutabaga* 突變對 cAMP 的影響方向相反，學習與記憶的缺陷卻相似。
 - **Gervasi 2010**：在活果蠅的 KC 裡看 *dnc1* 的效果。Dunce 是 KC 中調控 cAMP 的主要 PDE。而且多巴胺（傳遞懲罰訊號、啟動學習的物質）本來只在 α 葉打開 PKA；拿掉 Dunce 之後，多巴胺在所有葉都打開 PKA，所以作者主張是 Dunce 把多巴胺的作用侷限在 α 葉。
@@ -37,6 +37,7 @@ confidence: medium
 |---|---|---|
 | [[s-tully-1985-classical-conditioning]] | *dnc*¹（記憶保留曲線）；*dnc*^M11 同型合子與 *dnc*^M11, *rut* 雙突變（表 1 的學習分數）。論文說 *dnc*^M11 是較嚴重的等位基因，但沒有說明是哪方面較嚴重；兩者的學習缺陷相近（PDF 第 273 頁） | 同日 C-S 野生型 |
 | [[s-gervasi-2010-pka-dynamics]] | *dnc1*/Y 雄蠅，帶 PKA 感測器與 238Y 驅動品系（*dnc1*/Y;AKAR/+;238Y/+）；論文只說是化學誘變得到 | 帶相同感測器與驅動品系、*dunce* 正常的果蠅 |
+| [[s-stea-2026-choice-dynamics]] | *dunce*（Pde4[dnc-1]），**BDSC_6020**；全為雄性、3–5 日齡 | 同日受測的 Canton-S（BDSC_64349）。**沒有天真 *dunce* 組** |
 
 *dnc*¹ 與 *dnc1* 應是同一個等位基因的兩種寫法：Gervasi 2010 說它的 *dnc1* 有 2 小時記憶缺陷，「與其他研究所報告的 *dnc1* 相當」，並引 Tully and Quinn 1985（PDF 第 4 頁）。兩篇都沒有交代品系的來源。*dnc1* 是否完全失去 Dunce 活性：？待查。
 
@@ -47,6 +48,7 @@ confidence: medium
 | [[s-tully-1985-classical-conditioning]] | 整隻果蠅的 T 迷宮古典制約：學習分數與 0–24 h 記憶保留；與 *rut*、*amnesiac* 突變株及雙突變株比較 | *dnc*^M11 Λ ＝ 0.34 ± 0.04（同日 C-S 0.84，約為正常的 0.40）；雙突變 0.16（約為正常的 0.19）；記憶保留 *dnc* 突變 1 h ≈ 0.12，同圖正常果蠅 1 h ≈ 0.82（※ 從圖判讀）。作者據此指出：*dnc* 與 *rut* 突變方向相反卻缺陷相似；雙突變一個讓 cAMP 變多、一個讓它變少，全身 cAMP 互相抵銷到接近正常，學得卻更差 |
 | [[s-manna-2026-learning-individuality]] | **視覺的操作型制約**（Y 迷宮，綠臂配電擊）的**陰性對照**（已知學不會的品系，用來證明作業測得出「學不會」；2026-12-06 更正，原寫陽性對照），與野生型 DGRP-362 及失明的 *norpA*^EE5^ 並列；每型 64 隻。另在 88 品系的模型比較裡當成第 90 個基因型 | 制約組 T~shocked~ ＝ **27.8%**、對照組 **30.8%**，t 檢定 **p ＝ 0.20**（野生型同時是 10.5% 對 32.5%，p ＝ 2.52e–10）。**這是庫內第一筆 *dunce* 在非嗅覺、非古典制約作業上失效的證據。** 但該篇沒有測 *dnc*¹ 的視覺或電擊感覺是否正常（只引 Dudai et al. 1976 說牠感覺得到電擊），所以一般性的感覺或運動缺陷沒有被排除。※ 另見該來源頁 3.6 節：在圖 4A 的模型後驗裡，*dnc*¹ 的行為序列仍由**含學習**的模型勝出 |
 | [[s-gervasi-2010-pka-dynamics]] | 活體 KC 內 PKA 成像：給 forskolin、IBMX、多巴胺、章魚胺，比較 *dnc1* 與對照；另測 2 h 記憶 | forskolin 反應只在三個葉比對照大（約 1.19–1.39 倍；少了 Dunce，製造出來的 cAMP 沒被分解），萼部不變；IBMX 在 *dnc1* 中幾乎無作用（約 0–0.6%，對照約 6.4–7.7%）——IBMX 擋的是 PDE，Dunce 不在時它幾乎沒有東西可擋，表示 Dunce 就是主要的 PDE；浴灌多巴胺在對照只打開 α 葉，在 *dnc1* 打開所有葉與萼部（β、γ 葉由約 0 升到約 5%）；章魚胺不受影響；2 h 記憶 PI 約 14.5，對照約 43.5（以上 ※ 從圖判讀） |
+| [[s-stea-2026-choice-dynamics]] | **嗅覺古典制約的陰性對照**（已知記憶缺陷的品系，用來證明新作業測得出「學不會」）。電擊與蔗糖兩種訓練各做一次，與同日的 Canton-S 比較抉擇期的個體 PI 與三個抉擇行為；品系為 Pde4[dnc-1]，**BDSC_6020，與 [[s-manna-2026-learning-individuality]] 用的是同一個品系編號** | **缺陷是「變鈍」而不是「消失」**：電擊記憶的個體 PI 約 −0.12，同日 Canton-S 約 −0.50（P < 0.0001，※ 從圖 5C 判讀），**約保留四分之一的迴避強度**；組內比較（無氣味期 vs 抉擇期）**仍然顯著（圖 S13C，P ＝ 0.004）**。蔗糖記憶 PI 約 +0.02 對 +0.17（P ＝ 0.001），組內比較不顯著（圖 S13D，P ＝ 0.20）。三個抉擇行為全部變弱（U 形迴轉 P ＝ 0.02／0.002、出口距離 P < 0.0001、近出口停止 P < 0.0001）。⚠️ **該篇摘要寫 *dunce*「displayed no choice behavior」，與正文及圖 S13C 牴觸**。**本篇沒有天真 *dunce* 對照，也沒有報告 *dunce* 的整體運動量**，所以運動差異沒有被排除 |
 
 > 數值見 [[numbers]]。
 
@@ -57,7 +59,7 @@ confidence: medium
 3. **全身、全發育期的突變。** 兩篇用的都是全身突變。Gervasi 2010 的「Dunce 把多巴胺訊號圈在 α 葉」，也可能是 KC 在發育中長期缺 PDE、改變了其他成分的結果；該篇沒有在成蟲期急性擋住 Dunce 後再給多巴胺。
 4. **「只在軸突」沒有交互作用檢定。** Gervasi 2010 說 *dnc1* 只改變葉的 forskolin 反應，依據是「葉顯著、萼部不顯著」兩個分開的檢定，沒有直接檢定「突變的效果在葉與萼部是否不同」。不過萼部的突變組與對照組幾乎相同（約 7.7 對 7.7），所以這個結論大致可信。
 5. **萼部的一個未解問題（※ 推論，論文沒有點出）。** 在 *dnc1* 中，萼部對 IBMX 也幾乎沒有反應，表示萼部平時的 cAMP 也是 Dunce 在清；照理拿掉 Dunce，萼部對 forskolin 的反應應該變大，實際上卻不變。Gervasi 2010 沒有解釋。
-6. **不同等位基因、不同測驗。** Tully 1985 的學習分數用 *dnc*^M11、保留曲線用 *dnc*¹；Gervasi 2010 用 *dnc1*、只測 2 h。兩篇的分數刻度也不同（0–1 對 0–100）。　**Manna 2026 用的也是 *dnc*¹（BDSC:6020），但讀數是第三種刻度**——「待在電擊臂的時間比例」，值域 0–1 而愈小愈好，與前兩者的方向相反。三篇的分數不可互換，見 [[c-performance-index]]。
+6. **不同等位基因、不同測驗。** Tully 1985 的學習分數用 *dnc*^M11、保留曲線用 *dnc*¹；Gervasi 2010 用 *dnc1*、只測 2 h。兩篇的分數刻度也不同（0–1 對 0–100）。　**Manna 2026 用的也是 *dnc*¹（BDSC:6020），但讀數是第三種刻度**——「待在電擊臂的時間比例」，值域 0–1 而愈小愈好，與前兩者的方向相反。三篇的分數不可互換，見 [[c-performance-index]]。**第四篇 [[s-stea-2026-choice-dynamics]] 又是第四種刻度**——開放場的個體 PI，值域 −1 到 +1、嫌惡記憶為負，而且它與 Manna 2026 用的是同一個 BDSC 品系（6020），卻與 Tully 1985 的 *dnc*^M11 不是同一個等位基因。**所以庫內四篇 *dunce* 來源裡，只有 Manna 2026 與 Stea 2026 兩篇的果蠅確定可比。**
 
 ## 相關
 
@@ -65,5 +67,5 @@ confidence: medium
 - 概念：[[c-camp-signaling]]、[[c-performance-index]]、[[c-coincidence-detection]]、[[c-operant-conditioning]]
 - 主題：[[t-dopamine-to-plasticity]]
 - 綜述：[[syn-contradictions]]（3.9 突變株的兩段式記憶衰減、3.11 *dunce* 與 *rutabaga* 突變為何缺陷相似）
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-gervasi-2010-pka-dynamics]]、[[s-manna-2026-learning-individuality]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-gervasi-2010-pka-dynamics]]、[[s-manna-2026-learning-individuality]]、[[s-stea-2026-choice-dynamics]]
 - 待開頁面：`e-amnesiac`
