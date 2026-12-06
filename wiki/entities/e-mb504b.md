@@ -1,7 +1,7 @@
 ---
 title: MB504B 驅動品系（MB504B split-GAL4）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -24,7 +24,7 @@ confidence: medium
 
 ## 是什麼
 
-**MB504B 是一個 split-GAL4 驅動品系，讓外加基因只在 PPL1 群（傳遞懲罰的那群多巴胺神經元，DAN）中的幾型表現。** split-GAL4 把開啟基因的 GAL4 拆成兩半，各由一段調控序列控制，兩半都在的細胞才有作用（見 [[e-split-gal4]]）。依 Handler 2019 的基因型表，MB504B 的兩半是 52H03-p65.AD 與 TH-Gal4.DBD（TH 是合成多巴胺所需酵素的調控序列），與原始發表 [[s-vogt-2014-shared-visual-olfactory-circuits]] 給的 R52H03-p65ADZp（attP40）＋TH-ZpGAL4DBD（attP2）完全一致。本庫五篇用它：兩篇用來活化 PPL1、三篇用來阻斷（其中一篇兩者都做），一篇用來表現電壓指示劑。
+**MB504B 是一個 split-GAL4 驅動品系，讓外加基因只在 PPL1 群（傳遞懲罰的那群多巴胺神經元，DAN）中的幾型表現。** split-GAL4 把開啟基因的 GAL4 拆成兩半，各由一段調控序列控制，兩半都在的細胞才有作用（見 [[e-split-gal4]]）。依 Handler 2019 的基因型表，MB504B 的兩半是 52H03-p65.AD 與 TH-Gal4.DBD（TH 是合成多巴胺所需酵素的調控序列），與原始發表 [[s-vogt-2014-shared-visual-olfactory-circuits]] 給的 R52H03-p65ADZp（attP40）＋TH-ZpGAL4DBD（attP2）完全一致。本庫九篇用它（下面的用法表共九列）：**八篇用來操作它**——七篇阻斷或抑制（shibire^ts1^ 或 GtACR1）、兩篇活化（CsChrimson 或 ChR2-XXL），其中 [[s-charonitakis-2026-dishabituation-circuit]] 兩者都做——另一篇用來表現電壓指示劑。
 
 ## 版本與規模（它標到誰）
 
@@ -35,8 +35,9 @@ confidence: medium
 | Felsenberg 2017 | 延伸圖 6c：四型 PPL1——PPL1-γ1pedc（MB-MP1）、PPL1-γ2α′1（MB-MV1）、PPL1-α′2α2（MB-V1）、PPL1-α3 |
 | Felsenberg 2018 | 「獲得嫌惡記憶所必需」的 PPL1 群；沒列型別 |
 | Huang 2024 | 圖 1b：pAce 在 PPL1-γ1pedc、-γ2α′1、-α′2α2 表現的螢光影像（品系 MB504B-GAL4）。只點名這三型，**沒有說它標不標 PPL1-α3** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 「表現於 PPL1-γ1pedc、γ2α′1、α2α′2、α3」四型（方法節）；該篇另用四條單型品系把這四型逐一拆開 |
 
-**只標一型的對照品系。** 同一帶的 PPL1 另有一條只標 PPL1-α′2α2 的 [[e-mb058b]]，庫內三篇用它做過單型操作；本頁的 MB504B 則含多型，兩者常在同一張圖裡並列。
+**只標一型的對照品系。** 同一帶的 PPL1 另有一條只標 PPL1-α′2α2 的 [[e-mb058b]]，庫內四篇用它做過單型操作；本頁的 MB504B 則含多型，兩者常在同一張圖裡並列。
 
 **舊名對照的出處。** Felsenberg 2017 在型名旁附的舊名（MB-MP1、MB-MV1、MB-V1）與 [[s-aso-2014-mb-architecture]] 表 1 一致：MB-MP1 ＝ PPL1-γ1pedc、MB-MV1 ＝ PPL1-γ2α′1、MB-V1 ＝ PPL1-α′2α2（三者都引 Tanaka 2008）。該表另列出每一型 PPL1 的專屬 split-GAL4（γ1pedc：MB438B；γ2α′1：MB296B、MB439B；α′2α2：MB058B；α′3：MB304B；α3：MB065B、MB060B），**但沒有 MB504B**（全文搜過品系名，Aso 2014a 一次都沒提到它）。
 
@@ -60,6 +61,7 @@ confidence: medium
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光連續抑制） | **測驗期間**抑制 PPL1，量天真的電擊迴避（沒有訓練、沒有氣味）：偏好指數由約 −0.41 升到約 −0.26（n ＝ 16，※ 從圖 3e 判讀）。⚠️ **與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 牴觸**：該篇以 shibire^ts1^ 阻斷同一條品系時，天生電擊迴避完全正常（表 1：−0.382 對 −0.385／−0.429），見 [[syn-contradictions]] 1.20 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | shi^ts^ | 在 90 V 訓練時加訓練後 3 小時阻斷這四型 PPL1，八天後叫不回「忘掉的記憶」（p ＝ 0.0468，補充圖 2b）；同一組實驗阻斷 PAM 群（[[e-r58e02]]）則無影響。該篇另以單型品系 MB630B 指認出其中的 PPL1-α3（見 [[e-ppl1-alpha3]]） |
 | [[s-ullah-2025-contradictory-memory]] | shi^ts^ | 牴觸訓練（P + R）後阻斷這四型 PPL1 **2 小時**：未餵 CHX 時只有輕微下降（n ＝ 6、5、6；P ＝ 0.590、0.207），**餵了 CHX 就整個消失**（P ＝ 0.032、0.038）。作者的解讀是「原本屬於冷休克敏感的那筆記憶，現在變成蛋白質合成依賴的」。不在這四型之內的 PPL1-α′3（MB304B）沒有影響（圖 S6I）。⚠️ 這一格的對照命名與同圖其他各格不同（寫成 `MB504B-Gal4` 與 `UAS-shi^ts^`，而同圖 A–C 寫 `shi^ts^/2u` 與 `2u/MB320C`） |
+| [[s-charonitakis-2026-dishabituation-circuit]] | shibire^ts1^、ChR2-XXL | 沉默 PPL1 四型 → 只擋掉**電擊**（跨模態）的去習慣化，酵母味的不受影響（圖 5J，同一批果蠅的 UN／IN 對照）；活化 → 部分恢復躲避。把習慣化刺激換成酵母味、去習慣化換成 OCT 之後 PPL1 **兩種都壞**，所以它跟的是價性（嫌惡）而不是模態（圖 6） |
 
 數值見各來源頁與 [[numbers]]。
 

@@ -1,7 +1,7 @@
 ---
 title: c739-GAL4 驅動品系（c739-GAL4）
 created: 2026-10-25
-updated: 2026-11-30
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -34,6 +34,7 @@ confidence: medium
 | Ichinose 2015 | UAS-shibire<sup>ts1</sup>（[[e-shibire-ts]]）；UAS-DopR1-RNAi | 第二個 α/β KC 品系 MB008B（split-GAL4）並用 |
 | Mao 2009 | UAS-mCD8::GFP（當作「哪一葉」的地標，與抗 TH 疊圖） | 同篇另以 NP1131（γ 葉）、c305a（β′ 葉）、OK107（全部 KC）標其他葉 |
 | Kaldun 2025 | 20×UAS-FLP<sup>G5.PEST</sup>（BL 55807），在 Dop1R2<sup>cko</sup> 背景下切除受體；品系由 H Tanimoto 贈送 | 三組親代對照（只帶 cko／只帶 UAS-FLP／只帶 GAL4）；同篇另以 OK107（全蕈狀體）、5HTR1B（γ）、c305a（α′/β′）比較 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | `UAS-Shibire^ts1^`、`UAS-ChR2-XXL` | 同一批果蠅的許可條件組（UN），以及驅動品系異型合子 |
 
 ## 庫內誰用了它
 
@@ -45,6 +46,7 @@ confidence: medium
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 訓練時、訓練後 1 h 關掉 α/β KC 的輸出；在 α/β KC 降低多巴胺受體 DopR1（[[e-dopamine-receptor]]） | 訓練時阻斷：24 小時記憶約 0.15，對照約 0.42、0.44（n＝7）；訓練後 1 h 阻斷剩約 15%；降低 DopR1 後 LTM 約 0.13，對照約 0.43–0.53（皆圖判讀；見 [[c-memory-consolidation]]） |
 | [[s-frances-2026-sugar-sensor-ltm]] | 只在 α/β KC 敲低 Gpa2–Gpb5 的受體 Lgr1（兩個不重疊的 RNAi），並以 Lgr1–HA 敲入品系確認染色下降 | 24 h 嫌惡與趨向長期記憶都垮，立即與集中訓練的記憶不受影響；訓練後蕈狀體的丙酮酸與葡萄糖消耗上升也消失。Lgr1–HA 的訊號只見於 α 與 β 葉 |
 | [[s-ullah-2025-contradictory-memory]] | 以 shi^ts^（[[e-shibire-ts]]）在提取期阻斷 αβ KC 的輸出，測 **1 小時**的 R + P（先糖後電）記憶 | 躲避被破壞（圖 3I，n ＝ 7、6、7；P ＝ 0.0002），實驗組柱子約 −5、兩個對照約 −25 至 −45（※ 從圖判讀；該格縱軸 0 至 −50，與同圖其餘各格相反）。23 °C 常溫對照無變化（補充圖 S4F，本庫未取得該圖）。**同一篇的 24 小時實驗改用 [[e-vt49246-gal4]]，論文沒有說明為什麼換品系，也沒有在同一個時間點上拿兩條互相印證** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 標 αβ KC，與 `17d-Gal4` 互為第二條品系；沉默或光活化 | **沉默 αβ 只擋掉跨模態（電擊）的去習慣化、不擋同模態（酵母味）的**；活化 αβ 足以取代電擊恢復躲避。這與 γ 的分工相反，構成該篇在 KC 層次的雙重解離 |
 
 數值見 [[numbers]]。
 

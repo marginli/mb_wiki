@@ -1,7 +1,7 @@
 ---
 title: split-GAL4 驅動品系（split-GAL4 driver lines）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -89,6 +89,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-takemura-2017-alpha-lobe-connectome]] | MB043C、MB630B、MB065B、MB504B、[[e-mb058b]]、MB008D；R58E02-p65ADZp／R32D11-ZpGAL4DBD；對照為 empty split | 光遺傳活化 DAN 與 α/β KC |
 | [[s-frances-2026-sugar-sensor-ltm]] | SS01491（FB.5/6）、SS00266 與自製 dFB split-GAL4（dFB 神經元） | 敲低 ChAT 或以 Shi^ts^ 阻斷 FB.5/6；活化或阻斷 dFB。**SS01491 另標三對雌性專一的 PC1 神經元，作者以雌雄分開分析處理這個脫靶** |
 | [[s-ullah-2025-contradictory-memory]] | MB011B（MBON-β′2）、MB057B（MBON-β′1）、MB112C（MBON-γ1pedc>αβ）、MB320C（PPL1-γ1pedc）、MB504B（四型 PPL1）、MB304B（PPL1-α′3） | 以 [[e-shibire-ts]] 分段阻斷 MBON 或 PPL1 的輸出、以 [[e-dtrpa1]] 活化 PPL1-γ1pedc，看牴觸訓練的 24 小時記憶壞在哪裡。**用到 MB 系列的那幾格對照比同篇其他各格少一個**：圖 3D、3H 只有「只帶 UAS」一個對照，缺的正是用來排除 split-GAL4 插入本身效果的「只帶 GAL4」 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 十一條：`MB131B`（γ KC）、`MB504B`（PPL1 四型）、`MB296B`、`MB320C`、`MB058B`、`MB630B`（PPL1 分型）、`MB112C`（MBON 11）、`MB027B`、`MB543B`（MBON 16／17）、`MB050B`（MBON 18）、`MB110C`（MBON 8／9） | 全部只用於**行為**（shibire^ts1^ 沉默或 ChR2-XXL 光活化），**沒有任何一條用來成像或記錄**。該篇對每一條都只引 Aso 2014a／2014b 的指派，自己沒有做表現圖譜；方法節 `MB112C` 的 BDSC 編號印成「BDSC#6MBON 11」（⚠️ 排版錯誤） |
 
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | MB056B（PAM-β′2m、β′2p）、MB109B（PAM-β′2、γ5）、MB312C（PAM-γ4）、MB042B、MB316B、MB504B（PPL1）；另有非 split 的 0273-GAL4、R48B04-GAL4、R58E02-GAL4、VT006202-GAL4 與四種 GAL80 | **本篇是庫內少數讓 split-GAL4 全部失敗的來源**：四條窄品系單獨活化都做不出獎賞追求記憶，MB042B 與 MB316B 只做出微弱、擋不住電擊的記憶。作者的解釋是每條品系只標到該區室的一部分（例如 MB312C 標到已知 31 顆 γ4 DAN 中的 13 顆），所以「必須一起、數量足夠」；**但同一組結果也相容於「需要的細胞不在這幾條品系裡」** |
 | [[s-matsuno-2026-age-related-memory-generalization]] | MB060B（PPL1，全篇關於 PPL1 的操作都用它）、MB080c（MBON-α2sc） | **MB060B 是「表 1 列出某品系 ≠ 該品系只標這一型」的現成實例**：Aso 2014a 表 1 把它列為 PPL1-α3 的品系，同篇圖 11F 圖說寫它「在四型 PPL1 表現」。該篇採四型的寫法並逐一點名（γ2α′1、α′3、α′2α2、α3），所有結論都停在「PPL1 這一群」；而庫內 [[s-wang-2023-forgotten-memory-retrieval]] 用同一條品系重現 PPL1-α3 的結果。詳見 [[e-mb060b]] |

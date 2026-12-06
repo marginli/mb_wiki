@@ -1,7 +1,7 @@
 ---
 title: 學到的價值怎麼變成動作：MBON 下游的讀出
 created: 2026-11-13
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -178,6 +178,8 @@ confidence: medium
 
 - **沒有一個實驗把「只在 α1 寫入記憶」、「UpWiN 被阻斷」、「量迎風」串在一起。** 阻斷 UpWiN 的實驗用的是真糖訓練，會同時在多格寫入記憶。
 - **「關掉單一通道會怎樣」只測過六型。** [[s-owald-2015-mbon-activity-behavior]] 測了三型水平麩胺酸 MBON（會翻盤）與兩組垂直葉膽鹼能 MBON（MBON-α3、MBON-α2sc ＋ MBON-α′3，不影響天真躲避）；[[s-perisse-2016-feedforward-inhibition-toggle]] 加上第六型 MBON-γ1pedc>α/β（趨避增強）。**「每一條 MBON 通道單獨阻斷、天真氣味行為怎麼變」這張表，庫內沒有任何一篇做完**；[[s-aso-2014-mbon-valence]] 確實做過系統性的 shibire 阻斷（23 條品系），**但它測的是記憶分數，不是天真的氣味躲避**。
+
+  **2026-12-07 收錄的 [[s-charonitakis-2026-dishabituation-circuit]]把這張表往前推了四格，而且是從一個沒人預期的方向。** 該篇的主題是習慣化，但它每一張圖都附帶一根「天真躲避」的柱子，所以順帶量到了四組 MBON 被操作之後未訓練果蠅怎麼躲 3-辛醇：**沉默** MBON 11（γ1pedc>α/β）或 MBON 16／17（α′3ap、α′3m），天真躲避**不變**；**光活化**同樣這兩組，天真躲避**降低**；而光活化 MBON 18（α2sc）或 MBON 8／9（γ3、γ3β′1），天真躲避**不變**。第一筆與 [[s-perisse-2016-feedforward-inhibition-toggle]] 的方向一致（操作同一顆 MVP2 就改變未訓練果蠅的趨避），第二筆是本庫第一次有來源在天真果蠅身上測 α′3 這兩型。**但要帶兩個但書**：該篇的讀數是單一氣味對空氣的躲避分數（不是兩種氣味互選），而且它用的活化工具（ChR2-XXL、藍光 3 秒）與庫內其他篇（CsChrimson、紅光）不同——**所以它補的是同一張表上規格略異的四格，不是可以直接與前六型並排的第七到第十型**。
 - **「淨零」這個前提從來沒有被直接量過。** 它是 Owald 2015 從「全部關掉無效、只關一條有效」推出來的；要直接驗，得同時量相反方向的兩群 MBON 在同一隻天真果蠅身上的輸出，庫內沒有這樣的實驗。
 - **幼蟲「少轉彎＝靠近」這條換算沒有被直接量過。** Toshima 2026 證明運動狀態不決定偏好（相同的彎曲與尾速可以配上相反的偏好），所以活化實驗裡的轉彎變化要能讀成趨避，必須補上「在氣味梯度中，這種轉彎變化確實造成往濃處爬」這一步。庫內沒有來源做過（`？待查`）。
 - **運動混淆的排除只做過幼蟲、只做過多巴胺神經元。** 本頁所有以 MBON 活化或阻斷改變天真趨避的結論（Owald 2015、Perisse 2016、Aso 2014b、Eschbach 2021、Zimmerman 2026），都沒有對應的運動指標檢驗。
@@ -198,6 +200,7 @@ confidence: medium
 - [[s-aso-2023-upwind-neurons]] — 迎風神經元 UpWiN 加減 MBON-α1（抑制）與 MBON-α3（興奮）；二選一分數與迎風可以分開
 - [[s-yamada-2023-second-order-conditioning]] — 同一批 SMP353/354 經 SMP108 通往獎賞 DAN；讀出記憶的細胞也是二階制約教學訊號的上游
 - [[s-handler-2019-dopamine-receptor-timing]] — 閉迴路追氣味，同一隻果蠅量 γ4 MBON 與迎風；只用迎風當讀數
+- [[s-charonitakis-2026-dishabituation-circuit]] — **在完全沒有配對的習慣化作業裡逐組操作四類 MBON**：MBON 18 直接投到側角、MBON 8／9 投到冠狀區再「連到」側角（只有連結體的兩個字）；順帶補上四格「天真氣味行為」資料（見上面的缺口清單）。全篇沒有任何神經活動量測，MBON 之間的互相抑制只有一張假說圖
 - [[s-eschbach-2021-learned-innate-valence-integration]] — 幼蟲：MBON 價值與傳遞物質的對應和成蟲不同；匯聚神經元控制轉彎
 - [[s-toshima-2026-individual-dan-multifunction]] — 幼蟲：以十七個指標逐隻追蹤，證明活化多巴胺神經元造成的爬行改變**不是**氣味偏好改變的成因（逐隻 Spearman R ≈ 0；相同運動狀態配相反偏好）；本頁唯一一筆排除運動混淆的證據
 - [[s-zimmerman-2026-larval-mb-laterality]] — 幼蟲：MBON 保留「是哪一邊聞到的」的程度一型一個樣，而單側活化一顆就能讓轉彎偏向那一側；另見 [[c-larval-chemotaxis]] 與 [[e-larval-l1-connectome]]

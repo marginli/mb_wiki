@@ -1,7 +1,7 @@
 ---
 title: 前饋抑制（feedforward inhibition）與 MBON 之間的抑制
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -37,6 +37,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | MBON→DAN（作者稱「回饋」） | hemibrain 上 MBON-γ1pedc>α/β 接到 PPL1-α3。阻斷它（TnT），PPL1-α3 對 CS+ 不再「由降轉升」；訓練時持續活化它（2 × 2 設計，每組 12 隻），5 分鐘記憶正常、3 小時記憶消失；在 PPL1-α3 降低 GABA 或麩胺酸受體，雙向編碼被破壞 |
 | [[s-aso-2023-upwind-neurons]] | MBON→蕈狀體外中間神經元 | 電生理直接看到 MBON-α1 抑制迎風神經元（17 顆中 4 顆）、MBON-α3 興奮它（11 顆中 3 顆）；同時活化時興奮被抵掉（約 0.43 → 0.04，※ 從圖判讀，無統計檢定）。獎賞訓練後迎風神經元對 CS+ 由約 0.6 升到約 3.7 mV，作者以 MBON-α1 的去抑制解釋，但同一實驗沒有量 MBON-α1 |
 | [[s-yamada-2023-second-order-conditioning]] | MBON→兩層中間神經元→別格 DAN | 作者稱為「前饋迴路」：MBON-α1 → SMP353/354 → SMP108 → 多型獎賞 DAN。學習讓 MBON-α1 對 S1 變小、下游被解除抑制，才能教出二階記憶（見 [[c-second-order-conditioning]]）。**這一步作者寫成條件句（if glutamate is inhibitory），沒有量正負號** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | KC → APL → KC（圖 8H 的畫法）；另引前作的 iPN → 側角 | **引用而非量測**：該篇把 APL 畫成蕈狀體內的前饋抑制迴路，功能證據全部來自行為（沉默 APL 只擋掉同模態去習慣化；成蟲期敲低 Gad 同樣只擋同模態），**沒有量過 APL 的活動或 KC 的反應**。該篇自己的連結體表（圖 8I）顯示 APL → KC 的突觸數是 KC → APL 的 2.2–3.3 倍（本庫加算），**而圖 8H 的前饋抑制畫法沒有用到這個不對稱** |
 
 ## 引用時的陷阱
 

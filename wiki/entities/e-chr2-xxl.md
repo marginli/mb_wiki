@@ -1,7 +1,7 @@
 ---
 title: ChR2-XXL（藍光活化通道；亦寫作 Chr2XXL、chop2^XXL^）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -29,6 +29,7 @@ confidence: medium
 | [[s-toshima-2026-individual-dan-multifunction]] | **不餵**（只有 CsChrimson 組加 400 µM）。但有一次例外：為了追查 DAN-d1 的陰性結果，刻意把 ChR2-XXL 的幼蟲養在加視黃醛的食物上，結果**測不到嫌惡記憶** |
 | [[s-franke-2026-octopamine-tunes-dan]] | 以 chop2^XXL^ 做的實驗沒有提到視黃醛；以姊妹變體 chop2^XXM^ 重做的那一組**食物加 250 µM** |
 | [[s-tumkaya-2025-synthetic-memory-inception]] | **餵**：全程黑暗飼養，實驗前 2 天換成含 0.5 mM 全反式視黃醛的飼料。該篇的**全合成**實驗同時帶 Chrimson 與 Chr2XXL，所以餵視黃醛不是專為 ChR2-XXL 而設；**但只帶 Chr2XXL 的那幾套（真氣味配藍光）也照樣餵了** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | **不餵**（該篇寫明 ChR2-XXL 是 ChR2 的 D156C 突變型，開放狀態延長、不需補充視黃醛）；BDSC #58374 |
 
 所以「這一組有沒有補視黃醛」是跨篇比較活化強度時必須對齊的第二個變數（第一個是光強度，見下）。
 
@@ -43,6 +44,7 @@ confidence: medium
 | [[s-tumkaya-2025-synthetic-memory-inception]]（成蟲） | `LexAop-Chr2XXL`（品系由 Christian Wegener 提供），配 `TH-LexA`（嫌惡側）或 `R58E02-LexA`（獎賞側）。藍光 LED 由上方照整條通道，峰值 **460 nm**（WALISAR 裝置為 470 nm）；**強度論文未給** | 以藍光代替電擊或糖寫入記憶，同時用紅光的 Chrimson 代替氣味。**嫌惡制約用 12 次脈衝一次就成功，獎賞制約用 12 次脈衝完全失敗，改成 60 秒訓練期最初 3 秒只給一次才做出來**；理由是這個通道關得慢 |
 | [[s-franke-2026-octopamine-tunes-dan]]（幼蟲） | `chop2^XXL^` 配 `Tdc2-GAL4`（章魚胺／酪胺神經元）、`R58e02-GAL4`（pPAM）、`SS24765`、`SS25844`（逐型章魚胺神經元）。**另有一組 `MB054>chop2^XXL^` 的資料，但那是該篇對前人既有資料的重新分析，不是它自己做的實驗**（見 [[e-mb054b]]）。**475 nm 連續藍光，兩種強度：約 10⁻¹ 與約 10⁻⁴ mW/mm²**；培養瓶以紅色膜包覆，避免環境藍光持續活化 | 光取代學習。**光強降一千倍（10⁻¹ → 10⁻⁴ mW/mm²），pPAM 那一組的學習指數只由約 0.50 掉到約 0.31**（P ＝ 0.0089）——顯著變弱，但遠不是按比例變小，低光強下仍然學得起來。另以 `chop2^XXM^` 重做，用來排除「順序效應是 chop2^XXL^ 的長開放時間造成的」 |
 | [[s-toshima-2026-individual-dan-multifunction]]（幼蟲） | `UAS-ChR2-XXL`（BDSC 58374）配 `TH-Gal4`、`R58E02-Gal4` 與四條 split-GAL4。**470 nm，120 µW/cm²（學習實驗）或 1000 µW/cm²（爬行、藥理實驗，以及方法節所列的光偏好實驗——⚠️ 但圖 7 的圖說寫的是「weak blue light」，與方法節對不上，見該來源頁的單篇自身不一致戊項）** | 既當虛擬 US 寫入記憶，也當即時活化工具測爬行。**兩個與本通道直接有關的發現**：(1) DAN-d1 在十倍強的光下做不出嫌惡記憶，養在加了全反式視黃醛的食物上（已知會提高本通道效能）也做不出；(2) **用本通道時，DAN-d1 與 DAN-f1 建立的記憶只在測驗時也給光才提取得到**（DAN-g1 與 `MB054B` 不受此限，黑暗中也提取得到）；換成 CsChrimson 之後，前兩者的記憶在黑暗中也提取得到——**作者據此呼籲不要把不同的光遺傳效應器當成可互換的工具** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 裝在 KC 三葉、DAN（全群／PAM／PPL1 四型／PPL1 分型）、MBON 11／16／17／18／8／9、橢球體；**460 nm 藍光連續 3 秒**，三種強度由 LED 電位 4.5／5／6 V 產生，以 UNI-T UT383S 照度計量得 **2.7 Klx／3.5 Klx／17 Klx** | **本庫第一次看到有人用光活化「取代」一個行為刺激**：藍光 3 秒放在原本給電擊或酵母味的時間點上。因此全篇的劑量—反應曲線都是「光強度」而不是「刺激強度」。**三種強度的效果常常不是單調的**（PAM 只有 17 Klx 有效、PPL1-γ2α′1 只有低強度有效），而該篇沒有量過任何一條品系的表現量，所以**劑量差異無法區分「細胞的閾值不同」與「品系的表現量不同」** |
 
 數值見 [[numbers]]。
 

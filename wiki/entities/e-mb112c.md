@@ -1,7 +1,7 @@
 ---
 title: MB112C 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
 created: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -23,7 +23,7 @@ confidence: medium
 
 **一條只標到 MBON-γ1pedc>α/β（MVP2）這一型的 split-GAL4 驅動品系**，屬於 Janelia 為蕈狀體細胞型建立的那一套（[[s-aso-2014-mb-architecture]] 表 1；該篇全篇沒有表 2，`grep -c "Table 2"` ＝ 0；見 [[e-split-gal4]]）。BDSC 編號 **#68263**，庫內三篇都印了這個編號（[[s-felsenberg-2018-memory-extinction]] 與 [[s-wang-2023-forgotten-memory-retrieval]] 寫成 `RRID:BDSC_68263`、[[s-ullah-2025-contradictory-memory]] 寫在方法節的品系清單；已登記於 [[numbers]]）。MVP2 每半腦一顆，所以這條品系在一隻果蠅身上操作的是左右各一顆、共兩顆神經元。
 
-**本庫為什麼需要這一頁：九篇來源用過它，而它在本庫扮演的是「專一性的標準」。**（查法：`grep -rln "MB112C" wiki/sources/`，2026-12-04 命中 9 檔。）同一型細胞在 Aso 2014a 的表 1 裡共列出三條 split-GAL4——MB112C、MB085C、MB262B，**本條是其中之一，不是「另有三條」**，而其他論文還用了表現範圍更寬的一般 GAL4——[[s-perisse-2016-feedforward-inhibition-toggle]] 的 `R83A12-GAL4` 除了 MVP2 另標六顆食道下神經節的大細胞（該篇圖 1A），[[s-hige-2015-heterosynaptic-plasticity]] 與 [[s-aso-2014-mbon-valence]] 用的 `R12G04-LexA` 也不是單型工具。**所以凡是「這個效果真的來自 MVP2 嗎」的疑問，在本庫幾乎都是靠 MB112C 回答的**；反過來說，某一格實驗若只用了 R83A12 而沒有 MB112C 複驗，該格的專一性就是沒有被檢驗過的。
+**本庫為什麼需要這一頁：十一篇來源用過它，而它在本庫扮演的是「專一性的標準」。**（查法：`grep -rln "MB112C" wiki/sources/`；2026-12-04 命中 9 檔，2026-12-07 收錄 [[s-charonitakis-2026-dishabituation-circuit]] 後下面的用法表共十一列，其中 [[s-gkanias-2022-incentive-circuit]] 只在附錄對照表引用它、沒有做實驗。）同一型細胞在 Aso 2014a 的表 1 裡共列出三條 split-GAL4——MB112C、MB085C、MB262B，**本條是其中之一，不是「另有三條」**，而其他論文還用了表現範圍更寬的一般 GAL4——[[s-perisse-2016-feedforward-inhibition-toggle]] 的 `R83A12-GAL4` 除了 MVP2 另標六顆食道下神經節的大細胞（該篇圖 1A），[[s-hige-2015-heterosynaptic-plasticity]] 與 [[s-aso-2014-mbon-valence]] 用的 `R12G04-LexA` 也不是單型工具。**所以凡是「這個效果真的來自 MVP2 嗎」的疑問，在本庫幾乎都是靠 MB112C 回答的**；反過來說，某一格實驗若只用了 R83A12 而沒有 MB112C 複驗，該格的專一性就是沒有被檢驗過的。
 
 **一個常被忽略的限制：MB112C 窄，不等於沒有脫靶。** [[s-aso-2014-mbon-valence]] 的方法自訂了「同一型要有兩條品系都看到效果才算指派功能」這個標準，而它的光遺傳**活化**實驗只用了 MB112C 一條（阻斷實驗才有兩條以上）。本庫 [[e-mbon-gamma1pedc]] 的「已知的問題」第四條已經記下這件事：**「活化 MVP2 就讓果蠅走向光」這個結論（Aso 2014b 的光偏好測驗）一手證據只有 MB112C 一條品系**。這句話必須限定在那一組測驗上：[[s-perisse-2016-feedforward-inhibition-toggle]] 也用 dTrpA1 活化過 MVP2，而且用了 MB112C 與 `R83A12` 兩條品系，但它測的是記憶表現與天真趨避，不是「活化就趨近」；[[s-huang-2024-dopamine-memory-dynamics]] 的圖 4k–4m 則用 **MB085C** 驅動 CsChrimson 活化同一型（測 3 小時記憶）。**所以缺的不是「這一型的活化實驗」，是「光偏好這一種讀數下的第二條品系」。**
 
@@ -40,6 +40,7 @@ confidence: medium
 | [[s-wang-2023-forgotten-memory-retrieval]] | 正文與**圖 2f** 的圖說寫「MBON-γ1pedc > αβ (MB112C)」，另見材料表 | shibire^ts^ 阻斷（90 V 訓練期間與訓練後 3 小時） | **RRID: BDSC_68263** |
 | [[s-ullah-2025-contradictory-memory]] | 「`MB112C` → MBON-γ1pedc>αβ」 | shibire^ts^ 阻斷（只在測驗時） | **BDSC #68263** |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 方法節的驅動品系清單列出它，沒有寫它標到哪一型 | **哪一格實驗用了它，正文與各圖說都沒有指出**；本庫取得的 PDF 不含補充圖，無從查核：？待查 | 未印 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 「MBON 11」（＝ MBON-γ1pedc>α/β），GABA 性，在 α/β 與 γ 的 KC 軸突上分支 | 沉默與光活化（行為） | 方法節印成「BDSC#6MBON 11」（⚠️ 明顯的排版錯誤，正確編號本庫無法從該篇確定：`？待查`） |
 
 > **九篇之中有八篇指明了它標到哪一型，而這八篇的說法一致**（都是 MBON-γ1pedc>α/β，寫法差在 `>α/β` 與 `>αβ`）；第九篇（Pribbenow 2022）只把它列在品系清單裡，沒有寫對應的細胞型。**這一點與 [[e-mb011b]] 不同**——那一條品系在庫內有五種互不相同的細胞範圍描述，所以那一頁必須擋住誤讀；MB112C 不需要那種警告。
 
@@ -57,6 +58,7 @@ confidence: medium
 | [[s-gkanias-2022-incentive-circuit]] | 不做實驗，只在附錄的對照表引用 | 把模型中的 s_at 單元對應到這一型 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（n ＝ 50） | **阻斷它沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`）**，而該篇的電顯資料把 MBON11 列為 VPM3 的下游——庫內第一筆用這條品系做出的「解剖上接得到、功能上用不到」（2026-12-04 清點本表各列；讀數是睡眠而不是記憶，與 [[s-perisse-2016-feedforward-inhibition-toggle]] 那一筆「解剖鄰接但功能無連線」不是同一種否證，後者量的是離體鈣訊號） |
 | [[s-barnstedt-2016-kc-cholinergic]] | 以 MB112C 驅動 GCaMP6f，在離體腦對 MVP2 的樹突噴 1 mM 乙醯膽鹼（圖 3F） | MVP2 對乙醯膽鹼有反應（三個腦，無定量、無統計）。**意義在於 KC 的膽鹼訊號同時推動興奮性與抑制性的輸出**；本圖不說明兩者的相對權重 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | `MB112C>shibire^ts1^` 沉默（圖 9B）；`MB112C>ChR2-XXL` 藍光活化，分別在習慣化後（圖 9C）與天真果蠅（圖 9D） | **沉默廢掉對 OCT 的習慣化**（HAB 柱升到與天真柱齊平，67 對 71.5，n ＝ 16），而以電擊或酵母味的習慣化與去習慣化不受影響。習慣化後活化三種光強度都無法恢復躲避（n ＝ 20）；**天真果蠅活化降低 OCT 躲避**（三種強度皆然，n ＝ 20）。該篇據此把 MBON 11 放在「促進習慣化」那一側，並推測它經由抑制 APL 解除 APL 對 α′β′ 的抑制——**中間兩步沒有測量** |
 
 ## 引用時的陷阱
 

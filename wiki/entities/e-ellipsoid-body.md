@@ -1,7 +1,7 @@
 ---
 title: 橢球體（ellipsoid body, EB）
 created: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -25,6 +25,7 @@ confidence: medium
 | Ofstad 2011 | 三條 GAL4 品系（R15B07 標 R1 與 R4、R28D01 只標 R1、R38H02 只標 R4）；分層歸屬只寫在圖 4 的圖說與示意圖，**正文與方法一字未提，也沒有引可查的註解資料**（致謝提到由 A. Jenett 做解剖註解） | 圖 4d–f 是低倍全腦 GFP 影像，解析不到同心環這一層 |
 | Dylla 2017 | 把橢球體的多巴胺神經元當成鈣成像的對照區（region of interest），與扇形體的 FB1、FB2 並列 | 一格＝整個橢球體，不分環 |
 | Mao 2009 | 圖 3D 顯示 TH-GAL4 的突觸標記在中央複合體（扇形體與橢球體）有密集的點狀結構 | 解剖影像，無計數 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 只用一句話：以 `Rdl-Gal4`（BDSC #49620，引 Jenett 2012）標橢球體神經元，當成「活化任何中樞迴路都有效」的陰性對照 | **沒有表現圖譜、沒有染色圖**。*Rdl* 是 GABA_A 受體基因、表現範圍廣，所以本庫把這一格記為「某一組 Rdl 陽性神經元無效」，**不記為「橢球體不參與」** |
 
 ## 庫內誰用了它
 
@@ -37,6 +38,7 @@ confidence: medium
 | [[s-li-2020-mb-connectome]] | **陰性結果。** 在 [[e-hemibrain]] v1.1 裡把 34 型 MBON 的下游全部查出來（門檻 10 個突觸），看蕈狀體的輸出打到中央複合體的哪些部位 | **橢球體與原腦橋（protocerebral bridge）完全沒有任何 MBON 的直接標的**（論文自己下的否定句）。MBON 直接接到的中央複合體部位只有兩個：**扇形體**（21 型 MBON、3,705 個突觸，集中在第 4、5 層）與**結節（noduli）**（三型非典型 MBON 在側副葉接到三型軸突終止於結節的細胞）。反方向也幾乎不存在：論文說沒有找到任何中央複合體神經元直接輸入 KC、[[e-apl-neuron]] 或 [[e-dpm-neuron]] 的例子，只找到 3 例在 DAN 上游 |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 種細胞型分別敲低 *klg* 的篩選中，以 Feb170 這條品系代表一個與蕈狀體無關的對照 | 敲低後 24 小時記憶不顯著受影響。**但正文與圖對不上**：正文寫「在橢球體（ellipsoid bodies）與蕈狀體敲低沒有影響」，圖 3A 的對照表把 Feb170 標為「Central Complex（中央複合體）」——橢球體只是中央複合體的一部分，該篇沒有給 Feb170 的影像（⚠️ 該篇自身不一致，見 [[syn-contradictions]] 第二節）。**本庫無法確認這條品系實際標到什麼** |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 不操作橢球體，但引用 ER5 神經元：討論節說追蹤睡眠需求的扇形體第 6 層切線神經元與 **ER5** 構成一個互連的網路來控制睡眠—清醒狀態（引該篇參考文獻 18、83–85） | 列在這裡是因為**這是本庫第一次有來源把橢球體放進睡眠迴路**（2026-12-04 以 `grep -rln '橢球體' wiki/sources/` 清點八篇、逐篇確認其餘七篇都只談視覺位置學習、解剖或鈣成像對照），而本頁既有的兩列都在談視覺位置學習。該篇沒有任何橢球體的量測，純屬文獻引用；扇形體那一側見 [[e-fan-shaped-body]] |
+| [[s-charonitakis-2026-dishabituation-circuit]] | `Rdl-Gal4` 驅動 shibire^ts1^ 沉默或 ChR2-XXL 光活化（圖 11B–11D） | 沉默不影響躲避、習慣化或兩種去習慣化；**習慣化後活化三種強度全部無效**（約 49／44／48，n ＝ 18，全篇第二大樣本）；天真果蠅不受影響。**陰性結果給大 n 是正確的做法** |
 
 [[s-aso-2019-nitric-oxide-cotransmitter]] 另引 Kuntz 2017，說橢球體環狀神經元的視覺工作記憶需要一氧化氮／cGMP，並說那裡的 NOS 被認為是細胞自身作用。**那是引用，不是該篇自己的資料**，所以不列進上表。
 

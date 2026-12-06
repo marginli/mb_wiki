@@ -1,7 +1,7 @@
 ---
 title: Canton-S（實驗室野生型品系）
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 | [[s-stea-2026-choice-dynamics]] | 實驗用野生型，**唯一給出品系編號的一篇（RRID:BDSC_64349）**；同時是 *dunce* 實驗的遺傳對照 | 全為雄性、3–5 日齡、飢餓 24 h。該篇的另一個背景 *w^1118^*（BDSC_3605）與 Canton-S 做了完全平行的六組實驗，**兩個背景的記憶都成立，但效應量差數倍**（例如離氣味出口的距離差，Canton-S 約 0.9 cm、*w^1118^* 約 0.25 cm，※ 從圖判讀） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **求偶測驗的對象，不是實驗對象**：4–8 日齡、群養且交配過的野生型 CS 雌蠅當成雄蠅求偶的目標；女性受性測驗則用野生型 CS 雄蠅當測試者 | 列在這裡是為了提醒：求偶類實驗的「對象」基因型與「受測」基因型不同，而對象那一側的背景會影響結果。該篇沒有說明 CS 品系的來源 |
 | [[s-barnstedt-2016-kc-cholinergic]] | 野生型對照（方法節逐字「Canton-S flies were the wild-type control」） | 但**全部主圖的對照都是遺傳對照**（GAL4/+ 與 UAS/+），Canton-S 在六張主圖的圖說裡一次都沒有出現；它用在哪一張圖，論文沒有說明：`？待查` |
+| [[s-charonitakis-2026-dishabituation-circuit]] | 兩個野生型之一（另一個是 w^1118^），用來建立 4 分鐘習慣化範式本身 | 兩者結果相同（PI 由約 72 → 35 與約 70 → 34），**之後全部實驗只用 Cantonised-w^1118^**。所以該篇只有圖 2A 一格是純 Canton-S |
 
 > **用的不是 Canton-S 的來源**：[[s-ofstad-2011-visual-place-learning]] 用的是 **DL 野生型**（1995 年由數十條野外單雌系雜交建立，由 Michael Dickinson 實驗室維持），該頁明寫「不是常見的 Canton-S 或 Berlin」——**該頁陳述的是事實，沒有說這是刻意迴避**（2026-12-03 驗收輪措辭更正）。**庫內因此至少有三種不同的「野生型」。**
 

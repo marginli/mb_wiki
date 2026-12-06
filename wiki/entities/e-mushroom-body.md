@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體（mushroom body）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -68,6 +68,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲**蕈狀體，而且是**左右兩個一起看**：KC 軸突的整體鈣、11 個區室裡 MBIN 末梢的鈣、五型 MBON 的突觸前鈣。圖 2B 是本庫目前唯一一張標出 11 格解剖位置與縮寫的幼蟲蕈狀體示意圖（UVL／IVL／LVL／LA 屬垂直葉，UT／IT／LT／SHA 屬內側葉，LP／IP 屬柄部，CA 為萼部） | 旋轉盤共軛焦，40×／1.15 水鏡，約 18 ± 4 層、間距 1.5 µm、0.9 ± 0.2 Hz；區室由 `MB247-RFP` 的共表現界定。**IT 與 LT 兩格在記錄中分不開，被合併成一欄** |
 | [[s-ullah-2025-contradictory-memory]] | 行為上以整型 KC 為單位（αβ、α′β′、γ）分段阻斷輸出或轉譯；成像量三個區室的 KC 軸突——α3、β′1、γ1pedc（圖 7），另有 α2 與 γ2（補充圖 S7，本庫未取得）。MBON 那一層量的是 β′2、β′1、γ1pedc>αβ 三型 | 成像到區室；行為到「整型 KC」，比區室粗一級 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **只做操作、不量蕈狀體**：以 `14H06`／`19B03`／`35B12` 阻斷 KC 輸出，以 `MB011B`（MBON 1–5）、`MB298B`（MBON5）、`MB112C`（MBON11）、`MB078C`（MBON10）阻斷 MBON，以五條多巴胺品系阻斷 DAN，看章魚胺神經元 VPM3 造成的夜間失眠還在不在；鈣成像量的是蕈狀體**之外**的扇形體第 6 層 | **行為到「整型 KC 或 MBON 類群」，沒有任何區室解析度**；該篇的連結體查詢（hemibrain、FlyWire）列出 VPM3 的 KC／MBON 夥伴，但突觸數全在未取得的表 S1 裡，所以本庫連「哪幾格」都無法登記 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | **沒有量，只操作**：以驅動品系把三葉分開沉默或活化（αβ 用 `17d-Gal4`、`c739-Gal4`；α′β′ 用 `VT030604-Gal4`、`c305a-Gal4`；γ 用 `VT044966-Gal4`、`MB131B`），讀數是行為 | **葉層級**（三葉），沒有區室層級、沒有細胞層級，**全篇零次神經活動量測** |
 ## 已知的問題
 
 - **庫內只有兩篇量過這個構造「燒什麼燃料」，而兩篇量的不是同一個東西。** [[s-frances-2026-sugar-sensor-ltm]] 量垂直葉軸突的丙酮酸消耗速率，[[s-roussel-2026-nadph-flim-metabolism]] 量細胞本體區的 NAD(P)H 自由比例；部位、訓練協定、時窗與讀數四樣全部不同（[[syn-contradictions]] 3.52、[[c-energy-metabolism-memory]]）。

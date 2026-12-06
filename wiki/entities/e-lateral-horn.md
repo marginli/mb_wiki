@@ -1,7 +1,7 @@
 ---
 title: 側角（lateral horn, LH）
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -38,6 +38,7 @@ confidence: medium
 
 | 來源 | 側角在該篇的角色 | 得到什麼 |
 |---|---|---|
+| [[s-charonitakis-2026-dishabituation-circuit]] | **本庫第一篇主張側角是「經驗依賴」的決策節點的來源**，也是其中唯一一篇把側角放在結論中心、卻一次都沒有操作過它的 | 主張側角是習慣化／去習慣化迴路的**倒數第二個決策節點**：習慣化時 α′β′ KC 經膽鹼性 MBON 16／17 把訊號送進側角、與嗅葉抑制性投射神經元的輸入匯合，壓住先天躲避；去習慣化時 αβ 與 γ KC 經 MBON 18（直接）與 MBON 8／9（經冠狀區）送進側角，解除那個壓抑。連結體支持是圖 13 的六條連結（MBON 17 → LHCENT8 → MBON 18 與 LHPV5e1；MBON 16／17 → mALB1 → LHPV10d1；MBON 18 → LHCENT6 → MBON 16），作者自評「although limited」。**全篇沒有任何側角的功能操作或活動量測**（原文：Although we did not directly interrogate the LH functionally） |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **本庫唯一一篇對側角下游做過完整重建的來源**（幼蟲）。追蹤一條天生吸引氣味通路（Or42a／Or42b → PN42a／PN42b）在側角的全部下游，共 **22 對側角神經元** | 22 對側角神經元與 24 型 MBON 的下游疊起來，得到 **62 型匯聚神經元**（三種形式相加：14 型是側角神經元本身收到 MBON 輸入、4 型是 MBON 本身收到側角神經元輸入、44 型是第三方細胞同時收兩邊）。功能驗證只做了兩型：KC 被阻斷時，MBON-m1 與 CN-33 對乙酸乙酯仍有顯著反應，作者據此認為側角送的是興奮 |
 | [[s-aso-2014-mb-architecture]] | 側角是 MBON 軸突末梢集中的五塊神經氈之一（另四塊是 CRE、SMP、SIP、SLP） | 34 顆 MBON 的末梢訊號有 **99%** 落在蕈狀體葉與那五塊；**DAN 的樹突有 90% 落在其中四塊，側角不在內**。四型 MBON（皆為乙醯膽鹼型）直接投射到側角；三類傳遞物質的 MBON 裡，**只有膽鹼性那一類在側角有訊號** |
 | [[s-aso-2014-mbon-valence]] | 同上的姊妹篇，把側角列為「匯聚區」之一（圖 15） | 長期嫌惡記憶的提取需要 V2 群五型膽鹼性 MBON **整群**的輸出，而這五型裡有四型直接投射到側角。※ 推論（該來源頁）：讀出長期記憶所需的 MBON 與先天價值所在的腦區在解剖上有交集 |
@@ -69,11 +70,13 @@ confidence: medium
 - **沒有任何一篇量過側角自己的氣味反應。** 不論成蟲或幼蟲，庫內都沒有「側角神經元對氣味反應如何」的功能資料；[[s-hige-2015-individualized-mbon-tuning]] 拿來當對照的那個量（成蟲側角輸出神經元反應的跨個體刻板程度）尤其空白。
 - **先天嫌惡通路的側角下游沒有人追。** [[s-eschbach-2021-learned-innate-valence-integration]] 只追了吸引那一條。
 - **「側角與蕈狀體衝突時誰贏」只有一處間接線索**（[[s-owald-2015-mbon-activity-behavior]] 的最高濃度那一檔），沒有一篇直接測過。
+- **2026-12-07 新增的開口：側角裡那六條「互相抑制」的連結沒有人量過。** [[s-charonitakis-2026-dishabituation-circuit]] 的圖 13 把習慣化側（MBON 16、17）與去習慣化側（MBON 18）畫成經由三顆 GABA 性中介神經元互相抑制，**而該圖既沒有突觸數、沒有閾值，也沒有說用的是哪一份連結體**。**這是本庫目前對側角內部迴路最具體的一張圖，同時也是證據最薄的一張。**
+- **但那張圖上有兩個名字本庫已經見過，而且出自完全不同的脈絡——這是一個可以接起來的接點。** `LHPV10d1` 在 [[s-yamada-2023-second-order-conditioning]] 裡是 [[e-smp108]]（二階制約的中繼神經元）**最大的下游**；`LHPV5e1` 在 [[s-aso-2023-upwind-neurons]] 裡是迎風神經元 UpWiN 的側角輸入之一。在 Charonitakis 2026 的圖 13 裡，這兩顆都是**去習慣化側 MBON 18 的靶標**。**三篇講的是同一塊側角裡的同兩顆細胞，卻沒有一篇引用另外兩篇**（本庫 2026-12-07 以 `grep -ril 'LHCENT\|LHPV5e1\|LHPV10d1\|mALB1' wiki/` 清點後逐頁核對）。另外 `LHCENT3`（見 [[c-prediction-error]]、[[e-smp108]]）與本篇的 `LHCENT6`／`LHCENT8` 同屬 LHCENT 這一群。**這不是矛盾，是一個沒有人並列過的交集**，列為空缺。
 
 ## 相關
 
 - 主題：[[t-innate-learned-integration]]（側角與蕈狀體的分工是該頁的主軸）、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]
 - 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-larval-chemotaxis]]
-- 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-larval-l1-connectome]]、[[e-hemibrain]]、[[e-mbon-alpha2sc]]
-- 來源：[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2023-upwind-neurons]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-caron-2013-random-convergence]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]
+- 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-larval-l1-connectome]]、[[e-hemibrain]]、[[e-mbon-alpha2sc]]、[[e-smp108]]（LHPV10d1 是它的最大下游，也是 Charonitakis 2026 圖 13 裡 MBON 18 的靶標）
+- 來源：[[s-charonitakis-2026-dishabituation-circuit]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2023-upwind-neurons]]、[[s-zimmerman-2026-larval-mb-laterality]]、[[s-caron-2013-random-convergence]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]
 - 待開頁面：[[c-convergence-neuron]]（2026-12-04 已開頁）、`c-innate-valence`、[[e-smp353-354]]（2026-12-04 已開頁）

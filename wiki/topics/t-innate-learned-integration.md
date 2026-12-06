@@ -1,7 +1,7 @@
 ---
 title: 先天與習得的價值在哪裡整合
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [topic, active, mb-memory-dynamics]
 confidence: low
 ---
@@ -148,6 +148,7 @@ confidence: low
 - **先天嫌惡的那一側缺資料。** Eschbach 2021 只追了吸引通路；Huang 2024 有討厭的氣味（OCT、BEN），但只在 DAN 上；Jovanoski 2023 用的先天嫌惡是電擊（不是氣味），而且只有行為。[[s-perisse-2016-feedforward-inhibition-toggle]] 的天真趨避用的確實是氣味（OCT、MCH），而且行為與下游成像都有，**但它整條鏈都在蕈狀體裡面**——側角那一側一個量測也沒有，所以它補的是「蕈狀體輸出改變先天行為」這一格，不是「兩條路在哪裡交會」。
 - **「活化改變天真趨避」這一類結論，庫內只有一篇排除了運動混淆。** Toshima 2026 在幼蟲身上做了（逐隻相關 ≈ 0、相同運動狀態配相反偏好）；Jovanoski 2023 自陳沒有量速度或活動量；Perisse 2016 的來源頁沒有這類量測的記載（本庫未逐項搜過該篇原文：`？待查`）。**成蟲版本的這個排除，庫內沒有來源做過。**
 - **DAN 這一層的兩個方向沒有被放在一起測。** Huang 2024 量先天價值進入 PPL1 的教學訊號，Jovanoski 2023 看獎賞 DAN 的活動流出去削弱先天迴避，兩者都沒有同時測另一個方向（見上一節末）。
+- **「側角是經驗依賴的決策節點」這個主張，提出它的那一篇一次也沒有操作過側角。** 2026-12-07 收錄的 [[s-charonitakis-2026-dishabituation-circuit]] 把側角放在整個模型的輸出端——習慣化與去習慣化的訊號都往那裡匯聚，行為由那裡決定——但它的全部操作都在蕈狀體裡（Kenyon 細胞、多巴胺神經元、APL、MBON），**側角那一端只有一張依連結體畫出來的假說圖，沒有任何功能實驗、也沒有任何量測**。這與本頁既有的三個位置形成同一種缺口：位置被指出來了，計算沒有被量到。附帶一個本庫接出來的交集：該篇圖 13 裡的兩個側角細胞 `LHPV5e1` 與 `LHPV10d1`，分別是 [[s-aso-2023-upwind-neurons]] 的 UpWiN 側角輸入與 [[s-yamada-2023-second-order-conditioning]] 的 SMP108 下游——**三篇把同兩型細胞安在三條不同的線上，而且互不引用**（見 [[e-lateral-horn]]）。
 - **側角送給下游的是興奮還是抑制，未知。** Eschbach 2021 的側角神經元傳遞物質未知，「側角給興奮」完全來自 KC 阻斷後細胞仍被氣味活化這一項功能證據。
 ## 相關
 
@@ -158,6 +159,7 @@ confidence: low
 - [[s-perisse-2016-feedforward-inhibition-toggle]] — 雙向操作一顆抑制性 MBON（MVP2）就改變未訓練果蠅的氣味趨避，證明蕈狀體的輸出平衡也在調節先天反應；但沒有任何側角或匯聚細胞的量測
 - [[s-aso-2023-upwind-neurons]] — UpWiN 同時收 MBON 與大量側角輸入（連結體），先天那一側沒有功能資料
 - [[s-toshima-2026-individual-dan-multifunction]] — 幼蟲、逐顆：只給光就改變爬行與光偏好（無須學習），並以逐隻相關與「運動相同／偏好相反」兩步排除爬行是偏好的成因；沒有側角量測
+- [[s-charonitakis-2026-dishabituation-circuit]] — 主張側角是**經驗依賴**的決策節點（本庫第一篇這樣說的來源），而整篇一次也沒有操作側角；兩個側角細胞與庫內另兩篇重疊卻互不引用
 - [[s-jovanoski-2023-reward-seeking-despite-punishment]] — 成蟲 PAM：人工活化獎賞 DAN 直接削弱先天的電擊迴避與蔗糖趨近（無須學習）；上游 1,996 顆神經元中味覺只佔極少數
 - 主題：[[t-mbon-to-action]]（MBON 下游怎麼變成動作）、[[t-mbon-dan-feedback]]（MBON-γ1pedc>α/β → PPL1-α3 的回饋）
 - 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-convergence-neuron]]

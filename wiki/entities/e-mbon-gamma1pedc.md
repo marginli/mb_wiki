@@ -1,7 +1,7 @@
 ---
 title: MBON-γ1pedc（MVP2）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -42,6 +42,7 @@ confidence: high
 | Felsenberg 2017 | MB112C（Methods、延伸圖 4a）；延伸圖 6i 寫 MB122C | 行為阻斷 |
 | Felsenberg 2018 | MB112C-GAL4 | 活體鈣成像、解剖 |
 | Huang 2024 | MB085C | TnT 阻斷（圖 4i）、CsChrimson 活化（圖 4k–m）；電壓成像用的品系在延伸表 1，未印出（？待查） |
+| [[s-charonitakis-2026-dishabituation-circuit]] | `MB112C`（方法節的 BDSC 編號印成「BDSC#6MBON 11」，⚠️ 排版錯誤） | 行為：沉默與光活化 |
 
 ⚠️ Felsenberg 2017 的品系名前後不一（MB112C vs MB122C，單篇自身不一致）。細胞數：Felsenberg 2018 的電顯追蹤分出左右腦各一顆（MVP2(L)、MVP2(R)）。
 
@@ -65,6 +66,7 @@ confidence: high
 | [[s-ullah-2025-contradictory-memory]] | MB112C 驅動 shi^ts^，只在測驗時（31 °C）阻斷 | 24 小時 **R + P**（先糖後電的牴觸訓練）記憶的提取受損（n ＝ 6 與 6，P ＝ 0.004）；同一篇的 P + R 記憶改由 MBON-β′2（MB011B）與 MBON-β′1（MB057B）負責（圖 3D）。⚠️ 這一格只有「只帶 UAS」一個對照，**沒有只帶 GAL4 的對照**，而同篇圖 3A–C、3E–G 都有兩個對照 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | `MB112C` 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（`24E06-LexA;LexAop-dTRPA1`，n ＝ 50） | **庫內第一筆以行為必要性否證連結體下游預測的紀錄**（2026-12-04 以 `grep -rn '解剖上.*功能\|接得到.*用不到' wiki/` 清點；前例 [[s-perisse-2016-feedforward-inhibition-toggle]] 否證的是「解剖上鄰接」與「功能上有連線」，讀數是離體鈣訊號而不是行為）：阻斷它完全沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`），而該篇的電顯資料把它列為 VPM3 的下游。同圖的 `MB078C`（正文稱 MBON10／β′1，n ＝ 32）同樣無效，而 `MB011B` 與 `MB298B` 有效。**讀數是睡眠，不是記憶** |
 | [[s-barnstedt-2016-kc-cholinergic]] | MB112C 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼到它的樹突（圖 3F） | 有反應，但三個腦的幅度差很大（約 55%、40%、不到 5% ΔF/F₀，※ 從圖判讀）。本篇對這張圖沒有任何定量或統計 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | **以「MBON 11」的名字出現。** `MB112C` 驅動 shibire^ts1^ 沉默或 ChR2-XXL 活化，讀數是 T 迷宮對 OCT 的躲避分數 | **沉默它廢掉 4 分鐘氣味暴露造成的習慣化**（67 對 71.5，n ＝ 16），而電擊造成的習慣化不受影響；**活化天真果蠅降低躲避**。這是庫內第一次把它接到非聯結式學習上——此前它在庫內的角色全是聯結式記憶（嫌惡記憶的門、消退、前饋抑制的開關）。該篇的機制推測是「MBON 11 抑制 APL」，依據是 Li 2020 的連結體而非該篇的量測 |
 
 > [[s-aso-2016-dan-cell-type-rules]] 只在圖 5B 示意圖畫出它的 GABA 前饋連結，用來解釋同時活化兩型 DAN 時的結果，沒有操作或量它，所以不列入表。
 

@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-07] ingest | Charonitakis et al. 2026（每日自動收錄第 2 篇）
+
+- 起因：排程的「步驟三：收錄一篇」。`tools/scan.py --todo` 列出兩篇待處理，依 Version of Record 日期較新（2026-12-04）＋ 登記簿列序取 `2026-Multi-nodal regulation of olfactory dishabituation in Drosophila.pdf`。
+- 新頁 [[s-charonitakis-2026-dishabituation-circuit]]：19,000 餘字，九段骨架齊全；14 張圖全部四件套（圖＋出處行＋原圖說＋中譯＋解讀），抽出 `assets/charonitakis2026-fig1.jpg` … `-fig14.jpg`。
+- 本庫稽核登記十項論文自身不一致（圖 4N 的 abolished 與圖上星號、圖 7B 的圖說與圖、圖 10C 討論節與結果節方向相反、圖 12 的標記、電擊 1 s／1.25 s、酵母味 3 s／5 s、討論節把 MBON 16／17 錯位一格、圖 14 圖說 iLN 出現兩次、圖 8I 紅標方向、圖 2 圖說 n 的錯位），另加一項：論文總結句「除 α2α′2 與 α3 之外都足夠」漏掉圖 9C、9G 兩組陰性。
+- `numbers.md`：新增本篇一整節（作業參數、14 張圖的 PI 判讀值、圖 8I 的十二組突觸數、統計缺口）。
+- 門檻回查新開兩頁：[[e-mb027b]]（四篇使用；與 [[s-pribbenow-2022-postsynaptic-plasticity]] 共用同一條品系、同一格 α′3）與 [[e-mb110c]]（兩篇使用）。
+- 更新既有頁 35 個（27 個實體頁、5 個概念頁、3 條主題線；另有兩個綜述頁與 Pribbenow 2022 的來源頁見下列各條，合計 38 個 wiki 頁）：[[c-nonassociative-learning]]（陷阱 7 改寫＋新增陷阱 8）、[[e-apl-neuron]]、[[e-lateral-horn]]、[[e-mbon-alpha2sc]]、[[e-mbon-v2-cluster]]、[[e-mb112c]]、[[e-mbon-gamma1pedc]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-pam-cluster]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha3]]、[[e-mb504b]]、[[e-mb058b]]、[[e-shibire-ts]]、[[e-chr2-xxl]]、[[e-t-maze]]、[[e-gal80ts]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-vt30604-gal4]]、[[e-canton-s]]、[[e-tbh]]、[[e-ellipsoid-body]]、[[e-split-gal4]]、[[c-performance-index]]、[[c-valence-coding]]、[[c-acquisition-vs-retrieval]]、[[c-feedforward-inhibition]]，以及三條主題線 [[t-mbon-to-action]]、[[t-innate-learned-integration]]、[[t-mbon-dan-feedback]]。
+- `index.md`：新增第七個研究問題群 H2「習慣化與去習慣化：沒有獎賞也沒有懲罰的那一種學習」（tag `habituation`，依開頁門檻不開 `t-` 頁）；文末來源總表加一列。
+- [[syn-contradictions]]：新增空缺 3.66（側角三篇共用同兩型細胞卻互不引用）與 3.67（習慣化與聯結式學習共用同一格同一條品系）。
+- [[syn-changelog]]：規模表補兩列（2026-12-07 兩篇，203 → 206 頁）、「現在的狀態」加一段、更正清單新增 23 條（甲 39–40、乙 73、丙 62–64、戊 253–260、庚 75–79、辛 61–62、壬 79–80），七個類別標題的計數同步更新。
+- 驗收輪 2 輪（前半、後半各一個新讀者），共提出 33 項，逐條回查原文後採納 23 項、退回 2 項、其餘為補強。冷讀未做（依每日排程規則）。
+- `intake.md`：第 110 列改「已收錄」，備註寫明冷讀與驗收輪。
+- 收工對帳：`tools/scan.py` 異常 0（疑似重複 2 組皆已判定）、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0；`tools/build_site.py` 完整重建（新增 14 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-07] ingest | Cervantes-Sandoval et al. 2017（每日自動收錄第 1 篇）
 
 - 起因：`intake.md` 唯一的「處理中」是標「被擋」的 Haynes 2015，依規則跳過；改依 `STATE.md` 點名的下一篇（本篇）。開工對帳：`scan.py` 異常 0（疑似重複 2 組皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0。

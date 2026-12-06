@@ -1,7 +1,7 @@
 ---
 title: MBON-α2sc（α2sc 輸出神經元）
 created: 2026-11-13
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -24,7 +24,7 @@ confidence: medium
 
 ## 是什麼
 
-**MBON-α2sc 是蕈狀體輸出神經元（[[e-mbon]]）的一型，樹突在 α 葉的 α2 區室。** 字尾 sc 的意思由 Aso 2014a 交代：三型 α/β KC 的軸突在葉裡同心排列成後層（p）、表層（s）、核心層（c），sc＝表層（surface）加核心層（core），表示它的樹突只取 α2 格裡表層與核心層 KC 的輸入；同一格的後層由另一型 MBON-α2p3p 取用（圖 12D、16F、16H）。同樣依 Aso 2014a：每半腦 1 顆、乙醯膽鹼性（推定），軸突雙側投射到 SIP、SLP 與背側側角（圖 16F）；舊名 MB-V2α（表 1，作者註明是「最可能的對應」），屬 V2 群。同一格送來多巴胺的是傳遞懲罰的 [[e-ppl1-alpha2alpha2]]。在本庫它出現在五篇：Aso 2014a 給它命名與形態；Aso 2014b 以 V2 群整群操作它；Hige 2015 用它示範「不同區室的誘發門檻不同」；Felsenberg 2017 把它算在消退所需的 V2 群裡；Huang 2024 量它的放電，並放進九神經元模型當 α2 模組的輸出。區室見 [[c-mb-compartment]]。
+**MBON-α2sc 是蕈狀體輸出神經元（[[e-mbon]]）的一型，樹突在 α 葉的 α2 區室。** 字尾 sc 的意思由 Aso 2014a 交代：三型 α/β KC 的軸突在葉裡同心排列成後層（p）、表層（s）、核心層（c），sc＝表層（surface）加核心層（core），表示它的樹突只取 α2 格裡表層與核心層 KC 的輸入；同一格的後層由另一型 MBON-α2p3p 取用（圖 12D、16F、16H）。同樣依 Aso 2014a：每半腦 1 顆、乙醯膽鹼性（推定），軸突雙側投射到 SIP、SLP 與背側側角（圖 16F）；舊名 MB-V2α（表 1，作者註明是「最可能的對應」），屬 V2 群。同一格送來多巴胺的是傳遞懲罰的 [[e-ppl1-alpha2alpha2]]。**在本庫共有十篇來源用到它**（逐篇見下面的「庫內誰用了它」一節，該表有十列）：Aso 2014a 給它命名與形態；Aso 2014b 以 V2 群整群操作它；兩篇 Hige 2015 分別用它示範「不同區室的誘發門檻不同」與「它是個體差異最大的一型」；Felsenberg 2017 把它算在消退所需的 V2 群裡；Takemura 2017 重建它在 α 葉的輸入；Barnstedt 2016 量它對乙醯膽鹼的反應；Huang 2024 量它的放電並放進九神經元模型；Matsuno 2026 量它在老化後的氣味辨別；[[s-charonitakis-2026-dishabituation-circuit]] 以 **MBON 18** 的名字活化它，是庫內第一次把它接到非聯結式學習上。**要注意最後這一篇用的是編號而不是區室名**——依 Aso 2014a 表 1，MBON-18 ＝ MBON-α2sc（對照表見 [[e-mbon-v2-cluster]]）。區室見 [[c-mb-compartment]]。
 
 ## 版本與規模（標記它的品系）
 
@@ -52,12 +52,15 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | **本篇的主角。** GCaMP5（MB080C 驅動）在樹突成像 ＋ 全細胞記錄 ＋ 與 α/β KC（c739）的雙電極配對記錄；10 個氣味 | **17 型 MBON 裡個體差異最大的一型**（跨蠅相關約 0.37，最刻板的萼部神經元是 0.97）。而**同一隻果蠅左右兩顆的反應幾乎相同**（同一隻約 0.80 對不同隻約 0.21，n ＝ 8、p < 10⁻⁴），所以差異不是上游隨機接線造成的。**與 α/β KC 的功能連結機率 < 30%**（24 對中 7 對興奮、5 對單突觸、1 對抑制），遠低於樹突形態暗示的「全連」——**而 [[s-takemura-2017-alpha-lobe-connectome]] 顯示解剖上它在主分枝區收全部 871 顆 KC 的突觸，所以測不到的那 16 對是「有突觸但測不到」，見 [[syn-contradictions]] 3.30**。個體差異在 `rut2080` 突變體中消失，而且方向是**跨蠅相關上升**（0.15 → 0.60），不是組內崩掉 |
 | [[s-barnstedt-2016-kc-cholinergic]] | MB549C 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼（圖 3D） | 有反應。**但 MB549C 同時標到 MBON-α′3ap**，所以這一格的訊號不能單獨歸給 α2sc；本篇沒有做分離的對照 |
 
+| [[s-charonitakis-2026-dishabituation-circuit]] | **以「MBON 18」的名字出現。** `MB050B` 驅動 ChR2-XXL，藍光活化；分別在對 OCT 習慣化的果蠅（圖 10B）與完全沒聞過 OCT 的天真果蠅（圖 10C）身上 | **習慣化後活化，以光強度依賴的方式部分恢復躲避**（約 42† → 53\* → 63.5\*，n ＝ 14；三格中有兩格同時帶星號與匕首，即比習慣化組高、也還沒回到天真水準）。**天真果蠅活化不影響躲避**（n ＝ 14）。該篇把它定位成「α2 的輸出直接送到側角」這條去習慣化路線的關鍵節點，並明說最低強度無效可能是因為 `MB050B` 也輕微標到 MBON-α′1、兩者互相抵消。⚠️ 該篇討論節另有一句「activation of MBON 18 in naïve flies results in strong OCT avoidance (Figure 10C)」，與圖、圖說、結果節相反（單篇自身不一致，不需裁決；本庫依圖） |
+
 數值見各來源頁與 [[numbers]]。
 
 ## 已知的問題
 
 - **Hige 2015 的「門檻較高」有活化強度的混淆。** α2 用 MB099C（多型 DAN，幾型兩篇說法不同，見 [[syn-contradictions]] 1.4），γ1pedc 用 MB320C（一顆）；兩種協定也同時改了氣味時長與光脈衝數。量到的是誘發門檻不同，不是規則形式不同。
-- **Aso 2014b 也只有整群的證據。** 「V2 群推動靠近」「V2 群負責長期記憶的讀出」都來自 MB052B 一條同時標五型的品系；本庫沒有任何來源只活化或只阻斷它一型。
+- **Aso 2014b 也只有整群的證據。** 「V2 群推動靠近」「V2 群負責長期記憶的讀出」都來自 MB052B 一條同時標五型的品系；**到 2026-12-07，本庫仍然沒有任何來源只活化或只阻斷它一型**——最接近的是 `MB050B`（它 ＋ MBON-α′1 兩型）。
+- **`MB050B` 在庫內出現兩次，兩次都是陽性，而兩次都帶著同一個但書。** 第一次是 [[s-aso-2014-mbon-valence]] 的 2 小時氣味—糖記憶（顯著），原作者把它列為「未解決」，理由是標得更廣的 `MB052B` 在同一作業中不顯著；第二次是 [[s-charonitakis-2026-dishabituation-circuit]] 的去習慣化（顯著），作者自己指出 `MB050B` 輕微標到的 MBON-α′1 可能抵消效果。**兩篇對 `MB050B` 標到哪兩型的描述完全相同**（α2sc ＋ α′1），所以這是同一條工具的兩筆陽性，不是兩種工具。※ 推論：這使「α2sc 單型就足夠」的可能性上升，**但兩篇的作業、讀數與時間尺度都不同，而且都沒有做只去掉 α′1 的對照**，所以本庫不把它當成單型證據。
 - **Felsenberg 2017 的操作是整群的。** 阻斷用的五型與活化用的三型不完全相同，「V2 中哪幾型影響 PPL1」無法從該篇確定。
 - **Huang 2024 關於它的結論多半來自模型。** 它的實測只有自發放電與氣味反應；「可塑性依先天價值決定正負」「沒有回饋就沒有可塑性」都是擬合後模型的輸出，原文承認 α2 的結果與前人報告不一致。圖 1a 畫了它回到 DAN 的回饋線，不等於模型裡這條線有作用。
 - **三篇的讀數不同。** Hige 是電極量的放電數，Huang 是電壓成像偵測的放電（MBON 偵測錯誤率最高每秒 1.7 次，對自發只有約 11 次的它不可忽略），Felsenberg 是鈣成像；數值不能並排。
@@ -70,5 +73,5 @@ confidence: medium
 - 品系與工具：[[e-split-gal4]]、[[e-mb099c]]、[[e-cschrimson]]、[[e-shibire-ts]]
 - 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-extinction]]、[[c-whole-cell-patch-clamp]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-mbon-to-action]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-charonitakis-2026-dishabituation-circuit]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-hige-2015-individualized-mbon-tuning]]
 - 待開頁面：`e-mbon-alpha-prime-3`、`e-mbon-alpha2p3p`（[[e-mbon-v2-cluster]]（2026-12-04 已開頁） 已於 2026-12-04 開頁）

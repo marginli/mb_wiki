@@ -1,7 +1,7 @@
 ---
 title: V2 群 MBON（V2 cluster MBONs）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -71,6 +71,7 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | MB549C／MB050B 等驅動 GCaMP5，量各型 MBON 的氣味調諧 | **MBON-α2sc 的跨蠅相關約 0.37，是全 17 格中最低的一格**（※ 從圖 3a 判讀的中位數；最高的萼部神經元約 0.97）。也就是這一群裡至少有一型是庫內「個體化」程度最高的 MBON。本型也是只有三列掉到 0 上下的其中一列 |
 | [[s-bennett-2021-rpe-model]] | 不操作。模型論文在補充討論裡引 [[s-felsenberg-2017-re-evaluation]] 圖 3，當成「PPL1 群內部不均質」的證據之一 | 論點是：光遺傳活化 V2 MBON 會分別**抑制或興奮** PPL1 群裡不同的 DAN，所以用 TH-GAL4 這類寬品系找「訓練後 DAN 反應改變」時，不同方向的變化會互相抵銷（見 [[e-th-gal4]]）|
 | [[s-gkanias-2022-incentive-circuit]] | 不做實驗。附錄 2 表 1 把 MB050B 當作「V2 群／MBON-α′1」的對照品系 | 該表把 MBON-α′1 放在模型的**長期型迴避 MBON（m_av）**。⚠️ 該表寫 MBON-α′1 為 **3 顆**，[[s-aso-2014-mb-architecture]] 表 1 寫 **2 顆**；該表註明資料取自 McCurdy 2021 與 Aso 2014a，所以是不同普查來源的差別，依本庫規則**不列為矛盾**，引用顆數時要寫出處 |
+| [[s-charonitakis-2026-dishabituation-circuit]] | **以 MBON 編號稱呼群內三型**：`MB027B` 沉默或活化 MBON 16、17（α′3ap、α′3m），`MB050B` 活化 MBON 18（α2sc）；另以 `MB543B`（含 MBON 15 ＝ α′1）複製 | **群內兩側互相對立**：16／17 是習慣化所需（沉默廢掉習慣化、活化天真果蠅壓低躲避），18 則促進去習慣化（活化恢復躲避）。**這是庫內第一次把 V2 群內部拆成功能相反的兩組**，而且用的是行為而非群層級的操作。但兩條品系都標兩型，沒有一型被單獨操作 |
 
 數值見 [[numbers]]。
 

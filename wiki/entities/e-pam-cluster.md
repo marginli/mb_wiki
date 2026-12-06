@@ -1,7 +1,7 @@
 ---
 title: PAM 群多巴胺神經元
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -40,6 +40,7 @@ confidence: medium
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | `R15A04-GAL4`（「LTM-PAM」，末梢在 β2、α1、β′1、γ5 與柄）對 `R48B04-GAL4`（「STM-PAM」，β′2、β1、γ1–5），**兩者只在 γ5 重疊** | 把 PAM 依記憶階段切成兩半（沿用 Yamagata 2015） | 活化 LTM-PAM 傷 24 小時記憶 |
 | [[s-li-2020-mb-connectome]] | 電顯重建 | 解剖基準 | 151 顆、15 型、34 個亞型；**KC→PAM 的突觸數很大** |
 | [[s-yamagata-2026-nachr-dan-odor-choice]] | `R58E02-GAL4`（行為）、`R15A04-GAL4`（影像） | **訊號的接收端**，不只是發送端 | PAM 需要 **Dα1** 才有正常的氣味誘發末梢活性；三個區室分工不同——**α1 對氣味與糖都有反應、β′1 偏氣味、γ5 偏糖** |
+| [[s-charonitakis-2026-dishabituation-circuit]] | `0273-Gal4`（Burke 2012，依該篇表現於全群 130 顆） | **同模態（酵母味）去習慣化的必要與充分節點** | 沉默 PAM 只擋掉酵母味的去習慣化、不擋電擊的（圖 5D）；活化 PAM 足以取代酵母味恢復躲避，**但只有最高強度 17 Klx 有效**（n ＝ 10，全篇最小）。把習慣化刺激換成酵母味、去習慣化刺激換成 OCT 之後 PAM 仍不受影響，所以它跟的是**價性**（獎賞）而不是模態（圖 6） |
 
 ## 已知的問題
 
