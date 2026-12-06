@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-07] ingest | Hsu et al. 2026（每日自動收錄第 3 篇）
+
+- 起因：排程的「步驟三：收錄一篇」。開工對帳 `scan.py` 異常 0；`--todo` 只剩兩筆，其中 Haynes 2015 標「處理中／被擋」依規則跳過，故取 `2026-Lead impairs long-term memory by disrupting mitochondrial redox homeostasis in Drosophila.pdf`（亦即 `STATE.md` 點名的最後一篇）。
+- 新開來源頁 [[s-hsu-2026-lead-ltm]]（PNAS 123(45):e2612578123，**CC BY-NC-ND 4.0**，六張圖全部整張原樣重製、逐圖標出處與授權）。**本庫第一篇以環境毒物為自變項的來源**，也是**第一篇由江安世實驗室自己發表的來源**（全庫 `grep Chiang` 確認：既有來源裡他只以審查人、致謝與 2011 年品系出處出現）。
+- **補充資料是本次最關鍵的取得**：Europe PMC 的 `supplementaryFiles` 端點回傳**串流式 ZIP**（無中央目錄，`unzip` 直接失敗），改以逐個 local file header ＋ `zlib.decompressobj(-15)` 自行解出 13 頁 SI Appendix。**本頁最重的一條稽核就只存在於那份 SI 裡**（DAL 的感測器動態範圍 1.7 對 Cha 的 6.0，正文從未提及）。
+- `numbers.md`：新增本篇一整節（書目、作業參數、六張圖的判讀值與 n、補充圖 S1–S6 的值、統計缺口）。
+- 單篇自身不一致登記 **7 項**（PI 公式符號方向、圖 1D 與正文、圖 4A 的 DTT 無標記、S4B 比值對百分比、圖 1D `**` 與 S1B `*`、圖 5 的 Vehicle／untreated／vehicle 三種叫法、SI 的光轉換波長 543 nm 與正文 UV-LED）；另一項「五格都把感測器組件順序寫反」視為排版層次不計入。**沒有新的跨來源矛盾**；新增空缺 3.68（DAL 從未被內部操作）與 3.69（庫內沒有任何一篇把粒線體 H₂O₂ 量測與訓練放在一起）。
+- 門檻回查新開三頁：[[e-dal-neuron]]（三篇使用）、[[e-g0431-gal4]]（兩篇使用）、[[e-cycloheximide]]（四篇使用，**四篇濃度都是 35 mM 而溶媒與餵食窗各不相同**）。
+- 更新既有頁：[[c-memory-consolidation]]、[[c-arm-asm]]、[[c-spaced-training]]、[[c-performance-index]]、[[c-energy-metabolism-memory]]、[[e-canton-s]]、[[e-t-maze]]、[[e-ricin-cs]]、[[s-ullah-2025-contradictory-memory]]、[[syn-contradictions]]、[[syn-changelog]]、`index.md`、`numbers.md`、`intake.md`。
+- **收錄中自查抓到三處「表格長大了敘述留在原地」**（[[c-performance-index]] 寫 35 列而實為 36 列、[[c-spaced-training]] 寫七篇而表有八列、[[syn-contradictions]] 第三節標題寫「63 條；編號到 3.65」而實際編號到 3.67），全部重數後更正（庚 80–82）；另兩處是把手上已有的補充圖標成 `？待查`（辛 63），以及在寫 `STATE.md` 的待開頁面清單時憑印象把 `e-kaede` 註為「已有兩篇使用」而實際只有本篇（壬 81，`grep -ril kaede wiki/sources/` 只命中一個檔）。
+- **驗收輪 1 輪（一個從沒看過本頁的新讀者，對照正文 PDF、13 頁 SI 與六張圖）提出 19 項，逐條回查原文後全部採納、沒有退回。** 最重的兩條：(1) 「圖 4A 的 DTT 與 PBS 柱高幾乎相同」實測是 0.78 對 1.02（低約 24%），**批評的方向寫反了**，而反證就在同一頁的 §3.6（甲 41）；(2) 頁面自稱「最核心」的限制（全篇沒有在 DAL 內部做過任何操作）**根本沒有進限制清單**，交叉引用還指到別條（庚 83）。另補上整組漏在頁外的補充圖 S1（丑 9）。合計登記本庫更正 11 條（甲 41、丁 76–77、戊 261、庚 83–87、辛 64、丑 9）。**冷讀未做**（依每日自動流程）。
+- **驗收輪同時確認了對的部分**：S5／S6 未被正文引用、正文從未提及 DR ＝ 1.7、電擊下數與脈衝長度未交代、未交代果蠅性別、無盲測與隨機分派、圖 4A 圖說漏掉 PBS 組、圖 5 未檢定「鉛＋EGCG vs 溶媒」——六句否定句各自重搜一次，全部成立。PMC13752334 的免費全文連結已實際開過（HTTP 200，標題與 DOI 相符）。
+- `intake.md`：第 111 列改「已收錄」，並更正該列原登記的「線上 2026-11-10」（PDF 印的是 Published November 4, 2026）。
+- 收工對帳：`tools/scan.py` 異常 0（疑似重複 2 組皆已判定）、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0；`tools/build_site.py` 完整重建（新增 6 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-07] ingest | Charonitakis et al. 2026（每日自動收錄第 2 篇）
 
 - 起因：排程的「步驟三：收錄一篇」。`tools/scan.py --todo` 列出兩篇待處理，依 Version of Record 日期較新（2026-12-04）＋ 登記簿列序取 `2026-Multi-nodal regulation of olfactory dishabituation in Drosophila.pdf`。

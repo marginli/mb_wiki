@@ -54,4 +54,5 @@ confidence: medium
 - 細胞與品系：[[e-kenyon-cell]]、[[e-mbon-alpha3]]
 - 概念：[[c-memory-consolidation]]（需要蛋白質合成的 LTM 怎麼判定）、[[c-arm-asm]]、[[c-acquisition-vs-retrieval]]
 - 來源：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]
-- 待開頁面：`e-cycloheximide`（CHX／CXM，**庫內三篇實際餵食且濃度都是 35 mM**：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-ullah-2025-contradictory-memory]]；已遠超開頁門檻）、[[e-vt49246-gal4]]（KCαβ 驅動品系）、`e-mb082c`
+- 工具（已開頁）：[[e-cycloheximide]]（CHX／CXM，**庫內四篇實際餵食且濃度都是 35 mM**：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-ullah-2025-contradictory-memory]]、[[s-hsu-2026-lead-ltm]]；2026-12-07 開頁，本句原寫「三篇」）、[[e-vt49246-gal4]]（KCαβ 驅動品系）
+- 待開頁面：`e-mb082c`

@@ -8,7 +8,7 @@ confidence: medium
 
 # 間隔與集中訓練（spaced and massed training）
 
-**同樣的訓練（或同樣的再暴露）做好幾次時，每次之間插入較長的休息叫間隔（spaced），幾乎連著做叫集中（massed）。** 本庫七篇用到它：三篇直接問「重複的方式會不會改變記憶的結果」（重複訓練能不能讓記憶撐到四天、重複再暴露能不能讓記憶消退、訓練回合內的間隔長短如何影響長期區室的改變），三篇把間隔訓練當成製造長期記憶的標準協定，或拿它檢驗一氧化氮對長期記憶的作用，第七篇（[[s-frances-2026-sugar-sensor-ltm]]）問的是**間隔訓練在腦中留下什麼生理痕跡**，並試著用別的手段取代它。
+**同樣的訓練（或同樣的再暴露）做好幾次時，每次之間插入較長的休息叫間隔（spaced），幾乎連著做叫集中（massed）。** **本庫九篇用到它**（下表九列，2026-12-07 重數；本句原寫「七篇」，而表在 Matsuno 2026 與 Hsu 2026 兩列加入後已長到九列——表格長大了敘述沒跟著改，見 [[syn-changelog]] 庚類）。三篇直接問「重複的方式會不會改變記憶的結果」（重複訓練能不能讓記憶撐到四天、重複再暴露能不能讓記憶消退、訓練回合內的間隔長短如何影響長期區室的改變）；三篇把間隔訓練當成製造長期記憶的標準協定，或拿它檢驗一氧化氮對長期記憶的作用；[[s-frances-2026-sugar-sensor-ltm]] 問的是**間隔訓練在腦中留下什麼生理痕跡**，並試著用別的手段取代它；[[s-matsuno-2026-age-related-memory-generalization]] 用它比較老果蠅的類化；[[s-hsu-2026-lead-ltm]] 則把「間隔 vs 集中」當成**毒理學的解離工具**——問環境鉛暴露是不是只打掉需要蛋白質合成的那一半。
 
 **本頁用語**（每頁可單獨查閱，故重複列出）：
 
@@ -33,6 +33,7 @@ confidence: medium
 - Kaldun 2025：嫌惡 24 小時記憶用六循環、循環之間隔 15 分鐘；獎賞 24 小時記憶只用一次訓練。
 - Huang 2024：固定 6 個訓練回合，只改回合內 CS+ 到 CS− 的間隔（ISI 60、360、900 s），量 5 分鐘與 24 小時後 MBON-α3 的放電偏差。
 - Francés 2026：5 次間隔（ITI 15 分鐘）、5 次集中、單次三種協定，電擊 60 V、12 下 × 5 s；另設 **2 次間隔**這個「不夠用」的協定，當成檢驗「能不能繞過間隔效應」的測試台。
+- Hsu 2026：10 次間隔（ITI 15 分鐘，記為 10xS）對 10 次集中（記為 10xM），電擊 65 V、每個 CS+ 持續 60 s（**下數與脈衝長度原文未交代**）；24 小時後測記憶。
 
 ## 庫內的用法
 
@@ -46,6 +47,7 @@ confidence: medium
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 嫌惡 24 小時記憶：六循環，每循環 60 s 氣味＋12 下 90 V × 1.5 s，循環之間隔 15 分鐘（引 Tully et al. 1994），Y 迷宮；獎賞 24 小時記憶只用一次訓練（引 Krashes & Waddell 2008）；0 與 2 小時用 T 迷宮、100 V、單循環 | α/β 與 α′/β′ 葉剔除 Dop1R2 損害 24 小時嫌惡與獎賞記憶，γ 葉不需要。「LTM」只以時間點定義，未做蛋白質合成抑制或冷休克檢驗 |
 | [[s-frances-2026-sugar-sensor-ltm]] | 5 次間隔（ITI 15 min，全程約 1 h 30 min）對 5 次集中（約 20 min）對單次（約 4 min），電擊 60 V、12 下；另做 **2 次間隔**訓練，搭配把糖感測器上的 Tk 受體敲低或阻斷其上游 | **第一次給出間隔訓練的生理後果**：訓練後 1 h 內 dFB 神經元的自發鈣振幅由約 60% 降到約 35%，腦內果糖感測器因此恢復反應（集中訓練做不到），效期不到 6 小時。**也第一次顯示間隔可以部分被取代**：去抑制之後 2 次間隔訓練就產生 24 小時記憶（約 31，對照約 10–12） |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 10 輪間隔（ITI 15 分鐘）對 10 輪集中（不休息）的電擊訓練，比較老果蠅的類化與 PPL1 的 phospho-S6 | **間隔訓練才造成老化相關的類化**：集中訓練產生的 ARM 不出現類化（S2B 圖，本庫只有圖說）；間隔訓練增加老年果蠅 TH 陽性細胞的 phospho-S6 數目，集中訓練不會（S3 圖，同上）。**所以間隔訓練在老果蠅身上有一個代價，而這個代價是集中訓練沒有的**——庫內其他來源一律把間隔訓練寫成「換得更持久的記憶」，沒有一篇報告過它的副作用 |
+| [[s-hsu-2026-lead-ltm]] | **10xS：十循環，循環間隔 15 分鐘；10xM：十循環連續做完。** 單次循環為 CS+ 配 65 V 電擊 60 s → 氣流 45 s → CS− 60 s（電擊下數與脈衝長度原文未交代）。兩種協定當成「依賴／不依賴蛋白質合成」的解離工具，用來檢驗環境鉛暴露的選擇性 | **鉛（100 µM 終生暴露）只打掉 10xS 那一側**：約 27.9 → 約 10.0（\*\*\*\*，n ＝ 20）；10xM 由約 11.5 → 約 9.4（ns，n ＝ 8）；立即學習不變（約 68.5 對 71.5，ns）。**本表唯一一篇把這兩種協定當成毒理學解離工具的來源。** ⚠️ 兩種協定的對照組基線差很多（27.9 對 11.5），見 [[c-arm-asm]] 問題 5 |
 
 > 數值見 [[numbers]]。
 
@@ -87,4 +89,4 @@ confidence: medium
 - 概念：[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-performance-index]]
 - 實體：[[e-mb099c]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-olfactory-arena]]、[[e-t-maze]]
 - 主題：[[t-memory-updating]]
-- 來源：[[s-frances-2026-sugar-sensor-ltm]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源（九篇，與「庫內的用法」表同數）：[[s-hsu-2026-lead-ltm]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2018-memory-extinction]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-matsuno-2026-age-related-memory-generalization]]
