@@ -1,7 +1,7 @@
 ---
 title: Kir2.1 內向整流鉀通道（Kir2.1）
 created: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -31,6 +31,7 @@ Kir2.1（inward-rectifier potassium channel 2.1）是哺乳類的鉀通道，在
 |---|---|---|---|
 | Ofstad 2011 | w<sup>+</sup>;tubP-GAL80<sup>ts</sup>;UAS-Kir2.1，**已回交進 DL 野生型背景 10 代**以控制遺傳背景；對照為 w<sup>1118</sup>;attP2 與同一效應品系的子代 | 18 °C 養育 → 2 日齡成蠅移 30 °C 共 **40 小時** → 測試前回 18 °C 2 小時 | 七條 Janelia GAL4（蕈狀體 R9A11、R10B08、R67B04，橢球體 R15B07、R28D01、R38H02，對照 attP2），另加 [[e-ok107-gal4]] |
 | Eschbach 2021（幼蟲） | UAS-Kir2.1，與空白品系（empty line）對照；該頁稱為「慢性抑制」 | **從發育起連續**，沒有時間開關 | KC（GMR14H06-GAL4）、MBON-m1（SS02163）、CN-33（SS02108） |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `R82C10-LexA/lexAop-syt::GCaMP6s; R13F02-gal4/uas-kir2.1, tub-gal80ts`；**對照是去掉 `uas-kir2.1` 的同一組合**（`R82C10-LexA/lexAop-syt::GCaMP6s; R13F02-gal4/tub-gal80ts`），同樣經歷升溫 | 18 °C 養育 → 羽化後 **1–2 日**齡移 30 °C 共 **16 小時**（引 Cervantes-Sandoval et al. 2013）→ 回室溫，**3 小時內**成像。**是庫內最短的誘發期**。⚠️ 起點該論文自己對不上：正文 "at eclosion"、圖說 "1–2 day old adults"，本表採圖說（單篇自身不一致） | KC（[[e-r13f02]]）；讀數在 [[e-ppl1-alpha2alpha2]] 的軸突末梢 |
 
 數值見 [[numbers]]。
 
@@ -41,12 +42,15 @@ Kir2.1（inward-rectifier potassium channel 2.1）是哺乳類的鉀通道，在
 | [[s-ofstad-2011-visual-place-learning]] | 蕈狀體內在神經元（三條 GAL4 ＋ OK107）或橢球體（[[e-ellipsoid-body]]）環狀神經元（三條 GAL4） | **雙向的雙重分離。** 兩條標到 R1 的橢球體品系靜音後，探測學習指數中位數由 0.485／0.46 掉到 0.065／0.05（降 87%／89%，※ 從圖 4g 判讀），而嗅覺學習完好；三條蕈狀體品系的位置學習不受影響，但嗅覺學習指數由約 0.17 掉到約 0（三者皆 P < 0.05，圖 4m）。走路速度、熱躲避、視動反應、綁飛圖樣辨別四項對照在七組之間都無差異 |
 | [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲**：KC、MBON-m1、CN-33 | 關掉 KC：光活化 Or42b 時「開燈少轉彎」照舊、「熄燈多轉彎」消失（圖 3g），作者據此把 ON 反應歸給側角通路、OFF 反應歸給蕈狀體。關掉 MBON-m1：氣味梯度中的轉彎頻率上升，與急性光抑制同向（圖 5c）。關掉 CN-33：依朝向調節轉彎率的能力消失、靠近吸引氣味顯著受損（圖 6f，Nexp ＝ 8、146 隻） |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**章魚胺／酪胺神經元（`Tdc2-GAL4`），組成性過極化 | 不影響幼蟲的氣味—鹽嫌惡記憶（SI 圖 S3，本庫未取得，只有正文敘述）；與同篇的 shibire^ts^ 與破傷風毒素三者結論一致 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **成蟲**：全部 KC（R13F02） | **本頁唯一一篇把讀數放在下游神經元的生理活動上、而不是行為上。** 關掉 KC 之後，α2α′2 DAN 末梢在訓練那一分鐘的鈣反應下降 39–52%（氣味＋電擊 −52%、只氣味 −39%、只電擊 −42%），**連自發活動也降約 42%**（峰值個數不變、平均峰值幅度降約 35%）。去掉 `uas-kir2.1` 的對照組三格都不顯著（但**那三格的 *N* 圖說沒給**），所以效果需要 Kir2.1 的存在 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲**：一對章魚胺神經元 VPM3（`SS46630`），雌雄都做 | 慢性過極化使**白天**睡眠增加（雄蠅由兩對照的約 535／505 升到約 580 分鐘；雌蠅由約 380／390 升到約 505 分鐘）、白天的睡眠片段變長，夜間效果小得多（片段長度四個比較全部 `ns`）。P(wake) 兩性都下降，P(doze) 只有雌蠅下降。**另以震動測喚醒閾值**：被抑制的雄蠅在 125／150／175 Hz 下更難被叫醒；**200 Hz 時差距縮小，但圖 2I 與圖 2K 的雄性實驗組在 200 Hz 仍標 `*`**，所以是縮小不是消失（在 200 Hz 標 `ns` 的是雌蠅）。**這是庫內唯一一次用 Kir2.1 量睡眠**（2026-12-04 以 `grep -rln 'Kir2' wiki/sources/` 清點，另外三篇用過 Kir2.1 的來源都沒有睡眠讀數）。**抑制實驗的溫度論文沒有寫**（`？待查`） |
 ## 已知的問題
 
 - **它不是分時段的工具，所以分不出「哪一段需要」。** [[s-ofstad-2011-visual-place-learning]] 自己把這一點列為限制：GAL80<sup>ts</sup> 把操作推遲到成蟲期，但在成蟲期內仍是連續 40 小時，分不出學習時、保存時還是測驗時需要。[[s-eschbach-2021-learned-innate-valence-integration]] 的版本更寬，從發育期就開始，該頁也明寫不能排除發育期的代償或缺陷。
 - **溫度位移本身就會讓行為分數下降，而這一點沒有被扣掉。** [[s-ofstad-2011-visual-place-learning]] 的對照組只是被移到 30 °C，探測學習指數就由 0.51 掉到 0.375（降 26%），R38H02 由 0.53 掉到 0.36（降 32%）。兩條橢球體品系掉 87%、89%，遠大於此，所以結論不受動搖；但**「30 °C 的灰盒」不是一個乾淨的基線**，論文沒有討論這一點。
-- **「靜音成功了嗎」在庫內都沒有被直接驗證。** 兩篇都沒有量過表現 Kir2.1 的細胞是否真的不放電（沒有電生理、沒有鈣成像），兩篇的證據都是行為。？待查。
+- **「靜音成功了嗎」在庫內五篇都沒有被直接驗證。** 沒有一篇量過表現 Kir2.1 的那群細胞自己是否真的不放電（2026-12-07 回查五個來源頁）。**[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 最接近，但它量的是下游**：它顯示 α2α′2 DAN 的活動掉了一截，這只能證明「KC 的輸出變小了」，不能區分「KC 完全不放電」與「KC 放得少一點」。`？待查`
+- **溫度位移的對照，本頁五篇裡只有一篇做對了。** [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 的對照組帶著 `tub-gal80ts` 與同樣的驅動品系、同樣送進 30 °C 16 小時，**只少了 `uas-kir2.1` 那一個轉基因**，所以升溫本身的影響被扣掉了。對照 [[s-ofstad-2011-visual-place-learning]]：那一篇的對照只是「被移到 30 °C 的別的基因型」，而升溫本身就讓分數掉了約 26–32%（見下一條）。**引用任何 Kir2.1 ＋ GAL80^ts^ 的結果時，先看對照組有沒有一起升溫。**
+- **⚠️ 但「對照組不顯著」不等於「對照組沒有同向的趨勢」。** [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 的三格對照資料（圖 4E–4G）方向與實驗組**相同**（降 15–28%，*p* ＝ 0.32–0.55），只是沒有達到顯著；而**圖說沒有報告這三格的 *N***。該篇在另一組實驗（圖 5F–5I，自發活動）的對照方向則相反（升 16–17%）。所以「需要 Kir2.1 才有這個差異」成立的程度，受限於對照組的檢定力，而本庫無法估計它。
 - **陰性結果要靠同一組品系的陽性結果才站得住。** [[s-ofstad-2011-visual-place-learning]] 的「蕈狀體不需要位置學習」本身是一個否定結果，單看它無法排除「Kir2.1 在這三條品系裡沒有生效」；撐住它的是同一批果蠅的嗅覺學習歸零（圖 4m）。**引用任何以 Kir2.1 得到的陰性結果時，先問同一組品系有沒有一個陽性讀數。**
 - **品系的標記範圍決定了「靜音了誰」。** [[s-ofstad-2011-visual-place-learning]] 的七條都是一般 GAL4、沒有做交集限制，圖 4d–f 顯示三條橢球體品系都有橢球體以外的表現；[[s-eschbach-2021-learned-innate-valence-integration]] 的 SS02108 除 CN-33 外還標 MB2ON-86 與腹神經索的中間神經元。見 [[e-split-gal4]]。
 
@@ -54,6 +58,7 @@ Kir2.1（inward-rectifier potassium channel 2.1）是哺乳類的鉀通道，在
 
 - 同類工具：[[e-tnt]]、[[e-shibire-ts]]、[[e-dtrpa1]]（活化而非抑制）
 - 時間控制：[[e-gal80ts]]
-- 標的：[[e-kenyon-cell]]、[[e-ellipsoid-body]]、[[e-mbon]]、[[e-split-gal4]]
-- 來源：[[s-ofstad-2011-visual-place-learning]]、[[s-eschbach-2021-learned-innate-valence-integration]]
+- 標的：[[e-kenyon-cell]]、[[e-ellipsoid-body]]、[[e-mbon]]、[[e-split-gal4]]、[[e-r13f02]]、[[e-dopaminergic-neuron]]
+- 讀數：[[e-gcamp]]、[[c-presynaptic-calcium]]；主題：[[t-mbon-dan-feedback]]
+- 來源：[[s-ofstad-2011-visual-place-learning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）、[[s-franke-2026-octopamine-tunes-dan]]、[[s-reyes-2026-vpm3-sleep-arousal]]
 - 待開頁面：`e-gtacr2`（光抑制氯通道）、`e-r15b07`、`e-r28d01`、`e-r38h02`

@@ -1,7 +1,7 @@
 ---
 title: 溫度開關型 GAL4 抑制蛋白（Gal80<sup>ts</sup>）
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -20,7 +20,7 @@ confidence: medium
 
 ## 是什麼
 
-**Gal80<sup>ts</sup> 是溫度敏感版的 GAL80：低溫時它壓住 GAL4，把 GAL4 驅動的操作整個關掉；移到高溫它失效，操作才開始。** 它的用途是把基因操作限制在果蠅生命的某一段（通常是成蟲期），用來排除「從發育期就缺少這個基因」造成的腦部缺陷。**「庫內誰用了它」表目前有九列**（2026-12-04 清點：Pribbenow 2022、Kaldun 2025、Ofstad 2011、Francés 2026、Wang 2023、Matsuno 2026、Jones 2025、Kurata 2026、Jones 2026；**本句原寫「庫內四篇」、後改「八列」，兩次都是表格長大了敘述沒跟著改**）。角色分成三種：Pribbenow 2022 與 Kaldun 2025 拿它當**對照實驗**（主結果用的是全程作用的操作，Gal80<sup>ts</sup> 那一組只回答「主結果會不會其實是發育缺陷」）；[[s-ofstad-2011-visual-place-learning]] 則**把它用在主實驗上**——該篇全部的靜音結果都是在成蟲期 40 小時誘導 [[e-kir2-1]] 得到的，沒有全程作用的版本；[[s-frances-2026-sugar-sensor-ltm]] 是第三種：它的**每一組 RNAi 都走這條路**，而「不誘發」那一組同時充當主結果的對照，兩種角色合而為一。
+**Gal80<sup>ts</sup> 是溫度敏感版的 GAL80：低溫時它壓住 GAL4，把 GAL4 驅動的操作整個關掉；移到高溫它失效，操作才開始。** 它的用途是把基因操作限制在果蠅生命的某一段（通常是成蟲期），用來排除「從發育期就缺少這個基因」造成的腦部缺陷。**「庫內誰用了它」表目前有十列**（2026-12-07 清點：Pribbenow 2022、Kaldun 2025、Ofstad 2011、Francés 2026、Wang 2023、Matsuno 2026、Jones 2025、Kurata 2026、Jones 2026、Cervantes-Sandoval 2017；**本句原寫「庫內四篇」、後改「八列」「九列」，三次都是表格長大了敘述沒跟著改**）。角色分成**四**種：Pribbenow 2022 與 Kaldun 2025 拿它當**對照實驗**（主結果用的是全程作用的操作，Gal80<sup>ts</sup> 那一組只回答「主結果會不會其實是發育缺陷」）；[[s-ofstad-2011-visual-place-learning]] 則**把它用在主實驗上**——該篇全部的靜音結果都是在成蟲期 40 小時誘導 [[e-kir2-1]] 得到的，沒有全程作用的版本；[[s-frances-2026-sugar-sensor-ltm]] 是第三種：它的**每一組 RNAi 都走這條路**，而「不誘發」那一組同時充當主結果的對照，兩種角色合而為一。**第四種只有一篇**：[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 用它推遲 [[e-kir2-1]] 的表現，**而讀數是下游神經元的鈣訊號、不是行為**——本頁其餘九列的讀數全是行為或分子，只有這一列是生理。
 
 **不要和空間用的 GAL80 混為一談。** 庫內另有幾篇用不帶溫度開關的 GAL80 在空間上扣掉某群細胞（[[s-burke-2012-octopamine-dopamine-reward]] 與 [[s-felsenberg-2017-re-evaluation]] 的 `c061-GAL4;MBGAL80`＝用 c061 標記但擋掉蕈狀體內的表現；[[s-aso-2014-mb-architecture]] 的 MB247-GAL80、R58E02-GAL80）。那是「哪些細胞」的工具，不是「哪一段時間」的工具。
 
@@ -35,8 +35,9 @@ confidence: medium
 | Jones 2025 | 18 °C 養大 | **29 °C** | 訓練前 **24 小時**（長期記憶組）；**短期記憶組改為 48 小時**（補充圖 S8I） | BDSC36303／BDSC36304／VDRC60100，**依子圖更換**（補充圖 S8 的 A–H 八格各用不同的驅動品系、著陸位點與 RNAi 來源） |
 | Kurata 2026 | **25 °C（圖 2）／22 °C，測驗期 25 °C（圖 6）** | 30 °C | **三個 24 小時窗**：制約結束前 24 h（鞏固）、制約後 39–63 h（維持）、測驗結束前 24 h（提取） | 兩個遺傳對照各自跑同一個溫度協定，另有全程 PT 的一格（圖 2D、6A） |
 | Jones 2026 | 18 °C 養育 | **29 °C** | 訓練前 **24 小時**（短期與長期**同一個時長**） | *Bap60* 組用 `UAS-mCherryRNAi`（同時控制背景與 RNAi 脫靶）；*pros* 組用空著陸位點 `attP40`。**沒有「不誘發」的同基因型對照** |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 18 °C 養育 | 30 °C | 羽化後 1–2 日齡起 **16 小時**，之後回室溫、**3 小時內**成像。**是本表最短的誘發期**。⚠️ 誘導起點該論文自己對不上：正文寫 "at eclosion"，圖 4A／5A 圖說寫 "1–2 day old adults"；本表採圖說（單篇自身不一致，不需裁決） | **去掉 `uas-kir2.1`、其餘基因型與溫度協定完全相同**的同批果蠅（`R82C10-LexA/lexAop-syt::GCaMP6s; R13F02-gal4/tub-gal80ts`）。⚠️ 但對照組的三格資料趨勢與實驗組同向、只是不顯著，而**圖說沒給那三格的 *N***（見 [[e-kir2-1]]） |
 
-**Kurata 2026 是庫內唯一一篇用三個不重疊的時窗去切同一個記憶的不同階段的來源**（鞏固／維持／提取，三窗都是 24 小時、同一個基因型、同一個讀數）。[[s-wang-2023-forgotten-memory-retrieval]] 的 30 °C 時長也各組不同，但那是不同基因各用一套時長，不是同一個基因切階段。本表這七列裡（2026-12-04 加入 Jones 2026 後重數，本句原寫「六列」），**Kurata 2026 也是唯一允許溫度不是 18 °C 的一篇**（25 °C，圖 6 為 22 °C）。**代價寫在它自己的限制裡**：圖 6 的允許溫度 22 °C 與圖 5 的 25 °C 不同，所以「天真 CI 下降是發育期造成的」這個歸因同時混了養育溫度（見該頁限制第 8 條）。
+**Kurata 2026 是庫內唯一一篇用三個不重疊的時窗去切同一個記憶的不同階段的來源**（鞏固／維持／提取，三窗都是 24 小時、同一個基因型、同一個讀數）。[[s-wang-2023-forgotten-memory-retrieval]] 的 30 °C 時長也各組不同，但那是不同基因各用一套時長，不是同一個基因切階段。本表這**八**列裡（2026-12-07 加入 Cervantes-Sandoval 2017 後重數，本句原寫「六列」「七列」），**Kurata 2026 也是唯一允許溫度不是 18 °C 的一篇**（25 °C，圖 6 為 22 °C）。**代價寫在它自己的限制裡**：圖 6 的允許溫度 22 °C 與圖 5 的 25 °C 不同，所以「天真 CI 下降是發育期造成的」這個歸因同時混了養育溫度（見該頁限制第 8 條）。
 
 Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量過**，基因被剪掉之後細胞裡既有的蛋白還要多久才降解完，無法確定；既然等待時間拿不準，作者就在同一批果蠅上同時測了嫌惡 STM 與 LTM。
 
@@ -52,6 +53,7 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 | [[s-matsuno-2026-age-related-memory-generalization]] | 兩種用法：(1) 配 `kayak-GAL4`（c-Fos）標記記憶痕跡細胞——18 °C 養、**訓練時升到 32 °C**，讓 GFP 只標到訓練期間 *kayak* 被誘導的細胞；(2) 配 `kayak-GAL4` 驅動受體 RNAi，比較允許溫度（−hs）與限制溫度（＋hs） | **升溫在這裡不是為了限制敲低的時窗，而是為了把報導基因的時窗對準訓練**——庫內其他用法都是前者。代價是升溫期與訓練期重合，所以「訓練依賴」與「升溫依賴」兩個因素綁在一起：未訓練果蠅在同樣升溫下仍有背景 GFP（年輕約 2.5、老年約 6 顆，圖 1D），而老年的背景是年輕的兩倍多。該篇用的是絕對計數、不是減去背景 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | 把 48 個候選基因的 RNAi 限制在成蟲期，避開發育期；不需避開時則改搭 UAS-dcr2 提高效率（**兩套混用**） | **本庫唯一一筆「同一篇裡短期與長期記憶用不同誘發時長」的來源**：長期 24 小時、短期 48 小時。⚠️ 論文沒有解釋為什麼短期那一組要加倍，也沒有做「同一時長下兩種記憶都測」的對照——**所以圖 7D 左右兩半的剔除程度不保證相同**，而該圖的結論正是「只有長期記憶受損」 |
 | [[s-kurata-2026-clock-neuron-octopamine-ltm]] | 把 *Tbh* RNAi 限制在**三個 24 小時時窗**：制約結束前 24 h（鞏固）、制約後 39–63 h（**維持**）、測驗結束前 24 h（提取）；細胞是 `R78G02`（含 LNd）與 `Pdf-GAL4` | **庫內時間解析度最細、而且唯一切到「訓練後第二天」的用法。** 兩群細胞得到相反的時窗地圖：`R78G02` 的鞏固與維持兩段都壞（MI 0.02、−0.02），`Pdf-GAL4` 只壞鞏固（0.07）、維持期完好（0.47）。**⚠️ 本篇同時示範了這個工具的一個硬限制**：GAL80<sup>ts</sup> **對 split-GAL4 無效**（方法節明說），所以該篇最專一的 `LNd-split-GAL4`（每半腦 2 顆 LNd）只能做全程敲低，本篇最乾淨的細胞群與最好的時間解析度從頭到尾沒有同時出現過 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 配 [[e-r13f02]]，把 [[e-kir2-1]] 的表現推遲到羽化後，只在成蟲期 16 小時內關掉 KC，然後量 α2α′2 DAN 末梢的鈣 | **本表唯一一列的讀數是下游神經元的生理活動。** 關掉 KC 使訓練誘發的 DAN 鈣反應降 39–52%、自發活動降約 42%。**這個工具在這裡解決的問題也不一樣**：不是「排除發育缺陷」，而是「讓果蠅活到成年、腦接得完整，再在成像前夕才切斷輸入」——若從發育期就關掉 KC，蕈狀體的接線本身可能長歪，DAN 的反應下降就無法歸因於急性缺少輸入 |
 | [[s-jones-2026-bap60-swi-snf-ltm]] | 配 [[e-r14h06-gal4]]，把 *Bap60* 或 *pros* 的 RNAi 限制在**訓練前 24 小時**；18 °C 養育、29 °C 誘發。同一個誘發協定同時用在行為與 [[e-intact]] 的分子取樣上 | **本表九列裡，只有本篇把同一個 24 小時誘發窗同時用在行為與細胞核轉錄體上**，所以兩種讀數來自同一套擾動。長期記憶歸零（MI 約 21.8 → 約 −4.8）、訓練誘導基因由 128 個掉到 17 個。**⚠️ 本篇同時示範這個工具的一個死角：搭 [[e-intact]] 取細胞核 RNA 時，敲低效率量不到**（RNAi 只作用在已輸出到細胞質的成熟 mRNA，該篇自陳），**所以全篇沒有任何敲低效率的數字**——「限制在成蟲期」做到了，「限制到什麼程度」沒有人知道 |
 
 數值見 [[numbers]]。
@@ -59,10 +61,10 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 ## 已知的問題
 
 - **溫度位移本身就會壓低行為分數。** [[s-ofstad-2011-visual-place-learning]] 的對照組只是被移到 30 °C，探測學習指數就降 26%（0.51 → 0.375），另一條無效的品系降 32%。**這是庫內唯一一篇能看出這個效果有多大的來源**，而它意味著凡用本工具做的「誘導前 vs 誘導後」比較，都含一份與基因操作無關的下降。
-- **九篇裡有兩篇的圖本庫看不到。**（**本句原寫「庫內只有三篇用它」，2026-12-04 先更正為八篇、再更正為九篇**，見上。）[[s-kaldun-2025-dop1r2-memory-phases]] 的 Gal80<sup>ts</sup> 結果只有正文的轉述，數值與統計都在未取得的補充圖裡（該頁標 ？待查）；[[s-jones-2026-bap60-swi-snf-ltm]] 的時程示意圖（圖 1a）本庫看得到，**但它與該篇方法節對不上**（示意圖畫羽化後 3 天 18 °C ＋ 1 天 29 °C，方法節寫 4 天 ＋ 1 天），該頁已登記。本頁的門檻因此是「兩篇都做了這個實驗」，不是「兩篇都有可查的數字」。
+- **十篇裡有兩篇的圖本庫看不到。**（**本句原寫「庫內只有三篇用它」，2026-12-04 先更正為八篇、再更正為九篇，2026-12-07 再更正為十篇**，見上。）[[s-kaldun-2025-dop1r2-memory-phases]] 的 Gal80<sup>ts</sup> 結果只有正文的轉述，數值與統計都在未取得的補充圖裡（該頁標 ？待查）；[[s-jones-2026-bap60-swi-snf-ltm]] 的時程示意圖（圖 1a）本庫看得到，**但它與該篇方法節對不上**（示意圖畫羽化後 3 天 18 °C ＋ 1 天 29 °C，方法節寫 4 天 ＋ 1 天），該頁已登記。本頁的門檻因此是「兩篇都做了這個實驗」，不是「兩篇都有可查的數字」。
 - **這組對照的覆蓋面很窄。** [[s-kaldun-2025-dop1r2-memory-phases]] 只做了全蕈狀體、只做了嫌惡的 STM 與 LTM；三條葉與獎賞訓練都沒有做。
-- **「限制在成蟲期」不等於「只在訓練時」，但 2026-12-04 之後這一條有了例外。** Pribbenow 2022、Ofstad 2011、Francés 2026 的誘發都長達 3 天以上，時間解析度是天；Jones 2025 縮到 24–48 小時，[[s-jones-2026-bap60-swi-snf-ltm]] 短期與長期一律 24 小時（**與 Jones 2025 短期組的 48 小時不同，兩篇都沒有說明為什麼**）；**[[s-kurata-2026-clock-neuron-octopamine-ltm]] 把三個 24 小時的窗分別對準鞏固、維持與提取三個階段**，是庫內唯一一篇用這個工具做出階段解離的來源。要只在訓練那幾分鐘操弄，仍得換 [[e-shibire-ts]] 或 [[e-cschrimson]]。
-- **抑制是否完全、放開是否完全，兩篇都沒有直接驗證**（例如量操作後蛋白真的減少多少）：？待查。
+- **「限制在成蟲期」不等於「只在訓練時」，但 2026-12-04 之後這一條有了例外。** Pribbenow 2022、Ofstad 2011、Francés 2026 的誘發都長達 3 天以上，時間解析度是天；Jones 2025 縮到 24–48 小時，[[s-jones-2026-bap60-swi-snf-ltm]] 短期與長期一律 24 小時（**與 Jones 2025 短期組的 48 小時不同，兩篇都沒有說明為什麼**）；**[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 縮到 16 小時，是本頁最短的**，但它要的不是時間解析度而是「避開發育」；**[[s-kurata-2026-clock-neuron-octopamine-ltm]] 把三個 24 小時的窗分別對準鞏固、維持與提取三個階段**，是庫內唯一一篇用這個工具做出階段解離的來源。要只在訓練那幾分鐘操弄，仍得換 [[e-shibire-ts]] 或 [[e-cschrimson]]。
+- **抑制是否完全、放開是否完全，本頁十篇沒有一篇直接驗證**（例如量操作後蛋白真的減少多少）：？待查。**[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 的 16 小時是本頁最短的誘發期，而「16 小時夠不夠讓 Kir2.1 累積到足以靜音 KC」該篇沒有驗證**——它引 Cervantes-Sandoval et al. 2013 當作這個協定的出處，而那一篇本庫未收錄。
 - **溫度本身是一種干擾。** 32 °C 或 30 °C 既是開關，也改變果蠅的整體狀態；Pribbenow 2022 有全程低溫的溫度對照，Kaldun 2025 的來源頁沒有寫出對應的對照：？待查。
 
 ## 相關
@@ -70,6 +72,6 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 - 品系與工具：[[e-split-gal4]]、[[e-vt1211]]、[[e-ok107-gal4]]、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-kir2-1]]、[[e-r14h06-gal4]]、[[e-intact]]
 - 受體與基因：[[e-dopamine-receptor]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-courtship-conditioning]]、[[c-transcriptional-memory-trace]]
-- 來源：[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]；只用非溫度型 GAL80 者：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2014-mb-architecture]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）、[[s-frances-2026-sugar-sensor-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]；只用非溫度型 GAL80 者：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-felsenberg-2017-re-evaluation]]、[[s-aso-2014-mb-architecture]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - 待開頁面：`c-conditional-knockout`、[[e-mb011b]]（2026-12-04 已開頁）、[[e-nachr]]、`e-dlg`
 

@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -72,7 +72,15 @@ confidence: medium
 
 ## 另一條回頭的路：KC 直接接到 DAN
 
-MBON 不是唯一能回頭影響 DAN 的細胞。[[s-takemura-2017-alpha-lobe-connectome]] 在 α 葉三格的電子顯微鏡重建裡看到，**KC 的軸突也直接接到 DAN 的末梢**，而且數量比反方向（DAN→KC）還多：α3 是 5,037 對 2,982、α1 是 3,054 對 2,011；α2 正文寫 1,699 對 1,466，但依該篇表 7 加總是 1,600（⚠️ 單篇自身不一致）。也就是說，DAN 在一格裡下指令的同時，也一直收到同一格 KC 送來的氣味訊號。作者據此提出一個假說：如果配對讓 KC→MBON 變弱的那套機制也作用在 KC→DAN 上，同一個氣味反覆訓練時 DAN 的反應會逐漸變小，學習曲線因而趨於平台。**這是假說，該篇沒有量任何 DAN 的活動。** 後來 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 在 γ、β′ 葉看到 DAN 對受訓氣味的反應改變，並推測來源就是 KC→DAN 突觸——但那也是排除法推論，兩篇合起來仍只是「解剖上有路、功能上有可能」。
+MBON 不是唯一能回頭影響 DAN 的細胞。[[s-takemura-2017-alpha-lobe-connectome]] 在 α 葉三格的電子顯微鏡重建裡看到，**KC 的軸突也直接接到 DAN 的末梢**，而且數量比反方向（DAN→KC）還多：α3 是 5,037 對 2,982、α1 是 3,054 對 2,011；α2 正文寫 1,699 對 1,466，但依該篇表 7 加總是 1,600（⚠️ 單篇自身不一致）。也就是說，DAN 在一格裡下指令的同時，也一直收到同一格 KC 送來的氣味訊號。作者據此提出一個假說：如果配對讓 KC→MBON 變弱的那套機制也作用在 KC→DAN 上，同一個氣味反覆訓練時 DAN 的反應會逐漸變小，學習曲線因而趨於平台。**這是假說，該篇沒有量任何 DAN 的活動。** 後來 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 在 γ、β′ 葉看到 DAN 對受訓氣味的反應改變，並推測來源就是 KC→DAN 突觸——但那是排除法推論，該篇沒有阻斷任何一條突觸。
+
+**同一年的另一篇把功能證據補上了。** [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 用一種只在兩邊膜貼得夠近時才會發光、而且只有在真的放出傳遞物質時才會亮的標記法（functional GRASP），看到 KC 的軸突與 DAN 的軸突在六格裡互相發光，**而且是軸突碰軸突**——不是一般的「軸突碰樹突」。接著作者在取出的腦裡用一個遙控開關（給 ATP 就讓 KC 放電）叫起 KC，同時看 DAN 末梢裡的兩種訊號：代表細胞內訊息分子 cAMP 的那一種，和代表鈣的那一種。兩種都上升，α2α′2 這一格的 cAMP 升得最多（約為次高者的 1.7 倍）。把河豚毒素（TTX，擋住神經衝動沿軸突傳遞的藥）加進去，反應一點都沒變小，表示這是**在末梢就地完成的傳遞**，不必繞回細胞本體走一圈。
+
+**傳遞物質是乙醯膽鹼，接收它的是 DAN 末梢上的尼古丁型受體（[[e-nachr]]）。** 作者試了一排阻斷劑，只有擋尼古丁型受體的 mecamylamine 把反應壓下來，最多壓掉約六成；反過來，把乙醯膽鹼直接噴到 DAN 末梢上，末梢的鈣就上升。再把那個受體的某幾個次單元在 DAN 裡敲低，3 分鐘的嫌惡記憶就變差——廣泛驅動時降 13% 到 35%，只用一條只標 PPL1-α′2α2 的品系時也降約 18%。**最後一步最關鍵**：把 KC 的輸出整個關掉（用一個讓細胞難以放電的鉀離子通道 Kir2.1），DAN 的活動跟著垮一截——訓練那一分鐘誘發的鈣訊號降 39% 到 52%，而**連「什麼都沒發生時」的自發活動也降約 42%**。所以 DAN 不只是在教 KC，它持續需要 KC 餵回來的氣味訊號才維持得住自己的活動。作者因此把這條路叫做學習所需的**正回饋**。
+
+**代價有三。** 第一，Kir2.1 關掉的是 KC 的全部輸出，所以 DAN 活動的下降有多少真的經由 KC→DAN 這條突觸、有多少經由 MBON 繞一圈回來，這篇分不開（作者自己在討論裡寫下了這個保留）。第二，mecamylamine 的劑量曲線在最低濃度就已經有約兩成的抑制，而該篇沒有做「只換溶液、不加藥」的洗脫對照，所以那兩成無法歸因。第三，DAN 的鈣讀數沒有扣掉自發活動，而同一篇就顯示自發活動本身被同一個操作壓低了約 42%——誘發反應變小有一部分可能只是起跑線被拉低。
+
+⚠️ **這兩篇對同一條連結推出相反符號的回饋，本頁不裁決。** Takemura 2017 的假說是：如果讓 KC→MBON 變弱的那套機制也作用在 KC→DAN 上，反覆訓練會讓 DAN 的反應**越來越小**，學習因而自己煞車（負回饋）。Cervantes-Sandoval 2017 量到的是 KC 的輸入**撐住** DAN 的活動（正回饋）。兩篇都沒有做那個能分辨的實驗——**在訓練前後各量一次同一格的 KC→DAN 傳遞強度**，所以「這條突觸會不會隨訓練改變」目前是空的。登記為 [[syn-contradictions]] 3.64。
 
 這條路和 MBON→DAN 回饋的分工不同：KC→DAN 是在**同一格之內**，把「現在聞到什麼」直接交給 DAN；MBON→DAN 多半是**跨格**，把「這一格學到了什麼」交給別格的 DAN（見上一節）。同一篇也數了另一類跨格連線：兩型前饋 MBON（MBON-β1>α、MBON-γ1pedc>α/β）伸進 α 葉後，主要接到各格的 MBON 樹突，接到 KC 與 DAN 的少得多：以 MBON-β1>α 為例，它給 α1 兩顆 MBON 合計約 290 個突觸，給 16 顆 PAM-α1 合計 84 個，給 α2、α3 的每顆 PPL1 只有 0 到 12 個（該篇表 5）。**所以在 α 葉，跨格的訊號主要改的是讀出，不是教學訊號。**
 
@@ -364,6 +372,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-burke-2012-octopamine-dopamine-reward]]：協調 DAN 的不只 MBON；章魚胺同時推動 PAM 群與懲罰型的 PPL1-γ1pedc
 - [[s-mao-2009-dopaminergic-neuron-types]]：早於 Huang 2024 就看到 PPL1 各段對電擊與氣味的偏好不同；單次配對後 10 分鐘沒有看到專屬於配對的改變
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]]：γ、β′ 葉多數格的 DAN 對受訓氣味相對變大，但作者推測來源是 KC→DAN 突觸而非 MBON 回饋（排除法推論，沒有阻斷任何 MBON）
+- [[s-cervantes-sandoval-2017-kc-dan-reciprocal]]：**不是 MBON→DAN，而是 KC→DAN**——functional GRASP 看到 KC 與 DAN 的軸突互相形成突觸（六格），活化 KC 讓 DAN 末梢的 cAMP 與鈣上升（α2α′2 的 cAMP 最大）、TTX 不敏感，由尼古丁型受體（[[e-nachr]]）承接（mecamylamine 最多壓掉約六成）；在 DAN 裡敲低受體次單元讓 3 分鐘嫌惡記憶降 13–35%；關掉 KC 輸出讓 DAN 的自發活動降約 42%、訓練誘發反應降 39–52%。作者稱之為學習所需的**正回饋**，與 Takemura 2017 同年提出的負回饋假說方向相反（[[syn-contradictions]] 3.64）。代價：Kir2.1 關的是 KC 的全部輸出，分不開直連與繞經 MBON
 - [[s-aso-2016-dan-cell-type-rules]]：α1 的記憶不被「只活化 DAN」削弱，作者把它與 α1 迴圈並列，未檢驗因果
 - [[s-jovanoski-2023-reward-seeking-despite-punishment]]：旁證——hemibrain 裡以軸突對軸突方式輸入 β′2／γ4／γ5 DAN 的 MBON 只有三型（MBON05、MBON11、MBON09），是該篇在做上游普查時「排除掉」的清單；另主張 PAM 與 PPL1 之間有行為層次的拮抗，但全篇沒有量過 PPL1 的活動（[[syn-contradictions]] 3.34）
 - [[s-bennett-2021-rpe-model]]：另一個不做實驗的模型（2021）——把本頁的回饋當成誤差學習的前提，並推出一條本庫零筆對應的新連結（同價性、抑制性、經中介神經元的回饋）；它對 [[s-ichinose-2015-reward-recurrent-circuit]] 的歸類取決於未決問題 3.6
@@ -372,7 +381,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-yan-2026-pam-dpm-sleep-ltm]]：α1 的迴圈之外還有一條出口——PAM-α1 直接抑制 DPM；鞏固期的活動量太高或太低都傷 24 h 記憶。另由行為表型推測 PAM-α1 **抑制** MBON-α1，與 Takemura 2017 的電生理相反（[[syn-contradictions]] 1.19）
 - 主題：[[t-memory-updating]]（消退與再鞏固的行為）、[[t-dopamine-to-plasticity]]（多巴胺怎麼變成突觸改變）、[[t-timing-rules]]（氣味與多巴胺的先後）
 - 概念：[[c-connectome-model]]、[[c-active-forgetting]]、[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-memory-consolidation]]、[[c-memory-extinction]]、[[c-ex-vivo-explant]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-prediction-error]]、[[c-feedforward-inhibition]]
-- 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]
-- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34）；數字：[[numbers]]
+- 實體：[[e-pam-alpha1]]、[[e-mbon-gamma2alpha1]]、[[e-ppl1-gamma2alpha1]]、[[e-mbon-gamma5beta2a]]（M6）、[[e-mbon-gamma1pedc]]（MVP2）、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-ppl1-alpha3]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-shibire-ts]]、[[e-p2x2]]、[[e-r58e02]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-catmaid]]、[[e-tnt]]、[[e-dtrpa1]]、[[e-grasp]]、[[e-mbon-alpha2sc]]、[[e-nachr]]、[[e-mecamylamine]]、[[e-ttx]]、[[e-kir2-1]]、[[e-ppl1-alpha2alpha2]]
+- 矛盾與空缺：[[syn-contradictions]]（1.5、1.9、1.19、3.6、3.7、3.34、3.64）；數字：[[numbers]]
 - 待開頁面：`c-mbon-dan-feedback`、`c-memory-reconsolidation`、`c-dan-network`、`c-behavioral-state`、[[e-mbon-v2-cluster]]（2026-12-04 已開頁）、`e-nmda-receptor`、[[e-smp108]]（2026-12-04 已開頁）、`e-upwind-neurons`、[[e-lateral-horn]]（2026-12-03 已開頁）
 - 其他相關參考頁：[[e-mbon-gamma4]]、[[e-th-gal4]]、[[e-vt1211]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[c-whole-cell-patch-clamp]]、[[c-valence-coding]]、[[c-appetitive-memory]]

@@ -376,7 +376,7 @@ KC 本身受膽鹼性嗅覺投射神經元驅動，所以必須排除「噴上�
 - **品系與工具頁**：[[e-ok107-gal4]]、[[e-r13f02]]、[[e-r21d02-gal4]]、[[e-vt1211]]、[[e-mb112c]]、[[e-mb011b]]、[[e-gcamp]]、[[e-cschrimson]]、[[e-t-maze]]、[[e-canton-s]]、[[c-ex-vivo-explant]]、[[c-performance-index]]。
 - **MBON 型別頁**：[[e-mbon]]、[[e-mbon-beta2mp]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-alpha2sc]]、[[e-mbon-gamma1pedc]]、[[e-mbon-v2-cluster]]。
 - **與 [[syn-contradictions]] 1.24 的關係**：該條的「本庫無法排除的那一半」明寫待補的是本篇。**本次收錄的核對結果是：本篇不提供單獨操弄 M6 的行為證據**——R66C08-GAL4（只標 M6）在本篇只用於圖 3C 的離體成像，全部行為實驗都用 VT1211-GAL4（M4β′＋M6 兩型）。因此 Felsenberg 2018 所引的兩篇文獻（Owald 2015 與本篇）都不支持「只降低 M6 就足以翻盤」。該條的待補項已填，但**是否改判為「轉述時的過度簡化」仍待使用者裁決**。
-- 待開頁面：`e-chat`（乙醯膽鹼合成酵素）、`e-vacht`（囊泡乙醯膽鹼轉運蛋白）、`e-snpf`、`e-247-lexa`、`e-r15b01-lexa`、`e-r39a05-gal4`、`e-r56f01-gal4`、`e-r66c08-gal4`、`e-r24h08-gal4`、`e-mb549c`、`e-ttx`、`e-hexamethonium`、`e-methyllycaconitine`、`e-nicotine`、`e-muscarine`、`c-cholinergic-transmission`、`c-neuropeptide-corelease`、`c-pressure-ejection-pharmacology`
+- 待開頁面：`e-chat`（乙醯膽鹼合成酵素）、`e-vacht`（囊泡乙醯膽鹼轉運蛋白）、`e-snpf`、`e-247-lexa`、`e-r15b01-lexa`、`e-r39a05-gal4`、`e-r56f01-gal4`、`e-r66c08-gal4`、`e-r24h08-gal4`、`e-mb549c`、[[e-ttx]]、`e-hexamethonium`、`e-methyllycaconitine`、`e-nicotine`、`e-muscarine`、`c-cholinergic-transmission`、`c-neuropeptide-corelease`、`c-pressure-ejection-pharmacology`
 
 ## 出處
 

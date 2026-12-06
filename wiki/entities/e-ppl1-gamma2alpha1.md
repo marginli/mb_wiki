@@ -1,7 +1,7 @@
 ---
 title: PPL1-γ2α′1 多巴胺神經元（PPL1-γ2α′1, MB-MV1）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -53,6 +53,7 @@ confidence: medium
 | [[s-hige-2015-heterosynaptic-plasticity]] | 經 MB099C 與其他型一起活化 | 氣味配光後，鄰格的 MBON-γ1pedc 不變（多巴胺不越界的證據之一） |
 | [[s-aso-2016-dan-cell-type-rules]] | 經 MB099C 與 PPL1-α′2α2 一起活化 | 10 次間隔訓練後有 4 日記憶（圖 2C）；作者推測 PPL1-γ2α′1 可能經由促進學習後的睡眠而廣泛幫助記憶鞏固（text.txt 第 374–378 行，未檢驗） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量它在頭固定、腳踩小球的活果蠅上的單次放電；不在九神經元模型內 | 自發約 12 次／s；單下電擊（20 V、0.2 s）約 13 → 43 次／s、最高點約 50；吃糖約 16 → 8（皆 ※ 從圖判讀）；6 回合訓練前後對 CS+、CS− 的反應都不變。作者在延伸圖 13i 寫它受果蠅的運動調節；摘要把它與 PPL1-γ1pedc 並列為控制短期記憶形成的兩型 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 同上，量 γ2α′1 這一格；functional GRASP 在 γ2α′1 也看到 KC↔DAN 的接點 | cAMP 峰值約 **28** %ΔR/R₀（**四格中最小**）、鈣峰值約 **136** %ΔF/F₀（**與 α2α′2 的約 138 幾乎相同**）（2.5 mM ATP，※ 從圖判讀，*N* ＝ 9–16）。⚠️ **這一列正是「cAMP 與鈣的排序不一致」最明顯的地方**：論文以 cAMP 最大為理由選了 α2α′2，而若以鈣為準，這一格與 α2α′2 分不出高低（見 [[e-epac-camp-sensor]]） |
 
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不做干預實驗）。**把它一分為二**：MB296B1 終端（PPL1-γ2α′1₁）當「吸引側遺忘型 DAN」、MB296B2 終端（₂）當「懲罰型充電型 DAN」，理由是每半腦只有一顆這型細胞，而模型需要兩個角色。本篇附的鈣成像在圖 6C（₂，n ＝ 8）與圖 8D（₁，n ＝ 7）分別量了兩個終端 | 表 1 裡它出現 **7 次**（₂ 四次、₁ 三次），是全表最忙的一顆。鈣成像顯示 ₂ 對電擊的反應在 acquisition 五回合裡下降（約 0.75 → 0.2），模型預測上升（約 1.2 → 1.7，※ 從圖判讀）。**「兩個終端是獨立功能單位」這個前提的判別證據在 Figure 4—figure supplement 1，本庫未取得**（見 [[syn-contradictions]] 3.36） |
 數值見各來源頁與 [[numbers]]。
@@ -72,4 +73,4 @@ confidence: medium
 - 品系：[[e-mb099c]]、[[e-mb504b]]、[[e-split-gal4]]、[[e-th-gal4]]；工具：[[e-shibire-ts]]、[[e-p2x2]]
 - 概念：[[c-memory-consolidation]]、[[c-ex-vivo-explant]]
 - 主題：[[t-memory-updating]]、[[t-mbon-dan-feedback]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]
+- 來源：[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

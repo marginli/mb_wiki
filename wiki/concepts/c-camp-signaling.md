@@ -1,7 +1,7 @@
 ---
 title: cAMP 訊號（cAMP signaling）
 created: 2026-10-25
-updated: 2026-12-03
+updated: 2026-12-07
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -47,6 +47,7 @@ Tully 1985 沒有量 cAMP：它用改變 cAMP 製造或分解的全身突變果�
 | [[s-gervasi-2010-pka-dynamics]] | 量 cAMP 的下游 PKA：forskolin、IBMX 直接推高 cAMP；浴灌多巴胺、章魚胺；與乙醯膽鹼配對；比較 *rut2080*、*dnc1* 與對照 | PKA 反應在軸突比樹突大（約 1.6 倍）、快（約 1.8 倍）；浴灌多巴胺只打開 α 葉（約 3.5%，約為 forskolin 上限的四分之一），章魚胺打開全部；在 *dnc1* 中多巴胺打開所有葉，作者主張 Dunce 把 cAMP 的作用侷限在 α 葉；IBMX 顯示有一個不是 Rut、持續活動的環化酶（以上 ※ 從圖判讀） |
 | [[s-handler-2019-dopamine-receptor-timing]] | 不同時間差下的 cAMP；剔除受體 DopR1、DopR2 | 六個時間差都有 cAMP，0 s 最高；DopR1−/− 降到野生型約 27%，DopR2−/− 不變 → cAMP 主要走 DopR1；cAMP 被歸為推動突觸**減弱**的一方 |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**：以 Epac1-camps（FRET）量 DAN-i1 的 cAMP，因為該細胞在鈣成像上對章魚胺與酪胺都沒有反應 | **同一顆細胞，鈣不動而 cAMP 動**（SI 圖 S2 K、L，本庫未取得，只有正文敘述）。作者據此主張四顆 pPAM「全部都對章魚胺和／或酪胺有反應，只是走鈣或走 cAMP」。**這是庫內第一次用 cAMP 讀數救一個鈣讀數的陰性結果**，而兩種讀數的靈敏度不能直接比（見 [[c-octopamine-reward-signal]] 陷阱 7） |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `TH-lexA>lexAop-Epac1` 量 **DAN 軸突末梢**的 cAMP（%ΔR/R₀），刺激來源是人工活化的 KC（ATP／P2X₂，離體） | **庫內唯一一筆把 cAMP 當成「收到乙醯膽鹼」的讀數**——其餘各列的 cAMP 都是「收到多巴胺」的下游。四格都有劑量依賴的上升，α2α′2 最大（約 67，約為次高者的 1.7 倍）。另在反方向量到 KC 的 cAMP，並說 DAN 這一側「大約是兩倍」，**但作者同句自陳不可比**。⚠️ 乙醯膽鹼走的是離子通道型受體（[[e-nachr]]），所以這裡的 cAMP 上升是鈣進來之後的下游，不是受體直接偶聯的結果——**論文沒有檢驗這個中間步驟** |
 
 | [[s-jones-2025-memory-transcriptome-time-course]] | **不量也不操作 cAMP 本身**，而是把 cAMP 路徑的突變株當成「記憶缺損對照」送進單細胞轉錄體：*Adcy1^2080^*（即 [[e-rutabaga]]）與野生型受訓、天真三組一起分選定序 | **庫內第一筆這條路徑突變株的轉錄體側寫**：突變株的細胞不是分不開，而是偏到另一群（佔第 3 群多數、移除蕈狀體基因後重分群時佔 B 群的 51%）。⚠️ 但該篇**沒有驗證該等位基因在這批細胞裡真的失去功能**，也沒有量 *Adcy1* 自身的轉錄量——**所以這一列支持的是「它的細胞轉錄輪廓不同」，不是「cAMP 低造成了這個差異」** |
 
@@ -71,4 +72,4 @@ Tully 1985 沒有量 cAMP：它用改變 cAMP 製造或分解的全身突變果�
 - 概念：[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-octopamine-reward-signal]]
 - 實體：[[e-rutabaga]]、[[e-dunce]]、[[e-238y-gal4]]、[[e-epac-camp-sensor]]、[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]（只提到）
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]（只提到）、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

@@ -1,7 +1,7 @@
 ---
 title: T 迷宮（T-maze）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -46,10 +46,11 @@ confidence: high
 | Ofstad 2011 | **非條件刺激不是電擊**：給第一個氣味的同時，以 5 V、0.43 A 電流通過插在訓練管裡的絕緣電阻線網，把管子加熱到 **36 °C**。協定明寫依 Tully & Quinn 1985 改 | 5% MCH（流速 128 ml/min）與 5% OCT（流速 60 ml/min），石蠟油稀釋；總流速以加濕清潔空氣補到 800 ml/min | 約 200 隻 | 該頁未寫測驗時長：？待查 | 稱「嗅覺學習指數」，**公式未寫**（方法只寫「以兩組的學習指數平均」）：？待查 |
 | Vogt 2014 | 電擊 **DC 100 V**，12 下／60 s 氣味期；差別制約（一氣味配電、另一不配）；**訓練重複幾回合 PDF 未寫**：？待查 | 3-辛醇與**苯甲醛**（庫內多數來源用 OCT／MCH） | 未寫：？待查（同篇的視覺實驗是 30–40 隻／次） | 訓練後**立即**測條件化的氣味迴避 | 稱「學習指數」，**公式未寫**；圖 6B 的對照落在 −0.63 左右，正值＝偏向 CS+ |
 | Kaldun 2025 | 依 Tully & Quinn 設計、改成四組並行的機器。嫌惡：適應 90 s → CS+ 60 s 配 12 下 1.5 s、**100 V**（間隔 3.5 s）→ 空氣 30 s → CS− 60 s。獎賞：先餓 19–21 h，適應 90 s → 氣味 120 s（清水濾紙）→ 空氣 60 s → 氣味 120 s（1.5 M 蔗糖濾紙）。24 h 嫌惡改六循環、**90 V**、循環間隔 15 min，而且改用 Y 迷宮 | 3-辛醇與 MCH，石蠟油稀釋 1:100、260 µl、杯內徑 14 mm，氣流 7 l/min | 50–100 隻（一次實驗＝一個 LI） | 兩臂二選一 60 s；訓練後約 3 min（0 h）、2 h 或 24 h | LI＝兩次互換氣味制約的 PREF 平均，刻度 −100 到 +100；PREF＝(一臂隻數 − 另一臂隻數)×100÷總數，論文沒指明哪一臂當被減數 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 嫌惡：空氣 30 s → CS+ 1 min 配 **12 下 90 V** 電擊 → 空氣 30 s → CS− 1 min（不配電擊）→ 空氣 30 s。**協定引 Beck et al. 2000，不是 Tully & Quinn 1985**（本頁唯一一列引這一條系譜的來源）。**每下電擊的時長與間隔正文沒寫**：`？待查` | OCT 與 MCH（濃度未寫：`？待查`） | 約 **60 隻** | **訓練後 3 分鐘**；選擇時間 **2 分鐘** | 稱 performance index，**公式未寫**：`？待查`。圖 3F–3J 的對照落在 0.74–0.86，正值＝躲開 CS+ |
 
 與 Tully 1985 的差別一眼可見：Felsenberg 2018 只在計分公式引用 Tully 1985，電壓（90 V 對 60 V）、兩氣味之間的空白（45 s 對 30 s）、隻數（80–100 對約 150）、氣味給法（稀釋液對純液）都不同；Ichinose 2015 與 Felsenberg 2017 是糖獎賞版，CS− 先給的排法（Felsenberg 2017）也與 Tully 1985 相反。排法本身會影響分數：Tully 1985 圖 6 的電擊訓練中，把標準的「CS+ 在前」改成「CS+ 在後」，Λ 低 7%（※ 從圖判讀約 0.86 → 0.79；差異達統計顯著，P < 0.05）；糖獎賞是否同樣如此，庫內沒有資料。
 
-**電擊的強度也一路往上。** 庫內最低的是 Tully 1985 的 60 V、每下 1.25 s（該篇自己掃過電壓，60 V 的 Λ 最高）；之後是 Aso 2014b 與 Felsenberg 2018 的 90 V、Kaldun 2025 的 100 V，最高的是 Pribbenow 2022 的 120 V，每下都拉長到 1.5 s。Kaldun 2025 在同一篇裡就用了兩種電壓（0／2 小時 100 V、24 小時 90 V），論文沒有說明原因。
+**電擊的強度也一路往上。** 庫內最低的是 Tully 1985 的 60 V、每下 1.25 s（該篇自己掃過電壓，60 V 的 Λ 最高）；之後是 Aso 2014b、Felsenberg 2018 與 [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 的 90 V、Kaldun 2025 的 100 V，最高的是 Pribbenow 2022 的 120 V，每下都拉長到 1.5 s。Kaldun 2025 在同一篇裡就用了兩種電壓（0／2 小時 100 V、24 小時 90 V），論文沒有說明原因。
 
 參數見 [[numbers]]。
 
@@ -80,6 +81,7 @@ Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小�
 | [[s-owald-2015-mbon-activity-behavior]] | 嫌惡：CS+ 1 min 配 **12 下 90 V** 電擊（間隔 5 s）→ 空氣 45 s → CS− 1 min。獎賞：飢餓 21–24 h，CS− 2 min → 空氣 30 s → CS+ 配**乾**蔗糖 2 min | OCT、MCH（MCH 5–8 µl／8 ml 礦物油、OCT 7–8 µl／8 ml，**逐批微調**）；天真選擇用 1:100／1:1000／1:4000 | 允許 23 °C、限制 32 °C | 2 分鐘；3 min／2 h／24 h | **PI 的定義式印在方法裡**（選對邊減另一邊除以總數，一個 PI 是互換氣味兩組的平均）——這就是 [[s-pribbenow-2022-postsynaptic-plasticity]] 所引的那一條。**本篇另把 T 迷宮改成光遺傳的亮臂／暗臂二選一** |
 | [[s-ullah-2025-contradictory-memory]] | 牴觸訓練的 PI：**同一對氣味（OCT／MCH）在兩段制約裡用同一個 CS+**，一次配 12 × 1.5 s 的 90 V 直流電擊（CS+ 1 分鐘），一次配乾燥 2 M 蔗糖（CS+ 2 分鐘）；測驗 2 分鐘。70% 相對濕度、暗紅光 | **庫內第一個把兩種相反的增強訊號接在同一個 T 迷宮協定裡的來源。** ⚠️ 兩個協定的氣味暴露量不可比：嫌惡段的 CS+ 是 1 分鐘、**CS− 的時長原文沒有寫**；獎賞段兩個氣味都是 2 分鐘。⚠️ 氣味的稀釋比例與氣流流速全文未報告（本頁 `grep` 確認） |
 | [[s-barnstedt-2016-kc-cholinergic]] | 兩種用途：3 分鐘嫌惡記憶（圖 1C，CS+ 1 min 內 12 次 90 V、間隔 5 s）與**天真**氣味二選一（圖 5C，5 日齡、飢餓 21–24 h、MCH 1:1000、2 min） | 記憶：ChAT^RNAi^ 與 VAChT^RNAi^ 都造成部分缺陷。天真二選一：降低 M4/6 的四個 nAChR 次單元把躲避翻成趨近。**兩個測驗的果蠅年齡與飢餓狀態不同，而飢餓只寫在方法節** |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 標準二選一的 3 分鐘嫌惡記憶，用途是**檢驗分子操作**（在 DAN 裡敲低菸鹼型受體次單元），不是檢驗細胞開關 | `TH-gal4` 廣泛敲低：α1 降 13%、α4 降 30%、α5 降 12%（皆 `*`）、α6 不顯著（*N* ＝ 12）；對兩組親代對照時 α1／α4／α5 分別降 17%／35%／17%（*N* ＝ 6）；只標 PPL1-α′2α2 的 `MB058B` 降約 18%（*N* ＝ 6）。**兩組必要的對照都做了**：各 RNAi 組的天真氣味躲避與天真電擊躲避都與對照無差異（正文第 543 行），所以記憶缺陷不是感覺缺陷。⚠️ 但**敲低效率零驗證**，所以 α6 的陰性結果讀不成「α6 不參與」；而 α5 與 α6 的柱高只差約 0.025
 
 ## 已知的問題
 
@@ -99,5 +101,5 @@ Handler 2019 不用 T 迷宮，只在正文把它當成對照，說自己的小�
 - 概念：[[c-performance-index]]、[[c-memory-extinction]]、[[c-memory-consolidation]]、[[c-cs-us-timing]]、[[c-odor-generalization]]
 - 工具：[[e-shibire-ts]]、[[e-olfactory-arena]]、[[e-color-conditioning-arena]]、[[e-kir2-1]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]、[[t-visual-learning-circuits]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-owald-2015-mbon-activity-behavior]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）
 

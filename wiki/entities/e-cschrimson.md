@@ -1,7 +1,7 @@
 ---
 title: CsChrimson（紅光活化通道）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -65,6 +65,7 @@ confidence: high
 | [[s-toshima-2026-individual-dan-multifunction]] | **幼蟲**：`20xUAS-CsChrimson-mVenus`（BDSC 55134）配同一批 DAN 驅動品系，紅光 630 nm、430 µW/cm²；培養基加 **400 µM** 全反式視黃醛 | **它在本篇的角色是對照另一種效應器，而結論是兩者不可互換**：用 [[e-chr2-xxl]] 時，DAN-d1／f1 的嫌惡記憶只在測驗時也給光才提取得到；換成 CsChrimson 之後，**同一種記憶在黑暗中也提取得到**（圖 2—圖補充 3，複製 Eschbach 等 2020，本庫未取得該圖）。作者因此寫下「這些結果呼籲，不要把不同的光遺傳效應器當成可互換的工具」。另一處：`R58E02` 以 CsChrimson 做出**正的**光偏好，而 ChR2-XXL 版本仍為負（圖 7—圖補充 1A，本庫未取得） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲；活化的不是 DAN 也不是 MBON**：`23E10-LexA` 驅動 `13XLexAop2-IVS-CsChrimson.mVenus`（BDSC 55139），標的是扇形體背層神經元；633 nm LED，離體腦製備 | 刺激 dFB、同時以 `24E06-GAL4>GCaMP6s` 量章魚胺神經元 VPM3 在 FB6 層的鈣：ΔF/Fo 最低點約 −15.8%，對照（缺 `23E10-LexA`，因此沒有 CsChrimson）約 +3.8%（p ＝ 0.014，n ＝ 8 個腦）。**對照設計排除了光漂白與紅光本身的假影**，是本頁各列裡對照最乾淨的一筆 |
 | [[s-barnstedt-2016-kc-cholinergic]] | **不是 DAN，是 KC**：247-LexA::VP16 驅動 lexAop-CsChrimson，或 R13F02-GAL4 驅動 UAS-CsChrimson | 直接點亮 KC，在 M4/6 突觸前末梢量鈣，證明 KC 引起的反應走菸鹼型受體（250 µM mecamylamine 廢除）並依賴 KC 的 VAChT。630 nm、0.85 mW/mm²、40 Hz × 10 ms 共 200 ms；餵 1 mM 視黃醛 1–3 天。**以雙光子取像以降低成像光對通道蛋白的非專一活化** |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **活化的不是 DAN 而是 KC**（`lexAop-CsChrimson::tdTomato`，引 Hoopfer et al. 2015） | 用來**驗證 ATP／P2X₂ 的結果**，因為該篇發現 P2X₂ 在 PPL1 有漏表現（見 [[e-p2x2]]）。光參數：617 nm、果蠅頭部處 1 mW/mm²、40 Hz、每脈衝 10 ms、總長 200 ms，Arduino Uno 控制；視黃醛暗中飼養 0.2 mM、羽化後 0.5 mM 餵 2–5 日；**參數逐條引 [[s-barnstedt-2016-kc-cholinergic]]**。以雙光子成像減少非專一光活化。⚠️ **全部結果都在圖 2—圖補充 3B–E，本庫未取得**，只能轉述正文（KC 有強反應、無 Chrimson 的對照無反應、PPL1 有強反應、500 µM mecamylamine 抑制 >85%） |
 
 ## 已知的問題
 
@@ -86,4 +87,4 @@ confidence: high
 - 其他操作工具：[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-tnt]]、[[e-p2x2]]
 - 概念：[[c-us-substitution]]、[[c-cs-us-timing]]、[[c-performance-index]]、[[c-mb-compartment]]、[[c-ex-vivo-explant]]
 - 主題：[[t-timing-rules]]、[[t-mbon-dan-feedback]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tomchik-2009-camp-dynamics]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

@@ -1,7 +1,7 @@
 ---
 title: 離體全腦製備（ex vivo brain explant）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [concept, active, cross-domain]
 confidence: high
 ---
@@ -43,6 +43,7 @@ confidence: high
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 離體腦置於 AHL 生理液，以 P2X2 ＋ 2.5 mM ATP 活化 PAM／PAM-α1，量 DPM 細胞體的 GCaMP6f；另有 EPAC 的 cAMP 實驗（全程 TTX） | 同基因型只給 AHL 的對照組也有約 −15% 的基線下漂（※ 從圖 2A 判讀），**所以效果量必須相對於該對照讀，而不是相對於零**；論文的措辭（strong decrease）沒有扣掉基線。這是庫內離體製備基線漂移被看得最清楚的一次 |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**離體腦置於 405 µL HL3.1，靜置 15–20 分鐘後浴灌章魚胺／酪胺／多巴胺（10⁻¹–10⁻⁴ M），以 GCaMP6m 量鈣、以 Epac1-camps 量 cAMP；部分實驗加 1 µM 河豚毒素（預浸 20 分鐘） | 建立了「章魚胺調節多巴胺神經元」的全部生理證據。**代價是全部來自浴灌**：本篇沒有一次是活化章魚胺神經元之後量多巴胺神經元；而 KC 要 10⁻¹ M 才反應、多巴胺神經元用 10⁻² M，兩套實驗濃度差十倍。方法節寫卡巴膽鹼為陽性對照，但主圖沒有任何一格是它的資料 |
 | [[s-barnstedt-2016-kc-cholinergic]] | 離體成蟲腦貼在多聚離胺酸玻片上，以玻璃吸管（口徑約 3 µm）壓力噴藥到 MBON 樹突旁，寬場或雙光子成像；另有光遺傳＋浴液加拮抗劑與沖洗 | 這是庫內**把藥送到指定神經氈位置**的代表作法。可控的是位置（吸管內加 5 µM 德州紅監看擴散）與時間；不可控的是實際到達受體的濃度——方法節只寫儲備液 100 mM，稀釋方式未描述 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 離體腦做全部的藥理與人工活化實驗：浴液給 ATP（0.1–2.5 mM，30 s，灌流 2 mL/min）或六種受體阻斷劑（預浸 10 min）；另以玻璃微吸管局部快速噴注，先用膠原蛋白酶 2 mg/mL 處理 30 s 讓藥進得去，吸管尖端約 5 µm、藥液含 5 mM Texas red dextran 供光學定位 | **庫內唯一一篇同時用浴液與局部兩種給藥方式、並以染料確認噴注位置的來源。** 局部噴注是它排除多突觸的手段（搭 1 µM [[e-ttx]]）。⚠️ 代價：離體腦收不到真的氣味與電擊，所以**該篇的訓練實驗全部改回活體**——同一篇裡「機制」在離體、「學習」在活體，兩邊的刺激方式不同 |
 
 > 參數見 [[numbers]]。
 ## 引用時的陷阱
@@ -62,4 +63,4 @@ confidence: high
 - 概念：[[c-whole-cell-patch-clamp]]、[[c-presynaptic-calcium]]、[[c-us-substitution]]、[[c-kc-mbon-plasticity]]
 - 實體：[[e-p2x2]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-epac-camp-sensor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

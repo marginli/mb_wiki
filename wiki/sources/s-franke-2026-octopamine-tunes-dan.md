@@ -490,7 +490,7 @@ Selcho et al. 2014（ref 25）指認的三型直接支配蕈狀體的章魚胺�
 - 來源：[[s-toshima-2026-individual-dan-multifunction]]（同為幼蟲、同用 `MB054B` 與 ChR2-XXL，但方向相反：本篇觀察 DAN-f1／g1 被章魚胺壓下，那一篇活化它們做出懲罰記憶）、[[s-burke-2012-octopamine-dopamine-reward]]（成蟲版的同一條線，受體結論不同）、[[s-eschbach-2021-learned-innate-valence-integration]]（庫內另一篇幼蟲來源，同一套命名）、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]（浴灌章魚胺在 KC 上的兩筆）、[[s-aso-2019-nitric-oxide-cotransmitter]]（本篇方法節出現 L-NNA 卻沒有對應實驗，這條線索若成立會接到這一頁）、[[s-tully-1985-classical-conditioning]]（庫內唯一另一筆改變「電擊配第一個還是第二個氣味」的來源，成蟲、降約 7% 不翻號）
 - [[e-canton-s]]（本篇使用的野生型；該頁記錄它在庫內的四種角色）
 - [[numbers]] — 本篇貢獻了幼蟲取代學習的全套行為數值、四顆 pPAM 與兩顆 DL1 的浴灌反應振幅，以及「誤差棒的統計量未定義」「逐格 N 未報告」兩條
-- 待開頁面：`e-chop2xxm`（ChR2-XXM 這個姊妹變體本篇唯一使用；XXL 已開 [[e-chr2-xxl]]）、[[e-octopamine-receptor]]（2026-12-04 已開頁，Octβ3R 併入該頁）、`e-h24-gal4`、`e-ss01696`、`e-mb316b`、`e-reaper`、`e-mimic`、`e-ttx`、`c-orchestration-hypothesis`（統籌假說）、`e-larval-ppam`（幼蟲 pPAM 四顆）、`e-oan-a1`、`e-tyramine`
+- 待開頁面：`e-chop2xxm`（ChR2-XXM 這個姊妹變體本篇唯一使用；XXL 已開 [[e-chr2-xxl]]）、[[e-octopamine-receptor]]（2026-12-04 已開頁，Octβ3R 併入該頁）、`e-h24-gal4`、`e-ss01696`、`e-mb316b`、`e-reaper`、`e-mimic`、[[e-ttx]]、`c-orchestration-hypothesis`（統籌假說）、`e-larval-ppam`（幼蟲 pPAM 四顆）、`e-oan-a1`、`e-tyramine`
 
 ## 出處
 

@@ -475,7 +475,7 @@ MBON-β1>α（麩胺酸；來自獎賞記憶的 β1）與 MBON-γ1pedc>α/β（G
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mbon-alpha1]]、[[e-mbon-alpha2sc]]、[[e-mbon-alpha3]]、[[e-mbon-gamma1pedc]]、[[e-pam-alpha1]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-dopaminergic-neuron]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-mushroom-body]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-olfactory-arena]]、[[e-split-gal4]]、[[e-dopamine-receptor]]、[[e-hemibrain]]
 - 來源：[[s-li-2020-mb-connectome]]（同一套分析擴到整個蕈狀體）、[[s-aso-2014-mb-architecture]]（細胞型名稱與光學解剖）、[[s-aso-2014-mbon-valence]]（MBON 活化的價性，與本篇圖 8D 對照）、[[s-aso-2016-dan-cell-type-rules]]（同一組光遺傳品系與協定）、[[s-hige-2015-heterosynaptic-plasticity]]（DAN 削弱 KC→MBON 的電生理）、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-tully-1985-classical-conditioning]]
 - 矛盾與空缺：[[syn-contradictions]] 1.17（MBON-α2p3p 的樹突是否伸進 α3）、3.30（解剖上全部 KC 都接 MBON、電生理只測到約三成）
-- 待開頁面：`e-fibsem`（聚焦離子束掃描電子顯微鏡）、`e-mbon-alpha2sp`、`e-mbon-beta1-alpha`（前饋 MBON-β1>α）、`e-sifamide-neuron`、`c-volume-transmission`、`c-kc-kc-synapse`（含玫瑰花結）、`c-poisson-wiring`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（Eichler 2017）、`e-mb630b`、[[e-mb043c]]、`e-mb065b`、`e-mb058b`、`e-mb008d`、`e-sch23390`
+- 待開頁面：`e-fibsem`（聚焦離子束掃描電子顯微鏡）、`e-mbon-alpha2sp`、`e-mbon-beta1-alpha`（前饋 MBON-β1>α）、`e-sifamide-neuron`、`c-volume-transmission`、`c-kc-kc-synapse`（含玫瑰花結）、`c-poisson-wiring`、[[e-larval-l1-connectome]]（2026-12-03 已開頁）（Eichler 2017）、`e-mb630b`、[[e-mb043c]]、`e-mb065b`、[[e-mb058b]]、`e-mb008d`、`e-sch23390`
 
 ## 出處
 

@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -68,6 +68,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | [[e-r13f02]]（KC，BDSC #48571）做行為操作；**影像卻用 `GH146-GAL4` 標嗅覺投射神經元** | **不量 KC**——該篇所有囊泡蛋白的定位與共定位（Synapsin、Brp、Rab3、Syt1）都量在投射神經元的萼部膨體上，理由是作者自陳 KC 末梢太細、需要超解析度顯微鏡。**庫內唯一一篇「行為操作在 KC、分子量測在另一種細胞」的來源** | 不刺激 KC。讀數是 T 迷宮記憶分數與螢光強度／距離 |
 | [[s-ullah-2025-contradictory-memory]] | `VT49246-GAL4`（α/β）、`VT30604-GAL4` 與 `VT57244-GAL4`（α′/β′）、`R16A06-GAL4`（γ）、`C739-GAL4`（α/β）；接 shi^ts^、[[e-ricin-cs]] 或 jGCaMP7f | **本表唯一一筆顯示三型 KC 的分工會隨訓練協定改變的來源。** 同樣是「嫌惡＋獎賞」兩段訓練，只把先後順序對調，需要的 KC 就換一組：24 小時提取 P + R 要 α/β ＋ α′/β′、R + P 要 γ ＋ α′/β′；鞏固 P + R 只要 γ、R + P 要 γ ＋ α/β、單獨獎賞要 γ ＋ α′/β′。**獲得期三種訓練都必要的只有 γ**（同一階段的 αβ 與 α′β′ 三種訓練全部不必要，圖 4E、4F 八個比較皆不顯著）。**但「兩種順序共用」的零件不只這一個**：提取期的 α′β′ 與鞏固期的 γ 也是兩種順序都要。 鈣成像：α3 的 24 小時痕跡只在單獨獎賞（P ＝ 0.0366）與單獨嫌惡（0.0405）出現，牴觸訓練後量不到（0.1074），改出現在 β′1（0.0357）與 γ1pedc（0.0053） | 不刺激 KC；以溫度在獲得期、鞏固期或提取期分段阻斷輸出，或在鞏固期阻斷轉譯 |
 | [[s-barnstedt-2016-kc-cholinergic]] | OK107-GAL4（抗體染色、RNAi、行為）；R13F02-GAL4 與 247-LexA::VP16（光遺傳） | **不量 KC，量它的下游**：M4/6 的樹突或突觸前末梢，讀 GCaMP 的 ΔF/F₀ | 以 CsChrimson 照 630 nm 紅光 200 ms（40 Hz × 10 ms），或直接把乙醯膽鹼噴到下游樹突上 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `R13F02-gal4` 與 `R13F02-lexA`（[[e-r13f02]]，泛 KC） | **不量 KC，而是把 KC 當訊號源**；另在反方向實驗量 KC 軸突的 cAMP（活化 DAN 時上升）與鈣（**量不到**，原文寫 'not shown'） | 離體以 ATP／P2X₂ 人工活化（0.1–2.5 mM，浴液 30 s；局部 5 mM）；補充圖另以 Chrimson 紅光活化。**另一個方向：以 `uas-kir2.1, tub-gal80ts` 在成蟲期 16 小時關掉 KC 的輸出**（見 [[e-kir2-1]]） |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 ## 已知的問題
@@ -91,5 +92,5 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 - 概念：[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-mb-compartment]]、[[c-presynaptic-calcium]]、[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]、[[c-acquisition-vs-retrieval]]
 - 品系與受體：[[e-c739-gal4]]、[[e-vt49246-gal4]]（αβ）、[[e-vt30604-gal4]]（α′β′）、[[e-r16a06-gal4]]（γ）、[[e-dopamine-receptor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mb-architecture]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（14 個亞型、1,927 顆）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mb-architecture]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（14 個亞型、1,927 顆）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）
 

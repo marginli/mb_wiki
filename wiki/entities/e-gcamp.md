@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -20,11 +20,12 @@ confidence: high
 |---|---|---|
 | G-CaMP（版本號未寫） | Mao 2009（引 Yu et al. 2004） | 庫內最早的一篇；原文只寫 G-CaMP，沒有版本號 |
 | G-CaMP 1.6 | Tomchik 2009（引 Reiff et al. 2005） | 三篇中最早的版本 |
-| GCaMP3／GCaMP3.0 | Dylla 2017（GCaMP3）、Burke 2012（GCaMP3.0） | 兩篇都用它量 DAN：Dylla 量九個區室的 DAN 與 KC，Burke 量 PAM 對外加章魚胺的反應 |
+| GCaMP3／GCaMP3.0 | Dylla 2017（GCaMP3）、Burke 2012（GCaMP3.0）、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（GCaMP3）、Caron 2013（GCaMP3） | 四篇中三篇用它量 DAN：Dylla 量九個區室的 DAN 與 KC，Burke 量 PAM 對外加章魚胺的反應，Cervantes-Sandoval 量 PPL1 末梢對 KC 刺激與對直接噴乙醯膽鹼的反應 |
 | GCaMP6f | Hige 2015、Felsenberg 2017、Felsenberg 2018、Pribbenow 2022、Eschbach 2021（幼蟲）、Jovanoski 2023 | Jovanoski 2023 與不隨活動改變的紅色螢光蛋白 tdTomato 共同表現，讀數改成兩者的比值（ΔR/R₀），用來扣掉果蠅進食時的移動 |
 | GCaMP6s | Handler 2019、Cohn 2015、Aso 2023 | — |
 | GCaMP6m | Felsenberg 2017（PAM 成像）、Felsenberg 2018 | — |
 | sytGCaMP | Cohn 2015 **自製**：GCaMP6s 接在突觸小泡蛋白 synaptotagmin 1 上 | 只待在突觸前末梢，量的是末梢的鈣，不是整個細胞質的鈣（見 [[c-presynaptic-calcium]]） |
+| **syt::GCaMP6s** | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（`lexAop-syt::GCaMP6s`，致謝中說品系由 Vanessa Ruta 提供） | 與上一列是**同一種設計、不同來源**：Cohn 2015 的 sytGCaMP 出自 Ruta 實驗室自製，而本篇的 syt::GCaMP6s 也由 Ruta 提供。**所以庫內兩篇的末梢型 GCaMP 很可能是同一個品系**（※ 推論，依據是兩篇的致謝與試劑來源；兩篇都沒有給品系編號，無法確認：`？待查`） |
 | ER-GCaMP6-210 | Handler 2019 **自製**的轉基因果蠅（感測器設計引 de Juan-Sanz et al. 2017） | 低親和力版本（對鈣結合較弱，依來源頁說法適合內質網內的高鈣濃度），前端接一段把蛋白送進內質網的訊號序列、尾端接留在內質網的序列，所以量的是**內質網（細胞內儲存鈣的小倉庫）裡面**的鈣。**變暗＝內質網放出鈣**，方向與一般 GCaMP 相反 |
 | **GCaMP6s.brpS.mCherry** | [[s-yamagata-2026-nachr-dan-odor-choice]]（BDSC #77131）：GCaMP6s 以 Brp-short 定位到活性區，並與 mCherry 共表現做比值法 | 庫內唯一一個把 GCaMP 同時做「活性區定位」與「內建比值參照」的版本（2026-12-03 驗收輪補列） |
 | jGCaMP7f | Basnak 2025（引 Dana et al. 2019） | 庫內唯一用在中央複合體（EPG 頭向細胞）的版本；成像位置是原腦橋 |
@@ -48,6 +49,7 @@ confidence: high
 | [[s-eschbach-2021-learned-innate-valence-integration]] | GCaMP6f | **幼蟲** MBON-m1（SS02163）與 CN-33（SS02108） | 一齡幼蟲夾在微流道晶片（通道寬 300 µm），雙光子 925 nm、25× 水鏡、每秒 35 張、6 層層距 2 µm；量神經突；以 tdTomato 校正，ΔF/F₀ 的基線取刺激前 5 秒 | 氣味經側角活化兩型細胞（KC 以 TNTe 阻斷後仍上升）；光活化全部 KC 時反應雙向，加 PTX（拿掉抑制）後變強烈興奮、加 MCA（拿掉興奮）後消失；嫌惡訓練後 MBON-m1 對 CS+ 的反應降到約三成（9 隻，※ 從圖判讀） |
 | [[s-aso-2023-upwind-neurons]] | GCaMP6s | UpWiN（R64A11-LexA） | 離體腦，雙光子；ROI 取**樹突與軸突徑的交界**；光活化 MBON 1 秒、9 次、間隔 30 秒後平均 | 活化 MBON-α3 時 UpWiN 的峰值約 0.43 ΔF/F（n＝5）、同時活化 MBON-α1 時約 0.04（n＝7）；**單獨活化 MBON-α1 在鈣訊號上看不到可偵測的抑制**（n＝11），但它有效抵消了 MBON-α3 的興奮。圖說沒有報告任何統計檢定，「effectively canceled」是目視判斷 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | GCaMP6s（opGCaMP6s，密碼子最佳化） | MBON-α1（52G04-LexA） | 離體腦，雙光子量 α1 區的樹突螢光；**原始螢光、未標準化** | PAM-α1 光刺激後的慢速鈣上升（數秒到峰、約 20 s 回落），n＝7 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **GCaMP3**（離體，四個區室）與 **syt::GCaMP6s**（活體，只在末梢） | 離體：`TH-lexA>lexAop-GCaMP3` 或 `TH-gal4>uas-GCaMP3` 量 PPL1 末梢；活體：`R82C10-LexA>lexAop-syt::GCaMP6s` 量 α2α′2 末梢。活體成像為 Leica TCS SP5 II、25× 水浸、488 nm 氬雷射、PMT 510–550 nm、2 frames/s | %ΔF/F₀。**基線的定義是本篇特有的**：取前 60 s 內每 10 s 分箱的**最小值**的平均，而不是整段平均；訓練那一分鐘（60–120 s）取曲線下面積 | 兩種讀數回答兩個不同的問題：離體 GCaMP3 量「KC 的膽鹼訊號有沒有被 DAN 收到」，活體 syt::GCaMP6s 量「關掉 KC 之後 DAN 的末梢活動掉多少」。⚠️ **後者的讀數沒有扣除自發活動，而同篇顯示自發活動本身被同一個操作壓低約 42%** |
 | [[s-frances-2026-sugar-sensor-ltm]] | GCaMP3（主要）、GCaMP6s（較靈敏的重現）、GCaMP6f（dFB） | 腦內 Gr43a 神經元（Gr43a^GAL4^）；dFB 神經元（70H05-GAL4） | 活體雙光子；ROI 手畫，以加糖前 30 s 為基線；反應值＝注入到紀錄結束的平均 | 飽食果蠅對果糖無反應、間隔訓練後恢復（約 +65%）。**作者寫明 GCaMP6f 的基線螢光太暗、找不到 Gr43a 神經元，所以才用 GCaMP3**——這是庫內少見、明講選版本理由的一篇 |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | GCaMP6f | DPM 神經元（VT064246-GAL4 或 VT064246-LexA） | 離體腦（P2X2 ＋ 2.5 mM ATP 灌流 90 s）與活體（CsChrimson、30 s 2 Hz 627 nm）；ΔF/F ＝ (Fn − F0)/F0 × 100%，取 0–30 s 與 31–120 s 兩段平均；**n 的單位是記錄到的細胞體數，不是果蠅隻數** | 活化 PAM 或 PAM-α1 都使 DPM 的鈣下降（離體約 −40%、活體約 −20%，※ 從圖判讀）；抑制在光刺激結束後仍持續加深 |
 | [[s-basnak-2025-head-direction-cue-learning]] | jGCaMP7f | EPG 頭向細胞（R60D05-Gal4 > 20XUAS-IVS-jGCaMP7f，VK00005） | 頭固定、走在浮球上的活果蠅（[[e-trackball-assay]]），雙光子成像原腦橋；切 25–40 個 ROI，ΔF/F 的基線 F ＝ 該 ROI 整段試驗的第 10 百分位；每個時間點擬合 von Mises 求活動峰位置、寬度、高度 | 活動峰寬度約 99°–119°、高度約 1.1–1.7 ΔF/F（※ 從圖判讀）隨線索亮度與熟悉度改變；**本庫第一筆用 GCaMP 量中央複合體的來源** |
@@ -80,14 +82,16 @@ confidence: high
 - **鈣看不到抑制，卻看得到抑制的後果。** [[s-aso-2023-upwind-neurons]] 圖 4C：單獨光活化抑制性的 MBON-α1 時，UpWiN 的鈣訊號看不到任何可偵測的下降（n＝11），但同時活化 MBON-α1 與 MBON-α3 時，MBON-α3 原本約 0.43 的興奮被壓到約 0.04。**抑制性輸入在鈣上是「看不見的」，只有在它抵消別的興奮時才顯現。** 該篇的電生理（全細胞記錄）才直接看到 17 顆 UpWiN 中有 4 顆被抑制。這條與下面「看不到放電減少」是同一類限制的兩個面向。
 - **效果小的時候，比值要看絕對幅度。** [[s-pribbenow-2022-postsynaptic-plasticity]] 離體誘發的增強是後測／前測約 1.05–1.06（約 5–6%，n＝18），而它的陰性對照組（降低 α2）平均約 1.03——兩者差距小，論文沒有做兩組之間的直接比較（該來源頁 3.3 評價）。同篇 FRAP 在 20 分鐘的回復幅度也只有約 8%。
 - **ROI 畫在哪裡會換掉問題。** [[s-burke-2012-octopamine-dopamine-reward]] 的 ROI 取在 β′ 葉尖（PAM 的軸突末梢），而它自己的 Brp::GFP 與 GRASP 顯示章魚胺的接觸點在 ampr（PAM 推定的樹突端），論文沒有說明為何選軸突端（※ 推論）。[[s-aso-2023-upwind-neurons]] 則刻意取在樹突與軸突徑的交界。比較兩篇的 ΔF/F 之前，先確認量的是同一段神經突。
+- **「用最小值當基線」會把下降的幅度算大。** [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 的基線取前 60 s 內每 10 s 分箱最小值的平均，**比取整段平均更低**，所以同一段訊號換算出的 %ΔF/F₀ 會更大。這在該篇內部一致（實驗組與對照組用同一套算法），但**跨篇比較幅度時要先看基線怎麼定**——本頁其餘各列多數用的是刺激前一段的平均。
+- **自發活動是分母也是訊號。** 同一篇裡，α2α′2 DAN 的自發活動在關掉 KC 後降約 42%，而訓練誘發反應的讀數並沒有扣掉它。**所以「誘發反應降 39–52%」這個數字裡，有一部分可能只是起跑線被拉低**（該篇未分離，本庫未能估計比例）。這是「鈣訊號有基線漂移」之外的另一種基線問題：基線本身被實驗操作改變了。
 - **幼蟲與成蟲的製備差很多。** [[s-eschbach-2021-learned-innate-valence-integration]] 把一齡幼蟲夾在微流道晶片裡、每秒 35 張、以 tdTomato 校正動作；成蟲的實驗多半是開窗固定、每秒 1–5 張。取樣率、動作校正與基線定義都不同，ΔF/F₀ 不可跨階段比較。
 
 ## 相關
 
-- 其他感測器：[[e-epac-camp-sensor]]
+- 其他感測器：[[e-epac-camp-sensor]]；活化工具：[[e-p2x2]]、[[e-cschrimson]]；靜音工具：[[e-kir2-1]]、[[e-ttx]]
 - 細胞：[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-th-gal4]]、[[e-r58e02]]
 - 製備：[[c-ex-vivo-explant]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[c-presynaptic-calcium]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-ullah-2025-contradictory-memory]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-aso-2023-upwind-neurons]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-ullah-2025-contradictory-memory]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）
 

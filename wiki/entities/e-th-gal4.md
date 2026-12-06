@@ -1,7 +1,7 @@
 ---
 title: TH-GAL4 與 TH＋DDC 驅動（TH-GAL4 and TH/DDC drivers）
 created: 2026-10-25
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -41,6 +41,7 @@ confidence: medium
 | Aso 2014a | TH 的調控序列只當 split-GAL4 的半套（與 Ddc、Trh、Tdc2 並列）；表 1 中 PPL1-γ1 與兩型 PPL2ab 只能寫「(TH-GAL4)」 | 本篇沒有自己盤點 TH-GAL4 的涵蓋範圍，但指出 **PPL1-γ1 只在 TH-GAL4 的隨機標記中看得到**（表 1 註，Igor Siwanowicz 個人交流），做不出 split-GAL4。這是庫內「支配蕈狀體的 PPL1 是五型還是六型」的來源之一 |
 | Aso 2019 | TH-ZpGAL4DBD（與 R52H03-p65ADZp 組成 split-GAL4）；另以 **TH 突變**（不是 TH-GAL4）當「沒有多巴胺」的背景 | 依圖 1C 圖說，R52H03∩TH 這個組合標 PPL1-γ1pedc、γ2α′1、α′2α2、α3 四型 |
 | Vogt 2014 | TH-GAL4 | 「a large fraction of dopamine neurons」（正文）；引 Friggi-Grelin et al. 2003。與 [[e-r58e02]] 在 PAM 群中**很少**共表現（正文，引 Liu et al. 2012）。沒有列型別或顆數 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **同一篇同時用 TH-gal4（引 Friggi-Grelin et al. 2003）與 TH-lexA（引 Berry et al. 2015）** | **庫內唯一一筆逐格列出 TH-lexA 支配範圍的來源**：圖 1B 的共標影像顯示它支配 **α′3、α3、α2α′2、γ1ped、γ1、γ2α′1、β2、β′2 共八格**。沒有列型別或顆數，也沒有與抗 TH 染色比對。**這一列直接縮小了本頁對 Huang 2024 的 `？待查`**（那一篇用同一個 TH-lexA 卻沒有列範圍），但只縮到「區室」這一層，不到「型別」 |
 
 ## 庫內誰用了它
 
@@ -51,6 +52,7 @@ confidence: medium
 | [[s-handler-2019-dopamine-receptor-timing]] | VMAT-pHluorin（與 DDC-Gal4 合用） | 確認順向與逆向配對時 DAN 放出的多巴胺一樣多 |
 | [[s-tumkaya-2025-synthetic-memory-inception]] | **TH-LexA** 驅動 Chr2XXL（藍光） | 代替電擊當懲罰：配真氣味 ΔPI −0.44；與紅光活化的 ORN 同時給（全合成）則 −0.33（MOT），但 WALISAR 測不到（+0.07） |
 | [[s-huang-2024-dopamine-memory-dynamics]] | **TH-LexA** 驅動 pAce（電壓指示劑） | 與 MB085C 驅動 TnT 合用：阻斷 MBON-γ1pedc>α/β 後，PPL1-α3 訓練後不再對 CS+ 增加放電，訓練前對吸引氣味的下降也消失（圖 4i）；只帶 TH-LexA 的對照組重現正常的改變（圖 4j）。LexA 與 GAL4 兩套系統分開，才能在一隻果蠅裡同時「量 DAN」與「阻斷 MBON」 |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **四種用法**：`TH-lexA>lexAop-Epac1`（cAMP）、`TH-lexA>lexAop-GCaMP3`（鈣）、`TH-gal4>uas-GCaMP3`（局部噴 ACh 時的鈣）、`TH-gal4>uas-syb::spGFP1-10`（GRASP 的突觸前半）與 `TH-gal4>uas-nAChRα RNAi`（行為） | **庫內唯一一篇把它當成「接收端」的來源**：其餘各列都用它去活化或阻斷 DAN，本篇用它讀 DAN 收到 KC 膽鹼訊號時的反應。得到：四格的 cAMP 與鈣都隨 ATP 劑量上升；在 DAN 裡敲低 nAChRα1／α4／α5 使 3 分鐘嫌惡記憶降 13–35%。⚠️ **行為那一半正是本頁第一條問題的典型**——`TH-gal4` 一次動很多型，所以「DAN 需要菸鹼型受體」定位不到型別；該篇另用 `MB058B`（只標 PPL1-α′2α2）複製了 α4 那一組，這是它為這個弱點做的補強 |
 | [[s-cohn-2015-coordinated-neuromodulation]] | sytGCaMP（只在突觸前末梢發光的鈣感測器）、PA-GFP | 看吃糖、電擊、掙扎時各格 DAN 的活動；看活化單一 MBON 時各格 DAN 怎麼變（見 [[t-mbon-dan-feedback]]） |
 | [[s-mao-2009-dopaminergic-neuron-types]] | mCD8::GFP（看形態）、syt.eGFP（看突觸前末梢）、GFP::LacZ.nls（細胞核）、flip-out 單細胞標記、G-CaMP | 盤點前大腦的 DAN 分群並與抗 TH 比對；以 flip-out 一次點亮一兩顆，追出各型的投射；活體鈣成像量垂直葉四段 DAN 末梢對電擊與氣味的反應（電擊：下段連交界與 α 尖端最強；MCH：α′ 尖端最強） |
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | GCaMP3（[[e-gcamp]]） | 痕跡制約中逐區室量 DAN 對氣味與電擊的鈣反應：九格中八格（γ1–γ5、β′1、β′2、交界）配對組對受訓氣味的反應顯著高於不配對組，電擊反應兩組無差 |
@@ -59,7 +61,6 @@ confidence: medium
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | CsChrimson（經 R52H03∩TH 這個 split-GAL4 組合） | 在 TH 突變與正常背景下活化四型 PPL1，比較記憶的價性是否反轉（正常約 −0.4、TH 突變約 +0.45）；TH 本身的突變則用來造出「沒有多巴胺」的背景 |
 | [[s-bennett-2021-rpe-model]] | **不使用它，而是用它的異質性解釋為什麼實驗上看不到預測誤差訊號。** 補充討論指出，幾篇**尋找**「訓練後 DAN 反應改變」的研究（Riemensperger 2005、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]）都用 TH-GAL4 標記 DAN。⚠️ **注意這三篇的結果不一樣**：Riemensperger 2005 沒看到顯著改變，而 Dylla 2017 **看到了** CS+ 反應增加（本篇補充討論自己也這麼寫），Mao 2009 在單次配對後 10 分鐘沒看到專屬配對的改變 | 三類理由：(1) TH-GAL4 標到的 DAN 同時編碼嫌惡與趨向刺激，兩群的反應變化方向相反會互相抵銷（引 Burke 2012、Liu 2012）；(2) 標到的 DAN 還有其他異質性來源——光遺傳活化 V2 MBON 會分別**抑制或興奮** PPL1 群裡不同的 DAN（引 Felsenberg 2017 圖 3），而 PPL1 群對氣味的反應本來就差異很大（引 Mao & Davis 2009）；(3) 鈣指示劑動力學慢，而 CS 與 US 的呈現長達數秒到數分鐘，暫態訊號會被抹平。**作者據此主張，以整群 TH-GAL4 成像找不到預測誤差訊號，不足以排除它存在**，並建議改用更專一的品系配合快速指示劑或電生理。這一條與本頁「已知的問題」記的範圍不確定性互相印證 |
 
-數值見 [[numbers]]。
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | GtACR1（綠光抑制）與 CsChrimson（紅光活化）；另有 TH-GAL80（扣除版） | 當成 PPL1 的代表：抑制 TH 神經元本身不寫下任何記憶，但與 0273 神經元同時抑制，會抹掉單獨抑制 0273 所寫下的嫌惡記憶（圖 3b）；活化 TH 神經元不影響天真電擊迴避（延伸資料圖 5a）。TH-GAL80 則同時減少 0273-GAL4 在 PAM 與 PAL 群的標記，並削弱獎賞追求（延伸資料圖 2b、2c） |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成「多巴胺神經元」的代表（圖 3A） | **敲低顯著降低 24 小時記憶（`**`）**，與 PPL1 專一品系 MB060B（`**`）同方向，而 PAM 專一的 [[e-r58e02]] 不顯著。**所以這一組的 TH-GAL4 效果，依庫內既有的品系比較，較可能來自 PPL1 那一側**（※ 推論：TH-GAL4 不標大部分 PAM，見本頁「版本與規模」）。該篇沒有用它做任何成像或操作，只用於這一張篩選圖 |
 | [[s-toshima-2026-individual-dan-multifunction]] | BDSC 8848，配 [[e-chr2-xxl]]（藍光）或 [[e-cschrimson]]（紅光）做**幼蟲**的取代學習、爬行分析與光偏好；效應對照改用 `w1118` | **本庫目前對這條品系「標到腦外哪些細胞」最直接的一筆影像證據**：圖 1E 以光片顯微鏡拍全身，看到它在**體節交界處製造黑色素的細胞與前胃（proventriculus）**有強表現，而四條 split-GAL4 在身體其餘部位完全沒有額外細胞。作者自己寫「任何用 `TH-Gal4` 的遺傳操作都可能影響中樞神經系統以外的細胞」。**⚠️ 但同一篇圖 10A 的總表把它與只標兩顆細胞的 `MB054B` 併成一欄**（欄名「DAN-f1, g1 (or *TH-Gal4*)」），那句警告在表上消失了 |
@@ -74,12 +75,13 @@ confidence: medium
 - **多標的那一側同樣要小心。** Mao 2009 中 PPM1、PPL2c 兩群，TH-GAL4 標到的顆數多於抗 TH 陽性的顆數，也就是標了不含 TH 的細胞；另有 5 類（PPD、PPM4、PPL3、PPL4、PPL5）完全抗 TH 陰性。所以「TH-GAL4 標到的」不等於「多巴胺神經元」。
 - **PPL1 這一群反而幾乎標滿。** 同一篇裡，PPL1 的 12 顆抗 TH 細胞全部被標到（另可能多標一兩顆；表 1 另在 26 個半腦數到平均 11.77 ± 0.22，略低於 12，原文沒有說明原因）。所以同一個品系在 PPL1 與 PAM 兩群的可信度不同：以它談 PPL1 大致涵蓋得到，談 PAM 不行。
 - **同一品系、不同讀數，結論可以相反。** Hige 2015 討論指出：Boto et al. 2014 用同一個 TH-GAL4 活化 DAN，量的是 KC 軸突末梢的鈣，看不到變化；Hige 改量 MBON 收到的突觸電流，看到強烈減弱（見 [[e-kenyon-cell]]）。所以「用 TH-GAL4 沒看到效果」可能只是量錯了位置。
-- **TH-LexA 範圍廣，量到的是哪一型要另外確認。** Huang 2024 圖 4i–j 的 TH-LexA 標的不只 PPL1-α3；訊號如何限定在這一型，來源頁沒有記載：？待查。
+- **TH-LexA 範圍廣，量到的是哪一型要另外確認，而 2026-12-07 之後這一條有了一半的答案。** [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 圖 1B 逐格列出 TH-lexA 支配 α′3、α3、α2α′2、γ1ped、γ1、γ2α′1、β2、β′2 八格，**所以在蕈狀體之內，TH-lexA 的訊號可以靠「成像 ROI 畫在哪一格」來限定型別**（α2α′2 這一格依 [[s-aso-2014-mb-architecture]] 只有 [[e-ppl1-alpha2alpha2]] 一型 DAN）。**剩下的一半仍待查**：八格之外、蕈狀體以外它標到什麼，兩篇都沒有盤點；Huang 2024 圖 4i–j 的訊號如何限定在 PPL1-α3，來源頁仍沒有記載：？待查。
 - **各篇描述的涵蓋範圍措辭不同**（「多數 PPL1」vs「全部六型 PPL1」），可能只是詳略不同；兩者是否同一個 TH-GAL4 插入品系，本庫沒有比對：？待查。
 
 ## 相關
 
 - 品系：[[e-split-gal4]]、[[e-mb504b]]、[[e-r58e02]]
 - 細胞：[[e-dopaminergic-neuron]]
-- 工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-gcamp]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-gcamp]]、[[e-epac-camp-sensor]]、[[e-p2x2]]、[[e-nachr]]
+- 細胞型：[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]、[[e-ppl1-gamma2alpha1]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

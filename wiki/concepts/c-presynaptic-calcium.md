@@ -1,7 +1,7 @@
 ---
 title: 突觸前末梢的鈣（presynaptic calcium）
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-07
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -31,6 +31,7 @@ confidence: medium
 | [[s-tomchik-2009-camp-dynamics]] | 離體腦；G-CaMP 1.6 表現於 KC（238Y），乙醯膽鹼噴萼部，在 α、α′ 葉與萼部量鈣；比較 forskolin 或多巴胺前後 | forskolin 使 α 葉反應約 3.2 倍、多巴胺約 2 倍（從圖判讀）；作者稱「突觸前可塑性」，但 forskolin 下萼部（樹突）也增強 |
 | [[s-cohn-2015-coordinated-neuromodulation]] | sytGCaMP 表現於 γ KC，雙光子體積成像逐區室量末梢；活體給氣味、離體給乙醯膽鹼；吃糖、活化 58E02 DAN、DopR2 突變 | 活體中同一條軸突 γ2/γ3 末梢反應強、γ4/γ5 弱，界線對齊 γ3/γ4；離體時大致均勻；吃糖或活化 γ4/γ5 DAN 使分布偏向 γ4/γ5；DopR2 突變使樣式倒轉 |
 | [[s-felsenberg-2018-memory-extinction]] | 活體 GCaMP 量 M4β′、M6 等 MBON 的**軸突**（輸出端），與樹突比較 | 只訓練時 M6 軸突對 CS+ 的反應較大、樹突沒有差別；消退後 M6 軸突的差別不顯著、M4β′ 軸突仍在；作者的解釋：另一顆會抑制 M6 的 MBON（MVP2）把突觸接在 M6 樹突根部附近，學習讓 MVP2 變安靜，M6 的「煞車」在這個關口鬆開，所以變化只在關口下游的軸突看得到（電顯解剖支持接點位置，見 [[e-mbon-gamma5beta2a]]） |
+| [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `R82C10-lexA>lexAop-syt::GCaMP6s` 量 α2α′2 **DAN 軸突末梢**的鈣，活體、頭固定；取訓練那一分鐘（60–120 s）的曲線下面積，基線＝前 60 s 內每 10 s 分箱最小值的平均 | **庫內唯一一筆把突觸前鈣當成「上游輸入被切斷」的讀數**：關掉 KC 後，α2α′2 DAN 末梢在氣味＋電擊、只氣味、只電擊三種情形下的鈣分別降 52%、39%、42%，**自發活動也降約 42%**。⚠️ 誘發反應的讀數沒有扣除自發活動，而自發活動被同一個操作壓低了，所以兩個效果混在一起 |
 
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | 活果蠅；GCaMP3 表現於 KC（[[e-ok107-gal4]]），痕跡制約（氣味與電擊不重疊）後量九格的 KC 軸突鈣。ROI 畫在 KC 軸突穿過該格、與 MBON 接觸的位置 | 配對組相對於不配對組，β′1（*）、β′2（**）、junction（*）三格變小，第 10 回合差值 −0.09、−0.10、−0.17；γ 葉各格不顯著（γ1 差值 −0.17，p＝0.068）。作者據此推測 KC→MBON 的突觸前減弱 |
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲**；`syt::GCaMP6s`（突觸小泡蛋白標籤、運到突觸前末梢）表現於 MBIN（`Vmat-T2A-GAL4`，涵蓋全部單胺神經元）與五型 MBON（split-GAL4），以 `MB247-RFP` 當解剖標記做雙色體積成像；單側燒斷觸角神經後給單側氣味 | MBIN 十格的同側／對側峰值差在 Holm 校正後**沒有一格顯著**；五型 MBON 分成三群：c1、a2 同側偏（Padj < 0.01），m1 **對側偏**（Padj < 0.05），i1、h1/h2 對稱。**量到的是一對細胞合併後的突觸前輸出**——同型的左右兩顆軸突樹在光學上分不開，作者自己先講明（來源頁 3.3 節） |
@@ -51,4 +52,4 @@ confidence: medium
 - 概念：[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[c-mb-compartment]]、[[c-ex-vivo-explant]]、[[c-whole-cell-patch-clamp]]
 - 實體：[[e-gcamp]]、[[e-kenyon-cell]]、[[e-dopamine-receptor]]、[[e-r58e02]]、[[e-mbon-gamma5beta2a]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]
-- 來源：[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]
+- 來源：[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-tomchik-2009-camp-dynamics]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）

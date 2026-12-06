@@ -36,6 +36,8 @@ confidence: medium
 | Felsenberg 2018 | 「獲得嫌惡記憶所必需」的 PPL1 群；沒列型別 |
 | Huang 2024 | 圖 1b：pAce 在 PPL1-γ1pedc、-γ2α′1、-α′2α2 表現的螢光影像（品系 MB504B-GAL4）。只點名這三型，**沒有說它標不標 PPL1-α3** |
 
+**只標一型的對照品系。** 同一帶的 PPL1 另有一條只標 PPL1-α′2α2 的 [[e-mb058b]]，庫內三篇用它做過單型操作；本頁的 MB504B 則含多型，兩者常在同一張圖裡並列。
+
 **舊名對照的出處。** Felsenberg 2017 在型名旁附的舊名（MB-MP1、MB-MV1、MB-V1）與 [[s-aso-2014-mb-architecture]] 表 1 一致：MB-MP1 ＝ PPL1-γ1pedc、MB-MV1 ＝ PPL1-γ2α′1、MB-V1 ＝ PPL1-α′2α2（三者都引 Tanaka 2008）。該表另列出每一型 PPL1 的專屬 split-GAL4（γ1pedc：MB438B；γ2α′1：MB296B、MB439B；α′2α2：MB058B；α′3：MB304B；α3：MB065B、MB060B），**但沒有 MB504B**（全文搜過品系名，Aso 2014a 一次都沒提到它）。
 
 **MB504B 標到哪幾型，有兩份獨立依據。最早的是 [[s-vogt-2014-shared-visual-olfactory-circuits]]——本品系的原始發表——正文點名的四顆**（舊名 MB-MP1、MB-MV1、MB-V1，以及投射到 α 葉尖端者）；其次是 Felsenberg 2017 延伸圖 6c 以新名列出的同四型。兩者一致。Huang 2024 只點名其中三型，但沒有說它不標第四型，不構成反證。
