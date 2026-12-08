@@ -2,7 +2,7 @@
 title: "Multi-nodal regulation of olfactory dishabituation in Drosophila"
 citation: "eLife 14, RP106322 (2026). doi: 10.7554/eLife.106322 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13838303/)"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [source, active, habituation]
 confidence: high
 ---
@@ -548,9 +548,9 @@ flowchart TD
 - [[numbers]] — 本篇貢獻了 4 分鐘習慣化範式的全部參數、14 張圖的 PI 判讀值，以及圖 8I 的 APL↔KC 連結體數字（十二組突觸數）。**全文只印了五個 P 值且全在圖 7 的圖說**，其餘統計量都在本庫未取得的 Supplementary file 1，所以登記簿裡本篇的數值一律標「※ 從圖判讀」
 - 主題：[[t-innate-learned-integration]]（側角作為決策節點）、[[t-mbon-to-action]]（MBON → 側角的讀出）、[[t-mbon-dan-feedback]]（MBON 11 → APL 這條回頭的路）
 - 概念：[[c-nonassociative-learning]]（本篇把習慣化由對照改成研究對象）、[[c-sparse-coding]]、[[c-feedforward-inhibition]]、[[c-performance-index]]、[[c-valence-coding]]、[[c-acquisition-vs-retrieval]]、[[c-mb-compartment]]
-- 實體：[[e-apl-neuron]]、[[e-lateral-horn]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-pam-cluster]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha3]]、[[e-mb058b]]、[[e-mb504b]]、[[e-mb112c]]、[[e-mb027b]]、[[e-mb110c]]、[[e-mbon-gamma1pedc]]、[[e-mbon-alpha2sc]]、[[e-mbon-v2-cluster]]、[[e-shibire-ts]]、[[e-chr2-xxl]]、[[e-gal80ts]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-tbh]]、[[e-split-gal4]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-vt30604-gal4]]、[[e-canton-s]]
+- 實體：[[e-apl-neuron]]、[[e-lateral-horn]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-pam-cluster]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha3]]、[[e-mb058b]]、[[e-mb504b]]、[[e-mb112c]]、[[e-mb027b]]、[[e-mb110c]]、[[e-mbon-gamma1pedc]]、[[e-mbon-alpha2sc]]、[[e-mbon-v2-cluster]]、[[e-shibire-ts]]、[[e-chr2-xxl]]、[[e-gal80ts]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-tbh]]、[[e-split-gal4]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-vt30604-gal4]]、[[e-canton-s]]、[[e-orco]]（嗅覺受體共受體，**2026-12-08 開頁**，本篇的 `Orco²` 無嗅覺對照是四篇中唯一把它當研究對象的）
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
-- 待開頁面：`c-dishabituation`（去習慣化：本庫目前只有本篇實際研究它）、`c-habituation-latency`（習慣化潛伏期，本篇引前作而未測）、`e-orco`（嗅覺受體共受體，本篇用 *Orco²* 當無嗅覺對照）、`e-rdl-gal4`、`e-dnc-gal4`、`e-17d-gal4`、`e-vt044966-gal4`、`e-mb050b`、`e-mb296b`、`e-mb320c`、`e-mb630b`、`e-apl-gal4`、`e-mbon-gamma3`（MBON 8／9）、`e-crepine`（冠狀區）、`e-lhcent`（側角中央神經元）、`e-gad-gal4`、`e-dryad`
+- 待開頁面：`c-dishabituation`（去習慣化：本庫目前只有本篇實際研究它）、`c-habituation-latency`（習慣化潛伏期，本篇引前作而未測）、`e-rdl-gal4`、`e-dnc-gal4`、`e-17d-gal4`、`e-vt044966-gal4`、`e-mb050b`、`e-mb296b`、`e-mb320c`、`e-mb630b`、`e-apl-gal4`、`e-mbon-gamma3`（MBON 8／9）、`e-crepine`（冠狀區）、`e-lhcent`（側角中央神經元）、`e-gad-gal4`、`e-dryad`
 
 ## 出處
 

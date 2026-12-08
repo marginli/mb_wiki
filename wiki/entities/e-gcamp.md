@@ -66,6 +66,7 @@ confidence: high
 | [[s-reyes-2026-vpm3-sleep-arousal]] | GCaMP6s | **成蟲離體腦**：章魚胺神經元 VPM3（`24E06-GAL4`，標 VPM3＋VPM4）；上游的扇形體背層以 `23E10-LexA>CsChrimson` 用 633 nm 光活化 | ROI 畫在**扇形體第 6 層**的 VPM3 末梢（不是細胞體）；讀數取刺激後的 ΔF/F₀ **最低點**，因為預期是抑制；n ＝ 8 個腦 | 刺激 dFB 使 VPM3 的鈣下降到約 −15.8%，而缺 `23E10-LexA`（因此沒有 CsChrimson）的對照約 +3.8%，p ＝ 0.014。**這是庫內少數「量抑制」的鈣成像**，對照同時排除了光漂白與紅光假影；但該篇沒有報告基線螢光、取樣率或平均窗長 |
 | [[s-barnstedt-2016-kc-cholinergic]] | **GCaMP5（圖 2A–2E）與 GCaMP6f（其餘全部）** | UAS：R21D02-GAL4、R39A05、R56F01、R66C08、R24H08、MB549C、MB112C；lexAop：R15B01-LexA | 離體腦的 M4/6 樹突（寬場，33.3 Hz）、M4/6 突觸前末梢（雙光子，5.92 Hz）、活果蠅的 M4/6 軸突；峰值 ΔF/F₀ | 乙醯膽鹼劑量反應與菸鹼劑量反應。**⚠️ 本篇正文把 GCaMP5 量到的乙醯膽鹼反應與 GCaMP6f 量到的菸鹼反應並排比較**（「菸鹼大於 100 µM 乙醯膽鹼」），跨指示劑，不能當成藥效強度的比較 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **GCaMP6f** | `OK107`（全 KC）、`NP3061`（αβ）、`c305a`（α′β′）、`GMR71G10`（γ），全部搭配 `UAS-NLS-mCherry` 作為定位參考 | **KC 細胞體**；ROI 為直徑 5 µm 圓形，訊號減去 0.7 × 環帶背景；F₀ 取氣味起始前 20 幀，反應窗為起始後約 5 秒 | 平均反應強度（ΔF/F₀）與編碼水準（有反應 KC 的比例，門檻 ≥ 4 個標準差且至少 2 輪）；另以族群向量做 PCA、PERMANOVA 與線性分類 |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | **GCaMP6f** | `R71G10-GAL4`（γ KC）；三種基因型分別再加 `UAS-mAChR-B-DP`（VID）或 `UAS-mAChR-B`（過度表現） | 活體 γ 葉，Ti:Sapphire 910 nm、20× NA 1.0 水鏡、30 Hz；ΔF/F 以氣味前的基線算 | on 峰、off 峰、氣味反應積分（封包重算：OCT 的 on 反應野生型 1.124 ± 0.155、VID 0.527 ± 0.047、過度表現 0.455 ± 0.075，n ＝ 11／10／9），以及**逐像素強度的機率分布**（圖 4E／4F；封包標籤為 `all (0-2500)`，但圖只畫到 100） |
 
 各篇的參數與數值見 [[numbers]]。
 ## 已知的問題

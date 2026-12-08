@@ -1,7 +1,7 @@
 ---
 title: KC→MBON 突觸可塑性（KC-MBON synaptic plasticity）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -58,6 +58,7 @@ confidence: medium
 | [[s-owald-2015-mbon-activity-behavior]] | 活體 GCaMP6m 量 M4β′ 的 β′ 樹突，訓練後 1–2 小時；**量的是 CS+ 與 CS− 的差值再正規化**（Eq. 1、Eq. 2） | **同一個接點被兩種訓練往相反方向推**：獎賞後 CS+ 相對 CS− 下降約 13–15%，嫌惡後上升約 13–15%（四組皆 p < 0.05）。**但作者兩次明確表示不能確定這是 KC→MBON 突觸的可塑性**，嫌惡那一側還提出「KC 水平分枝上的訊號傳播增強」這個替代解釋。**而且相對量在原理上分不出「CS+ 降」與「CS− 升」** |
 | [[s-poppinga-2026-no-memory-through-metamorphosis]] | **不量可塑性，而是把這個前提當成推論的起點。** 該篇引 Truman 等 2023：整個蕈狀體迴路在變態期重組，「不保留任何一對輸入—輸出突觸」；若記憶寫在 KC→MBON 突觸上，記憶就不該撐過變態——然後以行為去驗證。**庫內唯一一篇反過來用這個前提做預測的來源** | 行為上測不到幼蟲記憶撐過變態，**即使以顯性負型 EcR/Tai 擋掉 γ-KC 的軸突修剪也一樣**。但該篇自陳擋掉的只是 KC 這一側，DAN 與 MBON 有沒有跟著不修剪不知道 |
 | [[s-barnstedt-2016-kc-cholinergic]] | **不量可塑性，而是量這條突觸的化學身分**：對 MBON 樹突施加候選傳遞物質、光遺傳活化 KC、在 KC 降低 VAChT、在 MBON 降低 nAChR 次單元 | KC→MBON 是膽鹼性的，MBON 經菸鹼型受體接收。**本庫其他頁談「這條突觸變強變弱」時，變的就是這個傳遞的效率。** 但本篇全部在天真狀態下量，**沒有做任何學習前後的比較** |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | **不量這條突觸**，而是主張它的可塑性規則要加第三個因子：除了 KC 活動與多巴胺，還要乘上一個由 KC 膜電位決定的 mAChR-B 抑制強度（模型裡寫成與 KC 活動成反比的乘法項） | 模型裡把側向抑制從「固定強度」換成「活動依賴」之後，CS⁺ 的躲避指數由 0.3803 升到 0.4606、CS⁻ 維持在 0.05 附近（封包重算，20 次模擬）。**實測完全沒有做到 KC→MBON 層**：本篇最深只量到 γ KC 軸突的鈣與 cAMP，MBON⁺／MBON⁻ 只存在於模型裡。另外⚠️ 圖 2A 圖說說可塑突觸接 MBON⁻，正文與圖上的連線接 MBON⁺ |
 
 > 數值見 [[numbers]]；γ4 與 Tomchik 的倍數為從圖判讀。
 
@@ -84,7 +85,17 @@ confidence: medium
 
 13. **Aso 2019 的「增強」是模型裡的參數，不是量到的突觸。** 該篇的全部證據是行為 PI；「一氧化氮讓突觸變強」與「一氧化氮讓已經變弱的突觸回彈」在行為上一樣，在 KC→MBON 的記錄上才分得開，而該篇沒有做（該來源頁第六節）。引用 w ∝ (1 − D)(1 + N) 時要連這一點一起引。
 
-14. **「推論的減弱」與「量到的減弱」要分開引。** [[s-aso-2014-mbon-valence]] 常被引為突觸變弱的依據，但它沒有量任何 MBON 的生理反應，作者寫的是「最容易解釋」；[[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 同樣沒有量突觸。本頁用法表共 **16 列**，其中以電生理或「刺激 KC → 量 MBON」的方式量到傳遞改變的是 Hige 2015、Handler 2019、Cohn 2015、Pribbenow 2022（突觸後側）與 Yamada 2023（MBON 次閾值）**五列**；Felsenberg 2017／2018 與 Huang 2024 量的是 MBON 對**氣味**的反應（可能混有回饋與鄰格 MBON 的影響，見陷阱 9、10）；Tomchik 2009、Dylla 2017 量 KC 自己的鈣；**三列是模擬**（Minnick 2026、Gkanias 2022、Bennett 2021，後兩者各給出一條完整的可塑性規則、但形狀相反，見 [[t-dopamine-to-plasticity]] 第五、六環）；Takemura 2017 是連結體；Aso 2019、Aso 2014b 完全沒有量。**（2026-12-02 更正：本句原寫「共 13 列」，在 Takemura 2017、Gkanias 2022、Bennett 2021 三列加入後沒有跟著改。）** 五 ＋ 三 ＋ 二 ＋ 三 ＋ 一 ＋ 二 ＝ 16。
+14. **「推論的減弱」與「量到的減弱」要分開引。** [[s-aso-2014-mbon-valence]] 常被引為突觸變弱的依據，但它沒有量任何 MBON 的生理反應，作者寫的是「最容易解釋」；[[s-aso-2019-nitric-oxide-cotransmitter]] 與 [[s-dylla-2017-trace-conditioning-dan-plasticity]] 同樣沒有量突觸。本頁用法表共 **22 列**，依「量到了什麼」分成七群：
+
+    - **直接量到配對造成的傳遞改變（5 列）：** [[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-pribbenow-2022-postsynaptic-plasticity]]（突觸後側）、[[s-yamada-2023-second-order-conditioning]]（MBON 次閾值）。
+    - **直接量這條突觸，但不做訓練（2 列）：** [[s-hige-2015-individualized-mbon-tuning]]（雙電極記錄 α/β KC → α2sc 的功能連結）、[[s-barnstedt-2016-kc-cholinergic]]（量這條突觸的化學身分）。
+    - **量 MBON 對氣味的反應，不是直接量突觸（4 列）：** [[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-owald-2015-mbon-activity-behavior]]。**這一群可能混有回饋與鄰格 MBON 的影響**（見陷阱 9、10）。
+    - **量 KC 自己的鈣（2 列）：** [[s-tomchik-2009-camp-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]。
+    - **模擬或推導規則，不量測（4 列）：** [[s-minnick-2026-untrained-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]]、[[s-jiang-2021-heterogeneous-dopamine-model]]（後三者各給一條完整規則，前兩者形狀相反，見 [[t-dopamine-to-plasticity]] 第五、六、七環）。
+    - **連結體計數（1 列）：** [[s-takemura-2017-alpha-lobe-connectome]]。
+    - **完全沒有量這條突觸，只把它當前提（4 列）：** [[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-poppinga-2026-no-memory-through-metamorphosis]]、[[s-manoim-2026-voltage-dependent-machr-b]]（只量到 KC 軸突裡的 cAMP）。
+
+    5 ＋ 2 ＋ 4 ＋ 2 ＋ 4 ＋ 1 ＋ 4 ＝ 22。**（2026-12-08 更正：本句原寫「共 16 列」並列出一個加總為 16 的分群，而表格在 2026-12-02 之後又長了 6 列。這是同一句話第二次因為表格長大而過期——2026-12-02 已經從「13 列」改成「16 列」過一次。）**
 
 ## 相關
 

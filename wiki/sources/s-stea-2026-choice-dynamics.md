@@ -2,7 +2,7 @@
 title: "Characterizing choice behavior in *Drosophila melanogaster* olfactory classical conditioning"
 citation: "*J Exp Biol* 229: jeb253164 (2026). doi: 10.1242/jeb.253164 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13723394/)"
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [source, active, choice-dynamics]
 confidence: high
 ---
@@ -290,7 +290,8 @@ flowchart TD
 - 綜述：[[syn-contradictions]]（新增空缺 3.63：庫內只有 [[s-aso-2023-upwind-neurons]] 在迴路操作之後量過「怎麼走過去」，而它量的是迎風移動，嗅覺二選一的接近／遠離分解仍是空缺）、[[syn-changelog]]
 - 來源：[[s-aso-2023-upwind-neurons]]（**庫內唯一同時報告二選一 PI 與軌跡型讀數的來源**，查核範圍見 [[syn-contradictions]] 3.63；它示範了兩類讀數可以不一致，與本篇的主張同向）、[[s-tully-1985-classical-conditioning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]（本篇蔗糖訓練程序的來源之一）、[[s-gervasi-2010-pka-dynamics]]（本篇引用它說明 *dunce* 的 cAMP 作用）、[[s-manna-2026-learning-individuality]]（另一篇量個體行為分布的來源）、[[s-matsuno-2026-age-related-memory-generalization]]（另一篇以「PI 漏掉了什麼」為題的來源）
 - [[numbers]] — 本篇貢獻了兩種 PI 的定義、三個相位的時間界線、五個行為指標的操作定義與參數（U 形迴轉的 0.5 cm／|90|°、近出口停止的 0.9 cm），以及訓練參數（80 V、1.5 s／5 s、三循環、2 mol/l 蔗糖、EA 1:512 與 IAAc 1:1024）
-- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：`e-trex`（逐隻果蠅追蹤軟體，Walter and Couzin 2021；庫內第一篇使用）、`e-flygram`（Scaplen et al. 2019 的群體行為錄影與分析平台，本篇的錄影端）、`e-two-choice-open-arena`（本篇的裝置，與本篇一對一，依開頁門檻的但書不另開頁，參數記在本頁與 [[numbers]]）、`e-w1118`（庫內多篇用它當背景，尚未清點）、`c-bout-duration`（停留時長，目前只有本篇使用）、`c-behavioural-individuality`（行為個體性，本篇與 [[s-manna-2026-learning-individuality]] 從不同角度碰到，但本篇沒有量化個體差異本身，依「要用它算出東西」的門檻仍未過）
+- 實體補充：[[e-w1118]]（**2026-12-08 開頁**，本篇把它與 [[e-canton-s]] 做完全對稱的比較）
+- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：`e-trex`（逐隻果蠅追蹤軟體，Walter and Couzin 2021；庫內第一篇使用）、`e-flygram`（Scaplen et al. 2019 的群體行為錄影與分析平台，本篇的錄影端）、`e-two-choice-open-arena`（本篇的裝置，與本篇一對一，依開頁門檻的但書不另開頁，參數記在本頁與 [[numbers]]）、`c-bout-duration`（停留時長，目前只有本篇使用）、`c-behavioural-individuality`（行為個體性，本篇與 [[s-manna-2026-learning-individuality]] 從不同角度碰到，但本篇沒有量化個體差異本身，依「要用它算出東西」的門檻仍未過）
 
 ## 出處
 

@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體輸出神經元（mushroom body output neuron, MBON）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -52,6 +52,7 @@ confidence: medium
 | [[s-ullah-2025-contradictory-memory]] | **β′2**（MB011B）、**β′1**（MB057B）、**γ1pedc>αβ**（MB112C） | **本篇沒有為這三型指派價性**（全篇只以阻斷輸出看記憶，沒有引用價性文獻來標它們推動靠近或走開） | 沒有量任何 MBON 的生理反應；只用 [[e-shibire-ts]] 在訓練後 24 小時升溫阻斷輸出 | P + R（先電後糖）的 24 小時提取需要 β′2 與 β′1（圖 3D，n ＝ 8、7、8；P ＝ 0.036、0.029）；R + P（先糖後電）需要 β′1 與 γ1pedc>αβ（圖 3H，n ＝ 9 與 10，P ＝ 0.027；n ＝ 6 與 6，P ＝ 0.004）。**MBON-β′1 是兩種訓練順序共用的唯一一型**。圖 3H 的 P ＝ 0.027 在圖上標成 `**`，按該篇圖例應為 `*` |
 | [[s-barnstedt-2016-kc-cholinergic]] | 六組：MBON-β′2mp、MBON-β2β′2a、MBON-γ5β′2a、MBON-α′3ap＋α2sc、MBON-α′3ap＋α′3m、MBON-γ1pedc>αβ | 涵蓋麩胺酸性（走開）、膽鹼性、GABA 性三類 | 離體腦噴 1 mM 乙醯膽鹼到樹突，GCaMP6f 寬場成像，每組三個腦 | **六組全部有反應**，涵蓋五條主要葉。但沒有定量、沒有統計，而每組三個腦的幅度差距可達十倍以上 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | MBON 11（γ1pedc>α/β，`MB112C`）、16／17（α′3ap、α′3m，`MB027B`）、18（α2sc，`MB050B`）、8／9（γ3、γ3β′1，`MB110C`） | **該篇不以趨避分類，而以「促進習慣化」與「促進去習慣化」分成兩側**：11、16、17 在習慣化側，18、8、9 在去習慣化側 | **只有行為**（T 迷宮 PI）：shibire^ts1^ 沉默與 ChR2-XXL 光活化，沒有任何成像或電生理 | 沉默習慣化側的三組都廢掉習慣化；活化去習慣化側的兩組都（部分）恢復躲避。**同一群細胞被拆成功能相反的兩側，而兩側之間的交互作用只有連結體層級的假說**（圖 13） |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | **只有模型裡的兩顆抽象 MBON**：MBON⁺（媒介趨近）與 MBON⁻（媒介躲避），不對應任何實際型別 | MBON⁺ ＝ 靠近、MBON⁻ ＝ 走開（模型設定，引本篇參考文獻 14–17） | **完全沒有量 MBON**：700 顆 KC 前饋興奮這兩顆，可塑權重 w_i 設在 KC 鈕扣與 MBON 之間，DAN⁻ 另收 MBON⁺ 的興奮與 MBON⁻ 的抑制 | ⚠️ 圖 2A 圖說寫可塑突觸在 KC 與 **MBON⁻** 之間，正文與圖上的連線都是 **MBON⁺**（單篇自身不一致；本庫採正文與圖） |
 
 數字（降幅、n、協定）見 [[numbers]] 與 [[c-kc-mbon-plasticity]]。
 

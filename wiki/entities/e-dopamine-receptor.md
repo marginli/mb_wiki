@@ -1,7 +1,7 @@
 ---
 title: KC 上的多巴胺受體（dopamine receptors DopR1／DopR2）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-08
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ confidence: medium
 | [[s-wang-2023-forgotten-memory-retrieval]] | **只做 Dop1R1**：泛神經元與 KCγ 專一的 RNAi（配 [[e-gal80ts]]） | 泛神經元剔除降低 3 分鐘記憶（p ＝ 0.0408）；在 KCγ 於提取前 4 天剔除**不影響**「忘掉的記憶」的提取——這是該篇用來論證「輕度再訓練沒有建立新聯結」的對照之一。**Dop1R2 在該篇的機制主張裡是核心，卻一次也沒有被操作過**（見 [[syn-contradictions]] 3.35） |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。把 Handler 2019 的 DopR1／DopR2 改寫成兩條時間常數不同的多巴胺成分 D_▽（壓低）與 D_△（抬高），兩者相減即多巴胺因子 δ | 在壓低型 DAN 末梢，D_▽ 峰值高、約 0.5 秒走完，D_△ 低而慢、約 1 秒；兩條交叉的時間點就是順向／逆向制約的分界。作者註明兩者「假定」對應 DopR1 與 DopR2，也可能涉及一氧化氮等共同傳遞物（引 Aso 2019）。**這個對應是模型假設，本篇沒有操作任何受體** |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 `kayak-GAL4` 標到的記憶痕跡細胞裡分別敲低四種受體（配 GAL80^ts^，升溫只在訓練期間），並以 D2 拮抗劑舒必利（5 µM，訓練後餵到測驗）驗證 | **庫內第一筆把 Dop2R 放在因果鏈上的來源。** 老果蠅：只有敲低 Dop2R 讓 24 小時 PI 回升（約 4 → 14，`*`）並讓類化消失；Dop1R1、Dop1R2、DopEcR 都無效。年輕果蠅：敲低 Dop1R1、Dop1R2、Dop2R 三者**都**損害 LTM（Dop2R 約 38 → 14），DopEcR 無效。**所以「D2 專一」只在「救援老年類化」這個方向上成立，不能寫成「只有 D2 參與記憶」**；而 Dop2R 敲低把兩個年齡都壓到同一個值（約 14），不是把老年拉回年輕 |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | **不操作受體**，只把 Dop1R1–Gs 當成把 γ KC 的 cAMP 拉高的手段：浴灌 5 mM 多巴胺，以 G-Flamp1 讀 cAMP，再吹乙醯膽鹼讓 mAChR-B（Gi/o）把 cAMP 壓回去 | 多巴胺造成的 cAMP 上升在有無氣味時相同（封包重算 0.713 ± 0.103 對 0.708 ± 0.122，n ＝ 5／組，圖上標 n.s.），所以氣味不影響 cAMP 的產生端，只影響 mAChR-B 的作用。**受體歸屬（Dop1R1 偶聯 Gs）只引本篇參考文獻 58，本篇自己沒有驗證** |
 
 數值見 [[numbers]]。
 

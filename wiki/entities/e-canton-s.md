@@ -1,14 +1,14 @@
 ---
 title: Canton-S（實驗室野生型品系）
 created: 2026-12-03
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
 
 # Canton-S（實驗室野生型品系）
 
-**庫內最常見的「野生型」：17 篇來源提到它，其中 16 篇實際用它**（另一篇是 [[s-ofstad-2011-visual-place-learning]]，它明寫自己用的「不是 Canton-S」，所以不在下面的用法表裡；用法表裡的 [[s-jones-2025-memory-transcriptome-time-course]] 用的是 Canton-S／Oregon-R 混合背景，算提到也算用到，但那不是純 Canton-S）。**2026-12-06 重數**：用法表已有 16 列，而本句的數字停在「14 篇／12 篇」——Reyes 2026（12-04）、Barnstedt 2016（12-06）兩列加入後都沒有跟著改，見 [[syn-changelog]] 庚類。但它在這十六篇裡扮演的**不是同一個角色**，而且**在 2026-12-06 之前，沒有任何一篇給出品系編號**——所以本庫無法確認不同來源的「Canton-S」是不是同一批果蠅。
+**庫內最常見的「野生型」：23 篇來源提到它，其中 22 篇實際用它**（**2026-12-08 重數並更正**：本句原寫「17 篇提到、16 篇實際用」，是較早的數字；同時發現用法表漏列三篇——Perisse 2016、Kurata 2026、Jones 2026，都只在各自來源頁的「相關」提到本頁，已補列）（另一篇是 [[s-ofstad-2011-visual-place-learning]]，它明寫自己用的「不是 Canton-S」，所以不在下面的用法表裡；用法表裡的 [[s-jones-2025-memory-transcriptome-time-course]] 用的是 Canton-S／Oregon-R 混合背景，算提到也算用到，但那不是純 Canton-S）。**2026-12-06 重數**：用法表已有 16 列，而本句的數字停在「14 篇／12 篇」——Reyes 2026（12-04）、Barnstedt 2016（12-06）兩列加入後都沒有跟著改，見 [[syn-changelog]] 庚類。但它在這十六篇裡扮演的**不是同一個角色**，而且**在 2026-12-06 之前，沒有任何一篇給出品系編號**——所以本庫無法確認不同來源的「Canton-S」是不是同一批果蠅。
 
 > **2026-12-06 更正：上面那句話原本寫成「沒有任何一篇給出品系編號」，是一個全稱斷言，而它已被第十六篇推翻。** [[s-stea-2026-choice-dynamics]] 的方法節逐一列出三個品系的編號，包括 **Canton-S：RRID:BDSC_64349**（同篇另給 *w^1118^* BDSC_3605、*dunce* BDSC_6020）。所以正確的說法是：**庫內十六篇用到 Canton-S 的來源裡，只有一篇給了品系編號**，其餘十五篇仍然無法互相核對。見 [[syn-changelog]] 的更正清單。
 
@@ -45,12 +45,16 @@ confidence: medium
 | [[s-barnstedt-2016-kc-cholinergic]] | 野生型對照（方法節逐字「Canton-S flies were the wild-type control」） | 但**全部主圖的對照都是遺傳對照**（GAL4/+ 與 UAS/+），Canton-S 在六張主圖的圖說裡一次都沒有出現；它用在哪一張圖，論文沒有說明：`？待查` |
 | [[s-charonitakis-2026-dishabituation-circuit]] | 兩個野生型之一（另一個是 w^1118^），用來建立 4 分鐘習慣化範式本身 | 兩者結果相同（PI 由約 72 → 35 與約 70 → 34），**之後全部實驗只用 Cantonised-w^1118^**。所以該篇只有圖 2A 一格是純 Canton-S |
 | [[s-hsu-2026-lead-ltm]] | 野生型，用於全部行為實驗。補充表 S1 寫的基因型是 **`Canton-S w1118 (iso1CJ)`**，出處指向 Tully 等 1994（*Cell* 79:35–47） | **`iso1CJ` 這個背景名在本庫其他頁面一次都沒有出現過**（2026-12-07 全庫 grep，只命中本篇）。它是 Tully 等 1994 那條同源化過的 Canton-S 背景；該篇把它與 `w1118` 併寫在同一行基因型裡。該篇沒有說明轉殖品系（`Cha-Gal4` 等）是否回交到同一背景：？待查 |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | **不是實驗組，而是染色體背景**：方法節寫「轉殖基因盡量置於 Canton-S 染色體背景上」（原文 where possible） | 實驗對照組用的是 *w^1118^*（BDSC #5905，見 [[e-w1118]]），不是 Canton-S。「盡量」沒有逐品系交代哪幾條做到了、哪幾條沒有：`？待查` |
+| [[s-perisse-2016-feedforward-inhibition-toggle]] | 實驗用的野生型（方法節逐字「野生型為 Canton-S」） | **2026-12-08 補列**：本篇先前只在來源頁的「相關」列出本頁，沒有進這張表 |
+| [[s-kurata-2026-clock-neuron-octopamine-ltm]] | **遺傳背景**：除五條品系之外，其餘品系都與「帶 Canton-S 背景的 *w^1118^*」回交**至少六代** | **2026-12-08 補列。** 這是庫內唯一寫出回交代數下限的一篇（另一個值見 [[e-w1118]]）；注意它交配的對象是 *w^1118^*，不是 Canton-S 本身 |
+| [[s-jones-2026-bap60-swi-snf-ltm]] | **混合背景**：野生型母蠅是「Canton-S／Oregon-R 混合的 Nijmegen 品系」（與該實驗室前作相同） | **2026-12-08 補列。** 嚴格說這不是 Canton-S，而是含 Canton-S 的混合品系；本表收它是為了讓「誰的背景裡有 Canton-S」查得到，引用時不要當成純 Canton-S |
 
 > **用的不是 Canton-S 的來源**：[[s-ofstad-2011-visual-place-learning]] 用的是 **DL 野生型**（1995 年由數十條野外單雌系雜交建立，由 Michael Dickinson 實驗室維持），該頁明寫「不是常見的 Canton-S 或 Berlin」——**該頁陳述的是事實，沒有說這是刻意迴避**（2026-12-03 驗收輪措辭更正）。**庫內因此至少有三種不同的「野生型」。**
 
 ## 已知的問題
 
-1. **⚠️ 庫內十六篇用到 Canton-S 的來源裡，只有一篇給出品系編號或來源實驗室。** 其他品系（R13F02、GMR71G10 等）多半附了 BDSC 編號，Canton-S 只有 [[s-stea-2026-choice-dynamics]] 給了（RRID:BDSC_64349；**2026-12-06 更正，本條原寫「沒有任何一篇」**）。**所以本庫仍無法確認其餘十五篇的 Canton-S 是不是同一批果蠅，也無法確認牠們與 BDSC_64349 是不是同一批**——而 [[s-tully-1985-classical-conditioning]] 自己量出來的野生型品系間差異（0.90 對 0.52）正好說明這件事為什麼重要：`？待查`。
+1. **⚠️ 庫內二十二篇用到 Canton-S 的來源裡，只有一篇給出品系編號或來源實驗室。** 其他品系（R13F02、GMR71G10 等）多半附了 BDSC 編號，Canton-S 只有 [[s-stea-2026-choice-dynamics]] 給了（RRID:BDSC_64349；**2026-12-06 更正，本條原寫「沒有任何一篇」**）。**所以本庫仍無法確認其餘十五篇的 Canton-S 是不是同一批果蠅，也無法確認牠們與 BDSC_64349 是不是同一批**——而 [[s-tully-1985-classical-conditioning]] 自己量出來的野生型品系間差異（0.90 對 0.52）正好說明這件事為什麼重要：`？待查`。
 2. **「野生型對照」這個詞在庫內指四種不同的東西**（見上表的四種角色）。引用某篇的「野生型數值」之前，要先回該頁確認它是哪一種。
 3. **數值不可跨篇並比。** 各篇的訓練強度、裝置、日齡、禁食條件都不同；Canton-S 相同不代表基線相同。
 
@@ -59,4 +63,5 @@ confidence: medium
 - [[e-t-maze]]、[[c-performance-index]]
 - [[s-tully-1985-classical-conditioning]]（庫內唯一量過野生型品系間差異的來源）
 - [[numbers]]
-- 待開頁面：`e-w1118`（庫內另一個常見的交配對象與背景）、`e-oregon-r`
+- [[e-w1118]]（庫內另一個常見的交配對象與背景，2026-12-08 開頁）
+- 待開頁面：`e-oregon-r`

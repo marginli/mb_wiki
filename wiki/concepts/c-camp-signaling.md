@@ -1,7 +1,7 @@
 ---
 title: cAMP 訊號（cAMP signaling）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -48,6 +48,7 @@ Tully 1985 沒有量 cAMP：它用改變 cAMP 製造或分解的全身突變果�
 | [[s-handler-2019-dopamine-receptor-timing]] | 不同時間差下的 cAMP；剔除受體 DopR1、DopR2 | 六個時間差都有 cAMP，0 s 最高；DopR1−/− 降到野生型約 27%，DopR2−/− 不變 → cAMP 主要走 DopR1；cAMP 被歸為推動突觸**減弱**的一方 |
 | [[s-franke-2026-octopamine-tunes-dan]] | **幼蟲**：以 Epac1-camps（FRET）量 DAN-i1 的 cAMP，因為該細胞在鈣成像上對章魚胺與酪胺都沒有反應 | **同一顆細胞，鈣不動而 cAMP 動**（SI 圖 S2 K、L，本庫未取得，只有正文敘述）。作者據此主張四顆 pPAM「全部都對章魚胺和／或酪胺有反應，只是走鈣或走 cAMP」。**這是庫內第一次用 cAMP 讀數救一個鈣讀數的陰性結果**，而兩種讀數的靈敏度不能直接比（見 [[c-octopamine-reward-signal]] 陷阱 7） |
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `TH-lexA>lexAop-Epac1` 量 **DAN 軸突末梢**的 cAMP（%ΔR/R₀），刺激來源是人工活化的 KC（ATP／P2X₂，離體） | **庫內唯一一筆把 cAMP 當成「收到乙醯膽鹼」的讀數**——其餘各列的 cAMP 都是「收到多巴胺」的下游。四格都有劑量依賴的上升，α2α′2 最大（約 67，約為次高者的 1.7 倍）。另在反方向量到 KC 的 cAMP，並說 DAN 這一側「大約是兩倍」，**但作者同句自陳不可比**。⚠️ 乙醯膽鹼走的是離子通道型受體（[[e-nachr]]），所以這裡的 cAMP 上升是鈣進來之後的下游，不是受體直接偶聯的結果——**論文沒有檢驗這個中間步驟** |
+| [[s-manoim-2026-voltage-dependent-machr-b]] | 以 G-Flamp1（單波長 cAMP 感測器）在活體 γ KC 量「浴灌 5 mM 多巴胺把 cAMP 拉高 → 局部吹 0.5 mM 乙醯膽鹼經 mAChR-B（Gi/o）把 cAMP 壓低」，並用**給不給氣味**來改變 KC 的膜電位、從而改變受體的活性狀態 | 不給氣味（靜息電位、受體高活性）時乙醯膽鹼幾乎把多巴胺造成的上升全部抵銷（圖 6C 比值 **0.033 ± 0.158**）；給氣味（去極化、受體低活性）時幾乎抵銷不掉（**0.895 ± 0.201**），本頁重算非配對雙尾 t 檢定 *p* ＝ 0.0098（n ＝ 5／組，封包重算）。**產生端不受氣味影響**（多巴胺造成的上升 0.713 對 0.708，n.s.），受影響的只有 mAChR-B 的抑制作用 |
 
 | [[s-jones-2025-memory-transcriptome-time-course]] | **不量也不操作 cAMP 本身**，而是把 cAMP 路徑的突變株當成「記憶缺損對照」送進單細胞轉錄體：*Adcy1^2080^*（即 [[e-rutabaga]]）與野生型受訓、天真三組一起分選定序 | **庫內第一筆這條路徑突變株的轉錄體側寫**：突變株的細胞不是分不開，而是偏到另一群（佔第 3 群多數、移除蕈狀體基因後重分群時佔 B 群的 51%）。⚠️ 但該篇**沒有驗證該等位基因在這批細胞裡真的失去功能**，也沒有量 *Adcy1* 自身的轉錄量——**所以這一列支持的是「它的細胞轉錄輪廓不同」，不是「cAMP 低造成了這個差異」** |
 

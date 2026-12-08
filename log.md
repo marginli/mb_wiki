@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-08] ingest | Manoim Wolkovitz et al. 2026（每日自動收錄第 2 篇）
+
+- 起因：排程的「步驟三：收錄一篇」，今天第 2／3 篇（第 2 次嘗試）。開工對帳 `scan.py` 異常 0；`--todo` 九筆，取 `2026-A voltage-dependent switch underlies efficient yet specific learning and memory.pdf`。
+- 新開來源頁 [[s-manoim-2026-voltage-dependent-machr-b]]（*Current Biology* 36:954–967.e4，**CC BY-NC-ND 4.0**，七張圖全部整張原樣重製、不裁分格、不改色、不加標註，逐圖標出處與授權）。
+- **本庫第二次使用作者公開的資料封包回填數字**（同日第一次是 [[s-chan-2026-biased-connectivity-categorization]]）。封包只有一個 `.xlsx`（Zenodo doi:10.5281/zenodo.18045004，CC BY 4.0），以 `openpyxl` 讀取，**沒有下載也沒有執行作者的任何程式碼**；本庫自寫的腳本放在下載目錄之外，以 `python3 -I` 執行。驗證：重算的圖 7B 效應量 η² ＝ 0.1433（MCH）與 0.0128（OCT）與論文正文相符，圖 7B 三個星號完全重現。
+- **本輪最重的一條稽核：論文報的 *p* ＝ 0.048 重算為 0.058。** 該值是全篇唯一直接測到電壓依賴性的實驗（圖 3A 的 EC50 由 516 升到 1,470 nM）。從封包重建逐顆卵母細胞的曲線後，**+40 mV 的 EC50 逐位重現（1,469.8 對 1,470）**，所以擬合設定幾乎確定正確；而同一組擬合跑 extra sum-of-squares F 檢定得 **F ＝ 3.67、df ＝ (1, 137)、*p* ＝ 0.058**（上緣自由時 0.23），兩者都在 0.05 以上。論文的 Prism 設定沒有交代、Table S1 本庫未取得，標 `？待查`。**本庫不裁決，但在 3.2 節、限制與圖 3 解讀三處同時寫明兩個值。**
+- **這一條是驗收輪推翻初稿自己的宣稱換來的**：初稿在同樣三個地方寫「封包的欄位排列無法重建卵母細胞曲線、無法重算 EC50 與那個 *p* 值」（辛 67），而工作表其實是一欄一顆細胞，看起來錯落只因為每顆細胞只測六個濃度裡的四個。
+- `numbers.md`：新增本篇一整節（書目、模型與行為參數、七張圖的值與樣本數、全部封包重算值、EC50 擬合與 F 檢定、劑量—反應的逐濃度外推表、統計缺口）。
+- 單篇自身不一致登記 **9 項**（電擊電壓 50／60／90 V 三個值、圖 2A 圖說的可塑突觸接在 MBON⁻ 而圖與正文是 MBON⁺、圖 6 圖內圖例把高低活性寫反、圖 4G 圖說的 n 與封包對調、"Materials availability" 說沒做新品系而實際做了兩種、Key Resources Table 把 Fiji 的出處標成 Artola 等 1990、兩個資料庫的名稱與 DOI 對調、圖 3A 的 n 範圍 8–13 實為 8–15、Key Resources Table 漏列圖 6 全靠的 G-Flamp1 卻列了正文沒出現的 UAS-cAMPr 與 TTX），見 [[syn-contradictions]] 第二節。**另登記兩項封包本身的缺陷**：圖 4E／4F 敲降那一組有一欄與前一欄 101 個強度格逐格相同（敲降的平均其實建立在三種氣味上）、PDF 內嵌中繼資料的頁碼與版面不符。
+- **沒有新的跨來源矛盾。** 新增空缺 **3.72**（突觸間隙裡乙醯膽鹼的實際濃度從來沒有人量過；`grep` 全庫只命中本篇與 [[s-gervasi-2010-pka-dynamics]]，而後者講的是浴灌的 10 mM，`GRAB-ACh` 類感測器全庫零命中）與 **3.73**（圖 6 的 cAMP 量測只在野生型做，VID 果蠅身上沒有重做——最直接的量測與最關鍵的突變沒有碰在一起）。
+- 門檻回查新開兩頁：[[e-orco]]（四篇使用，**三種用法方向相反**：驅動品系、無效等位基因、解剖標記）、[[e-w1118]]（十五篇使用，五種角色）。回查時發現 [[e-canton-s]] 的用法表**漏記三篇已收錄的來源**（Perisse 2016、Kurata 2026、Jones 2026），表頭的「17 篇提到、16 篇實際用」實為 23 與 22。
+- 更新既有頁：[[t-dopamine-to-plasticity]]（新增三段「三條公式有一個共同的空格：Kenyon 細胞自己的電壓」）、[[t-stereotypy-to-individualization]]（新增「第四個軸」：個體之內的 KC 代碼浮動）、[[c-sparse-coding]]、[[c-odor-generalization]]、[[c-kc-mbon-plasticity]]、[[c-camp-signaling]]、[[c-coincidence-detection]]、[[c-performance-index]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-gal80ts]]、[[e-gmr71g10-gal4]]（三篇 → 四篇）、[[e-canton-s]]、[[e-dopamine-receptor]]、[[e-mbon]]、[[s-charonitakis-2026-dishabituation-circuit]]、[[s-stea-2026-choice-dynamics]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[syn-contradictions]]、[[syn-changelog]]（新增階段三十二）、`index.md`、`numbers.md`、`intake.md`。
+- **驗收輪 1 輪，連同收錄中的門檻回查共登記本庫更正 23 條**（甲 42–43、乙 75、戊 269–272、庚 99–108、辛 67、壬 86–89、辰 2）。其中四條是憑記憶補事實（突變位點的拓撲「第三個細胞內環 N 端」全篇沒有 "intracellular loop" 這個詞、論文從未報告的「上緣不變」對照、TTX 的施加方式、氣味稀釋倍數），一條是推論方向被實算推翻（原寫「濃度必須落在約 0.5–1.5 µM」，實算是任何濃度都做不到），一條是圖檔裁切把圖 1 的條件標籤切掉（辰 2，已重新裁切）。**冷讀未做**（依每日自動流程）。
+- 收工對帳：`tools/scan.py` 異常 0、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0，頁數 62／8／38／108／2 ＝ **218 頁**；`tools/build_site.py` 完整重建（新增 7 張圖、重裁 1 張，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-08] ingest | Chan et al. 2026（每日自動收錄第 1 篇）
 
 - 起因：排程的「步驟三：收錄一篇」。開工對帳 `scan.py` 異常 0；`--todo` 十筆，取 `2026-Biased connectivity shapes food odor categorization in the Drosophila mushroom body.pdf`（另一筆 Haynes 2015 標「處理中／被擋」依規則跳過）。

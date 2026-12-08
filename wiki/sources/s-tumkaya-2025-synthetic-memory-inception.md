@@ -2,7 +2,7 @@
 title: "Entirely synthetic memory inception via dual optogenetic activation of sensory and dopaminergic neurons"
 citation: "iScience 28(10), 113540 (2025). doi: 10.1016/j.isci.2025.113540 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC12529362/)"
 created: 2026-11-12
-updated: 2026-12-05
+updated: 2026-12-08
 tags: [source, active, mb-learning]
 confidence: high
 ---
@@ -464,9 +464,9 @@ E1 的圖說提到「訓練期使用了兩種不同的時間安排」（Two diff
 - [[numbers]] — 本篇貢獻了全合成與半合成制約的 ΔPI 效果量與信賴區間、MOT 與 WALISAR 的裝置參數、以及光刺激的脈衝規格
 - 主題：[[t-timing-rules]]（ORN 的時間結構學不起來；CS–US 完全同時）、[[t-dopamine-to-plasticity]]（作者自陳未直接操作突觸）
 - 概念：[[c-us-substitution]]、[[c-coincidence-detection]]、[[c-cs-us-timing]]、[[c-performance-index]]（半 PI vs 全 PI）、[[c-operant-conditioning]]（本篇全部協定都是古典制約；作者在討論節把操作型制約列為日後可做的範式）
-- 實體：[[e-dopaminergic-neuron]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-cschrimson]]、[[e-chr2-xxl]]（**2026-12-04 開頁**，與 [[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]] 湊到三篇）、[[e-r58e02]]、[[e-th-gal4]]、[[e-t-maze]]（MOT 不是 T 迷宮，見 [[e-t-maze]] 的對照說明）、[[e-ito-shock-grid]]（MOT 的天花板電極，2026-12-05 開頁）
+- 實體：[[e-orco]]（**2026-12-08 開頁**，本篇的 `Orco-Gal4` 是五條驅動品系中涵蓋最廣的一條；該頁的涵蓋率 70% 就是本篇提供的）、[[e-dopaminergic-neuron]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-cschrimson]]、[[e-chr2-xxl]]（**2026-12-04 開頁**，與 [[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]] 湊到三篇）、[[e-r58e02]]、[[e-th-gal4]]、[[e-t-maze]]（MOT 不是 T 迷宮，見 [[e-t-maze]] 的對照說明）、[[e-ito-shock-grid]]（MOT 的天花板電極，2026-12-05 開頁）
 - 2026-11-13 第一批整合時補上的連結 — 正文提到、相關節原本漏列的來源：[[s-burke-2012-octopamine-dopamine-reward]]
-- 待開頁面：`e-mot-assay`（多果蠅嗅覺訓練器）、`e-walisar`（單隻果蠅風光自投裝置）、`e-orco-gal4`、`e-th-lexa`、`c-estimation-statistics`（效果量與拔靴信賴區間，不報 p 值）
+- 待開頁面：`e-mot-assay`（多果蠅嗅覺訓練器）、`e-walisar`（單隻果蠅風光自投裝置）、`e-th-lexa`、`c-estimation-statistics`（效果量與拔靴信賴區間，不報 p 值）
 
 ## 出處
 
