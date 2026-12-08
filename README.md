@@ -105,6 +105,7 @@
 - [s-hsu-2026-lead-ltm](wiki/sources/s-hsu-2026-lead-ltm.md)：Hsu 2026, *PNAS*
 - [s-manoim-2026-voltage-dependent-machr-b](wiki/sources/s-manoim-2026-voltage-dependent-machr-b.md)：Manoim 2026, *Current Biology*
 - [s-stea-2026-choice-dynamics](wiki/sources/s-stea-2026-choice-dynamics.md)：Stea 2026, **J Exp Biol**
+- [s-warnecke-2026-us-re-exposure-devaluation](wiki/sources/s-warnecke-2026-us-re-exposure-devaluation.md)：Warnecke 2026, *Current Biology*
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -258,6 +259,9 @@
 - [e-sparc](wiki/entities/e-sparc.md)：SPARC 隨機稀疏表現系統（SPARC）
 - [e-ttx](wiki/entities/e-ttx.md)：河豚毒素（TTX，電壓閘控鈉通道阻斷劑）
 - [e-w1118](wiki/entities/e-w1118.md)：w1118（白眼突變背景品系）
+- [e-arabinose](wiki/entities/e-arabinose.md)：阿拉伯糖（arabinose，甜但無熱量的糖）
+- [e-gr64f-gal4](wiki/entities/e-gr64f-gal4.md)：Gr64f 驅動品系（Gr64f-GAL4 / Gr64f split-GAL4）
+- [e-r15a04-gal4](wiki/entities/e-r15a04-gal4.md)：R15A04 驅動品系（R15A04 driver lines）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

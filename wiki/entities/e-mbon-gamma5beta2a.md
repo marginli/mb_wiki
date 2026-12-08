@@ -1,7 +1,7 @@
 ---
 title: MBON-γ5β′2a（M6；γ5 MBON）
 created: 2026-10-25
-updated: 2026-12-06
+updated: 2026-12-09
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -58,6 +58,7 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | MB011B 驅動 GCaMP5，在 γ5 樹突成像 | **跨蠅相關約 0.74。** 本篇注意到它有一段其他 MBON 都沒有的**短暫抑制期**（Extended Data Fig 4），並認為它看起來反應較專一（生命期稀疏度較高）與這段抑制有關，而不是訊號弱——因為全部 17 型的稀疏度與最大反應強度之間沒有相關（Spearman ρ ＝ 0.16、p ＝ 0.54） |
 | [[s-owald-2015-mbon-activity-behavior]] | **本篇是它被指認為「走開」通道的原始論文之一。** R66C08-GAL4 只標它（原文 "the two M6"，即**每半腦一顆**；圖 1 標題寫 "Three Pairs"，與本頁其他來源一致）；以 shi<sup>ts1</sup> 阻斷測記憶與天真氣味選擇 | 記憶：3 分鐘糖 0.41／0.39 → **0.26**、24 小時糖 0.36／0.40 → **0.19**、3 分鐘電擊 −0.62／−0.68 → **−0.42**（※ 從圖判讀，全部 p < 0.05）。天真躲避：**只阻斷它只能把躲避抹平、不能翻成趨近**（MCH 1:1000 從 −0.31／−0.50 到 **−0.03**，OCT 從 −0.58／−0.67 到 **−0.20**）；原文 "blunted the aversion but did not induce behavioral reversal"，並說 M4β′ 的角色「particularly prominent」。**這一點與 [[s-felsenberg-2018-memory-extinction]] 轉述的「降低 M6 就足以翻盤」衝突，見 [[syn-contradictions]]** |
 | [[s-barnstedt-2016-kc-cholinergic]] | 兩種身分：(a) R66C08-GAL4 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼（圖 3C）；(b) 作為 VT1211 與 R21D02 所涵蓋的一員參與全部功能實驗 | (a) 有反應，無定量。(b) **本篇沒有任何只操弄 M6 的行為實驗**——R66C08 只用於圖 3C 的成像，行為全部用 VT1211（M4β′＋M6）。這一點直接回答 [[syn-contradictions]] 1.24 的待查項 |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | 與 MBON-β′2mp 一起由 `VT1211-GAL4` 驅動 `UAS-jGCaMP7s`（兩型合量），訓練後 2 小時量 CS+／CS− | 同上列：CS+ 低於 CS− 的差別在糖再暴露之後仍然存在（圖 3D，n ≥ 9）。**兩型合量，分不出各自的貢獻** |
 
 ## 已知的問題
 

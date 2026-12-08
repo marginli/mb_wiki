@@ -1,7 +1,7 @@
 ---
 title: PAM 群多巴胺神經元
 created: 2026-12-03
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -41,6 +41,7 @@ confidence: medium
 | [[s-li-2020-mb-connectome]] | 電顯重建 | 解剖基準 | 151 顆、15 型、34 個亞型；**KC→PAM 的突觸數很大** |
 | [[s-yamagata-2026-nachr-dan-odor-choice]] | `R58E02-GAL4`（行為）、`R15A04-GAL4`（影像） | **訊號的接收端**，不只是發送端 | PAM 需要 **Dα1** 才有正常的氣味誘發末梢活性；三個區室分工不同——**α1 對氣味與糖都有反應、β′1 偏氣味、γ5 偏糖** |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `0273-Gal4`（Burke 2012，依該篇表現於全群 130 顆） | **同模態（酵母味）去習慣化的必要與充分節點** | 沉默 PAM 只擋掉酵母味的去習慣化、不擋電擊的（圖 5D）；活化 PAM 足以取代酵母味恢復躲避，**但只有最高強度 17 Klx 有效**（n ＝ 10，全篇最小）。把習慣化刺激換成酵母味、去習慣化刺激換成 OCT 之後 PAM 仍不受影響，所以它跟的是**價性**（獎賞）而不是模態（圖 6） |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | `R58E02`（整群）、`R48B04`（STM-PAM）、[[e-r15a04-gal4]]（LTM-PAM） | 既是記憶削弱的執行者，也是糖再暴露貶值的候選路徑 | **兩個方向相反的結果出自同一群**：訓練後 3 小時活化整群，6 小時記憶由約 0.16 掉到約 0.04；同一時間點只阻斷輸出，記憶由約 0.26 升到約 0.455。次群分工只在訓練後 15 分鐘與 24 小時成立（`R48B04` 只影響短期、`R15A04` 兩種都影響），**在 3 小時這個時間點兩個次群都無效而整群有效**，作者沒有解釋這個缺口。糖再暴露造成的貶值**不需要** PAM 輸出 |
 
 ## 已知的問題
 
@@ -58,4 +59,4 @@ confidence: medium
 - [[e-smp108]]（蕈狀體外、與獎賞 PAM 連結最多的乙醯膽鹼中繼神經元）、[[e-smp353-354]]
 - [[t-dopamine-to-plasticity]]、[[t-mbon-dan-feedback]]
 - [[numbers]]
-- 待開頁面：`e-r15a04-gal4`、`e-0273-gal4`、`e-pam-beta-prime-2a`、`e-pam-gamma5`
+- 待開頁面：[[e-r15a04-gal4]]、`e-0273-gal4`、`e-pam-beta-prime-2a`、`e-pam-gamma5`

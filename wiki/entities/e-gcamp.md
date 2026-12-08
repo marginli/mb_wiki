@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -68,6 +68,7 @@ confidence: high
 | [[s-chan-2026-biased-connectivity-categorization]] | **GCaMP6f** | `OK107`（全 KC）、`NP3061`（αβ）、`c305a`（α′β′）、`GMR71G10`（γ），全部搭配 `UAS-NLS-mCherry` 作為定位參考 | **KC 細胞體**；ROI 為直徑 5 µm 圓形，訊號減去 0.7 × 環帶背景；F₀ 取氣味起始前 20 幀，反應窗為起始後約 5 秒 | 平均反應強度（ΔF/F₀）與編碼水準（有反應 KC 的比例，門檻 ≥ 4 個標準差且至少 2 輪）；另以族群向量做 PCA、PERMANOVA 與線性分類 |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **GCaMP6f** | `R71G10-GAL4`（γ KC）；三種基因型分別再加 `UAS-mAChR-B-DP`（VID）或 `UAS-mAChR-B`（過度表現） | 活體 γ 葉，Ti:Sapphire 910 nm、20× NA 1.0 水鏡、30 Hz；ΔF/F 以氣味前的基線算 | on 峰、off 峰、氣味反應積分（封包重算：OCT 的 on 反應野生型 1.124 ± 0.155、VID 0.527 ± 0.047、過度表現 0.455 ± 0.075，n ＝ 11／10／9），以及**逐像素強度的機率分布**（圖 4E／4F；封包標籤為 `all (0-2500)`，但圖只畫到 100） |
 | [[s-chen-2026-sleep-sk-pattern-separation]] | GCaMP6f（`UAS-IVS-GCaMP6f`，BDSC_52869）＋ `UAS-CD4-tdTomato` 當形態參考 | 全部 KC（[[e-mb010b]]，基因型寫成 `R13F02-p65.AD` ∩ `R52H09-GAL4.DBD`） | 活體，雙光子 920 nm，20× 水鏡，像素 0.47 × 0.47 µm，5 Hz；**單一成像面**的 KC **細胞體**，每隻圈 150–200 個圓形 ROI（直徑 3–5 µm）；F₀ 取氣味前 6 秒平均、F_t 取氣味後 6 秒平均；**有反應的門檻是 ΔF/F₀ 超過基線 3 個標準差** | 族群稀疏度（Vinje & Gallant 2000 式）與氣味間的皮爾森相關（再做 Fisher z 轉換）。**三種睡眠狀態下的稀疏度約 0.938／0.902／0.945**（※ 從圖 2D 判讀） |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | `UAS-jGCaMP7s`（BDSC_79032）與 `UAS-RSET-jGCaMP8f`（BDSC_605085） | 7s 在 `VT1211-GAL4`（MBON-β′2mp 與 γ5β′2a）；8f 在 `R58E02`（PAM 末梢） | 7s：雙光子 920 nm，750×400 像素（約 300×300 µm）、60 Hz，每隻只取**隨機一側半腦**；F₀ 取氣味前 5 秒，峰值先減同隻對 5 秒空氣噴的峰值，再減去並除以**假訓練組同種氣味的平均**。8f：量水平葉末端，2 M 蔗糖碰口器 60 秒，只納入腹部變藍（確認吞下）的果蠅 | 7s：訓練後 2 小時 CS+ 反應低於 CS−，給糖後差別仍在（圖 3D）。8f：受訓與假訓練果蠅的糖反應無差別（補充圖 S2J）。**本庫稽核：依該篇自己的正規化式，假訓練組兩種氣味的平均恰為 0，所以圖 3D 的假訓練對照在平均層次是算式保證的** |
 
 各篇的參數與數值見 [[numbers]]。
 ## 已知的問題

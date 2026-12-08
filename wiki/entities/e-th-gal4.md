@@ -1,7 +1,7 @@
 ---
 title: TH-GAL4 與 TH＋DDC 驅動（TH-GAL4 and TH/DDC drivers）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -65,6 +65,7 @@ confidence: medium
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成「多巴胺神經元」的代表（圖 3A） | **敲低顯著降低 24 小時記憶（`**`）**，與 PPL1 專一品系 MB060B（`**`）同方向，而 PAM 專一的 [[e-r58e02]] 不顯著。**所以這一組的 TH-GAL4 效果，依庫內既有的品系比較，較可能來自 PPL1 那一側**（※ 推論：TH-GAL4 不標大部分 PAM，見本頁「版本與規模」）。該篇沒有用它做任何成像或操作，只用於這一張篩選圖 |
 | [[s-toshima-2026-individual-dan-multifunction]] | BDSC 8848，配 [[e-chr2-xxl]]（藍光）或 [[e-cschrimson]]（紅光）做**幼蟲**的取代學習、爬行分析與光偏好；效應對照改用 `w1118` | **本庫目前對這條品系「標到腦外哪些細胞」最直接的一筆影像證據**：圖 1E 以光片顯微鏡拍全身，看到它在**體節交界處製造黑色素的細胞與前胃（proventriculus）**有強表現，而四條 split-GAL4 在身體其餘部位完全沒有額外細胞。作者自己寫「任何用 `TH-Gal4` 的遺傳操作都可能影響中樞神經系統以外的細胞」。**⚠️ 但同一篇圖 10A 的總表把它與只標兩顆細胞的 `MB054B` 併成一欄**（欄名「DAN-f1, g1 (or *TH-Gal4*)」），那句警告在表上消失了 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲**；驅動 `UAS-Shi^ts1^` 做上位實驗（n ＝ 147）：31 °C 關掉輸出，同時以 `24E06-LexA;LexAop-dTRPA1` 活化章魚胺神經元 VPM3；另與 `58E02-GAL4` 併用（寫作 `Th;58E02`）驅動章魚胺受體 RNAi | **讀數是睡眠（[[c-sleep-regulation]]），不是學習。** 阻斷部分壓抑了 VPM3 造成的夜間失眠（圖 6F，`***`）。**本頁補一條警告**：同圖五條多巴胺品系（`48B04`、`15A04`、`58E02`、`TH`、`Ddc`）全部有效，而涵蓋範圍從「全腦多巴胺甚至血清素（`Ddc`）」到「PAM 廣驅動」都有——**五條全中表示操作範圍太寬，無法定位到任何特定區室**。受體敲低那一側，`Th;58E02` 上敲低 Octβ1R、Octβ2R、Oamb 都增加睡眠（圖 8E–8G） |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | `TH-GAL4` 驅動 `UAS-shi^ts^`，在糖再暴露的 30 分鐘內阻斷 | 當成「非 PAM 的 DAN」對照（該篇列為 PPL1、PPL2、PAL、PPM1–3）：阻斷它擋不住糖造成的記憶貶值（補充圖 S2L，n ≥ 10）。**這是庫內少數幾次以 `TH-GAL4` 當成純陰性篩選項目的用法**，該篇沒有驗證阻斷確實生效 |
 
 ## 已知的問題
 

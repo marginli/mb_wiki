@@ -1,7 +1,7 @@
 ---
 title: split-GAL4 驅動品系（split-GAL4 driver lines）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -98,6 +98,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲品系，全部出自 [[s-eschbach-2021-learned-innate-valence-integration]] 的品系集**：`SS01417`（MBON-a2）、`SS01776`（MBON-c1）、`SS00894`（MBON-h1/h2）、`SS01726`（MBON-i1）、`SS02163`（MBON-m1） | 逐型量突觸前鈣的同側／對側反應（圖 3）；其中三型（h1/h2、m1、a2）再配合熱休克 FLP 做**隨機標記**，造出只有 0、1 或 2 顆細胞帶 CsChrimson 的動物，測單顆活化的轉彎偏向（圖 4）。`SS02163` 與 KC 品系 `R14H06` 兩篇共用，所以兩篇的 MBON-m1 與 KC 指的是同一群細胞 |
 | [[s-toshima-2026-individual-dan-multifunction]] | **幼蟲品系，四條都出自 Eschbach 等 2020**：`MB328B`（DAN-d1）、`SS02180`（DAN-f1）、`SS01716`（DAN-g1）、`MB054B`（DAN-f1 ＋ g1，見 [[e-mb054b]]）。**效應對照用的是只帶 split-GAL4 落點（attP40／attP2）、不含 Gal4 功能域的「空白」品系**（Pfeiffer 等 2010） | 圖 1A–1D 以光片顯微鏡拍全身，四條各在**每半腦驅動 1–3 顆**支配蕈狀體的細胞，**身體其餘部位沒有找到額外細胞**——這與同篇 `TH-Gal4` 的腦外表現（圖 1E）形成直接對照，是本庫目前最乾淨的一次「split-GAL4 真的比單一驅動品系窄」的全身驗證。**本庫補一條：這套「空白落點 × 效應器」的效應對照在庫內還不普遍**，多數來源的效應對照是 `w1118` × 效應器，兩者扣掉的東西不同（前者連落點的位置效應都扣掉） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲章魚胺神經元**：`SS46630`（VPM3）＝ `77F03-p65ADZp in attP40` ＋ `VT058566-ZpGdbd in attP2`；`SS46603`（VPM4）＝ `VT019391-p65ADZp` ＋ **同一個** `VT058566-ZpGdbd`；`MB022B`（VPM3＋4）＝ `24E06-p65ADZp` ＋ `TDC2-ZpGdbd`；`MB021B`（VPM4）＝ `24E06-p65ADZp` ＋ `95A10-ZpGdbd`。對照是空白 split-GAL4（BDSC 79603，無增強子片段插在相同落點 attP40／attP2） | **這是庫內最清楚的一個「兩條 split-GAL4 共用一半」的例子**：`SS46630` 與 `SS46603` 的 DBD 半邊相同，差別全在 AD 半邊。該篇用它分開 VPM3 與 VPM4，並強調 `SS46630` **不含腹神經索表現**——而腹神經索的神經元本身促眠，是該領域常見的汙染源 |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | `empty-GAL4`（BDSC_68384）與 `empty split-GAL4`（BDSC_79603）兩種空對照；另列 `MB194B`（BDSC_68269）、`MB043C`（BDSC_68363） | `empty-GAL4` 用在圖 2A、2F、2G 與補充圖 S2C、S2D、S2I 的遺傳對照。**關鍵資源表列出的 `empty split-GAL4`、`MB194B`、`MB043C` 三條品系，在正文與全部圖說裡都找不到用處**（已逐一 `grep`）：`？待查` |
 ## 已知的問題（解讀實驗的陷阱）
 
 - **「一個品系」不等於「一型細胞」。** MB099C 同時活化多型 PPL1（幾型，兩篇說法不同，見上表）；Aso 2016 有三組品系各活化兩型；TH-GAL4 標多數 PPL1、少數 PAM 以及蕈狀體以外的許多 DAN。讀到「活化 MB099C」時，要記得是不止一型一起放電。

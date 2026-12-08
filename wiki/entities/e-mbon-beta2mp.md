@@ -1,7 +1,7 @@
 ---
 title: MBON-β′2mp（舊名 MB-M4、M4β′）
 created: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-09
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -27,7 +27,7 @@ confidence: medium
 
 **它是「M4/M6」這一對名字裡的 M4。** [[s-owald-2015-mbon-activity-behavior]] 把它與 M4β（MBON-β2β′2a）、M6（MBON-γ5β′2a）合稱 M4/6，並在同一篇裡並用新舊兩套名字（原文明寫 "We use both names here for clarity"）。該篇圖 1 的標題是「**Three Pairs** of Glutamatergic …」，也就是三型各在每半腦一顆，與 Aso 2014a 表 1 的 1 顆一致；**顆數只寫在圖說，正文沒有給**。
 
-**本庫為什麼需要這一頁：它在五篇來源裡出現，但幾乎每一次都是被別型帶著一起操作的。** 本型與 [[e-mbon-gamma5beta2a]]（M6）常被一起阻斷或一起成像，所以「M4β′ 做了什麼」的證據多半是兩型合起來的；庫內要分辨「這一句能不能歸給它一型」時，必須回到品系涵蓋範圍。詳見下面兩張表。
+**本庫為什麼需要這一頁：它在**九篇**來源裡出現，但幾乎每一次都是被別型帶著一起操作的。**（**2026-12-09 逐列數過後重數，本句原寫「五篇」**。） 本型與 [[e-mbon-gamma5beta2a]]（M6）常被一起阻斷或一起成像，所以「M4β′ 做了什麼」的證據多半是兩型合起來的；庫內要分辨「這一句能不能歸給它一型」時，必須回到品系涵蓋範圍。詳見下面兩張表。
 
 ## 版本與規模（標記它的品系）
 
@@ -56,6 +56,7 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | MB210B 或 MB002B 驅動 GCaMP5 量氣味調諧（Extended Data Table 1 把本型列為「a ＝ 單一顆神經元」等級，9 型之一） | **跨蠅相關約 0.66**（※ 從圖 3a 判讀的中位數，全 17 格由 0.97 到 0.37 的連續梯度中段）。本庫逐列核對 d 格：**樹狀圖最先分出去的一支是本型與 γ4**，而它也是只有三列掉到 0 上下的其中一列（對 γ5β′2a、β2β′2a、β′1、萼部的 r 落在 −0.15 到 +0.10）；**論文沒有點名這三列** |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 把它列在 M4/6 群內（原文列 MBON-γ5β′2a、MBON-β′2mp、MBON-β2β′2a、MBON-β′2mp bilateral）；實驗取用 M4/6 走 MB011B，基因型太複雜時改用 VT1211 | **本篇沒有單獨操作它。** 該頁另記一件事：**原文沒有指派「M4」具體指哪幾型**，只寫 M6 ＝ MBON-γ5β′2a，M4 被描述為「M4/6 群的另一型 MBON」（本庫 2026-11-26 把「M4 指 β′2mp」改標 ？待查）|
 | [[s-barnstedt-2016-kc-cholinergic]] | R39A05-GAL4 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼（圖 3A）；另以 VT1211、R21D02 整群操弄 | 圖 3A 三個腦的峰值差距最大（約 70%、15%、不到 5% ΔF/F₀，※ 從圖判讀），是六格中跨腦差異最明顯的一格 |
+| [[s-warnecke-2026-us-re-exposure-devaluation]] | 與 MBON-γ5β′2a 一起由 `VT1211-GAL4` 驅動 `UAS-jGCaMP7s`（兩型合量），訓練後 2 小時量 CS+／CS− | 糖獎賞訓練後對 CS+ 的正規化反應低於 CS−；**訓練後 1 小時給糖、行為上記憶已消失的果蠅，這個差別仍在**（圖 3D，n ≥ 9）。該篇據此主張記憶痕跡未被抹除。**兩型合量，本篇分不出 β′2mp 自己的貢獻** |
 
 數值見 [[numbers]]。[[s-takemura-2017-alpha-lobe-connectome]] 與 [[s-handler-2019-dopamine-receptor-timing]] 各只提到它一次，且都是轉述他人（前者引 Perisse 2016「MBON-γ1pedc>α/β 調控 β′2mp 的輸出而非樹突反應」，後者是本庫在該頁回查 MB011B 標記範圍時提到），兩篇都沒有操作或量它，不列入表。
 

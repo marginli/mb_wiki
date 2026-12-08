@@ -272,7 +272,7 @@ flowchart TD
 - 概念：[[c-presynaptic-calcium]]、[[c-valence-coding]]、[[c-prediction-error]]、[[c-neurotransmitter-prediction]]（本篇的連結體分析用 Eckstein 等的預測，信心 ≥ 0.7）、[[c-connectome-model]]
 - 直接相關的來源：[[s-pribbenow-2022-postsynaptic-plasticity]]（同一類受體在**另一個下游細胞**上：MBON M4/6 的 nAChR α5／α2）、[[s-yan-2026-pam-dpm-sleep-ltm]]（R15A04-GAL4 標到的「LTM-PAM」，本篇影像用的就是它）、[[s-jovanoski-2023-reward-seeking-despite-punishment]]（R58E02 與 PAM 次群的切法）、[[s-ichinose-2015-reward-recurrent-circuit]]（PAM 與 MBON 的回饋迴路）、[[s-burke-2012-octopamine-dopamine-reward]]（PAM 傳遞糖獎賞訊號的來源）、[[s-tully-1985-classical-conditioning]] 與 [[s-matsuno-2026-age-related-memory-generalization]]（同樣用「單一氣味對空氣」拆解二選一的差值分數）、[[s-li-2020-mb-connectome]] 與 [[s-takemura-2017-alpha-lobe-connectome]]（KC→DAN 的解剖前提）
 - [[numbers]] — 本篇貢獻了九個次單元的篩選分數、四種行為作業的 LI、兩個無選擇作業的效果量與信賴區間、三個區室的鈣反應統計，以及 hemibrain 的膽鹼性輸入計數
-- 待開頁面：`e-da1-nachr`（Dα1 次單元本身）、`e-r15a04-gal4`、`e-mimic`、`e-smollas`、`c-intersectional-labeling`（交集標記；庫內多篇用過，可能已過門檻）、`c-forced-choice-vs-no-choice`（有無競爭對手的作業設計）
+- 待開頁面：`e-da1-nachr`（Dα1 次單元本身）、[[e-r15a04-gal4]]、`e-mimic`、`e-smollas`、`c-intersectional-labeling`（交集標記；庫內多篇用過，可能已過門檻）、`c-forced-choice-vs-no-choice`（有無競爭對手的作業設計）
 
 ## 出處
 
