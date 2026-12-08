@@ -1,7 +1,7 @@
 ---
 title: hemibrain 連結體資料集（hemibrain）
 created: 2026-11-13
-updated: 2026-12-04
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -20,7 +20,7 @@ confidence: medium
 
 ## 是什麼
 
-**hemibrain 是一份以電顯重建的成年果蠅半腦連結體（Scheffer et al. 2020），經 neuPrint 網站查詢。** 庫內八篇用它：兩篇模型拿它定接線或分區，四篇拿它找實驗中的細胞彼此怎麼接，一篇**只拿它當第二隻腦的對照**，還有一篇**以這份資料集本身為研究對象**（[[s-li-2020-mb-connectome]]，見下表）。它只涵蓋半邊中央腦（Minnick 2026 的說明），而且庫內兩篇（Aso 2023、Yamada 2023）只用右半腦，Yamada 2023 的理由是左半腦重建不完整。Aso 2014a 寫成時它還不存在，該篇來源頁只在限制中提到「要到 2020 年的 hemibrain 才能回答哪些重疊是真突觸」，沒有使用。
+**hemibrain 是一份以電顯重建的成年果蠅半腦連結體（Scheffer et al. 2020），經 neuPrint 網站查詢。** 庫內**十一篇**用它（2026-12-08 由「八篇」更正，逐列數過）：**六篇**拿它找實驗中的細胞彼此怎麼接（Pribbenow 2022、Yamada 2023、Aso 2023、Yan 2026、Jovanoski 2023、Reyes 2026），**三篇**模型拿它定接線、分區，或借用爪數與連結權重的經驗分布（Huang 2024、Minnick 2026、Chan 2026），一篇**只拿它當第二隻腦的對照**（Ganguly 2024），**兩篇以這份資料集本身為研究對象**（[[s-li-2020-mb-connectome]] 與 [[s-chan-2026-biased-connectivity-categorization]]，見下表）。**Chan 2026 同時落在第二類與第四類，所以逐類相加會多算一次。**它只涵蓋半邊中央腦（Minnick 2026 的說明），而且庫內兩篇（Aso 2023、Yamada 2023）只用右半腦，Yamada 2023 的理由是左半腦重建不完整。Aso 2014a 寫成時它還不存在，該篇來源頁只在限制中提到「要到 2020 年的 hemibrain 才能回答哪些重疊是真突觸」，沒有使用。
 
 ## 版本與規模
 
@@ -50,6 +50,7 @@ confidence: medium
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 只當工具：查 PAM-α1 與 DPM 之間的突觸連結，並以 NeuPrint 產生 3D 圖與桑基圖（圖 8A）；**版本號未寫** | 右半腦 **14 顆** PAM-α1 接到右側 DPM，逐顆突觸數正文列出 11、12、13、12、16、16、12、17、21、17（⚠️ 只有 10 個數字對 14 顆）；5 顆對左側 DPM 只有 1 個突觸、1 顆有 4 個。2026-12-01 本庫以 hemibrain v1.2 官方匯出表查證：PAM11(a1) 共 14 顆（後綴 `_R`、`_L` 各 7），全部接到右側 DPM，突觸數 7–21、合計 200，Yan 2026 的 10 個數字都在其中；Yamada 2023 的 7 最可能只算了 `_R` 一半（※ 推論）。見 [[syn-contradictions]] 1.18（已查證，不算矛盾） |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 只當工具，但**版本號寫得最清楚的一篇**（v1.2.1）：撈出 β′2（PAM02、PAM05、PAM06）、γ4（PAM08）、γ4<γ1γ2（PAM07）、γ5（PAM01）、γ5β′2a（PAM15）共 86 顆 DAN 的全部樹突上游 | 1,996 顆上游神經元（已排除 KC、其他 PAM、PPL、APL、DPM 與三型提供軸突對軸突輸入的 MBON：MBON05、MBON11、MBON09），其中 1,718 顆連到 β′2 或 γ4。上游集群只連一格的占多數（40 群只連 β′2、8 群只連 γ4、33 群只連 γ5），同時連 β′2 與 γ4 的只有 24 群、其中只有 2 群是 SEZ 輸出神經元。**全部落在葉外，屬於本頁下一節所說要打折的那一類** |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 只當工具：查章魚胺神經元 OA-VPM3（**hemibrain 編號 329566174、5813061260**）的輸入與輸出，依突觸數排序；**版本號未寫、查詢門檻未寫** | 前幾名輸出含兩型 MBON、數類 KC 與數群多巴胺神經元，最強輸入來自扇形體神經元（FB6A、FB6C）。**全部的排名與突觸數都在未取得的表 S1 裡**，正文與圖 6B 的放射狀圖都沒有印數字，所以本庫無法登記任何突觸數。⚠️ 該篇討論節改用 FAFB，互惠夥伴寫成 FB6A 與 FB6D，與結果節的 FB6C 不同 |
+| [[s-chan-2026-biased-connectivity-categorization]] | **v1.2.1（寫明）** | 50 型單小球嗅覺 PN → 全部 KC 的連結矩陣（門檻：權重 > 4），以及鈕扣的三維座標（用來算 Wasserstein 距離）；另以 male-cns v0.9 複驗。**庫內第一篇把 hemibrain 與雄性連結體並列的來源** |
 
 ## 已知的問題
 

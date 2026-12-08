@@ -1,7 +1,7 @@
 ---
 title: APL 神經元（anterior paired lateral neuron, MB-APL）
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -47,6 +47,7 @@ confidence: medium
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 中數 APL 對**視覺** Kenyon 細胞的突觸 | APL 平均對每顆 KCγ-d 做 **16 個（左）、10 個（右）**突觸，作者說「與對每顆 KCγ-m 的平均相當」。注意該篇把 APL 排除在「視覺輸入」的分母之外，所以它的那幾張比例圖不含 APL |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建它在 α 葉的部分 | 從 KC 收 9,128 個突觸，輸出主要回給 KC；不接任何 DAN，除 MBON-α1（29／34 個）外不接 MBON；在 α 葉以一系列彼此不相連的分支穿過，作者推測各為獨立的局部回饋單位 |
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。**刻意不納入 APL**，並在討論裡說明理由 | 先前模型（Peng & Chittka 2017、Delahunt 2018）用 APL 的全域／局部抑制做增益控制，使不同刺激下放電的 KC 數目相近；本篇的 KC 活躍數已由 WTA 函數固定為前 50%，所以這個功能用不上。作者另提出 APL 加上 KC→KC 連結可能形成局部「贏者全拿」網路，使同一條 KC 軸突在某一格活躍、另一格不活躍（引 Bilz 2020），未檢驗。**KC→APL 之間有沒有可塑性仍是開放問題**（引 Zhou 2019） |
+| [[s-chan-2026-biased-connectivity-categorization]] | **只在詮釋裡出現，不量也不建模。** 用它解釋為什麼 α′β′ 的編碼水準（約 30%）遠高於另兩型：作者推測三型受 APL 抑制的程度不同 | 這一句在本篇沒有證據支持，是作者的推測（該頁已標 ※）。**庫內因此仍沒有任何一筆分型別量過 APL 抑制強度的資料** |
 
 Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DPM、嗅葉等並列，引 Yu et al. 2003–2006、Wang et al. 2008、Liu & Davis 2009 一組文獻），Tomchik 2009 自己沒有量 APL，不列入表。
 

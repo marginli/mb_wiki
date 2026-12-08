@@ -2,6 +2,23 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-08] ingest | Chan et al. 2026（每日自動收錄第 1 篇）
+
+- 起因：排程的「步驟三：收錄一篇」。開工對帳 `scan.py` 異常 0；`--todo` 十筆，取 `2026-Biased connectivity shapes food odor categorization in the Drosophila mushroom body.pdf`（另一筆 Haynes 2015 標「處理中／被擋」依規則跳過）。
+- 新開來源頁 [[s-chan-2026-biased-connectivity-categorization]]（*Cell Reports* 45(10):117911，**CC BY-NC 4.0**，四張圖整張原樣重製、逐圖標出處與授權。期號取自 PubMed，PDF 上沒有）。
+- **本篇把全部原始資料與分析程式碼存在 Zenodo（doi:10.5281/zenodo.21821328），本庫第一次把這種封包當成來源的一部分使用**：用 `ast` 解析 `settings.py`（不執行）取得嗅小球對應與氣味分組，用 `metadata.json` 與 `traces/*.npz` 回填每隻果蠅的造影參數與氣味面板，並**讀作者的 `figure_3D.py`／`figure_3E.py`／`figure_4D.py`／`traces.py` 後自行實作一份等價程式**（`python3 -I`，**沒有執行作者的程式**），從原始軌跡重算圖 3D／3E／4D 的值與 *p*。圖 3E 與 4D 各三格的 *p* 與圖上星號逐格吻合。
+- **重算取代了像素量測，並更正一格**：圖 4D 的 αβ 食物組原從圖上量成 0.82（重疊的圓點被數成一顆），重算為 **1.03**（乙 74）。`numbers.md`、[[c-sparse-coding]] 與來源頁三處同步。
+- **重算抓到一個論文沒交代的前處理選擇**：`figure_3E.py` 的非食物組含礦物油溶媒，而 `figure_3D.py`／`figure_4D.py` 都先移除。α′β′ 的編碼水準含油時 *p* ＝ 0.0503（圖標 n.s.）、移除後 0.081；γ 含油 0.028（圖標 `*`）、移除後 0.047。已寫成來源頁限制 19，`numbers.md` 兩種算法各登記一列。
+- `numbers.md`：新增本篇一整節（48 列，含書目、連結體規模、二十隻的造影參數與氣味面板、重算值、模型參數、統計缺口），另在 Li 2020 節新增「進入主萼的投射神經元條數（三個值，三個定義）」小節。
+- 單篇自身不一致登記 **6 項**（α′β′ 爪數 5 對 4、氣味數 12／11／10–12、模型氣味集合 12 對 12 的算術、NAVis 版本 1.10.0 對 1.11.0、造影體積推不出來、Wasserstein 重心的圖號）；**另 5 項是論文與自己公開的封包不符**（z 間隔、分類器數、模型氣味集合、`DANGERODORS` 命名、模型輸入覆蓋範圍 23/27 對實際 24/26），見 [[syn-contradictions]] 第二節。
+- **新增跨來源矛盾 1.28（未裁決，等人類裁決）**：Caron 2013 的摘要說各型 KC 不像是優先整合特定嗅小球組合，Chan 2026 的圖 1D 說 αβ 與 α′β′ 就是。**兩篇的洗牌模型測的不是同一件事**（Caron 保留每個嗅小球的總頻率、Chan 不保留），本庫不自行裁決。新增空缺 3.70、3.71。
+- 門檻回查新開四頁：[[e-projection-neuron]]（庫內多篇使用）、[[e-gmr71g10-gal4]]（三篇使用）、[[e-hallem-carlson-2006]]（兩篇使用）、[[e-navis]]（三篇使用）。
+- 更新既有頁：[[t-stereotypy-to-individualization]]（新增一整節「第三層偏誤」）、[[c-sparse-coding]]、[[c-odor-generalization]]、[[c-connectome-model]]、[[c-valence-coding]]、[[e-kenyon-cell]]、[[e-hemibrain]]、[[e-mushroom-body]]、[[e-apl-neuron]]、[[e-gcamp]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-mb008b]]、[[e-lateral-horn]]、[[s-caron-2013-random-convergence]]、[[s-li-2020-mb-connectome]]、[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-poppinga-2026-no-memory-through-metamorphosis]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[syn-contradictions]]、[[syn-changelog]]（新增階段三十一）、`index.md`、`numbers.md`、`intake.md`。
+- **收錄中與跨頁回查抓到的最重兩條，都是「引用庫內某一頁來支持一句話，而沒有打開那一頁」**（壬 82、84）：[[s-jones-2026-bap60-swi-snf-ltm]] 的品系推論寫「[[e-mb008b]] 在庫內一律被當成 MBγ」，而那一頁從建頁起就寫明它標 α/β（已改採結果節的指派，並新開 [[e-gmr71g10-gal4]] 收攏證據鏈）；來源頁把 Prisco 2021 的交叉引用指向 [[e-apl-neuron]]，而那一頁沒提過 Prisco。
+- **門檻回查一次抓到十一條「表格長大了敘述留在原地」**（庚 88–98），含 [[syn-contradictions]] 第一節與第三節標題、4.3 節的篇數與問題群數、`index.md` 的「28 篇」。另更正 [[s-roussel-2026-nadph-flim-metabolism]] 的「其餘四十七篇來源」（庫已成長，改為不帶數字）。
+- **驗收輪 2 輪（第一輪兩個背景讀者平行、第二輪一個讀者對照 Zenodo 封包），逐條回查原文後幾乎全部採納，合計登記本庫更正 30 條**（乙 74、丙 65、丁 78–80、戊 262–268、己 11–12、庚 88–98、辛 65、壬 82–85）。**冷讀未做**（依每日自動流程）。
+- 收工對帳：`tools/scan.py` 異常 0（疑似重複 2 組皆已判定）、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0，頁數 61／8／38／106／2 ＝ **215 頁**；`tools/build_site.py` 完整重建（新增 4 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-07] ingest | Hsu et al. 2026（每日自動收錄第 3 篇）
 
 - 起因：排程的「步驟三：收錄一篇」。開工對帳 `scan.py` 異常 0；`--todo` 只剩兩筆，其中 Haynes 2015 標「處理中／被擋」依規則跳過，故取 `2026-Lead impairs long-term memory by disrupting mitochondrial redox homeostasis in Drosophila.pdf`（亦即 `STATE.md` 點名的最後一篇）。

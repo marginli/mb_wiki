@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -65,6 +65,7 @@ confidence: high
 | [[s-ullah-2025-contradictory-memory]] | jGCaMP7f（`20×UAS-jGCaMP7f`，BDSC #80906） | 三型 [[e-kenyon-cell]]：αβ（[[e-vt49246-gal4]]）、α′β′（[[e-vt30604-gal4]]）；γ 那三格的圖說**沒有指明品系**（※ 推論：依同篇其餘 KCγ 實驗應為 [[e-r16a06-gal4]]） | 活體，頭部以流動性複合樹脂固定、紫外燈硬化後開窗；Olympus FV3000 共軛焦、40× 水浸物鏡、488 nm 強度 0.2–1%、4 幀／秒。氣流序列：空氣 20 s → CS+ 10 s → 空氣 30 s → CS− 10 s → 空氣 10 s。Fiji 的 TrakEM2 對位、手動 ROI、扣鄰近同大小同形狀背景；F0 取給氣味前 5 s；長條圖為 10 s 給氣味期間 ΔF/F0 的平均 | 訓練後 24 小時 CS+ 與 CS− 的差異在哪一個區室出現：α3 只在單獨獎賞（P ＝ 0.0366）與單獨嫌惡（0.0405）、牴觸訓練後量不到（0.1074）；β′1 在嫌惡（0.0160）與 R + P（0.0357）；γ1pedc 只在 R + P（0.0053）。**九格全部是同一群果蠅內部的配對 t 檢定，沒有任何跨訓練組的比較**，而「痕跡換了地方」這個結論要靠跨組比較 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | GCaMP6s | **成蟲離體腦**：章魚胺神經元 VPM3（`24E06-GAL4`，標 VPM3＋VPM4）；上游的扇形體背層以 `23E10-LexA>CsChrimson` 用 633 nm 光活化 | ROI 畫在**扇形體第 6 層**的 VPM3 末梢（不是細胞體）；讀數取刺激後的 ΔF/F₀ **最低點**，因為預期是抑制；n ＝ 8 個腦 | 刺激 dFB 使 VPM3 的鈣下降到約 −15.8%，而缺 `23E10-LexA`（因此沒有 CsChrimson）的對照約 +3.8%，p ＝ 0.014。**這是庫內少數「量抑制」的鈣成像**，對照同時排除了光漂白與紅光假影；但該篇沒有報告基線螢光、取樣率或平均窗長 |
 | [[s-barnstedt-2016-kc-cholinergic]] | **GCaMP5（圖 2A–2E）與 GCaMP6f（其餘全部）** | UAS：R21D02-GAL4、R39A05、R56F01、R66C08、R24H08、MB549C、MB112C；lexAop：R15B01-LexA | 離體腦的 M4/6 樹突（寬場，33.3 Hz）、M4/6 突觸前末梢（雙光子，5.92 Hz）、活果蠅的 M4/6 軸突；峰值 ΔF/F₀ | 乙醯膽鹼劑量反應與菸鹼劑量反應。**⚠️ 本篇正文把 GCaMP5 量到的乙醯膽鹼反應與 GCaMP6f 量到的菸鹼反應並排比較**（「菸鹼大於 100 µM 乙醯膽鹼」），跨指示劑，不能當成藥效強度的比較 |
+| [[s-chan-2026-biased-connectivity-categorization]] | **GCaMP6f** | `OK107`（全 KC）、`NP3061`（αβ）、`c305a`（α′β′）、`GMR71G10`（γ），全部搭配 `UAS-NLS-mCherry` 作為定位參考 | **KC 細胞體**；ROI 為直徑 5 µm 圓形，訊號減去 0.7 × 環帶背景；F₀ 取氣味起始前 20 幀，反應窗為起始後約 5 秒 | 平均反應強度（ΔF/F₀）與編碼水準（有反應 KC 的比例，門檻 ≥ 4 個標準差且至少 2 輪）；另以族群向量做 PCA、PERMANOVA 與線性分類 |
 
 各篇的參數與數值見 [[numbers]]。
 ## 已知的問題

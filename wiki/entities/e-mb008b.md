@@ -1,14 +1,14 @@
 ---
 title: MB008B split-GAL4 品系（MB008B）
 created: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
 
 # MB008B split-GAL4 品系（MB008B）
 
-**標記 α/β 葉 Kenyon 細胞的 split-GAL4 品系，庫內兩篇用它，一篇在嗅覺側、一篇在視覺側。** 它是 Janelia 那批蕈狀體 split-GAL4 的一員（[[e-split-gal4]]），由 [[s-aso-2014-mb-architecture]] 做品系評估。
+**標記 α/β 葉 Kenyon 細胞的 split-GAL4 品系，庫內四篇提到它（2026-12-08 由「兩篇」更正，逐列數過）。** 它是 Janelia 那批蕈狀體 split-GAL4 的一員（[[e-split-gal4]]），由 [[s-aso-2014-mb-architecture]] 做品系評估。
 
 ## 是什麼
 
@@ -25,8 +25,9 @@ split-GAL4 把轉錄活化子切成兩半，只有兩段調控序列都作用到
 | Vogt 2014 | 「MB008B-GAL4 標記 α/β 葉」（圖 7A 圖說）。影像為**部分投影**（partial projections），比例尺 100 µm。給出完整構築式 |
 | Ichinose 2015 | 「標 α/β KC」，品系來源註明 Aso et al. 2014a。與 [[e-c739-gal4]] 並用為第二條 α/β KC 品系 |
 | Roussel 2026 | 「MB008B（α/β KCs; RRID:BDSC_68291）」，方法節 Key resources table 與 Fly strains，來源註明 Aso et al. 2014。**本庫第一次登記到它的 BDSC 編號 #68291** |
+| Jones 2026 | **方法節寫它標 MBγ**（"To label MBα/β and MBγ neurons separately, we used R71G10-Gal4 and the MB008B Split-Gal4, respectively"），同篇結果節寫它標 MBα/β。⚠️ **與本頁其餘三篇牴觸的是方法節那一半**；本庫 2026-12-08 判定結果節版本為準，依據見 [[e-gmr71g10-gal4]] 問題 1。該頁已改採結果節版本 |
 
-**三篇都沒有量它標了幾顆 KC**：？待查（2026-12-04 加入 Roussel 2026 時重新確認；該篇只引用 Aso 等 2009 的族群平均 1,002 顆 α/β，不是這條品系的計數）。數值見 [[numbers]]。
+**四篇都沒有量它標了幾顆 KC**：？待查（2026-12-04 加入 Roussel 2026 時重新確認；該篇只引用 Aso 等 2009 的族群平均 1,002 顆 α/β，不是這條品系的計數）。數值見 [[numbers]]。
 
 ## 庫內誰用了它
 

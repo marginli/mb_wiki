@@ -2,7 +2,7 @@
 title: "The Drosophila SWI/SNF complex subunit Bap60 is required for training-induced gene transcription during long-term memory formation"
 citation: "*GENETICS* 234(2): iyag207 (2026). doi: 10.1093/genetics/iyag207 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13643799/)（CC BY-NC-ND 開放取用，**禁止改作**）"
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-08
 tags: [source, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -272,7 +272,7 @@ GO 分子功能富集（圖 1d）列出 *P* 值最小的十項（圖標題為 "T
 
 > **※ 本庫推算：這兩個數字並排起來就是論文想要的那個證據，而論文沒有把它算出來。** 468 個裡有 142 個被 Brm 結合、326 個沒有。Pros 結合 93 個，其中 46 個在 Brm 結合那一側 → 另外 **47 個**在非 Brm 結合那一側。於是：**Brm 結合者的 Pros 結合率 46／142 ＝ 32.4%，非 Brm 結合者只有 47／326 ＝ 14.4%，相差 2.25 倍。** 這是「Pros 與 SWI/SNF 在同一批基因上」最直接的一筆數字，論文報了兩個分數卻沒有做這個對照。**不確定範圍：本庫沒有做檢定（需要原始名單），也沒有排除「Brm 偏好結合啟動子、而 Pros 的 ChIP-seq 峰也偏好啟動子」這個共同偏差。**
 
-**蛋白層次（圖 4e、補充圖 S3）。** 以 `MB008B` 標 MBγ、`R71G10-GAL4` 標 MBα/β（⚠️ **這個指派在論文的方法節與結果節裡是相反的，見限制第 2 條第四項**；本頁採方法節版本），抗 Pros 染色顯示**兩型細胞的多數都有 Pros，各有一小群染得更強**。訓練**沒有**讓任一型的 Pros 蛋白顯著上升（補充圖 S3a，只在 MBγ 看到一個趨勢）；但在 `R14H06-GAL4` 標到的細胞（同時含 α/β 與 γ）裡，**對照組訓練後 Pros 蛋白顯著上升、敲低組沒有**（補充圖 S3b）——**作者自己寫明「幅度很小、顯著性是勉強的（*P* ＝ 0.034）」**，而且訓練前後的染色樣式看起來高度相似（補充圖 S3c）。作者據此認為 Bap60 是**維持**記憶形成期間的 Pros 蛋白量，而不是當一個開關。
+**蛋白層次（圖 4e、補充圖 S3）。** 以 `MB008B` 標 MBα/β、[[e-gmr71g10-gal4]]（`R71G10-GAL4`）標 MBγ（⚠️ **這個指派在論文的方法節與結果節裡是相反的，見限制第 2 條第四項**；**2026-12-08 改採結果節版本**，原本採方法節版本——更正的依據見下），抗 Pros 染色顯示**兩型細胞的多數都有 Pros，各有一小群染得更強**。訓練**沒有**讓任一型的 Pros 蛋白顯著上升（補充圖 S3a，只在 MBγ 看到一個趨勢）；但在 `R14H06-GAL4` 標到的細胞（同時含 α/β 與 γ）裡，**對照組訓練後 Pros 蛋白顯著上升、敲低組沒有**（補充圖 S3b）——**作者自己寫明「幅度很小、顯著性是勉強的（*P* ＝ 0.034）」**，而且訓練前後的染色樣式看起來高度相似（補充圖 S3c）。作者據此認為 Bap60 是**維持**記憶形成期間的 Pros 蛋白量，而不是當一個開關。
 
 **mRNA 層次的跨資料集驗證（補充圖 S4）。** 作者另外比對了五份 INTACT 蕈狀體 RNA-seq 資料集（三份已發表：Jones 2018、Jones 2025、Raun 2025；一份本篇新做的 BL36303 驗證集；加上主資料集）。**五份之間的建庫套組、定序機器與遺傳背景都不同**（補充圖 S4a）。結果：**61 個基因（含 *pros*）在五份裡至少三份達顯著誘導**（FDR < 0.1）。*pros* 本身在 **5 份中的 3 份**顯著；第 4 份（Raun 2025）有一個 Grubbs 檢定（α ＝ 0.01）判出的離群值，**剔除後 *pros* 的誘導才達顯著**（其餘四份無顯著離群值）；第 5 份（Jones 2025）沒有顯著誘導，但訓練後 1 小時與 7 小時都有上升趨勢。作者自己把結論寫成「**穩健但幅度低**」。
 
@@ -293,7 +293,14 @@ GO 分子功能富集（圖 1d）列出 *P* 值最小的十項（圖標題為 "T
 1. **轉錄體的生物重複是 *N* ＝ 2。** 全篇最核心的兩個數字（128 與 17）、圖 1c 的四欄、圖 1e 的整張熱圖、圖 2e 與圖 4d，全部來自每條件兩個重複的 DESeq2 分析。**驗證資料集（BL36303）有 *n* ＝ 4，但它只用來驗證 *pros* 一個基因的誘導，沒有重做 128／17 那組比較。** 圖 3a、3b 的誤差棒是由兩個重複算出的 SEM。
 2. ⚠️ **短期記憶的訓練時長，方法節與圖 1a 的時程示意圖不一致。** 方法節寫 "pairing males with unreceptive, recently mated females **for 2 h**"，圖 1a 的示意圖寫 "Training **(1h)**"。※ 推論：方法節的 2 小時較可能是對的，因為同實驗室的 [[s-jones-2025-memory-transcriptome-time-course]] 短期記憶組也是 2 小時（見 [[c-courtship-conditioning]] 的用法表）——**但這只是推論，論文沒有訂正任何一邊。** 同一張示意圖還有第二處對不上：**圖上畫「羽化 → 3 d（18 °C）→ 1 d（29 °C）→ 訓練」共 4 天，而行為方法節寫單獨飼養 5 天、RNA-seq 方法節寫 18 °C 養 4 天再升溫 1 天（共 5 天）。** **第三處在圖 1 的圖說本身：圖說寫 "Knockdown of *Bap60* was limited to 1 d prior to memory **testing**"，而方法節兩處都寫升溫在「求偶長期記憶**訓練**前 1 天」（"shifted to 29 °C 1 d prior to courtship LTM training"、"One day prior to LTM training, flies were shifted to 29 °C"）。** 長期記憶的測驗在訓練後 20–24 小時，所以兩種說法差了整整一天，**而且方向相反——若依圖說，敲低要到訓練結束才開始，整個訓練期都還沒有敲低。** ※ 推論：方法節的「訓練前 1 天」較可能是對的（圖 1a 的時程圖也畫成升溫在訓練之前），圖說的 "testing" 應是筆誤；**但論文沒有訂正任何一邊，而這一處比前兩處嚴重，因為它決定了擾動窗與訓練窗有沒有重疊。
 
-   **第四處，而且是會改變解讀的一處：`MB008B` 與 `R71G10-GAL4` 的分型指派在方法節與結果節裡相反。** 方法節寫 "To label MBα/β and MBγ neurons separately, we used **R71G10-Gal4** (BDSC #39604) and the **MB008B** Split-Gal4 (BDSC #68291), **respectively**"（＝ α/β 用 R71G10、γ 用 MB008B）；結果節寫 "MBαβ and MBγ nuclei were labeled by expressing UAS-Unc84::GFP with the **MB008B** Split-Gal4 and **R71G10-Gal4** drivers, **respectively**"（＝ 恰好相反）。**圖 4e 的結論是「Pros 在成蟲 MBγ 裡有表現」，而 MBγ 是由哪一條品系標的，兩節說法相反。** ※ 推論：方法節版本較可能是對的（[[e-mb008b]] 在庫內一律被當成 MBγ 的 split-GAL4），本頁採方法節版本；**但論文沒有訂正任何一邊。**
+   **第四處，而且是會改變解讀的一處：`MB008B` 與 `R71G10-GAL4` 的分型指派在方法節與結果節裡相反。** 方法節寫 "To label MBα/β and MBγ neurons separately, we used **R71G10-Gal4** (BDSC #39604) and the **MB008B** Split-Gal4 (BDSC #68291), **respectively**"（＝ α/β 用 R71G10、γ 用 MB008B）；結果節寫 "MBαβ and MBγ nuclei were labeled by expressing UAS-Unc84::GFP with the **MB008B** Split-Gal4 and **R71G10-Gal4** drivers, **respectively**"（＝ 恰好相反）。**圖 4e 的結論是「Pros 在成蟲 MBγ 裡有表現」，而 MBγ 是由哪一條品系標的，兩節說法相反。** **（2026-12-08 更正：本頁原寫「※ 推論：方法節版本較可能是對的（[[e-mb008b]] 在庫內一律被當成 MBγ 的 split-GAL4）」——這句話的括號內容是錯的，[[e-mb008b]] 從建頁起就寫明它標 α/β，而且附了原始發表的構築式。本頁當時沒有去查那一頁就下了推論，屬 [[syn-changelog]] 的「憑記憶補充事實」一類。）**
+
+**本頁現在改採結果節版本，依據有兩條，方向一致（※ 推論）：**
+
+- **#68291 ＝ α/β。** [[e-mb008b]] 底下三篇（Vogt 2014＝原始發表、Ichinose 2015、Roussel 2026）一致說 MB008B 標 α/β。
+- **#39604 ＝ γ。** [[s-chan-2026-biased-connectivity-categorization]]（2026-12-08 收錄）與 [[s-poppinga-2026-no-memory-through-metamorphosis]] 都說 `GMR71G10-Gal4`（#39604）標 γ KC，兩篇互不引用、用途也不同。詳見 [[e-gmr71g10-gal4]] 的問題 1。
+
+**所以兩條品系的指派是 MB008B ＝ α/β、R71G10 ＝ γ，也就是本篇結果節寫的那一種；但論文沒有訂正任何一邊，而本庫的判定全靠其他論文的文字陳述，沒有看到本篇自己的表現圖譜。** 對本篇結論的影響很小：圖 4e 的結果是「兩型 KC 的多數細胞都有 Pros」，兩種指派下都成立；受影響的是「只在 MBγ 看到趨勢」那一句指的是哪一型。
 
    **另外補一條支持方法節的旁證（前兩處用得到）**：結果節寫 "we initiated knockdown **4 d after eclosion, 1 d prior to training**"，與行為方法節的「單獨飼養 5 天」一致，也與圖 1a 時程圖的 4 天不一致。
 3. ⚠️ **圖 1e 的「All expressed genes」*n* ＝ 8,338，方法節寫過濾後留下 8,626 個。** 相差 288，論文沒有說明。補充表 S2（GO 分組定義）與 S3（差異表現結果）未取得，本庫無法判斷：`？待查`。

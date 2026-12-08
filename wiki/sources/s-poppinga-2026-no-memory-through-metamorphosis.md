@@ -285,7 +285,7 @@ flowchart TD
 - [[e-canton-s]]（本篇的野生型；該頁因本篇而開，庫內十篇使用、三種角色）
 - [[numbers]] — 本篇貢獻了兩套訓練參數、八格行為 PI，以及本庫由校正後 P 回推的效果量與檢定力
 - [[syn-contradictions]] — 本篇的單篇自身不一致共 2 項（兩處星號與 P 值不符）；**與 Tully 等 1994 的分歧不開矛盾，因為該篇不在庫內**
-- 待開頁面：`e-ecr`（蛻皮激素受體；本篇與 Poppinga 等 2022 用它的顯性負型阻斷修剪）、`e-tai`（taiman）、`e-gmr71g10-gal4`（γ-KC 專一驅動品系，BDSC #39604）、`c-metamorphosis-remodeling`（變態期的神經重塑；**目前只有本篇實際使用，等第二篇**）、`c-equivalence-testing`（等效性檢驗；庫內多篇都缺這個東西，但沒有一篇用過）
+- 待開頁面：`e-ecr`（蛻皮激素受體；本篇與 Poppinga 等 2022 用它的顯性負型阻斷修剪）、`e-tai`（taiman）、[[e-gmr71g10-gal4]]、`c-metamorphosis-remodeling`（變態期的神經重塑；**目前只有本篇實際使用，等第二篇**）、`c-equivalence-testing`（等效性檢驗；庫內多篇都缺這個東西，但沒有一篇用過）
 
 ## 出處
 

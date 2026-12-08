@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -70,6 +70,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-barnstedt-2016-kc-cholinergic]] | OK107-GAL4（抗體染色、RNAi、行為）；R13F02-GAL4 與 247-LexA::VP16（光遺傳） | **不量 KC，量它的下游**：M4/6 的樹突或突觸前末梢，讀 GCaMP 的 ΔF/F₀ | 以 CsChrimson 照 630 nm 紅光 200 ms（40 Hz × 10 ms），或直接把乙醯膽鹼噴到下游樹突上 |
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | `R13F02-gal4` 與 `R13F02-lexA`（[[e-r13f02]]，泛 KC） | **不量 KC，而是把 KC 當訊號源**；另在反方向實驗量 KC 軸突的 cAMP（活化 DAN 時上升）與鈣（**量不到**，原文寫 'not shown'） | 離體以 ATP／P2X₂ 人工活化（0.1–2.5 mM，浴液 30 s；局部 5 mM）；補充圖另以 Chrimson 紅光活化。**另一個方向：以 `uas-kir2.1, tub-gal80ts` 在成蟲期 16 小時關掉 KC 的輸出**（見 [[e-kir2-1]]） |
 | [[s-charonitakis-2026-dishabituation-circuit]] | 全 KC `dnc-Gal4`；αβ `17d-Gal4`、`c739-Gal4`；α′β′ `VT030604-Gal4`、`c305a-Gal4`；γ `VT044966-Gal4`、`MB131B` | **完全沒有量 KC**（零次成像、零次電生理）；讀數只有 T 迷宮躲避分數 | ChR2-XXL 藍光（460 nm、3 秒、2.7／3.5／17 Klx）活化，或 shibire^ts1^（32 °C、訓練前 30 分鐘）沉默 |
+| [[s-chan-2026-biased-connectivity-categorization]] | 全 KC `OK107-GAL4`（[[e-ok107-gal4]]）；αβ `NP3061-GAL4`；α′β′ `c305a-GAL4`（[[e-c305a-gal4]]）；γ `GMR71G10-GAL4` | **細胞體，分型別量**：雙光子 GCaMP6f ＋ NLS-mCherry，6 個 z 切面、約 0.96 Hz；每隻錄到 73–240 顆（表 2）。量平均反應強度與編碼水準 | 不刺激 KC，給真實氣味（12 種單分子 ＋ 礦物油，每種 2–4 輪） |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 ## 已知的問題

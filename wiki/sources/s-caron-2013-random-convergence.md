@@ -2,7 +2,7 @@
 title: "Random Convergence of Olfactory Inputs in the *Drosophila* Mushroom Body"
 citation: "Nature 497(7447):113–117 (2013). doi: 10.1038/nature12063 [全文（PMC 作者稿，免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4148081/)"
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 tags: [source, active, mb-odor-coding, mb-learning]
 confidence: medium
 ---
@@ -355,11 +355,12 @@ DA1 與 DC3 各占全部連結的 **5.1%**，是最常見的兩個；分布明�
 ## 相關
 
 - 概念：[[c-sparse-coding]]（本篇是「解剖層的隨機性」這一欄的第四筆，也是最早的一筆）、[[c-kc-mbon-plasticity]]、[[c-valence-coding]]、[[c-connectome-model]]
-- 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-accessory-calyx]]、[[e-pa-gfp]]、[[e-gcamp]]、[[e-ok107-gal4]]、[[e-hemibrain]]
+- 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-accessory-calyx]]、[[e-pa-gfp]]、[[e-gcamp]]、[[e-ok107-gal4]]、[[e-hemibrain]]、[[e-projection-neuron]]、[[e-hallem-carlson-2006]]
 - 主題：[[t-stereotypy-to-individualization]]（本篇是該頁的上游來源）、[[t-dopamine-to-plasticity]]
-- 綜述：[[syn-contradictions]]（新增空缺 3.44）、[[syn-changelog]]
+- 綜述：[[syn-contradictions]]（空缺 3.44；**2026-12-08 另新增矛盾 1.28 ——本篇摘要的「不同類別的 KC 也不像是優先整合來自特定嗅小球組合的輸入」與 [[s-chan-2026-biased-connectivity-categorization]] 的圖 1D 正面牴觸，兩篇的洗牌模型不同，未裁決**）、[[syn-changelog]]
+- 來源：[[s-chan-2026-biased-connectivity-categorization]]（2026，**本篇摘要那一句的反例**：αβ 與 α′β′ 接「食物氣味 PN」比洗牌多，*p* < 0.001；它的洗牌不保留嗅小球的連結豐度，而本篇的保留——裁決只需把其中一篇的分組套進另一篇的洗牌，見矛盾 1.28）
 - [[numbers]] — 本篇貢獻了 200 顆 KC 的追蹤規模、爪數與覆蓋率、嗅小球分布與配對統計
-- 待開頁面：`e-gh146-gal4`（投射神經元驅動品系；本篇與庫內數篇使用，值得回查門檻）、`e-synaptobrevin-gal4`、`e-fruitless-gal4`、`c-glomerulus`（嗅小球）、`e-projection-neuron`、`c-microglomerulus`、`e-texas-red-dextran`
+- 待開頁面：`e-gh146-gal4`（投射神經元驅動品系；本篇與庫內數篇使用，值得回查門檻）、`e-synaptobrevin-gal4`、`e-fruitless-gal4`、`c-glomerulus`（嗅小球）、[[e-projection-neuron]]、`c-microglomerulus`、`e-texas-red-dextran`
 
 ## 出處
 

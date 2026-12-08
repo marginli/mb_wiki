@@ -1,7 +1,7 @@
 ---
 title: OK107-GAL4 驅動品系（OK107-GAL4）
 created: 2026-11-13
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -19,7 +19,7 @@ confidence: medium
 
 ## 是什麼
 
-**OK107-GAL4 是庫內各篇用來代表「全部 Kenyon 細胞」的 GAL4 驅動品系。** 庫內六篇用到它：四篇把它當成把感測器或效應基因送進 KC 的工具（Dylla 2017、Handler 2019、Kaldun 2025、Ofstad 2011），一篇只拿它當「這裡是蕈狀體、是全部的葉」的解剖地標（Mao 2009），一篇在方法的驅動品系清單中列出它、但沒有指明用在哪一個實驗（Pribbenow 2022）。它是一般的 GAL4，不是 split-GAL4。來源編號只有 [[s-kaldun-2025-dop1r2-memory-phases]] 寫出：京都 DGGR_106098。
+**OK107-GAL4 是庫內各篇用來代表「全部 Kenyon 細胞」的 GAL4 驅動品系。** 庫內**十篇**用到它（2026-12-08 由「六篇」更正，逐列數過）：**八篇**把它當成把感測器或效應基因送進 KC 的工具（Dylla 2017、Handler 2019、Kaldun 2025、Ofstad 2011、Matsuno 2026、Caron 2013、Barnstedt 2016、Chan 2026），一篇只拿它當「這裡是蕈狀體、是全部的葉」的解剖地標（Mao 2009），一篇在方法的驅動品系清單中列出它、但沒有指明用在哪一個實驗（Pribbenow 2022）。它是一般的 GAL4，不是 split-GAL4。來源編號只有 [[s-kaldun-2025-dop1r2-memory-phases]] 寫出：京都 DGGR_106098。
 
 它標到多少顆 KC、是否涵蓋全部三類 KC，六篇都沒有給數字：？待查。庫內另外三個 KC 驅動品系是 [[e-c739-gal4]]（α/β）、[[e-c305a-gal4]]（α′/β′）、[[e-238y-gal4]]（三類 KC），可與它對照。
 
@@ -47,6 +47,7 @@ confidence: medium
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成蕈狀體的代表之一（圖 3A；另有 c309、MB247） | **陰性結果：三條蕈狀體品系敲低 *klg* 都不影響 24 小時記憶**，而星形膠（Eaat1、Alrm）、多巴胺（TH、MB060B）與麩胺酸（vGlut1）品系都顯著。該篇據此把 Klg 的作用放在膠細胞與神經元之間的溝通上。**值得注意的是這張篩選圖完全沒有碰到該篇最後一段的結論**（記憶痕跡細胞上的 Dop2R，而那些細胞就在蕈狀體） |
 | [[s-caron-2013-random-convergence]] | 驅動 `UAS-GCaMP3` ×2，用於功能驗證（n ＝ 10）：刺激單一嗅小球後在萼部找出亮起來的微小球 | 這裡用它的理由是「KC 專一」而且**涵蓋廣**——要在萼部看到任何一顆被活化的 KC 爪，驅動品系必須標到大部分 KC。該篇沒有報告它在各類 KC 的涵蓋率（`？待查`），而同篇的主資料集改用泛神經元品系加 PA-GFP 逐顆標記，不經 OK107 |
 | [[s-barnstedt-2016-kc-cholinergic]] | 在 KC 裡驅動 ChAT^RNAi^、VAChT^RNAi^（以及 GAD、vGAT、vGlut 的 RNAi），做抗體定量與 3 分鐘嫌惡記憶 | anti-ChAT 與 anti-VAChT 訊號顯著下降；兩種 RNAi 的記憶都變差但**只是部分缺陷**（剩約 58% 與 68%，本庫換算）。GAD／vGAT／vGlut 的 RNAi 記憶與對照無法區分（圖 S2B，本庫未取得） |
+| [[s-chan-2026-biased-connectivity-categorization]] | **全部三型 KC**（該頁寫 "all KCs"），用來與三條分型品系對照 | `UAS-GCaMP6f` ＋ `UAS-NLS-mCherry`；5 隻果蠅，每隻錄到 140–240 顆細胞體 |
 
 數值見 [[numbers]]。
 

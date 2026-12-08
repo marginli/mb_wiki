@@ -1,7 +1,7 @@
 ---
 title: 側角（lateral horn, LH）
 created: 2026-12-03
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -28,7 +28,7 @@ confidence: medium
 > [[s-li-2020-mb-connectome]] 的來源頁已經明記這一點不是該篇的結果；[[s-caron-2013-random-convergence]] 把它當引言的背景座標，引的是 Jefferis 2007（投射神經元在側角的投射是刻板的、被認為中介先天行為）；[[s-cohn-2015-coordinated-neuromodulation]] 的討論節寫的是「作者稱其**被認為**介導對氣味的刻板反應」。**這些被引用的原始文獻本庫都沒有收錄。**
 > 更尖的一條來自 [[s-hige-2015-individualized-mbon-tuning]]：該篇拿「側角輸出神經元的氣味反應高度刻板」當自己結果的對照（引 Fişek & Wilson 2014、Heimbeck 2001），而**庫內沒有任何一篇量過那個量**。所以本庫對側角的全部論述都是「解剖上它在哪裡、誰接到它」，不是「它在做什麼」。
 
-**解剖上的基本數字（全部轉引，見 [[numbers]]）：** 成蟲嗅葉有 51 個嗅小球，各派 3–4 顆投射神經元、全腦共約 200 顆，同時投向萼部與側角（[[s-aso-2014-mb-architecture]] 圖 1 圖說）。幼蟲小得多：21 顆單嗅小球投射神經元（uPN）與嗅小球一對一，除對應 Or35a 通道的那一對之外都只投到**同側**的蕈狀體與側角（[[s-zimmerman-2026-larval-mb-laterality]]，引 Berck 等 2016）。
+**解剖上的基本數字（全部轉引，見 [[numbers]]）：** 成蟲嗅葉有 51 個嗅小球，各派 3–4 顆投射神經元、**共約 200 顆**，同時投向萼部與側角（[[s-aso-2014-mb-architecture]] 圖 1 圖說只寫 "a total of ∼200 PN"；**2026-12-08 更正：原寫「全腦共約 200 顆」，而該來源頁已把「一側嗅葉」標為 ※ 推論、「全腦」沒有依據**）。幼蟲小得多：21 顆單嗅小球投射神經元（uPN）與嗅小球一對一，除對應 Or35a 通道的那一對之外都只投到**同側**的蕈狀體與側角（[[s-zimmerman-2026-larval-mb-laterality]]，引 Berck 等 2016）。
 
 ## 庫內的用法
 
