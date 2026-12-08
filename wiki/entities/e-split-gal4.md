@@ -67,6 +67,7 @@ AD／DBD 欄取自兩篇原文的方法與基因型清單（Hige 2015 方法；H
 
 | 來源 | 用了哪些 | 用來做什麼 |
 |---|---|---|
+| [[s-yamagata-2015-distinct-reward-dans]] | **20 條** PAM 專一的 split-GAL4（建構與解剖出自 Aso et al. 2014a、2014b），另單獨使用 `MB299B` | 以整批品系做行為篩選，再把各區室的 GAL4 表現量對記憶分數做線性回歸——**庫內第一次把 split-GAL4 當成「定量表現量的變項」而不只是開關**；缺點是回歸的自變數是螢光強度，而強度受免疫染色與影像條件影響，論文沒有討論這一點 |
 | [[s-tomchik-2009-camp-dynamics]] | **未使用**（只用一般 GAL4，且沒有操弄 DAN） | — |
 | [[s-hige-2015-heterosynaptic-plasticity]] | MB320C、MB099C | MB320C 只活化 γ1pedc 的 DAN，誘發該區 MBON 的突觸變弱；MB099C 活化鄰區 DAN，檢查多巴胺會不會越界，並用來活化 α2 區 |
 | [[s-handler-2019-dopamine-receptor-timing]] | MB042B、MB504B | 行為實驗中以光活化 PAM 或 PPL；閉迴路用 MB042B 驅動 ChrimsonR |

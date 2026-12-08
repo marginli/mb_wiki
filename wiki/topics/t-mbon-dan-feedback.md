@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -89,6 +89,8 @@ MBON 不是唯一能回頭影響 DAN 的細胞。[[s-takemura-2017-alpha-lobe-co
 ## 第一個難題：糖拿走之後，誰繼續打分數
 
 依 [[s-ichinose-2015-reward-recurrent-circuit]] 的引言，果蠅吃一次有營養的糖，就能形成一天後還在的長期記憶，但這份記憶在訓練剛結束時量不到，要過一段時間才出現。所以訓練結束、糖拿走之後，一定還有東西在推動記憶寫入。
+
+**「訓練剛結束時量不到」這個現象，庫內的原始出處是同一年、同一間實驗室的另一篇。** [[s-yamagata-2015-distinct-reward-dans]] 用熱活化代替糖，發現活化 `R15A04-GAL4` 標到的那群 PAM（含 PAM-α1）**在訓練當下完全量不到記憶（三組都落在 0 以下），24 小時後卻量得到約 0.38**；而活化另一群（`R48B04-GAL4`）則相反，只有當下有、隔天沒有。**所以這條迴圈要解釋的不是「記憶慢慢變硬」，而是「一個獎賞訊號造出的記憶從一開始就只存在於未來」**——這也是 Ichinose 2015 把 PAM-α1 當成起點的理由（該篇引言直接引用它）。同一篇還把這群細胞的輸入追到糖的**熱量**那一側（腦內 Gr43a 果糖感測神經元，見 [[e-gr43a-neuron]]），所以迴圈的入口訊號是「有營養的糖」而不是「甜」。
 
 作者找到的候選是一個**同格迴圈**。α1 是 α 葉最底部的一格，由獎賞型的 PAM-α1 支配、由 MBON-α1 讀取。在光學顯微鏡下，MBON-α1 的末梢貼在 PAM-α1 的樹突上。末梢帶有把麩胺酸（glutamate，一種神經傳遞物質）裝進待釋放小囊的蛋白質，表示 MBON-α1 用麩胺酸傳訊號；一種「兩方膜貼得夠近才會發光」的標記法（GRASP）也在這裡發光。訊號因此可以繞一圈：訓練時，氣味正在活化 KC，吃糖讓 PAM-α1 放多巴胺到 α1；α1 裡的 KC 把氣味訊號交給 MBON-α1，MBON-α1 再回頭刺激 PAM-α1。
 
@@ -373,6 +375,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-mao-2009-dopaminergic-neuron-types]]：早於 Huang 2024 就看到 PPL1 各段對電擊與氣味的偏好不同；單次配對後 10 分鐘沒有看到專屬於配對的改變
 - [[s-dylla-2017-trace-conditioning-dan-plasticity]]：γ、β′ 葉多數格的 DAN 對受訓氣味相對變大，但作者推測來源是 KC→DAN 突觸而非 MBON 回饋（排除法推論，沒有阻斷任何 MBON）
 - [[s-cervantes-sandoval-2017-kc-dan-reciprocal]]：**不是 MBON→DAN，而是 KC→DAN**——functional GRASP 看到 KC 與 DAN 的軸突互相形成突觸（六格），活化 KC 讓 DAN 末梢的 cAMP 與鈣上升（α2α′2 的 cAMP 最大）、TTX 不敏感，由尼古丁型受體（[[e-nachr]]）承接（mecamylamine 最多壓掉約六成）；在 DAN 裡敲低受體次單元讓 3 分鐘嫌惡記憶降 13–35%；關掉 KC 輸出讓 DAN 的自發活動降約 42%、訓練誘發反應降 39–52%。作者稱之為學習所需的**正回饋**，與 Takemura 2017 同年提出的負回饋假說方向相反（[[syn-contradictions]] 3.64）。代價：Kir2.1 關的是 KC 的全部輸出，分不開直連與繞經 MBON
+- [[s-yamagata-2015-distinct-reward-dans]]：本頁第一個難題的前提出處——**活化含 PAM-α1 的那群 PAM，在訓練當下量不到記憶、24 小時後才量得到**，所以「糖拿走之後還有東西在推動」這件事不是推論而是觀測。它也把這群細胞的輸入追到熱量那一側（Gr43a 果糖感測神經元，僅解剖鄰近，無功能證據）。**本身不含任何回饋迴路的量測**
 - [[s-aso-2016-dan-cell-type-rules]]：α1 的記憶不被「只活化 DAN」削弱，作者把它與 α1 迴圈並列，未檢驗因果
 - [[s-jovanoski-2023-reward-seeking-despite-punishment]]：旁證——hemibrain 裡以軸突對軸突方式輸入 β′2／γ4／γ5 DAN 的 MBON 只有三型（MBON05、MBON11、MBON09），是該篇在做上游普查時「排除掉」的清單；另主張 PAM 與 PPL1 之間有行為層次的拮抗，但全篇沒有量過 PPL1 的活動（[[syn-contradictions]] 3.34）
 - [[s-bennett-2021-rpe-model]]：另一個不做實驗的模型（2021）——把本頁的回饋當成誤差學習的前提，並推出一條本庫零筆對應的新連結（同價性、抑制性、經中介神經元的回饋）；它對 [[s-ichinose-2015-reward-recurrent-circuit]] 的歸類取決於未決問題 3.6

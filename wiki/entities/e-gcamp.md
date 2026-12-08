@@ -34,6 +34,7 @@ confidence: high
 
 | 來源 | 版本 | 表現在哪裡（驅動品系） | 量哪裡、怎麼讀 | 用它算出什麼 |
 |---|---|---|---|---|
+| [[s-yamagata-2015-distinct-reward-dans]] | GCaMP3 | stm-PAM（`R48B04-GAL4`）與 ltm-PAM（`R15A04-GAL4`） | 活體，雌蠅；以微操作器送上 2 M 蔗糖、3 M 阿拉伯糖或 3 M 阿拉伯糖＋2 M 山梨醇的液滴（圖 S7，本庫未取得） | **結果是陰性的，而且沒有進入任何結論**：兩個次群對三種糖的反應輪廓「沒有明顯差異」，阿拉伯糖的反應與蔗糖相似、只是強度較低。**全篇唯一一次直接量兩群細胞的活動，而兩群分不出來** |
 | [[s-tomchik-2009-camp-dynamics]] | G-CaMP 1.6 | [[e-kenyon-cell]]（238Y） | 離體腦，共軛焦；α、α′ 葉與萼部；ΔF/F0（%） | 多巴胺、章魚胺本身幾乎不引起 KC 鈣上升；提高 cAMP 後，KC 對乙醯膽鹼的鈣反應變大 |
 | [[s-hige-2015-heterosynaptic-plasticity]] | GCaMP6f | 全部 KC（R13F02-LexA） | 活體，雙光子 920 nm；KC **細胞體**；某顆細胞「有反應」＝峰值超過基線 2.33 個標準差 | 配對前後 KC 對氣味的反應沒有配對專屬的改變；KC 對氣味的稀疏反應與兩種氣味的重疊比例 |
 | [[s-handler-2019-dopamine-receptor-timing]] | GCaMP6s | [[e-mbon]]：γ4（離體 VT026001-Gal4、在體 R53C03-LexA）、γ2、γ5；[[e-dopaminergic-neuron]]：基因型表標為「γ4–5 DANs」的 R58E02-LexA（Felsenberg 2017 說同一品系標 13 型 PAM，見 [[e-r58e02]]、[[syn-contradictions]] 1.5） | 雙光子 920 nm；MBON 樹突在區室內的鈣；KC 刺激後 2 s 內的峰值 | KC→MBON 突觸變強或變弱；DAN 活動在順向、逆向配對時是否相同 |

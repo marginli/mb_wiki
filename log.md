@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-09] ingest | Yamagata et al. 2015（每日自動收錄第 2 篇）
+
+- 起因：排程的「步驟三：收錄一篇」，今天第 2／3 篇（第 2 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的收錄順序取第 5 項 `2015-Distinct dopamine neurons mediate reward signals for short- and long-term memories.pdf`（該檔 2026-12-07 由使用者手動下載，狀態原為「處理中」）。
+- 新開來源頁 [[s-yamagata-2015-distinct-reward-dans]]（*PNAS* 112(2):578–583，**PNAS open access option，不是 CC**，所以只給全文連結、不散布 PDF；四張圖以教學與評論引用，逐張標出處與版權）。**庫內「stm-PAM／ltm-PAM」這組切法與「PAM-α1 傳遞長期記憶獎賞」的原始出處**，收錄前已被三頁十餘處二手轉述。
+- **本頁的首要工作是回頭對帳自己的轉述**（3.9 節，四條）：兩條相符、一條要加限定（庫內引用的 `R48B04` 區室涵蓋其實是經 `R58E02-LexA` GRASP **精煉後**的 stm-PAM 標籤）、一條更正（[[e-r15a04-gal4]] 陷阱 3 原寫「『只影響長期記憶』不成立」，少了「訓練當下 vs 訓練之後」的時機限定）。
+- **本輪最重的一條稽核：圖 1J 兩個次群的保留曲線相加，在三個時間點都比整群 PAM 低 17%–29%**（0.35／0.355／0.375 對 0.49／0.43／0.51），論文用一個副詞（roughly）帶過。登記為空缺 **3.77**。
+- **本輪最該記住的錯（驗收輪抓到）：本庫把論文的缺口說得比實際大，連續第二次。** 初稿四處寫「這個加總差論文沒有算、也沒有討論」，其中一處推到「等於假設了差值為零」；**作者在討論第一段就提了那個方向**（"the other PAM cluster neurons may also contribute to LTM reward"）。第二條是一頁之內自相矛盾：三處寫「本篇沒有做 GRASP」，而同一頁的 3.4 就引了圖說裡的 "refined with *R58E02-LexA* GRASP"。第三條是把 `shibire^ts1^` 的 33 °C 當成 dTrpA1 的熱活化溫度，並把時程圖上的 2 min（制約→測驗的間隔）讀成活化時長——**而 `numbers.md` 的前言當天就寫對了**。
+- `numbers.md`：新增本篇一整節（書目、SI 取得失敗的四條路徑、阻斷溫度與時程、三種糖的濃度、三條保留曲線逐點值與加總差、六組阻斷的柱高與 *n*、三條品系的區室涵蓋、相關分析的係數與重算 *p*、MB299B 的四格、九處關鍵 `ns`）。另在 Francés 2026 一節補登趨向作業的 2 小時與 STM 對照共九組數字（原本庫未登記而被 [[e-gr43a-neuron]] 引用）。
+- 單篇自身不一致登記 **4 項**（驗收輪由 1 項增為 4 項）：圖 2 圖說的文獻 27 應為 28；圖 4C 標 `**` 而圖 4D 標 `***` 是同一個分析；圖 4 圖說的星號圖例只定義兩級而圖上用了四級；正文把 msmpr 歸到「外側原腦」而圖說自己定義它是「中上**內側**」。
+- **沒有新的跨來源矛盾。** 新增空缺 **3.77**（加總差從哪裡來）與 **3.78**（Gr43a 與 ltm-PAM 之間只有解剖鄰近，2015 沒做功能實驗、2026 走激素路線）。
+- 門檻回查新開兩頁：[[e-mb299b]]（四篇引用、三篇實際做實驗；四個細胞數不是同一個量）與 [[e-gr43a-neuron]]（兩篇，相隔十一年、同一段 `Cha-GAL80`、同方向結論、完全不同的下游）。**`e-sorbitol` 與 `e-cha-gal80` 已過門檻但本輪刻意沒開**，留給下一次門檻回查。
+- 更新既有頁：`index.md`（兩條主題線的來源行、來源總表、工具節加兩頁、首段規模由 64 篇／226 頁改為 65 篇／229 頁）、[[t-dopamine-to-plasticity]]（新增一整段：甜味→stm-PAM、熱量→Gr43a→ltm-PAM）、[[t-mbon-dan-feedback]]、[[e-r15a04-gal4]]、[[e-r48b04-gal4]]、[[e-pam-alpha1]]、[[e-pam-cluster]]、[[e-r58e02]]、[[e-arabinose]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-t-maze]]、[[e-split-gal4]]、[[e-gcamp]]、[[e-gr64f-gal4]]、[[c-appetitive-memory]]、[[c-octopamine-reward-signal]]、[[c-us-substitution]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[syn-contradictions]]、[[syn-changelog]]、`numbers.md`、`intake.md`。
+- **驗收輪 2 份、1 輪**（來源頁一份、兩個新實體頁一份），合計 45 項意見，逐條回查原文後**採納 44 項、退回 1 項**（「"potentially upon the input of nutrition" 在第 6 節末」實為第 5 節）。連同收錄中自查共登記本庫更正 **29 條**（甲 49–51、丙 68–70、戊 290–301、庚 127–130、辛 77–82、寅 2）。**冷讀未做**（依每日自動流程）。
+- 收工對帳：`tools/scan.py` 異常 0、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0，頁數 65／8／38／116／2 ＝ **229 頁**；`tools/build_site.py` 完整重建（新增 4 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-08] ingest | Chen et al. 2026（每日自動收錄第 3 篇）
 
 - 起因：排程的「步驟三：收錄一篇」，今天第 3／3 篇（第 3 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的順序取第 3 篇 `2026-Sleep facilitates pattern separation through SK channel-mediated sparse coding.pdf`。

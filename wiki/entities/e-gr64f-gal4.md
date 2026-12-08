@@ -52,4 +52,4 @@ confidence: medium
 - 實體：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-split-gal4]]、[[e-r58e02]]、[[e-pam-cluster]]、[[e-olfactory-arena]]、[[e-t-maze]]
 - 主題：[[t-memory-updating]]、[[t-dopamine-to-plasticity]]
 - 來源：[[s-aso-2023-upwind-neurons]]、[[s-yamada-2023-second-order-conditioning]]、[[s-warnecke-2026-us-re-exposure-devaluation]]
-- 待開頁面：`e-gr66a-gal4`、`e-gr43a`
+- 待開頁面：`e-gr66a-gal4`、[[e-gr43a-neuron]]

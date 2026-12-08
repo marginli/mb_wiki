@@ -504,7 +504,7 @@ A 格有一個細節：在 DP1 期間，活化組（藍）的睡眠量看起來�
 - 工具：[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-p2x2]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-epac-camp-sensor]]、[[e-grasp]]、[[e-t-maze]]
 - 連結體：[[e-hemibrain]]、[[e-neuprint]]
 - 綜述：[[syn-contradictions]]（新增矛盾 1.18、1.19 與空缺 3.32、3.33）、[[numbers]]
-- 待開頁面：`e-mb299b`、`e-mb043b`、`e-vt064246-gal4`、`e-tric-luc`、`e-dam-system`、`e-trans-tango`、`e-thip`、[[c-sleep-regulation]]（2026-12-04 已開頁，原列的 `c-sleep` 併入該頁）、`c-sleep-fragmentation`
+- 待開頁面：[[e-mb299b]]、`e-mb043b`、`e-vt064246-gal4`、`e-tric-luc`、`e-dam-system`、`e-trans-tango`、`e-thip`、[[c-sleep-regulation]]（2026-12-04 已開頁，原列的 `c-sleep` 併入該頁）、`c-sleep-fragmentation`
 
 ## 出處
 

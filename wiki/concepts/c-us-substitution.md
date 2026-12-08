@@ -37,6 +37,7 @@ confidence: high
 
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
+| [[s-yamagata-2015-distinct-reward-dans]] | 以 dTrpA1 熱活化（33 °C）兩個 PAM 次群代替糖，配著氣味給；再用真糖（2 M 蔗糖）訓練時的阻斷實驗驗證同一組分工 | **庫內最乾淨的一組「替代訊號造出的記憶與真糖的對應關係」**：活化 ltm-PAM 造出的 24 小時記憶，對應真糖訓練時阻斷它造成的 24 小時缺損；stm-PAM 那一側同理。**但替代與真糖的量級不可互換**——活化造出的 LI（約 0.38–0.51）與真糖對照組（約 0.33–0.44）落在同一範圍，論文沒有做兩者的直接比較 |
 | [[s-tomchik-2009-camp-dynamics]] | 離體腦：多巴胺 1 mM（模擬懲罰）或章魚胺 100 µM 噴在垂直葉（α、α′ 葉）；另以浴灌 30 s 做劑量反應。噴射時長 ？待查（補充資料未取得） | KC 軸突 cAMP 的協同與時間窗 |
 | [[s-hige-2015-heterosynaptic-plasticity]] | CsChrimson 只表現在一顆 PPL1-γ1pedc（品系 MB320C）；627 nm，1 ms × 4 下（2 Hz），另有 1 下與 120 下的協定；行為訓練用 500 ms × 12 下 | MBON-γ1pedc 的突觸減弱；行為學習與類化（學會迴避一種氣味後，也迴避相似氣味） |
 | [[s-handler-2019-dopamine-receptor-timing]] | 行為：CsChrimson，627 nm 照 1 s（PAM 群 MB042B、PPL 群 MB504B）；閉迴路：ChrimsonR，565 nm 照 1 s；離體：P2X2＋2 mM ATP，5 × 100 ms（約 0.6 s） | 時序決定學習方向；γ4 突觸雙向改變 |

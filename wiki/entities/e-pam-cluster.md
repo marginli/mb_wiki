@@ -35,6 +35,7 @@ confidence: medium
 | 來源 | 用哪個品系切 | 當成什麼 | 得到什麼 |
 |---|---|---|---|
 | [[s-burke-2012-octopamine-dopamine-reward]] | PAM 群整體 | 糖獎賞訊號的傳遞者 | PAM 在完全做不出章魚胺的突變株裡照樣形成記憶——**獎賞訊號經由 PAM 的多巴胺，不是直接靠章魚胺** |
+| [[s-yamagata-2015-distinct-reward-dans]] | `R58E02-GAL4`（整群）、`R48B04-GAL4`（stm-PAM）、`R15A04-GAL4`（ltm-PAM）、`MB299B`（PAM-α1），加上 20 條 split-GAL4 | **把獎賞訊號依記憶階段與糖的屬性切開的那一篇** | 訓練當下活化 stm-PAM 只造出立即記憶、活化 ltm-PAM 只造出 24 小時記憶；阻斷的結果對稱。甜味（阿拉伯糖）走 stm-PAM、熱量（加山梨醇）走 ltm-PAM，而營養那一側的上游是腦內 Gr43a 神經元。相關分析把 LTM 收斂到 **PAM-α1**。**本庫稽核：圖 1J 兩個次群的保留曲線相加，在三個時間點都比整群 PAM 低 17%–29%**，論文以 "roughly" 帶過 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | PAM-α1 | 迴路的一環 | PAM-α1 與 MBON-α1 構成回饋迴圈，與長期記憶有關 |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | `0273-GAL4`、`R48B04-GAL4`、`R58E02-GAL80` 等多組切法 | 獎賞追求的驅動者 | 活化獎賞 DAN 讓果蠅對電擊的躲避下降；**β′2 與 γ4 的 PAM 對沒配對過的氣味本來就有強反應** |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | `R15A04-GAL4`（「LTM-PAM」，末梢在 β2、α1、β′1、γ5 與柄）對 `R48B04-GAL4`（「STM-PAM」，β′2、β1、γ1–5），**兩者只在 γ5 重疊** | 把 PAM 依記憶階段切成兩半（沿用 Yamagata 2015） | 活化 LTM-PAM 傷 24 小時記憶 |
@@ -47,7 +48,7 @@ confidence: medium
 
 1. **⚠️ 「PAM」這個詞在庫內指涉的細胞集合，隨驅動品系而變，而多數來源沒有把這件事寫在結論裡。** 最極端的例子是 `TH-GAL4`：它只標到約八分之一的 PAM，而早期文獻的「DAN 操作」有不少是用它做的。
 2. **亞型的命名有兩套並行。** 一套按蕈狀體區室（PAM-γ5、PAM-α1），一套按 hemibrain 的型別編號（PAM01、PAM06、PAM11……），而兩套的對應在庫內至少出現在四處：[[s-li-2020-mb-connectome]] 與 [[s-yamagata-2026-nachr-dan-odor-choice]] 的補充表、**[[s-yamada-2023-second-order-conditioning]] 的正文表格（一次列出 15 型）**，以及 [[e-hemibrain]]。例：PAM11 ＝ α1，PAM01 ＝ γ5，PAM13／PAM14 ＝ β′1。（2026-12-03 驗收輪更正：原寫「**只在**那兩篇的補充表裡出現過」，而 Yamada 2023 就在正文表格裡列完——**這是本庫「宣稱唯一性」的第十一次**。）
-3. **「LTM-PAM／STM-PAM」這組切法只有一個源頭。** [[s-yan-2026-pam-dpm-sleep-ltm]] 與 [[s-yamagata-2026-nachr-dan-odor-choice]] 都在用 `R15A04-GAL4`，而兩篇都沿用 Yamagata 2015 的分類，**庫內沒有該篇原始來源**：`？待查`。兩篇對同一個品系的用途還不一樣——Yan 2026 用它做長期記憶，Yamagata 2026 用它影像**訓練後立即**的記憶迴路。
+3. **「LTM-PAM／STM-PAM」這組切法只有一個源頭，而該源頭已於 2026-12-09 收錄**（[[s-yamagata-2015-distinct-reward-dans]]；本條原寫「庫內沒有該篇原始來源：`？待查`」）。核對結果：[[s-yan-2026-pam-dpm-sleep-ltm]] 轉述的兩組區室清單與原文圖 2B **相符**。**但要補兩個限定**：(a) 原文那張矩陣的第二、三列掛的是**精煉後**的 stm-／ltm-PAM 標籤，不是兩條 GAL4 品系的原始表現；(b) stm-PAM 的七格裡**有四格標為弱表現**（β1、γ3、γ2、γ1），庫內轉述時沒有帶上強弱。另外，**這組標籤是操作定義**：它的依據是「在**訓練當下**操作時只影響哪一個時間點的記憶」，換到訓練之後操作就不成立（見 [[e-r15a04-gal4]] 陷阱 3）。三篇對同一個品系的用途也不一樣——Yamagata 2015 在訓練當下活化與阻斷，Yan 2026 在訓練後活化做長期記憶，Yamagata 2026 用它影像**訓練後立即**的記憶迴路。
 4. **PAM 收到什麼，庫內的資料遠少於 PAM 送出什麼。** [[s-li-2020-mb-connectome]] 與 [[s-takemura-2017-alpha-lobe-connectome]] 給了 KC→DAN 的解剖數字，[[s-yamagata-2026-nachr-dan-odor-choice]] 給了第一個受體層次的功能證據（Dα1），**而庫內沒有一篇量過 PAM 實際的突觸後電流或電位**：`？待查`。
 5. **數值不可跨篇並比。** 各篇的訓練強度、品系涵蓋度與測量時間點都不同。
 

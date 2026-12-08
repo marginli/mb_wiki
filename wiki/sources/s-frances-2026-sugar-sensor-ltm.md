@@ -388,7 +388,7 @@ FlyPAD 二選一取食：5× 間隔訓練後雌蠅的蔗糖偏好顯著高於未
 - [[numbers]] — 本篇貢獻了 Gr43a 神經元顆數、FB.5/6→dFB 突觸數、制約協定參數、鈣與代謝讀數等數字（見該頁「Francés et al. 2026」一節）
 - [[s-roussel-2026-nadph-flim-metabolism]] — 同一實驗室的另一條線：以無標記的 NAD(P)H FLIM 量 KC 細胞本體的代謝狀態
 - [[c-energy-metabolism-memory]] — 本篇與 Roussel 2026 共同支撐的概念頁（2026-12-04 開頁）
-- 待開頁面：`e-gr43a-neuron`（腦內果糖感測神經元）、`e-dfb-neuron`（扇形體背層神經元）、`e-asymmetric-body`（不對稱體）、`e-flypad`（單蠅取食量測）、`e-pyronic`（丙酮酸 FRET 感測器）、`e-lgr1`（Gpa2–Gpb5 的受體）、`e-tachykinin`（Tk 與 TkR99D）
+- 待開頁面：[[e-gr43a-neuron]]（腦內果糖感測神經元，2026-12-09 開頁）、`e-dfb-neuron`（扇形體背層神經元）、`e-asymmetric-body`（不對稱體）、`e-flypad`（單蠅取食量測）、`e-pyronic`（丙酮酸 FRET 感測器）、`e-lgr1`（Gpa2–Gpb5 的受體）、`e-tachykinin`（Tk 與 TkR99D）
 
 ## 出處
 
