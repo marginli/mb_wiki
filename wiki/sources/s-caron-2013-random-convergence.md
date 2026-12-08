@@ -2,7 +2,7 @@
 title: "Random Convergence of Olfactory Inputs in the *Drosophila* Mushroom Body"
 citation: "Nature 497(7447):113–117 (2013). doi: 10.1038/nature12063 [全文（PMC 作者稿，免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4148081/)"
 created: 2026-12-02
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [source, active, mb-odor-coding, mb-learning]
 confidence: medium
 ---
@@ -101,7 +101,7 @@ confidence: medium
 
 **重要性：** 這個問題決定蕈狀體能表徵什麼。若 KC 的輸入組合依「氣味的生態意義」安排，蕈狀體能高效處理演化預期得到的氣味類別，但對全新的氣味沒有準備；若是隨機組合，任何氣味都會點亮一組獨特的 KC，代價是編碼不可遺傳、而且每隻果蠅不同。**這也是本庫多條線的共同前提**：稀疏編碼（[[c-sparse-coding]]）、KC→MBON 可塑性要寫在哪些突觸上（[[c-kc-mbon-plasticity]]）、以及所有把 KC 層當成隨機投影的模型（[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-bennett-2021-rpe-model]]、[[s-gkanias-2022-incentive-circuit]]）。
 
-**發表當時的領域現狀（2013 年）：** 引言列的座標是——AL 的嗅小球地圖固定且有拓樸（Wang 2003、Ng 2002）；PN 軸突在側角的投射是刻板的、被認為中介先天行為（Jefferis 2007）；蕈狀體中介習得行為（Heisenberg 2003、de Belle & Heisenberg 1994）；KC 的爪與 PN 鈕扣形成微小球（Butcher 2012、Leiss 2009、Yasuyama 2002）；氣味只活化稀疏的一小群 KC、而且沒有空間偏好（Turner 2008、Honegger 2011）。**最直接的前人結果是 Murthy et al. 2008**：在只標 23 顆 α/β KC 的品系裡做電生理，找不到在不同果蠅間重複出現、氣味反應輪廓相同的 KC。**本篇改從接線本身下手，而不是從反應回推接線**（※ 推論：論文自己沒有宣稱首創——已 grep `first time`、`for the first`、`unprecedented`，零命中，`novel` 三處講的都是新奇氣味；本庫也沒有讀遍 2013 年以前的文獻，所以只能說**它是庫內第一筆直接量測 PN→KC 接線的來源**）。
+**發表當時的領域現狀（2013 年）：** 引言列的座標是——AL 的嗅小球地圖固定且有拓樸（Wang 2003、Ng 2002）；PN 軸突在側角的投射是刻板的、被認為中介先天行為（Jefferis 2007）；蕈狀體中介習得行為（Heisenberg 2003、de Belle & Heisenberg 1994）；KC 的爪與 PN 鈕扣形成微小球（Butcher 2012、Leiss 2009、Yasuyama 2002）；氣味只活化稀疏的一小群 KC、而且沒有空間偏好（Turner 2008、Honegger 2011 ＝ [[s-honegger-2011-sparse-coding-population]]）。**最直接的前人結果是 Murthy et al. 2008**：在只標 23 顆 α/β KC 的品系裡做電生理，找不到在不同果蠅間重複出現、氣味反應輪廓相同的 KC。**本篇改從接線本身下手，而不是從反應回推接線**（※ 推論：論文自己沒有宣稱首創——已 grep `first time`、`for the first`、`unprecedented`，零命中，`novel` 三處講的都是新奇氣味；本庫也沒有讀遍 2013 年以前的文獻，所以只能說**它是庫內第一筆直接量測 PN→KC 接線的來源**）。
 
 ### 二、方法
 

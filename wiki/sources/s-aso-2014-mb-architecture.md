@@ -2,7 +2,7 @@
 title: "The neuronal architecture of the mushroom body provides a logic for associative learning"
 citation: "eLife 3, e04577 (2014). doi: 10.7554/eLife.04577 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4273437/)"
 created: 2026-11-13
-updated: 2026-11-26
+updated: 2026-12-09
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: high
 ---
@@ -141,7 +141,7 @@ confidence: high
 
 **重要性。** 蕈狀體的學習模型要求「多巴胺在局部改寫 KC→MBON 突觸」。這項要求不是本篇自己提出的假設，而是下一段「發表當時的領域現狀」所列研究的共同結論（DAN 的活動是學習所需、人工活化 DAN 可以取代真的獎懲、KC 上的多巴胺受體是形成記憶所需）。但在本篇之前，沒有人確定局部到底有多局部、每一格由誰負責。先前的研究（Ito et al. 1998；Tanaka et al. 2008；Mao & Davis 2009，即本庫 [[s-mao-2009-dopaminergic-neuron-types]]；Pech et al. 2013）各自描述了一些「子域」，但如引言所說，這些研究「沒有確立子域之間精確的解剖關係」。本篇要的是一份完整清單加一套能操作的遺傳工具。
 
-**發表當時的領域現狀（2014）。** 引言引的座標如下：KC 分 γ、α′/β′、α/β 三大類（Crittenden et al. 1998；Lee et al. 1999）；每顆 KC 平均 6.4 個樹突爪、各由一個 PN 支配，而且組合近乎隨機（Butcher et al. 2012；Murthy et al. 2008；Caron et al. 2013；Gruntman & Turner 2013）；氣味只活化稀疏的一小群 KC（Turner et al. 2008；Honegger et al. 2011；Campbell et al. 2013）；DAN 的活動是學習所需，而人工活化 DAN 可以取代真的獎懲（Schwaerzel et al. 2003；Claridge-Chang et al. 2009；Aso et al. 2010, 2012；Burke et al. 2012，即本庫 [[s-burke-2012-octopamine-dopamine-reward]]；Liu et al. 2012）；KC 上的 D1 型多巴胺受體是形成嗅覺記憶所需（Kim et al. 2007）。葉的分段最接近的前身是 Tanaka et al. 2008 提出的「每條葉分五個子域」，本篇的 15 區室與它一致。
+**發表當時的領域現狀（2014）。** 引言引的座標如下：KC 分 γ、α′/β′、α/β 三大類（Crittenden et al. 1998；Lee et al. 1999）；每顆 KC 平均 6.4 個樹突爪、各由一個 PN 支配，而且組合近乎隨機（Butcher et al. 2012；Murthy et al. 2008；Caron et al. 2013；Gruntman & Turner 2013）；氣味只活化稀疏的一小群 KC（Turner et al. 2008；Honegger et al. 2011 ＝ [[s-honegger-2011-sparse-coding-population]]；Campbell et al. 2013）；DAN 的活動是學習所需，而人工活化 DAN 可以取代真的獎懲（Schwaerzel et al. 2003；Claridge-Chang et al. 2009；Aso et al. 2010, 2012；Burke et al. 2012，即本庫 [[s-burke-2012-octopamine-dopamine-reward]]；Liu et al. 2012）；KC 上的 D1 型多巴胺受體是形成嗅覺記憶所需（Kim et al. 2007）。葉的分段最接近的前身是 Tanaka et al. 2008 提出的「每條葉分五個子域」，本篇的 15 區室與它一致。
 
 **「KC 的輸入近乎隨機、而且每隻果蠅不一樣」這句要標清楚是誰說的**（本頁科普文第一段的「籤筒」講的就是這件事）。 原文（引言，行 117–120）：「each KC receives on average 6.4 inputs from a random combination of glomeruli; that is, knowledge of a single input to a KC provides no information about the identity of the additional inputs, **and connections differ in different flies**」，討論節（行 1424）再寫一次「not determined or stereotyped but appear random」。**兩句都是本篇引述 Murthy et al. 2008、Caron et al. 2013、Gruntman & Turner 2013，本篇自己沒有量過 PN→KC 的連結，也沒有比較過兩隻果蠅的萼部接線**（本篇只有雌蠅的解剖圖譜，見「五、問題與限制」第 4 點）。那三篇本庫都未收錄，所以本庫引用這句時是三手，不得寫成本篇的結果。兩句的後續命運也不同：
 

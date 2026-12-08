@@ -154,9 +154,11 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 
 **2026-12-08 另一篇從完全不同的方向進到這一群：代碼的稀疏度不是固定的，它每天晚上被重設一次。** [[s-chen-2026-sleep-sk-pattern-separation]] 量的不是「個體之間一樣不一樣」，而是**同一隻果蠅在睡與不睡之間一樣不一樣**：剝奪一夜睡眠之後，Kenyon 細胞的族群稀疏度從 0.938 掉到 0.902，兩種相似氣味引發的細胞群相關係數由 0.48 升到 0.77，而行為上牠就分不開那兩種氣味了。**這對「代碼表」這個比喻是一個限制：稀疏度這個參數由抑制性的 [[e-apl-neuron]] 即時控制，而 APL 的可興奮性會隨睡眠史改變**——所以就算接線固定，讀出來的樣式也不保證固定。注意本庫對該篇的稽核：行為那一側的直接組間檢定並不顯著（見該頁）。
 
-- 概念：[[c-sparse-coding]]、[[c-mb-compartment]]、[[c-valence-coding]]、[[c-operant-conditioning]]、[[c-odor-generalization]]、[[c-connectome-model]]
-- 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-accessory-calyx]]、[[e-projection-neuron]]、[[e-hallem-carlson-2006]]、[[e-gmr71g10-gal4]]、[[e-apl-neuron]]、[[e-mb010b]]
-- 來源：[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-chen-2026-sleep-sk-pattern-separation]]
+**2026-12-09 補上這一群長年缺的那一篇原始量測，而它同時關掉一個 `？待查`、打開一個新的。** [[s-honegger-2011-sparse-coding-population]] 是庫內第一筆族群層級的 Kenyon 細胞氣味反應量測，也是「一種氣味活化約 5% 的 KC」這句話的出處——這句話在它收錄之前，已經被庫內五頁、以三個互不相同的版本轉引了。對帳的結果是：**「5%–10%」與原文相符；「15%–20%」的上緣有依據、下緣在原文裡找不到；而「5% 強而可靠、15% 弱而不可靠」這組點值根本不是量測值，是 [[s-manoim-2026-voltage-dependent-machr-b]] 模型的設定。** 三個版本之所以對不起來，根本原因是**兩個不同的量被混用**：套不套「同一氣味五次中要有三次顯著」這道可靠度門檻，差 2 到 4 倍。量法的分歧已另立 [[c-population-sparseness]] 一頁收容。**對本群更直接的貢獻是它的空間分析**：18 隻果蠅、每隻 10,000 次置換檢定，有反應的 Kenyon 細胞在細胞體層既不群集、調諧相近的也不相鄰，而同一批調諧曲線換到 MDS 坐標上就排得出拓樸——**這是本群少數附了陽性對照的陰性結論**。
+
+- 概念：[[c-sparse-coding]]、[[c-population-sparseness]]、[[c-mb-compartment]]、[[c-valence-coding]]、[[c-operant-conditioning]]、[[c-odor-generalization]]、[[c-connectome-model]]
+- 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-accessory-calyx]]、[[e-projection-neuron]]、[[e-hallem-carlson-2006]]、[[e-gmr71g10-gal4]]、[[e-apl-neuron]]、[[e-mb010b]]、[[e-ok107-gal4]]、[[e-gcamp]]
+- 來源：[[s-honegger-2011-sparse-coding-population]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-chen-2026-sleep-sk-pattern-separation]]
 
 ---
 
@@ -263,6 +265,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 
 - [[s-tully-1985-classical-conditioning]] — Tully & Quinn, *J Comp Physiol A*：建立 T 迷宮的氣味—電擊古典制約測驗，量了時序、消退、非聯結對照與學習突變株的記憶曲線；全文不涉及蕈狀體 · 2026-10-26
 - [[s-ofstad-2011-visual-place-learning]] — Ofstad, Zuker & Reiser, *Nature*：自製熱—視覺競技場，證明果蠅能用遠處視覺地標記住一個地點；靜音橢球體 R1 環讓位置學習歸零而氣味學習完好，靜音蕈狀體則相反 · 2026-11-21
+- [[s-honegger-2011-sparse-coding-population]] — Honegger, Campbell & Turner, *J Neurosci*：雙光子一次錄一個切面上百餘顆 Kenyon 細胞，第一次在族群層級量蕈狀體的稀疏編碼；一種單體氣味平均讓約 5% 的 KC 可靠反應（跨氣味從 0.5% 到 9.2%），有反應的細胞在細胞體層隨機分布，稀疏程度在濃度、人工混合與天然氣味下都維持住 · 2026-12-09
 - [[s-mao-2009-dopaminergic-neuron-types]] — Mao & Davis, *Front Neural Circuits*：單細胞選殖把支配蕈狀體的多巴胺神經元拆成八型，PPL1 五型各占垂直葉一段（舊名 MB-V1、MB-MV1、MB-MP1 的出處）；鈣成像看到各段對電擊與氣味的偏好不同 · 2026-11-13
 - [[s-tomchik-2009-camp-dynamics]] — Tomchik & Davis, *Neuron*：在離體腦中直接看到 KC 軸突裡的 cAMP 協同依賴 *rutabaga* 與先後順序 · 2026-10-25
 - [[s-gervasi-2010-pka-dynamics]] — Gervasi, Tchénio & Preat, *Neuron*：活果蠅 KC 內的 PKA 成像；多巴胺只在 α 葉打開 PKA，*dunce* 突變中打開全部；配對協同在 *rutabaga* 突變中消失，但只測了配對組 · 2026-11-12

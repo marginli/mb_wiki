@@ -20,7 +20,7 @@ confidence: high
 |---|---|---|
 | G-CaMP（版本號未寫） | Mao 2009（引 Yu et al. 2004） | 庫內最早的一篇；原文只寫 G-CaMP，沒有版本號 |
 | G-CaMP 1.6 | Tomchik 2009（引 Reiff et al. 2005） | 三篇中最早的版本 |
-| GCaMP3／GCaMP3.0 | Dylla 2017（GCaMP3）、Burke 2012（GCaMP3.0）、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（GCaMP3）、Caron 2013（GCaMP3） | 四篇中三篇用它量 DAN：Dylla 量九個區室的 DAN 與 KC，Burke 量 PAM 對外加章魚胺的反應，Cervantes-Sandoval 量 PPL1 末梢對 KC 刺激與對直接噴乙醯膽鹼的反應 |
+| GCaMP3／GCaMP3.0 | **Honegger 2011（GCaMP3，庫內最早用它的一篇）**、Dylla 2017（GCaMP3）、Burke 2012（GCaMP3.0）、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（GCaMP3）、Caron 2013（GCaMP3） | **庫內唯一一篇說明「為什麼 GCaMP3 夠用」的是 [[s-honegger-2011-sparse-coding-population]]**：它報告訊號強度比前一代 GCaMP1.3 的蕈狀體研究（Wang et al. 2004）高四到六倍，而且偵測到的有反應 KC 比例與電生理（Turner 2008 的 6%）相近，據此主張沒有大量漏看；**作者同時留了保留**（原文逐字 "we do not exclude the possibility that some KC responses go undetected with GCaMP3"）。其餘四篇中三篇用它量 DAN：Dylla 量九個區室的 DAN 與 KC，Burke 量 PAM 對外加章魚胺的反應，Cervantes-Sandoval 量 PPL1 末梢對 KC 刺激與對直接噴乙醯膽鹼的反應 |
 | GCaMP6f | Hige 2015、Felsenberg 2017、Felsenberg 2018、Pribbenow 2022、Eschbach 2021（幼蟲）、Jovanoski 2023 | Jovanoski 2023 與不隨活動改變的紅色螢光蛋白 tdTomato 共同表現，讀數改成兩者的比值（ΔR/R₀），用來扣掉果蠅進食時的移動 |
 | GCaMP6s | Handler 2019、Cohn 2015、Aso 2023 | — |
 | GCaMP6m | Felsenberg 2017（PAM 成像）、Felsenberg 2018 | — |
@@ -34,6 +34,7 @@ confidence: high
 
 | 來源 | 版本 | 表現在哪裡（驅動品系） | 量哪裡、怎麼讀 | 用它算出什麼 |
 |---|---|---|---|---|
+| [[s-honegger-2011-sparse-coding-population]] | GCaMP3 | 全部 [[e-kenyon-cell]]（[[e-ok107-gal4]]） | 活體雌蠅，雙光子（Prairie Ultima ＋ Chameleon XR 調至 920 nm，樣品處 8–10 mW）；水浸 60×/NA 0.9 或 40×/NA 0.8；約 300 × 300 像素、像素駐留 1.6 µs、約 3.8 Hz；**量 KC 細胞體**，每顆畫 6–8 像素直徑的小 ROI；基線取刺激前 8 s，反應窗為刺激後 0.5–4.5 s | 單顆細胞的 dF/F 在 1–3 的量級，據此判定「有反應」（峰值 > 基線 2.33 SD，且五次中超過半數）。**本篇同時示範了一個容易混淆的地方**：該篇圖 1E 的「每像素平均 dF/F」是把整個區域（含大量不變的像素）一起平均，量級在 10⁻⁵，**與單顆細胞的 dF/F 相差五到六個數量級，不是同一個量** |
 | [[s-yamagata-2015-distinct-reward-dans]] | GCaMP3 | stm-PAM（`R48B04-GAL4`）與 ltm-PAM（`R15A04-GAL4`） | 活體，雌蠅；以微操作器送上 2 M 蔗糖、3 M 阿拉伯糖或 3 M 阿拉伯糖＋2 M 山梨醇的液滴（圖 S7，本庫未取得） | **結果是陰性的，而且沒有進入任何結論**：兩個次群對三種糖的反應輪廓「沒有明顯差異」，阿拉伯糖的反應與蔗糖相似、只是強度較低。**全篇唯一一次直接量兩群細胞的活動，而兩群分不出來** |
 | [[s-tomchik-2009-camp-dynamics]] | G-CaMP 1.6 | [[e-kenyon-cell]]（238Y） | 離體腦，共軛焦；α、α′ 葉與萼部；ΔF/F0（%） | 多巴胺、章魚胺本身幾乎不引起 KC 鈣上升；提高 cAMP 後，KC 對乙醯膽鹼的鈣反應變大 |
 | [[s-hige-2015-heterosynaptic-plasticity]] | GCaMP6f | 全部 KC（R13F02-LexA） | 活體，雙光子 920 nm；KC **細胞體**；某顆細胞「有反應」＝峰值超過基線 2.33 個標準差 | 配對前後 KC 對氣味的反應沒有配對專屬的改變；KC 對氣味的稀疏反應與兩種氣味的重疊比例 |

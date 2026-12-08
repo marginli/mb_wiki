@@ -2,6 +2,24 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-09] ingest | Honegger, Campbell & Turner 2011（每日自動收錄第 3 篇）
+
+- 起因：排程的「步驟三：收錄一篇」，今天第 3／3 篇（第 3 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的收錄順序取 `2011-Cellular-Resolution Population Imaging Reveals Robust Sparse Coding in the Drosophila Mushroom Body.pdf`。
+- 新開來源頁 [[s-honegger-2011-sparse-coding-population]]（*J Neurosci* 31(33):11772–11785）。**庫內被引用最多、卻從來沒有人看過原文的一篇**：收錄前已被五頁以三個互不相同的版本轉引。
+- **授權更正**：`intake.md` 原登記為 CC BY-NC-SA，但 PDF 上只有 "Copyright © 2011 the authors"，PMC API（PMID 21849538）回 `license: null`、`is_open_access: false`。按**付費牆論文**處理：只給 PMC 全文連結、不散布 PDF，八張圖以教學與評論引用、逐張標出處與版權。
+- **本輪最大的收穫是關掉庫內最久的一個 `？待查`**：「一種氣味活化 5%–10% 還是 15%–20% 的 KC」三說並存。對帳結果——**5%–10% 與原文相符；15%–20% 的上緣有依據、下緣在原文裡找不到；「5% 強而可靠、15% 弱而不可靠」這組點值不是量測值，是 [[s-manoim-2026-voltage-dependent-machr-b]] 模型的設定**。根本原因是兩個不同的量被混用：套不套「五次中三次顯著」這道可靠度門檻，差 2 到 4 倍。
+- **本輪更正掉一處誤植的出處**：`numbers.md`、[[e-kenyon-cell]]、[[e-r14h06-gal4]] 三處把「天然氣味活化約 5% 的 KC」歸給 Eschbach 2021，實際該數字出自本篇，而本篇量到的天然氣味是 **6.0／6.6／8.2／8.4%**（圖 7I 像素量測），不是 5%。
+- 新開概念頁 [[c-population-sparseness]]（族群稀疏度**怎麼量**，與 [[c-sparse-coding]] 的「這個現象是什麼」分工）：三種算法（數細胞／Vinje–Gallant 指標／模型參數）、四篇來源的用法表、六個陷阱。
+- `numbers.md`：新增本篇一整節約五十列（書目與授權、兩個不同的 5%、圖 5A 十二個平均、圖 2H 六根長條、圖 4A 的 23 隻／2285 顆、置換檢定與 MDS 對照、ORN 回歸、濃度的混合效果 ANOVA、混合與天然氣味、圖 8E 尾端、全部方法參數、以及四條查核過的否定句）。
+- **逐一驗證過的否定句**（每句都 `grep` 過原文）：沒有補充材料、沒有資料可得性聲明、沒有做多重比較校正、沒有做檢力分析，正文未出現 "2285" 與 "23 flies"（兩者只能從圖 4A 數出）。
+- 本庫自行算出、論文沒算的量：單次試驗純空氣的偽陽性率 2.5%（名目 1.2 顆）、18 組空間檢定中 1 組顯著恰為 α=0.05 的期望值（0.9）、空瓶底線 0.55% 而最弱的氣味低於它、圖 8E 尾端約 6.5%（第 93–94 百分位）對照正文的 "well within the range"。
+- **刻意不指認為矛盾的一處**：圖 7C 量到 78%、正文寫 73%，但該處曲線太陡，判為讀圖誤差（依「我看不出來 ≠ 圖上沒有」）。
+- 單篇自身不一致登記 4 項：正文 "0.17" 對圖上 0.162；"each 9%" 對 0.072／0.098；"Tuning Curve R²" 軸出現負值；討論的 "<0.2" 掉了 mean。
+- 新增 `？待查` 2 項：圖 7A 的相加預期 0.152 怎麼算出來的；Manoim 2026 的 15% 下緣出自何處。
+- 更新既有頁：`index.md`、[[c-sparse-coding]]（陷阱 15 由 `？待查` 改寫成四點對帳結論）、[[e-ok107-gal4]]（十篇→十一篇）、[[e-gcamp]]、[[e-hallem-carlson-2006]]（兩篇→三篇）、[[e-kenyon-cell]]、[[e-r14h06-gal4]]、[[t-stereotypy-to-individualization]]、[[s-manoim-2026-voltage-dependent-machr-b]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-caron-2013-random-convergence]]、[[s-aso-2014-mb-architecture]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]、[[s-hige-2015-individualized-mbon-tuning]]、`numbers.md`、`intake.md`。
+- 門檻回查：**`c-lifetime-sparseness` 已湊到兩篇但本輪刻意沒開**——它與 [[c-population-sparseness]] 的陷阱 5 高度重疊，先留著等下一次判斷要不要併。
+- **冷讀未做**（依每日自動流程）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-09] ingest | Yamagata et al. 2015（每日自動收錄第 2 篇）
 
 - 起因：排程的「步驟三：收錄一篇」，今天第 2／3 篇（第 2 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的收錄順序取第 5 項 `2015-Distinct dopamine neurons mediate reward signals for short- and long-term memories.pdf`（該檔 2026-12-07 由使用者手動下載，狀態原為「處理中」）。

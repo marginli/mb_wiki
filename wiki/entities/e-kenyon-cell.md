@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -39,6 +39,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 
 | 來源 | 標記 KC 的驅動品系 | 量 KC 的哪個部位、量什麼 | 怎麼刺激 KC |
 |---|---|---|---|
+| [[s-honegger-2011-sparse-coding-population]] | GAL4：[[e-ok107-gal4]]（原文寫 "essentially all KCs"，未給顆數）驅動 GCaMP3 | **細胞體**；雙光子一次拍一個切面上約 100 顆（約占兩千顆的 5%），逐顆畫 6–8 像素的小 ROI 量 dF/F | 真的氣味（11 種單體、兩組 50:50 混合、四種天然氣味、香蕉），另有空瓶對照 |
 | [[s-tomchik-2009-camp-dynamics]] | GAL4：238Y（三類都標）、c739（α/β）、c305a（α′/β′）、1471（γ） | 軸突（α、α′、γ 葉）與樹突（萼部）；cAMP（[[e-epac-camp-sensor]]）與鈣（[[e-gcamp]]） | 乙醯膽鹼 30 mM 噴萼部，模擬氣味 |
 | [[s-gervasi-2010-pka-dynamics]] | GAL4：238Y（[[e-238y-gal4]]，三類都標，但不只表現於蕈狀體） | 活體：萼部（樹突）與 α、β、γ 葉（軸突）的 PKA（感測器 AKAR2）；α′、β′ 葉太暗、量不到；細胞體對 forskolin 幾乎不反應，之後不量 | 浴灌藥物：forskolin、IBMX、多巴胺、章魚胺、乙醯膽鹼（模擬氣味） |
 | [[s-hige-2015-heterosynaptic-plasticity]] | LexA（另一套表現系統，見表下說明；該篇的 GAL4 已用來讓 DAN 帶上光敏感通道）：R13F02-LexA（全部 KC）表現 GCaMP6f；R14H06-LexA 標 γ KC | **細胞體**的鈣反應，確認「配對」（讓氣味與 DAN 活化同時出現，即實驗中的學習操作）前後 KC 對氣味的反應沒有改變；γ KC 是否變得較難放電（興奮性），以電極直接記錄的測試在補充圖 S7：？待查 | 真的氣味（OCT、MCH） |
@@ -49,7 +50,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-aso-2014-mb-architecture]] | 七型各有自己的 split-GAL4（表 1；圖 6、圖 7 的單細胞影像出自 MB463B、MB418B、MB369B、MB469B、MB371B） | **不量活性，只看形態**：以 nlsLacZ 標核在高解析（0.1 µm 等向體素）下電腦輔助計數，以 MCFO 看單顆 KC 的軸突分枝 | 不刺激（固定腦） |
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | GAL4：OK107（全部 KC，也標到製造胰島素的 IPCs） | 活體；九個區室內 KC 軸突的細胞質鈣（GCaMP3），每格是數百顆 KC 的總和 | 真的氣味（BUT、MCH、礦物油）與足部電擊 |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | RNA 定序分選三類 KC（每個重複挑 1,000–2,500 顆）；以 MB247-switch 在成蟲期於 KC 誘發 Gycβ100B-shRNA 或 *scrib*-shRNA | **不量活性**：量 KC 的轉錄本（KC γ 的 sGC 兩個次單元 Gycα99B 99、Gycβ100B 42 TPM，其他鳥苷酸環化酶低得多）與敲低後的記憶 | 不刺激 KC；刺激的是 DAN（紅光） |
-| [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲**；GMR14H06-LexA（表現 TNTe 阻斷或 CsChrimson 活化）、GMR14H06-GAL4（表現 Kir2.1 慢性抑制） | 未量 KC 本身，量的是下游 MBON-m1 與 CN-33 的鈣 | 紅光同時活化全部 KC（作者引 Honegger 2011 說自然氣味只活化約 5%）；或把 KC 關掉，看側角通路單獨的效果 |
+| [[s-eschbach-2021-learned-innate-valence-integration]] | **幼蟲**；GMR14H06-LexA（表現 TNTe 阻斷或 CsChrimson 活化）、GMR14H06-GAL4（表現 Kir2.1 慢性抑制） | 未量 KC 本身，量的是下游 MBON-m1 與 CN-33 的鈣 | 紅光同時活化全部 KC（作者引 Honegger 2011 說自然氣味只活化約 5%；**2026-12-09 更正：Honegger 2011 的「約 5%」出自單體氣味面板，天然氣味在該篇量到的值反而偏高（本庫量測該篇圖 7I：6.0%、6.6%、8.2%、8.4%），所以「自然氣味約 5%」是 Eschbach 2021 自己的轉述，不是原文的數字**，見 [[s-honegger-2011-sparse-coding-population]] 第 3.9 節）；或把 KC 關掉，看側角通路單獨的效果 |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | GAL4：R13F02（全部 KC，表現 Shi）、OK107（離體對照，表現 GCaMP6f 或 SynaptoPhluorin）、MB369B（稀疏的 α′/β′ KC） | 離體：軸突的鈣與囊泡釋放，用來確認 KC 沒有被外加的乙醯膽鹼活化；活體：α′3 區室內 α′/β′ KC 的氣味反應 | **刻意繞過 KC**：乙醯膽鹼噴在 MBON 樹突上（加大到 8–14 psi、150–525 ms，KC 仍無反應）。行為實驗則在訓練時以 Shi 阻斷 KC 的輸出 |
 | [[s-ofstad-2011-visual-place-learning]] | R9A11、R10B08、R67B04、[[e-ok107-gal4]]；本篇稱為 mushroom body intrinsic neurons，未說明涵蓋哪幾類 KC | 不量 KC；只以 [[e-kir2-1]] 長期靜音（成蟲期 40 小時），讀數是行為 | 不刺激。另有一組以羥基脲在幼蟲期化學剝除整個蕈狀體（補充圖 4，未取得） |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | GAL4：201y（α/β 與 γ）、[[e-mb247-gal4]]（α/β 與 γ）、17D（α/β）、[[e-c305a-gal4]]（α′/β′）；split-GAL4：MB010B（全部葉）、MB009B（γ）、[[e-mb008b]]（α/β）、MB186B（α′/β′）；另有 MB247-GAL80 當抑制對照 | **完全不量 KC 的活動，只做必要性**（[[e-shibire-ts]] 阻斷輸出）與表現樣式影像（圖 7A，部分投影）。解析度只到「葉」，沒有區室 | 行為實驗中的真顏色（藍 452/456 nm、綠 520 nm）與真氣味（3-辛醇、苯甲醛）；不做離體刺激 |

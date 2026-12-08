@@ -2,7 +2,7 @@
 title: "Reciprocal synapses between mushroom body and dopamine neurons form a positive feedback loop required for learning"
 citation: "eLife 6, e23789 (2017). doi: 10.7554/eLife.23789 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5425253/)"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [source, active, mb-learning, mb-memory-dynamics]
 confidence: high
 ---
@@ -37,7 +37,7 @@ confidence: high
 
 **本庫有一句話散落在十七個頁面上、卻一直只有解剖證據：「Kenyon 細胞（Kenyon cell, KC）的軸突會回頭接到多巴胺神經元（dopaminergic neuron, DAN）的軸突上。」本篇是那句話的功能出處。**（十七頁是收錄前以 `git grep -lF 'KC→DAN' HEAD -- wiki/` 清點的，含兩篇主題頁與兩篇綜述。） [[s-takemura-2017-alpha-lobe-connectome]] 在 α 葉三格的電子顯微鏡重建裡數出 KC→DAN 的突觸比反方向還多（α3 是 5,037 對 2,982），但該篇沒有量過任何 DAN 的活動，只能把「這條路做什麼」寫成假說；[[s-dylla-2017-trace-conditioning-dan-plasticity]] 看到痕跡制約後 DAN 對受訓氣味的反應改變，把來源指向 KC→DAN，但那是排除法推論，該篇既沒有阻斷 MBON 也沒有阻斷 KC→DAN。**兩篇都在同一年發表，兩篇都把「有功能」留給別人證。證的就是本篇。**
 
-**它要推翻的，是教科書上那張單行道的圖。** 2017 年的主流模型是四條規則疊起來的：KC 以稀疏編碼代表氣味（Honegger 2011）；KC 內的 cAMP 串級當作氣味與獎懲的巧合偵測器（[[s-tomchik-2009-camp-dynamics]]）；MBON 讀取 KC 的輸出並推動靠近或走開（[[s-aso-2014-mbon-valence]]、[[s-owald-2015-mbon-activity-behavior]]）；DAN 被獎賞或懲罰活化，把非制約刺激（US）的訊號送進 KC 的軸突（Schwaerzel 2003、Kim 2007、[[s-burke-2012-octopamine-dopamine-reward]]）。**四條規則裡，DAN 一律是「輸入端」。** 本篇主張 DAN 同時也是 KC 的輸出端，而且這條回頭的路是正回饋：KC 用乙醯膽鹼把 DAN 推得更活躍，DAN 才放出足量的多巴胺。
+**它要推翻的，是教科書上那張單行道的圖。** 2017 年的主流模型是四條規則疊起來的：KC 以稀疏編碼代表氣味（Honegger 2011 ＝ [[s-honegger-2011-sparse-coding-population]]）；KC 內的 cAMP 串級當作氣味與獎懲的巧合偵測器（[[s-tomchik-2009-camp-dynamics]]）；MBON 讀取 KC 的輸出並推動靠近或走開（[[s-aso-2014-mbon-valence]]、[[s-owald-2015-mbon-activity-behavior]]）；DAN 被獎賞或懲罰活化，把非制約刺激（US）的訊號送進 KC 的軸突（Schwaerzel 2003、Kim 2007、[[s-burke-2012-octopamine-dopamine-reward]]）。**四條規則裡，DAN 一律是「輸入端」。** 本篇主張 DAN 同時也是 KC 的輸出端，而且這條回頭的路是正回饋：KC 用乙醯膽鹼把 DAN 推得更活躍，DAN 才放出足量的多巴胺。
 
 **對本庫而言，這一篇同時填掉兩個已登記的空缺，也改寫兩頁的前提。** [[syn-contradictions]] 3.16（「DAN 對受訓氣味的習得反應從哪裡來」）那一列把 Dylla 2017 的排除法論證掛在「Cervantes-Sandoval 2017 剛報告這種接點，本庫未收錄」上；[[t-mbon-dan-feedback]] 的「另一條回頭的路」一節寫著「兩篇合起來仍只是『解剖上有路、功能上有可能』」。**收錄之前，本庫有 6 頁共 13 行點名提到本篇，其中多處把它的結論當已知在用，卻沒有一頁查過原文**（收錄前以 `git grep -in 'Cervantes-Sandoval' HEAD -- wiki/` 清點後逐行判別：[[s-dylla-2017-trace-conditioning-dan-plasticity]] 4 行、[[s-bennett-2021-rpe-model]] 3 行、[[s-takemura-2017-alpha-lobe-connectome]] 與 [[s-pribbenow-2022-postsynaptic-plasticity]] 各 2 行、[[syn-contradictions]] 與 [[syn-changelog]] 各 1 行。**同一個姓氏另有三篇不同的論文被引用**——Cervantes-Sandoval 2013（葉的分工）、2016（*scribble* 與主動遺忘），分別出現在 Kaldun 2025、Owald 2015、Aso 2019 與 [[c-active-forgetting]]，不算在內）——包括 [[s-bennett-2021-rpe-model]] 轉引的「阻斷 KC→DAN 造成 25% 的學習下降」這個數字（本頁第五節第 10 條查了它的下落）。本篇也是 [[e-nachr]] 的第四篇來源，而且是唯一一篇做 **KC→PPL1** 這一側的（[[s-yamagata-2026-nachr-dan-odor-choice]] 做的是 KC→PAM）。
 

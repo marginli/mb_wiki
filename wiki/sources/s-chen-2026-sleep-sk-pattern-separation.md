@@ -2,7 +2,7 @@
 title: "Sleep facilitates pattern separation through SK channel-mediated sparse coding"
 citation: "Current Biology 36, 1633–1643.e6 (2026). doi: 10.1016/j.cub.2026.02.028 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075853/)"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [source, active, sleep-arousal, mb-odor-coding]
 confidence: medium
 ---
@@ -121,7 +121,7 @@ confidence: medium
 
 **重要性：** 蕈狀體的稀疏編碼被認為是樣式分離的實作方式（[[c-sparse-coding]]），而稀疏度一般被歸因於 APL 的回饋抑制（[[e-apl-neuron]]）。把「睡眠狀態」接到這條迴路上，等於把一個全身性的生理狀態接到一個已知的單細胞增益控制元件上——這是本庫此前沒有的接法。
 
-**發表當時的領域現狀（2026 年初）：** 人類研究方面，Saletin et al. 2016（*J Neurosci* 36:2355–2363）與 Blokland et al. 2024（*Neurosci Lett* 818:137535）報告急性睡眠剝奪選擇性損害樣式分離，後者更指出受損的是物件樣式分離而非空間樣式分離；在非人類動物上則未有報告（本篇引言語）。果蠅方面，睡眠與記憶鞏固的關係已經相當成熟（Donlea et al. 2011、Chouhan et al. 2021、Melnattur et al. 2021、Dissel 2020、Marquand et al. 2023 等），但那些研究問的都是**學習之後**的睡眠。稀疏編碼方面，Turner et al. 2008、Honegger et al. 2011、Lin et al. 2014 被本篇引為「一種氣味活化約 5%–10% 的 KC」的依據；APL 提供回饋抑制則引 Lin et al. 2014 與 Papadopoulou et al. 2011（後者是蝗蟲的 GGN）。SK 通道在哺乳類的睡眠調節中已有角色：低頻腦波的維持引 Cueni et al. 2008（本篇參考文獻 52），**SK2 剔除鼠的視丘—皮質振盪失序與睡眠片段化則引 Wimmer et al. 2012（文獻 53）**。
+**發表當時的領域現狀（2026 年初）：** 人類研究方面，Saletin et al. 2016（*J Neurosci* 36:2355–2363）與 Blokland et al. 2024（*Neurosci Lett* 818:137535）報告急性睡眠剝奪選擇性損害樣式分離，後者更指出受損的是物件樣式分離而非空間樣式分離；在非人類動物上則未有報告（本篇引言語）。果蠅方面，睡眠與記憶鞏固的關係已經相當成熟（Donlea et al. 2011、Chouhan et al. 2021、Melnattur et al. 2021、Dissel 2020、Marquand et al. 2023 等），但那些研究問的都是**學習之後**的睡眠。稀疏編碼方面，Turner et al. 2008、Honegger et al. 2011（即 [[s-honegger-2011-sparse-coding-population]]，**2026-12-09 收錄後對帳：這個區間與原文相符**——原文有「平均約 5%」與「任何一種氣味的平均都不超過 0.1」）、Lin et al. 2014 被本篇引為「一種氣味活化約 5%–10% 的 KC」的依據；APL 提供回饋抑制則引 Lin et al. 2014 與 Papadopoulou et al. 2011（後者是蝗蟲的 GGN）。SK 通道在哺乳類的睡眠調節中已有角色：低頻腦波的維持引 Cueni et al. 2008（本篇參考文獻 52），**SK2 剔除鼠的視丘—皮質振盪失序與睡眠片段化則引 Wimmer et al. 2012（文獻 53）**。
 
 ### 二、方法
 
@@ -504,7 +504,7 @@ $$\mathrm{PI}=\frac{E_{CS+}-E_{CS-}}{E_{CS+}+E_{CS-}}$$
 - APL 的另一筆功能證據：[[s-charonitakis-2026-dishabituation-circuit]]
 - 數字：[[numbers]]
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
-- 待開頁面：`c-pattern-separation`（樣式分離，目前只有本篇）、`e-sk-channel`（SK 通道，只有本篇）、`e-ns8593`（SK 阻斷劑，只有本篇）、`e-ethoscope`（影像追蹤睡眠量測，只有本篇）、`e-idoc`（單隻果蠅嗅覺制約裝置，與本篇一對一，依但書不另開）、`e-vt43924`（APL 驅動品系，只有本篇）、[[e-sparc]]（隨機稀疏表現系統，**2026-12-08 開頁**：本篇與 [[s-zimmerman-2026-larval-mb-laterality]] 共兩篇）、`c-population-sparseness`（族群稀疏度指數，本篇與 [[s-manoim-2026-voltage-dependent-machr-b]] 都用，**已達兩篇，值得下次門檻回查時優先考慮**）、[[e-r52h09-gal4]]（**2026-12-08 開頁**：本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 共兩篇）
+- 待開頁面：`c-pattern-separation`（樣式分離，目前只有本篇）、`e-sk-channel`（SK 通道，只有本篇）、`e-ns8593`（SK 阻斷劑，只有本篇）、`e-ethoscope`（影像追蹤睡眠量測，只有本篇）、`e-idoc`（單隻果蠅嗅覺制約裝置，與本篇一對一，依但書不另開）、`e-vt43924`（APL 驅動品系，只有本篇）、[[e-sparc]]（隨機稀疏表現系統，**2026-12-08 開頁**：本篇與 [[s-zimmerman-2026-larval-mb-laterality]] 共兩篇）、[[c-population-sparseness]]（族群稀疏度，**2026-12-09 開頁**：本篇、[[s-honegger-2011-sparse-coding-population]] 與 [[s-manoim-2026-voltage-dependent-machr-b]] 共三篇，而**三篇用的算法不同**，該頁把三種算法並列）、[[e-r52h09-gal4]]（**2026-12-08 開頁**：本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 共兩篇）
 
 ## 出處
 

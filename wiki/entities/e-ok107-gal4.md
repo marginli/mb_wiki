@@ -1,7 +1,7 @@
 ---
 title: OK107-GAL4 驅動品系（OK107-GAL4）
 created: 2026-11-13
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -19,14 +19,15 @@ confidence: medium
 
 ## 是什麼
 
-**OK107-GAL4 是庫內各篇用來代表「全部 Kenyon 細胞」的 GAL4 驅動品系。** 庫內**十篇**用到它（2026-12-08 由「六篇」更正，逐列數過）：**八篇**把它當成把感測器或效應基因送進 KC 的工具（Dylla 2017、Handler 2019、Kaldun 2025、Ofstad 2011、Matsuno 2026、Caron 2013、Barnstedt 2016、Chan 2026），一篇只拿它當「這裡是蕈狀體、是全部的葉」的解剖地標（Mao 2009），一篇在方法的驅動品系清單中列出它、但沒有指明用在哪一個實驗（Pribbenow 2022）。它是一般的 GAL4，不是 split-GAL4。來源編號只有 [[s-kaldun-2025-dop1r2-memory-phases]] 寫出：京都 DGGR_106098。
+**OK107-GAL4 是庫內各篇用來代表「全部 Kenyon 細胞」的 GAL4 驅動品系。** 庫內**十一篇**用到它（2026-12-08 由「六篇」更正為十篇，2026-12-09 收 Honegger 2011 後再加一篇，下表逐列數過）：**九篇**把它當成把感測器或效應基因送進 KC 的工具（Dylla 2017、Handler 2019、Kaldun 2025、Ofstad 2011、Matsuno 2026、Caron 2013、Barnstedt 2016、Chan 2026、**Honegger 2011**），一篇只拿它當「這裡是蕈狀體、是全部的葉」的解剖地標（Mao 2009），一篇在方法的驅動品系清單中列出它、但沒有指明用在哪一個實驗（Pribbenow 2022）。它是一般的 GAL4，不是 split-GAL4。來源編號只有 [[s-kaldun-2025-dop1r2-memory-phases]] 寫出：京都 DGGR_106098。
 
-它標到多少顆 KC、是否涵蓋全部三類 KC，六篇都沒有給數字：？待查。庫內另外三個 KC 驅動品系是 [[e-c739-gal4]]（α/β）、[[e-c305a-gal4]]（α′/β′）、[[e-238y-gal4]]（三類 KC），可與它對照。
+它標到多少顆 KC、是否涵蓋全部三類 KC，**十一篇沒有一篇給出數字**：？待查。[[s-honegger-2011-sparse-coding-population]] 的寫法最接近——它引 Lee et al. 1999 與 Aso et al. 2009 說 OK107「essentially all KCs」，並在同一句裡給出蕈狀體約 2,000 顆 KC 這個分母，但**沒有量 OK107 自己標到幾顆**。庫內另外三個 KC 驅動品系是 [[e-c739-gal4]]（α/β）、[[e-c305a-gal4]]（α′/β′）、[[e-238y-gal4]]（三類 KC），可與它對照。
 
 ## 版本與規模（庫內各篇的用量）
 
 | 來源 | 標到的細胞（該頁寫法） | 搭配的效應基因／感測器 |
 |---|---|---|
+| **Honegger 2011** | 原文逐字 "essentially all KCs"（引 Lee 1999、Aso 2009），未給顆數 | UAS-GCaMP3（[[e-gcamp]]）；全部實驗均為 F1 雌性雜合子，羽化後 2–5 天 |
 | Kaldun 2025 | 全蕈狀體 | 20×UAS-FLP<sup>G5.PEST</sup>（BL 55807），在 Dop1R2<sup>cko</sup> 背景下切除多巴胺受體 |
 | Dylla 2017 | 全部 KC | UAS-GCaMP3（子代稱 OK107>GCaMP3） |
 | Handler 2019 | KC 軸突 | EPAC（cAMP，FRET）、ER-GCaMP6-210（內質網鈣）、GRAB_DA1m（多巴胺） |
@@ -38,6 +39,7 @@ confidence: medium
 
 | 來源 | 用來做什麼 | 得到什麼 |
 |---|---|---|
+| [[s-honegger-2011-sparse-coding-population]] | **庫內唯一一篇用它做族群層級鈣造影的來源。** 驅動 GCaMP3 到全部 KC，雙光子一次拍一個切面上約 100 顆**細胞體**，量氣味引起的反應比例與空間排列 | 單體氣味平均約 5% 的 KC 可靠反應（8 隻、933 顆）；有反應的細胞在細胞體層沒有空間群集。**本篇是庫內唯一說明為什麼要用泛 KC 品系的來源**——它要一次看到盡量多的細胞體，而細胞體層是個盤狀排列，泛 KC 標記加上頭前傾的擺位才拍得到約 5% 的族群 |
 | [[s-kaldun-2025-dop1r2-memory-phases]] | 在整個蕈狀體切除 Dop1R2（[[e-dopamine-receptor]]），並以抗 HA 染色驗證剪除系統 | 訓練後立刻測不受影響；2 小時記憶嫌惡由三組對照均值約 38.7 降到約 18、獎賞約 46.5 → 26.5；24 小時嫌惡約 54.5 → 11、獎賞約 45.7 → 8（皆 ※ 從圖判讀，各組 N＝12）。染色：y w 對照只有背景、Dop1R2<sup>cko</sup> 腦整個蕈狀體都亮、OK107 剪除後訊號消失（圖 1D–F） |
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | 在 KC 表現 GCaMP3，痕跡制約期間做鈣成像，與 TH-GAL4 標的 DAN（[[e-th-gal4]]）對照 | KC 對 CS 的反應只在 β′1、β′2 與 junction 相對減弱（第 10 回合差值 −0.09、−0.10、−0.17），γ 葉無顯著差異；KC 對電擊幾乎沒有反應（約 0.1） |
 | [[s-handler-2019-dopamine-receptor-timing]] | 在 KC 軸突表現三種感測器，量 γ4/γ5 區室在順向與逆向配對下的第二傳訊者 | cAMP 在六個 ISI 全部顯著大於零（−6 至 +6 s，ΔR/R 約 0.067–0.15）；內質網鈣只在 −1.2 s 與 +0.5 s 顯著（※ 從圖判讀，見 [[c-cs-us-timing]]） |

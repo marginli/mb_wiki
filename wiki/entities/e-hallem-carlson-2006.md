@@ -1,14 +1,14 @@
 ---
 title: Hallem & Carlson 2006 的嗅覺受體反應資料集
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [entity, active, mb-odor-coding]
 confidence: medium
 ---
 
 # Hallem & Carlson 2006 的嗅覺受體反應資料集
 
-**一份「哪一種氣味讓哪一個嗅覺受體放電多少」的對照表，是庫內兩篇把氣味轉換成神經活動的共同起點。** 出處是 Hallem & Carlson 2006（*Cell* 125:143–160，〈Coding of odors by a receptor repertoire〉）。**本庫沒有收錄這一篇**，所以本頁記的是庫內兩篇怎麼用它，以及用的是它的哪一塊。
+**一份「哪一種氣味讓哪一個嗅覺受體放電多少」的對照表，是庫內三篇把氣味轉換成神經活動的共同起點。** 出處是 Hallem & Carlson 2006（*Cell* 125:143–160，〈Coding of odors by a receptor repertoire〉）。**本庫沒有收錄這一篇**，所以本頁記的是庫內三篇怎麼用它，以及用的是它的哪一塊。（2026-12-09 由「兩篇」更新為三篇，新增 [[s-honegger-2011-sparse-coding-population]]。）
 
 ## 是什麼
 
@@ -22,12 +22,13 @@ confidence: medium
 | 氣味列 | **24 種**，另有一列「自發放電率」（SFR） | 同上 |
 | 單位 | 每秒放電次數的變化量，可為負（抑制）；Chan 2026 的程式先加上 SFR、再把負值截成 0 | 本庫讀 `network.py` |
 
-**它不是全基因體的覆蓋。** 果蠅有 50 餘個嗅小球，而這份資料集只涵蓋其中一部分——庫內兩篇都因此要處理「沒有資料的嗅小球怎麼辦」，而兩篇的處理方式不同（見下）。
+**它不是全基因體的覆蓋。** 果蠅有 50 餘個嗅小球，而這份資料集只涵蓋其中一部分——庫內三篇各自處理「沒有資料的那一部分怎麼辦」，而處理方式都不同（見下）。
 
 ## 庫內的用法
 
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
+| [[s-honegger-2011-sparse-coding-population]] | **當迴歸的自變數**。把 24 型成蟲 ORN 對各氣味的誘發活動加總成「ORN 總活動」，拿它預測有反應的 KC 比例（混合效應線性模型，每隻果蠅一個隨機截距） | **斜率顯著（*p* ＝ 0.0001，df ＝ 38）但只解釋約 27% 的變異**：ORN 總活動每增加 10 spikes/s，有反應的 KC 比例增加 0.03%，相當於「多 16 個 ORN 尖峰才多徵召一顆 KC」。作者自陳的理由之一就是**只用了一半的 ORN 補體**。**該篇圖 5A 有些氣味沒畫進迴歸圖，因為這份資料集沒有它們的資料**（圖說明寫） |
 | [[s-caron-2013-random-convergence]] | **當分組的依據**。用它的氣味反應輪廓相似度，把嗅小球分成三組，再問同一顆 KC 的輸入是否偏好落在同一組裡（這是該篇七種分組之一） | 這一種分組與洗牌模型相符，和其他六種一樣。**該篇沒有說它用了資料集裡的哪幾個受體**，所以本庫無法核對覆蓋率 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **當模型的輸入層**。50 型 PN 各對應一個嗅小球，再由 `OR2GLOM` 把嗅小球換成受體，從這份 csv 查出該受體對每種氣味的反應；查不到的嗅小球一律設為 0 | **24 個嗅小球有資料、26 個設為 0**（論文方法節寫 23／27，本庫逐一核對後更正）。**被設為 0 的裡面包含 9 型食物氣味 PN 中的 4 型與 8 型繁殖氣味 PN 中的 4 型**，所以該篇模型層的效果量會被低估（見該頁限制第 18 條） |
 
@@ -44,4 +45,4 @@ confidence: medium
 - [[e-projection-neuron]] — 嗅小球與 PN 型別的對應，以及庫內各篇對「有幾條 PN」的不同算法
 - [[c-connectome-model]] — 連結體導出的模型需要的三樣東西；這份資料集提供的是「輸入」，不是接線
 - [[e-hemibrain]] — Chan 2026 的接線來源；兩者在模型裡是互補的兩塊
-- [[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]] — 庫內用它的兩篇
+- [[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]]、[[s-honegger-2011-sparse-coding-population]] — 庫內用它的三篇

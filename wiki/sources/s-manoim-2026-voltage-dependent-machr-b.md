@@ -2,7 +2,7 @@
 title: "A voltage-dependent switch underlies efficient yet specific learning and memory"
 citation: "Current Biology 36, 954–967.e4 (2026). doi: 10.1016/j.cub.2026.01.014 [全文（PMC 免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC12948350/)"
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [source, active, mb-learning]
 confidence: high
 ---
@@ -115,7 +115,7 @@ mAChR-B 屬於一大類叫 **G 蛋白偶聯受體**（G protein-coupled receptor
 
 **重要性：** 本篇把答案放在一個分子層次的性質上：GPCR 的活性受膜電位調節。這類現象在體外已知約二十年（Ben-Chaim 2003 對 M₂R，即本篇參考文獻 28；本篇的共同資深作者 Ben-Chaim 正是該文作者），但**它是否在活體內參與生理歷程與行為，此前只有一個例子**（本篇參考文獻 31，關於氣味習慣化）。本篇要把它從生物物理現象變成一條學習規則。
 
-**發表當時的領域現狀（2026 年初）：** (1) KC 的氣味編碼是稀疏的——**引言逐字寫的是「約 5%–10% 強而可靠」與「約 15%–20% 弱而不可靠」**（Honegger, Campbell & Turner 2011，本篇參考文獻 4；**本庫尚未收錄，PDF 在 `papers/` 待處理**）。⚠️ **而本篇在結果節描述自己的模型設定時，把這兩個區間收成兩個點值「5%」與「15%」**（原文逐字 `strong and reliable responses in 5% of KCs, while another 15% of the KCs showed weak and unreliable responses`）。**引用時要分清楚：5%–10%／15%–20% 是本篇轉述文獻的範圍，5%／15% 是本篇模型的設定值**（2026-12-08 驗收輪抓到，本頁原本三處都只寫 5%／15% 並掛在參考文獻 4 上）。(2) 學習依賴 KC 活動與 DAN 訊號的巧合，產生 KC–MBON 突觸的長期抑制（Hige 2015＝本庫 [[s-hige-2015-heterosynaptic-plasticity]]、Cohn 2015＝[[s-cohn-2015-coordinated-neuromodulation]]、Handler 2019＝[[s-handler-2019-dopamine-receptor-timing]]、Berry 2018）。(3) cAMP 升高單獨不足以觸發可塑性，還需要 KC 的活動，而**機制未知**（本篇參考文獻 13）——本篇的主張正是對這個缺口的回答之一。(4) KC 之間存在 mAChR-B 媒介的軸突側向調節，是專一性的必要條件（Manoim 2022，參考文獻 18）。(5) 既有的專一性機制清單（稀疏編碼、巧合、資格痕跡、側向抑制、鈣門檻）**都解釋不了為什麼擋掉側向調節會造成那麼強的非專一學習**——這是本篇在討論節自己點出的缺口。
+**發表當時的領域現狀（2026 年初）：** (1) KC 的氣味編碼是稀疏的——**引言逐字寫的是「約 5%–10% 強而可靠」與「約 15%–20% 弱而不可靠」**（Honegger, Campbell & Turner 2011，本篇參考文獻 4；**本庫已於 2026-12-09 收錄為 [[s-honegger-2011-sparse-coding-population]]**）。⚠️ **而本篇在結果節描述自己的模型設定時，把這兩個區間收成兩個點值「5%」與「15%」**（原文逐字 `strong and reliable responses in 5% of KCs, while another 15% of the KCs showed weak and unreliable responses`）。**引用時要分清楚：5%–10%／15%–20% 是本篇轉述文獻的範圍，5%／15% 是本篇模型的設定值**（2026-12-08 驗收輪抓到，本頁原本三處都只寫 5%／15% 並掛在參考文獻 4 上）。**2026-12-09 補對帳**：原始量測收錄後確認，「5%–10%」與原文相符（原文有「平均約 5%」與「任何一種氣味的平均都不超過 0.1」）；「15%–20%」的上緣有依據（原文「任一氣味試次約 20% 的 KC 可能活躍」，而該篇圖 2H 的「五次中 1–2 次顯著」經本庫量測為 20.3%），**但 `15%` 這個字串在 Honegger 2011 全文不存在**（該篇唯一的 `15%` 是圖 7A 的線性相加期望值），**所以本篇 15%–20% 的下緣出自何處仍是 `？待查`**。(2) 學習依賴 KC 活動與 DAN 訊號的巧合，產生 KC–MBON 突觸的長期抑制（Hige 2015＝本庫 [[s-hige-2015-heterosynaptic-plasticity]]、Cohn 2015＝[[s-cohn-2015-coordinated-neuromodulation]]、Handler 2019＝[[s-handler-2019-dopamine-receptor-timing]]、Berry 2018）。(3) cAMP 升高單獨不足以觸發可塑性，還需要 KC 的活動，而**機制未知**（本篇參考文獻 13）——本篇的主張正是對這個缺口的回答之一。(4) KC 之間存在 mAChR-B 媒介的軸突側向調節，是專一性的必要條件（Manoim 2022，參考文獻 18）。(5) 既有的專一性機制清單（稀疏編碼、巧合、資格痕跡、側向抑制、鈣門檻）**都解釋不了為什麼擋掉側向調節會造成那麼強的非專一學習**——這是本篇在討論節自己點出的缺口。
 
 ### 二、方法
 

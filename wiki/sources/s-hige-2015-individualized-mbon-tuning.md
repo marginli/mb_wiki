@@ -2,7 +2,7 @@
 title: "Plasticity-driven individualization of olfactory coding in mushroom body output neurons"
 citation: "Nature 526(7572):258–262 (2015). doi: 10.1038/nature15396 [全文（PMC 作者稿，免費閱讀）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4860018/)"
 created: 2026-12-02
-updated: 2026-12-06
+updated: 2026-12-09
 tags: [source, active, mb-odor-coding, mb-learning]
 confidence: high
 ---
@@ -102,7 +102,7 @@ confidence: high
 
 **重要性：** 2,000 餘顆 KC 收斂到約 35 顆 MBON 上（**約 57:1**），而行為選擇最終要由這 35 顆的活動決定。**稀疏、互不重疊的 KC 編碼很適合「分辨」，卻不適合「決定要做什麼」**——後者需要的是把成千上萬種氣味歸併成少數幾類。本篇量的就是這個歸併發生在哪裡、長什麼樣。對本庫而言，它同時是 [[t-stereotypy-to-individualization]] 的終點、[[c-sparse-coding]] 的邊界，以及 [[c-kc-mbon-plasticity]] 的另一個切面——**同年的 Neuron 篇問「學習怎麼改這個突觸」，本篇問「這個突觸本來就長得因蠅而異」**。
 
-**發表當時的領域現狀（2015 年）：** 稀疏編碼在 KC 這一層已被反覆量過（Perez-Orive 2002、Turner 2008、Honegger 2011、Campbell 2013，其中 Honegger 2011 與 Campbell 2013 來自本篇通訊作者 Turner 的實驗室，Turner 2008 則是他在 Laurent 實驗室時的第一作者論文），而稀疏性對學習的重要性由 Lin 2014 建立。MBON 這一層的解剖學則剛由 [[s-aso-2014-mb-architecture]]（2014）定義出 22 型與配套的 split-GAL4 工具。**本篇就是把那套剛出爐的工具拿去做生理學。**
+**發表當時的領域現狀（2015 年）：** 稀疏編碼在 KC 這一層已被反覆量過（Perez-Orive 2002、Turner 2008、Honegger 2011（＝ [[s-honegger-2011-sparse-coding-population]]，2026-12-09 收錄）、Campbell 2013，其中 Honegger 2011 與 Campbell 2013 來自本篇通訊作者 Turner 的實驗室，Turner 2008 則是他在 Laurent 實驗室時的第一作者論文），而稀疏性對學習的重要性由 Lin 2014 建立。MBON 這一層的解剖學則剛由 [[s-aso-2014-mb-architecture]]（2014）定義出 22 型與配套的 split-GAL4 工具。**本篇就是把那套剛出爐的工具拿去做生理學。**
 
 ### 二、方法
 
