@@ -97,6 +97,14 @@
 - [s-reyes-2026-vpm3-sleep-arousal](wiki/sources/s-reyes-2026-vpm3-sleep-arousal.md)：Reyes 2026, **iScience**
 - [s-jones-2026-bap60-swi-snf-ltm](wiki/sources/s-jones-2026-bap60-swi-snf-ltm.md)：Jones 2026, **GENETICS**
 - [s-manna-2026-learning-individuality](wiki/sources/s-manna-2026-learning-individuality.md)：Manna 2026, **eLife**
+- [s-barnstedt-2016-kc-cholinergic](wiki/sources/s-barnstedt-2016-kc-cholinergic.md)：Barnstedt 2016, *Neuron*
+- [s-cervantes-sandoval-2017-kc-dan-reciprocal](wiki/sources/s-cervantes-sandoval-2017-kc-dan-reciprocal.md)：Reciprocal synapses between mushroom body and dopamine neurons form a positive feedback loop required for learning
+- [s-chan-2026-biased-connectivity-categorization](wiki/sources/s-chan-2026-biased-connectivity-categorization.md)：Chan 2026, *Cell Reports*
+- [s-charonitakis-2026-dishabituation-circuit](wiki/sources/s-charonitakis-2026-dishabituation-circuit.md)：Charonitakis 2026, *eLife*
+- [s-chen-2026-sleep-sk-pattern-separation](wiki/sources/s-chen-2026-sleep-sk-pattern-separation.md)：Chen 2026, *Current Biology*
+- [s-hsu-2026-lead-ltm](wiki/sources/s-hsu-2026-lead-ltm.md)：Hsu 2026, *PNAS*
+- [s-manoim-2026-voltage-dependent-machr-b](wiki/sources/s-manoim-2026-voltage-dependent-machr-b.md)：Manoim 2026, *Current Biology*
+- [s-stea-2026-choice-dynamics](wiki/sources/s-stea-2026-choice-dynamics.md)：Stea 2026, **J Exp Biol**
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -233,6 +241,23 @@
 - [e-tbh](wiki/entities/e-tbh.md)：酪胺 β 羥化酶（Tβh / Tbh）與操作它的工具
 - [e-intact](wiki/entities/e-intact.md)：INTACT 細胞核純化法（isolation of nuclei tagged in a specific cell type）
 - [e-ito-shock-grid](wiki/entities/e-ito-shock-grid.md)：ITO 透明電擊格柵（indium tin-oxide shock grid）
+- [e-cycloheximide](wiki/entities/e-cycloheximide.md)：環己醯亞胺（cycloheximide, CHX／CXM）
+- [e-dal-neuron](wiki/entities/e-dal-neuron.md)：DAL 神經元（dorsal-anterior-lateral neuron）
+- [e-g0431-gal4](wiki/entities/e-g0431-gal4.md)：G0431-Gal4（標到 DAL 神經元的驅動品系）
+- [e-gmr71g10-gal4](wiki/entities/e-gmr71g10-gal4.md)：GMR71G10-GAL4 品系（R71G10）
+- [e-hallem-carlson-2006](wiki/entities/e-hallem-carlson-2006.md)：Hallem & Carlson 2006 的嗅覺受體反應資料集
+- [e-mb010b](wiki/entities/e-mb010b.md)：MB010B split-GAL4 品系（MB010B）
+- [e-mb027b](wiki/entities/e-mb027b.md)：MB027B（標 α′3 區室兩型 MBON 的 split-GAL4）
+- [e-mb058b](wiki/entities/e-mb058b.md)：MB058B（只標 PPL1-α′2α2 的 split-GAL4）
+- [e-mb110c](wiki/entities/e-mb110c.md)：MB110C（標 γ3 與 γ3β′1 兩型 GABA 性 MBON 的 split-GAL4）
+- [e-mecamylamine](wiki/entities/e-mecamylamine.md)：Mecamylamine（菸鹼型乙醯膽鹼受體拮抗劑）
+- [e-navis](wiki/entities/e-navis.md)：NAVis（神經解剖分析的 Python 套件）
+- [e-orco](wiki/entities/e-orco.md)：Orco（嗅覺受體共受體）及其衍生的工具品系
+- [e-projection-neuron](wiki/entities/e-projection-neuron.md)：嗅覺投射神經元（olfactory projection neuron, PN）
+- [e-r52h09-gal4](wiki/entities/e-r52h09-gal4.md)：R52H09 驅動序列（split-GAL4 的其中一半）
+- [e-sparc](wiki/entities/e-sparc.md)：SPARC 隨機稀疏表現系統（SPARC）
+- [e-ttx](wiki/entities/e-ttx.md)：河豚毒素（TTX，電壓閘控鈉通道阻斷劑）
+- [e-w1118](wiki/entities/e-w1118.md)：w1118（白眼突變背景品系）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

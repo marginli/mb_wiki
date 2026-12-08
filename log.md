@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-08] ingest | Chen et al. 2026（每日自動收錄第 3 篇）
+
+- 起因：排程的「步驟三：收錄一篇」，今天第 3／3 篇（第 3 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的順序取第 3 篇 `2026-Sleep facilitates pattern separation through SK channel-mediated sparse coding.pdf`。
+- 新開來源頁 [[s-chen-2026-sleep-sk-pattern-separation]]（*Current Biology* 36:1633–1643.e6，**CC BY-NC-ND 4.0**，五張圖全部整張原樣重製、不裁分格、不改色、不加標註，每張附出處與授權行）。**庫內第一篇以「樣式分離」為主題、也是第一篇把 SK 通道寫進蕈狀體迴路的來源**（收錄前 `grep -ri "SK channel" wiki/` 零命中）。
+- **本庫第三次使用作者公開的資料封包回填數字**（同日前兩次是 [[s-chan-2026-biased-connectivity-categorization]] 與 [[s-manoim-2026-voltage-dependent-machr-b]]）。Zenodo 封包 194 MB，**只以 HTTP range 取出中央目錄再取六個 `.xlsx` 的位元組**，沒有下載整包、沒有下載或執行作者程式碼；分析腳本放在下載目錄之外、以 `python3 -I` 執行。重建可信度的依據：**逐位重現論文圖 1H 的回歸式**（斜率 −0.3239、截距 0.000292、*p* ＝ 0.0375）與全部九組的隻數。
+- **本輪最重的一條稽核：全部行為結論都建立在組內前後比較上。** 本庫補做直接的跨組檢定後，**「剝奪造成缺損」在兩套獨立樣本上都沒通過**（圖 1 *p* ＝ 0.1025、圖 5 對照基因型 *p* ＝ 0.1267，三組 Kruskal-Wallis *p* ＝ 0.0868），**而救援那一步通過了**（*p* ＝ 0.0347）。封包裡另有兩組論文任何一張圖都沒有的資料（`NS (zt4-6)` *n* ＝ 33 組內不顯著；`RS (asleep<0.1)` *n* ＝ 24）。
+- **第二重的一條（第一輪驗收輪抓到，本庫原本寫反了方向）：** 初稿三處寫「論文自己的用字是保留的」，實際上**結果節保留、摘要與討論是斷言**（摘要 "leading to reduced levels of feedback inhibition…and compromised sparse coding"、討論 "This reduction in feedback inhibition compromises sparse coding"）。**原寫法替作者擋下了一個真正的問題。**
+- `numbers.md`：新增本篇一整節（書目、睡眠量測與閉迴路剝奪參數、iDOC 幾何與 75 V 電擊、兩套氣味濃度、造影參數、三組稀疏度與全矩陣色階反查、全部封包重算值與八項論文沒做的跨組檢定、APL 與 KC 電性、SK 敲降未驗證、載劑對照未呈現等）。
+- 單篇自身不一致登記 **6 項**（驗收輪由 4 項增為 6 項）（圖 1D 的 32 對 33、圖 2C 的 12 對 13、`1O:4M` 對 `4M:1O`、pCLAMP 10 對 pClamp 11.3、**機制步驟在結果節是保留語而摘要與討論是斷言**、**圖 3 圖說的檢定名稱與統計節不符**）。另一項改記為本庫稽核：AHP 衰減時間常數 491.1 ms 與圖 4E 回推的 ≈190 ms 差約 2.6 倍。
+- **沒有新的跨來源矛盾。** 新增空缺 **3.74**（APL 的 SK → KC 的稀疏度：敲降組從未做過鈣造影，APL→KC 的抑制量全篇無讀數）與 **3.75**（兩道活動依賴的側向抑制——Manoim 2026 的 KC↔KC mAChR-B 與本篇的 APL→KC GABA——各只有一篇，沒有人把兩者放在同一個實驗裡）。
+- 門檻回查新開三頁：[[e-mb010b]]（三篇使用，**三種用法**：敲除／界定遮罩／裝感測器）、[[e-sparc]]（兩篇使用，**兩篇的角色相反**：一篇把隨機性當自變項、一篇只借它看見少數細胞）、[[e-r52h09-gal4]]（兩篇使用，**兩半都當過**：在 MB010B 是 DBD、在 MB186B 是 AD）。`t-sleep-and-memory` 已過門檻，**本輪刻意沒開**，留給下次門檻回查。
+- 更新既有頁：`index.md`（睡眠與激發狀態、氣味代碼兩個問題群各加一段，工具節加 [[e-sparc]]，來源總表加一行）、[[c-sleep-regulation]]（四篇→**五篇**，新增兩個陷阱）、[[c-sparse-coding]]（三個新陷阱）、[[e-apl-neuron]]、[[e-kenyon-cell]]、[[e-r13f02]]、[[e-split-gal4]]、[[e-ito-shock-grid]]（四篇→**五篇**）、[[e-w1118]]（十五篇→**十六篇**）、[[e-gcamp]]、[[c-performance-index]]、[[c-whole-cell-patch-clamp]]、[[c-odor-generalization]]、[[t-stereotypy-to-individualization]]、[[syn-contradictions]]。
+- **驗收輪 2 輪。** 第一輪抓到 **21 項**（事實錯誤 7、誤導性寫法 6、漏掉的限制 3、頁內矛盾或看不懂 5），逐條回查原文後**全部採納**；另有三項是本庫收錄中自查抓到的（圖 3 的「21 項比較」實為 18 項、αβ 的 AHP 判讀值、圖 5 的裁切把兩個子圖切掉右緣並混進一行圖說）。第二輪定點驗收 16 項中確認無誤 11 項、**仍有問題 5 項**，另抓到改動範圍外的新破口 2 項——其中**最重的一項是第一輪的更正本身出錯**（引句逐字正確，但把相隔兩段的句子寫成「同一段的下一句」，而真正的同段下一句與引言那一處更強的斷言都漏了），**另一項是把相似氣味對寫成「同一化學族、碳鏈差一到兩個」**（實為同樣兩種成分的 4:1 與 1:4 混合，錯在 `index.md` 與 `STATE.md`，來源頁本身寫對）。兩輪合計登記為本庫更正 **26 條**。
+- 收工對帳：`tools/scan.py` 異常 0、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0，頁數 63／8／38／111／2 ＝ **222 頁**；`tools/build_site.py` 完整重建（新增 5 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-08] ingest | Manoim Wolkovitz et al. 2026（每日自動收錄第 2 篇）
 
 - 起因：排程的「步驟三：收錄一篇」，今天第 2／3 篇（第 2 次嘗試）。開工對帳 `scan.py` 異常 0；`--todo` 九筆，取 `2026-A voltage-dependent switch underlies efficient yet specific learning and memory.pdf`。

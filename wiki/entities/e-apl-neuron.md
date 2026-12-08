@@ -31,6 +31,9 @@ confidence: medium
 | 對 KC 的突觸 | 22,926 個（兩顆合計） | Minnick 2026（BANC；見 [[numbers]]） |
 | RNA 定序取樣 | 每重複 56 ± 18 顆（與 DPM 同列） | Aso 2019（見 [[numbers]]） |
 | 佔 KC 樹突輸入的比例（四個萼） | 主萼 **9.5%**、腹側副萼 **9.1%**、背側副萼 **10.9%**、側副萼 **0.9%** | Li 2020 圖 9–12（見下） |
+| **輸入電阻** | 約 **120 MΩ**（比 KC 的約 8–11 GΩ 低 67 到 92 倍，本庫換算） | [[s-chen-2026-sleep-sk-pattern-separation]] 圖 S2B（本庫未取得）與正文 |
+| **放電性質** | **不放電**，對體細胞電流注入呈平緩的梯度反應；強去極化時出現一個類似小動作電位的「bump」 | [[s-chen-2026-sleep-sk-pattern-separation]] 圖 4B |
+| **後超極化（AHP，1 nA 注入後）** | 正常睡眠約 **−2.5 mV**、剝奪睡眠約 **−6.1 mV**、補眠約 **−1.8 mV**（※ 從圖 4D 判讀） | 同上，圖 4D |
 
 **APL 對四個萼的控制力差了一個數量級，而這四個數是本庫並列的。** [[s-li-2020-mb-connectome]] 把四個萼分四張圖、四段文字寫，**從來沒有把這四個百分比並列過**；圖 12 的圖說只定性地說側副萼（lACA）的 APL 輸入「比背側與腹側副萼少得多」。並列之後可以看到：主萼（嗅覺，1,757 顆 KC）、腹側副萼（視覺，99 顆 KCγd ＋ 1 顆 KCγs1）、背側副萼（視覺，60 顆 KCα/βp）三者都在 9–11%，而側副萼（溫覺，14 顆 KCα′/β′ap1 ＋ 1 顆 KCγs2）只有 **0.9%**。如果 APL 真是蕈狀體的增益控制元件（見「已知的問題」：庫內沒有直接證據），那麼**溫覺這一條通道幾乎不受它控制**，而論文沒有展開這件事。
 
@@ -38,6 +41,7 @@ confidence: medium
 
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
+| [[s-chen-2026-sleep-sk-pattern-separation]] | **庫內第一筆 APL 的電生理**：以本篇新建的 `VT43924-LexA::GAD` 標記 APL，做離體全細胞膜片鉗；另以 SK 通道阻斷劑 NS8593（10 µM）與 APL 專一的 SK RNAi 操弄 | APL **不放電**、輸入電阻約 120 MΩ（比 KC 低近兩個數量級）、強去極化時出現 bump。**12 小時睡眠剝奪只改變一個參數**：電流注入後的後超極化變深（約 −2.5 → −6.1 mV）、變長（30–70% 衰減時間約 62 → 160 ms），補眠三小時全部恢復；靜止電位、輸入電阻、bump 幅度與門檻都不變（圖 S2，本庫未取得）。那一段 AHP 由 **SK 通道**媒介（藥理與 RNAi 兩路），而且**本庫並列圖 4D 與 4G 後發現 SK 幾乎解釋全部的 AHP、不只是增加的那一份**（比值 1.1–1.2）。在 APL 專一敲降 SK 可讓剝奪過的果蠅保有相似氣味的辨別能力（本庫補做的跨組檢定 *p* ＝ 0.0347）。**⚠️ 但本篇從未量過敲降之後 KC 的稀疏度，也從未量過 APL 送給 KC 的抑制量**——論文的用字是 "potentially reducing their inhibitory feedback" |
 | [[s-charonitakis-2026-dishabituation-circuit]] | **庫內第一筆直接操弄 APL 的行為實驗**：以 `APL-Gal4` 驅動 Shi^ts^ 沉默、ChR2 活化，另以 `Gal80^ts^` 在成蟲期分別敲低 GABA 合成酶（Gad）與章魚胺合成酶（Tbh）；並查連結體數 APL↔KC 的突觸 | 沉默 APL **只廢掉同模態（氣味打開氣味）的去習慣化**，跨模態（電擊）的完全不受影響；把同模態刺激換成嫌惡的氣味也一樣，**所以它的分工軸是模態而不是價性**。負責的傳遞物質是 GABA（Gad-RNAi 複製了沉默的表型），章魚胺只有小幅效果。活化 APL 只有在最高光強度（17 Klx）才足以去習慣化。連結體：以每個突觸夥伴平均的突觸數計，**APL → α′β′ 在雌雄兩份連結體裡都是三型中最高**（雌 37.0、雄 63.3），作者據此主張 APL 偏向壓制促進習慣化的 α′β′ |
 | [[s-aso-2014-mb-architecture]] | 解剖普查：PA-GFP 反查蕈狀體葉的輸入、圖 12 的分區矩陣 | 列為兩型內在神經元之一（GABA 性），廣泛支配蕈狀體、不分區室；PA-GFP 照整條葉時找到的 8 顆單獨細胞之一 |
 | [[s-aso-2019-nitric-oxide-cotransmitter]] | 手挑或 FACS 分選 APL 細胞做 RNA 定序，作為各型細胞表現譜的一部分 | 每重複 56 ± 18 顆；來源頁沒有記錄 APL 的個別表現結果：？待查 |
@@ -56,7 +60,7 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - **⚠️ Minnick 2026 把它的正負號用反了。** 該篇的連結體中，自動預測欄寫膽鹼性，註記欄卻把 GABA 列為「已驗證」，論文採用預測欄；而 Aso 2014a 與 Tomchik 2009 都寫它是 GABA 性。這是模型輸入的錯誤，不是兩份實驗觀察互相牴觸（詳見 [[s-minnick-2026-untrained-connectome]] 問題與限制 4b；登記於 [[numbers]]）。
 - **「沉默 APL」只關了一半。** Minnick 2026 只沉默有標註的那一顆，另一顆照常運作，且正是校正版殘餘 MBON 輸出（MBON05）的來源；另外，論文討論節有一次未預先登記的探索性測試，把兩顆都改成抑制性：KC 活化比例 68%→42%，仍高於果蠅的範圍，作者據此認為 APL 正負號不是密編碼的主因（見該頁問題與限制 4b）。
 - **Minnick 2026 的主結果全在「APL 是興奮性」下算出。** 該篇所有主圖都用自動預測的正負號，只在一次探索性測試把 APL 改回抑制性；KC 編碼的校正（嗅葉增益 0.15）與學習結果都建立在這個錯誤前提上（見 [[s-minnick-2026-untrained-connectome]] 問題與限制 4h）。
-- **「壓稀疏」在庫內仍然沒有直接證據，但「沒有人操弄過 APL」這句話從 2026-12-07 起不成立。** [[s-charonitakis-2026-dishabituation-circuit]] 做了沉默、活化與傳遞物質專一的敲低，**但它一次都沒有量 KC 的稀疏度**（該篇全篇沒有任何神經活動量測），所以「壓稀疏」這個功能本身仍是：？待查。精確的說法是：**庫內有了 APL 的行為功能，仍然沒有 APL 的生理功能。**
+- **「壓稀疏」在庫內仍然沒有直接證據，而 2026-12-08 之後這句話要講得更精細。** 三個階段：(1) 2026-12-07 起「沒有人操弄過 APL」不成立——[[s-charonitakis-2026-dishabituation-circuit]] 做了沉默、活化與傳遞物質專一的敲低，**但它一次都沒有量 KC 的稀疏度**（該篇全篇沒有任何神經活動量測）。(2) 2026-12-08 起「庫內沒有 APL 的生理量測」也不成立——[[s-chen-2026-sleep-sk-pattern-separation]] 給了 APL 的內在電性與一個隨睡眠狀態變化的參數（AHP）。(3) **但「APL 壓 KC 的稀疏」這一格仍然是空的**：Chen 2026 的鈣造影只做了三種睡眠狀態，**沒有任何一組帶 SK RNAi**，也沒有人量過 APL 實際送給 KC 的抑制量。**精確的說法是：庫內有了 APL 的行為功能與內在電生理，仍然沒有 APL 的回饋抑制強度，也沒有「操弄 APL → KC 稀疏度改變」這一步。** 標：？待查。
 - **⚠️ Charonitakis 2026 圖 8I 的紅色標記在輸入側標錯了方向。** 該圖用紅字標出「正規化之後 APL 對 α′β′ 的抑制較強」，但紅字同時落在**輸入**表（KC → APL）的 α′β′ 欄，而雌性那一格的每夥伴突觸數 28.3 是三型中**最低**的（αβ 35.6、γ 41.0）。結論只對輸出表（兩性）與雄性輸入表成立。另外該表雌雄的絕對值差近四倍（KCαβ → APL：雌 10,608、雄 45,366），**而論文沒有交代用的是哪一份連結體、哪一個查詢工具與閾值**，所以本庫只引用同一性別內部的相對大小（十二個數字與本庫加算的合計、比值見該來源頁表 2）。
 - **APL 的輸出突觸數是輸入的兩到三倍。** 由 Charonitakis 2026 圖 8I 的六格相加：雌 146,764 對 44,374（3.31 倍）、雄 192,706 對 85,907（2.24 倍）。**論文沒有算這個比值**，而「互相連結」這個常用的描述會讓人以為兩個方向對等。
 - **幼蟲的 APL 在本庫零筆，而它被點名為一條未測的路徑。** [[s-franke-2026-octopamine-tunes-dan]] 的討論節提出，章魚胺神經元對蕈狀體萼部的調節「可能經由 GABA 能的 APL 神經元」，並引連結體資料（該篇 refs 31、66）說這些章魚胺神經元與 APL 之間有直接突觸連結；**該篇沒有做任何 APL 實驗**，本頁也沒有任何一筆資料出自幼蟲。
@@ -67,6 +71,6 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - 同類：[[e-dpm-neuron]]；蕈狀體：[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 概念：[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 資料：[[e-hemibrain]]
-- 來源：[[s-charonitakis-2026-dishabituation-circuit]]（第一筆行為操弄）、[[s-franke-2026-octopamine-tunes-dan]]（只提及，幼蟲）、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
+- 來源：[[s-chen-2026-sleep-sk-pattern-separation]]（第一筆電生理）、[[s-charonitakis-2026-dishabituation-circuit]]（第一筆行為操弄）、[[s-franke-2026-octopamine-tunes-dan]]（只提及，幼蟲）、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
 - 概念（新增）：[[c-connectome-model]]
-- 待開頁面：`e-banc`、[[e-pa-gfp]]
+- 待開頁面：`e-banc`、`e-vt43924`（Chen 2026 標記 APL 的驅動品系，只有一篇）、`e-sk-channel`（只有一篇）；[[e-pa-gfp]]

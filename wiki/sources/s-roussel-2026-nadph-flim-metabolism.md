@@ -409,7 +409,7 @@ flowchart TD
 - [[t-stereotypy-to-individualization]] — 附錄一的 KC 細胞本體空間分布：族群平均可重現，單一個體無法切分
 - [[s-zimmerman-2026-larval-mb-laterality]] — 左右半腦能不能合併，在本庫不是已解決的問題
 - [[numbers]] — 本篇貢獻了 f_free／τ_bound 的全套數值、十個資料集的組成與成像參數
-- 待開頁面：`c-flim`（螢光生命期成像）、`c-nadph-free-fraction`（f_free 這個指標本身）、`e-mb009b`（γ-KC split-GAL4，**本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 兩篇使用，已達開頁門檻**）、`e-mb010b`（全 KC split-GAL4，**同樣已達門檻**）、`e-mb005b`（α′/β′ split-GAL4，目前只有本篇）、`e-mb-dsred`（MB-DsRed 標記）、`e-ants`（對位工具組）、`e-biostudies`、`c-image-registration`、`e-alat`（丙胺酸轉胺酶）、`e-ldh`（乳酸脫氫酶）、`c-glia-neuron-metabolic-coupling`
+- 待開頁面：`c-flim`（螢光生命期成像）、`c-nadph-free-fraction`（f_free 這個指標本身）、`e-mb009b`（γ-KC split-GAL4，**本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 兩篇使用，已達開頁門檻**）、[[e-mb010b]]（全 KC split-GAL4，**2026-12-08 已開頁**）、`e-mb005b`（α′/β′ split-GAL4，目前只有本篇）、`e-mb-dsred`（MB-DsRed 標記）、`e-ants`（對位工具組）、`e-biostudies`、`c-image-registration`、`e-alat`（丙胺酸轉胺酶）、`e-ldh`（乳酸脫氫酶）、`c-glia-neuron-metabolic-coupling`
 
 ## 出處
 

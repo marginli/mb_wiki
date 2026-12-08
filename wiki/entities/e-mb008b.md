@@ -52,4 +52,4 @@ split-GAL4 把轉錄活化子切成兩半，只有兩段調控序列都作用到
 - 概念：[[c-mb-compartment]]、[[c-performance-index]]、[[c-acquisition-vs-retrieval]]
 - 裝置：[[e-color-conditioning-arena]]、[[e-t-maze]]
 - 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2014-mb-architecture]]（品系評估）
-- 待開頁面：`e-mb009b`、`e-mb010b`、`e-mb186b`、`e-17d-gal4`、`e-201y-gal4`
+- 待開頁面：`e-mb009b`、[[e-mb010b]]（2026-12-08 已開頁）、`e-mb186b`、`e-17d-gal4`、`e-201y-gal4`

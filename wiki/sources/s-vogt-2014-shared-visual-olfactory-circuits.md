@@ -624,7 +624,7 @@ DopR 失效突變 *dumb²* 的兩種視覺記憶幾乎歸零（糖 ≈ −0.01�
 - 同一套顏色制約協定的另一篇：[[s-aso-2014-mbon-valence]]（Vogt 與 Schnaitmann 負責該篇的顏色記憶部分；LED 波長、亮度、12 × 1 s AC 60 V、2 M 蔗糖、四回合、33 °C 都相同）。本篇做到「葉」，該篇做到「MBON 型別」，兩篇可以直接接起來
 - 品系的來源：[[s-aso-2014-mb-architecture]]（本篇正文稱的「Aso et al., in preparation」）
 - 矛盾與空缺：見 [[syn-contradictions]]。本篇不與庫內任何既有頁面直接牴觸；它提供的是一個新的比較軸（感覺模態），以及對 [[e-mb504b]] 標記範圍的第四份獨立描述
-- 待開頁面：`e-201y-gal4`、[[e-mb247-gal4]]（2026-11-21 已開頁）、`e-mb247-gal80`、`e-17d-gal4`、`e-mb009b`、`e-mb010b`、[[e-mb008b]]（2026-11-21 已開頁）、`e-mb186b`、`e-ddc-gal4`、[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-dumb2]]（2026-11-21 已開頁）、[[e-ito-shock-grid]]（透明電擊格柵，2026-12-05 已開頁）、[[e-color-conditioning-arena]]（四象限顏色制約場地，2026-11-21 已開頁）、`c-visual-learning`（視覺聯結學習）、`c-cross-modal-memory`（跨模態記憶）、`c-operant-vs-classical`（操作式與古典式制約——**2026-12-05 由 [[c-operant-conditioning]] 承接**，本篇第 4 套是庫內兩筆明寫為 operant 的協定之一）、`c-context-generalization`（情境類化）、[[c-acquisition-vs-retrieval]]（獲得與提取的時段拆分，2026-11-21 已開頁）、`c-mb-lobe`（葉這一層的分法）
+- 待開頁面：`e-201y-gal4`、[[e-mb247-gal4]]（2026-11-21 已開頁）、`e-mb247-gal80`、`e-17d-gal4`、`e-mb009b`、[[e-mb010b]]（2026-12-08 已開頁）、[[e-mb008b]]（2026-11-21 已開頁）、`e-mb186b`、`e-ddc-gal4`、[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-dumb2]]（2026-11-21 已開頁）、[[e-ito-shock-grid]]（透明電擊格柵，2026-12-05 已開頁）、[[e-color-conditioning-arena]]（四象限顏色制約場地，2026-11-21 已開頁）、`c-visual-learning`（視覺聯結學習）、`c-cross-modal-memory`（跨模態記憶）、`c-operant-vs-classical`（操作式與古典式制約——**2026-12-05 由 [[c-operant-conditioning]] 承接**，本篇第 4 套是庫內兩筆明寫為 operant 的協定之一）、`c-context-generalization`（情境類化）、[[c-acquisition-vs-retrieval]]（獲得與提取的時段拆分，2026-11-21 已開頁）、`c-mb-lobe`（葉這一層的分法）
 
 ## 出處
 

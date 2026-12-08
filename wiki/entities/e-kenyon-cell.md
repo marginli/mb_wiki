@@ -72,6 +72,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-charonitakis-2026-dishabituation-circuit]] | 全 KC `dnc-Gal4`；αβ `17d-Gal4`、`c739-Gal4`；α′β′ `VT030604-Gal4`、`c305a-Gal4`；γ `VT044966-Gal4`、`MB131B` | **完全沒有量 KC**（零次成像、零次電生理）；讀數只有 T 迷宮躲避分數 | ChR2-XXL 藍光（460 nm、3 秒、2.7／3.5／17 Klx）活化，或 shibire^ts1^（32 °C、訓練前 30 分鐘）沉默 |
 | [[s-chan-2026-biased-connectivity-categorization]] | 全 KC `OK107-GAL4`（[[e-ok107-gal4]]）；αβ `NP3061-GAL4`；α′β′ `c305a-GAL4`（[[e-c305a-gal4]]）；γ `GMR71G10-GAL4` | **細胞體，分型別量**：雙光子 GCaMP6f ＋ NLS-mCherry，6 個 z 切面、約 0.96 Hz；每隻錄到 73–240 顆（表 2）。量平均反應強度與編碼水準 | 不刺激 KC，給真實氣味（12 種單分子 ＋ 礦物油，每種 2–4 輪） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | γ KC 用 `R71G10-GAL4`（[[e-gmr71g10-gal4]]，BDSC #39604）；發育期對照配 `tub-GAL80ts`（[[e-gal80ts]]） | **只有 γ 葉（軸突層）**：GCaMP6f 量鈣的 on 峰、off 峰與積分；G-Flamp1 量 cAMP。活性分布（圖 4E／4F）量的是**像素強度**（原文逐字 pixel intensity），不是分割出來的單顆 KC | 氣味（OCT、MCH、IAA；稀釋 10⁻⁵／10⁻³／10⁻¹，到達果蠅的終濃度 5×10⁻⁶／5×10⁻⁴／5×10⁻²）。cAMP 實驗另加藥理刺激：浴灌 5 mM 多巴胺把 cAMP 拉高，再局部吹 0.5 mM 乙醯膽鹼 |
+| [[s-chen-2026-sleep-sk-pattern-separation]] | split-GAL4：[[e-mb010b]]（全 KC，拆成 `R13F02-p65.AD` 與 `R52H09-GAL4.DBD` 寫在基因型裡）；電生理不用驅動品系判型，改以 biocytin 事後形態判型 | **兩種讀數**：(1) 活體鈣造影量**細胞本體**的 GCaMP6f（單一成像面 150–200 顆），算族群稀疏度與氣味間相關；(2) 離體全細胞膜片鉗量三型的內在電性（靜止電位、輸入電阻、放電門檻、膜時間常數、AHP、電流—放電率） | 造影：六種氣味 ＋ 礦物油空白，250 ms 脈衝、ISI 30 s，各兩次只取第二次。電生理：電流注入（斜波與階躍），不給氣味 |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 ## 已知的問題

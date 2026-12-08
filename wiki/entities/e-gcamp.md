@@ -67,6 +67,7 @@ confidence: high
 | [[s-barnstedt-2016-kc-cholinergic]] | **GCaMP5（圖 2A–2E）與 GCaMP6f（其餘全部）** | UAS：R21D02-GAL4、R39A05、R56F01、R66C08、R24H08、MB549C、MB112C；lexAop：R15B01-LexA | 離體腦的 M4/6 樹突（寬場，33.3 Hz）、M4/6 突觸前末梢（雙光子，5.92 Hz）、活果蠅的 M4/6 軸突；峰值 ΔF/F₀ | 乙醯膽鹼劑量反應與菸鹼劑量反應。**⚠️ 本篇正文把 GCaMP5 量到的乙醯膽鹼反應與 GCaMP6f 量到的菸鹼反應並排比較**（「菸鹼大於 100 µM 乙醯膽鹼」），跨指示劑，不能當成藥效強度的比較 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **GCaMP6f** | `OK107`（全 KC）、`NP3061`（αβ）、`c305a`（α′β′）、`GMR71G10`（γ），全部搭配 `UAS-NLS-mCherry` 作為定位參考 | **KC 細胞體**；ROI 為直徑 5 µm 圓形，訊號減去 0.7 × 環帶背景；F₀ 取氣味起始前 20 幀，反應窗為起始後約 5 秒 | 平均反應強度（ΔF/F₀）與編碼水準（有反應 KC 的比例，門檻 ≥ 4 個標準差且至少 2 輪）；另以族群向量做 PCA、PERMANOVA 與線性分類 |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **GCaMP6f** | `R71G10-GAL4`（γ KC）；三種基因型分別再加 `UAS-mAChR-B-DP`（VID）或 `UAS-mAChR-B`（過度表現） | 活體 γ 葉，Ti:Sapphire 910 nm、20× NA 1.0 水鏡、30 Hz；ΔF/F 以氣味前的基線算 | on 峰、off 峰、氣味反應積分（封包重算：OCT 的 on 反應野生型 1.124 ± 0.155、VID 0.527 ± 0.047、過度表現 0.455 ± 0.075，n ＝ 11／10／9），以及**逐像素強度的機率分布**（圖 4E／4F；封包標籤為 `all (0-2500)`，但圖只畫到 100） |
+| [[s-chen-2026-sleep-sk-pattern-separation]] | GCaMP6f（`UAS-IVS-GCaMP6f`，BDSC_52869）＋ `UAS-CD4-tdTomato` 當形態參考 | 全部 KC（[[e-mb010b]]，基因型寫成 `R13F02-p65.AD` ∩ `R52H09-GAL4.DBD`） | 活體，雙光子 920 nm，20× 水鏡，像素 0.47 × 0.47 µm，5 Hz；**單一成像面**的 KC **細胞體**，每隻圈 150–200 個圓形 ROI（直徑 3–5 µm）；F₀ 取氣味前 6 秒平均、F_t 取氣味後 6 秒平均；**有反應的門檻是 ΔF/F₀ 超過基線 3 個標準差** | 族群稀疏度（Vinje & Gallant 2000 式）與氣味間的皮爾森相關（再做 Fisher z 轉換）。**三種睡眠狀態下的稀疏度約 0.938／0.902／0.945**（※ 從圖 2D 判讀） |
 
 各篇的參數與數值見 [[numbers]]。
 ## 已知的問題

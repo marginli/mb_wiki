@@ -464,7 +464,7 @@ flowchart TD
 - [[s-franke-2026-octopamine-tunes-dan]] — 另一篇幼蟲來源（同日收錄）；用的是 a–k 的區室命名，與本篇的解剖縮寫沒有人對照過
 - [[t-mbon-to-action]]、[[c-mb-compartment]]、[[c-presynaptic-calcium]]、[[c-valence-coding]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-mbon]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-split-gal4]]、[[e-mb247-gal4]]
 - [[syn-contradictions]] — 新增空缺 3.49（單側訓練、另一側測驗的實驗庫內一篇都沒有）。**另：幼蟲 KC 顆數「約 70 對約 100」經查是定義不同（Aso 2023 寫的是「成熟 KC」），依硬規則不開矛盾條目**
-- 待開頁面：[[e-r14h06-gal4]]（2026-12-03 已開頁，與 [[s-eschbach-2021-learned-innate-valence-integration]]、[[s-jones-2025-memory-transcriptome-time-course]] 共三篇）、`e-vmat-t2a-gal4`（全部單胺神經元的驅動品系）、`e-sparc`（比例可控的隨機標記系統）、`e-syt-gcamp6s`、`e-margo`（追蹤軟體）、`e-magatanalyzer`（幼蟲行為分析）、`e-itk-elastix`、`e-napari`、`e-microfluidic-odor-chip`（微流道氣味遞送晶片）、`e-dorsal-organ`（幼蟲的背器）、[[e-lateral-horn]]（2026-12-03 已開頁）、`e-mbon-m1`、`e-mbon-a2-larval`、`c-weathervaning`、`c-laser-ablation`、`c-stochastic-labeling`
+- 待開頁面：[[e-r14h06-gal4]]（2026-12-03 已開頁，與 [[s-eschbach-2021-learned-innate-valence-integration]]、[[s-jones-2025-memory-transcriptome-time-course]] 共三篇）、`e-vmat-t2a-gal4`（全部單胺神經元的驅動品系）、[[e-sparc]]（比例可控的隨機表現系統，**2026-12-08 已開頁**：本篇與 [[s-chen-2026-sleep-sk-pattern-separation]] 共兩篇）、`e-syt-gcamp6s`、`e-margo`（追蹤軟體）、`e-magatanalyzer`（幼蟲行為分析）、`e-itk-elastix`、`e-napari`、`e-microfluidic-odor-chip`（微流道氣味遞送晶片）、`e-dorsal-organ`（幼蟲的背器）、[[e-lateral-horn]]（2026-12-03 已開頁）、`e-mbon-m1`、`e-mbon-a2-larval`、`c-weathervaning`、`c-laser-ablation`、`c-stochastic-labeling`
 
 ## 出處
 

@@ -56,6 +56,7 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | **這條路的終點。** 同一實驗室、同一套氣味、同一套分析，背靠背量 KC（細胞體，GCaMP6f）與 MBON（17 型，GCaMP5）；MBON 族群以「虛擬果蠅」拼成 | **稀疏化在 MBON 這一層結束。** MBON 反應寬且彼此高度相關；分類正確率從 KC 的約 1.00 掉到約 0.64，而把 MBON 的氣味標籤重排（人工去相關、細胞數與反應寬度不變）就回到約 0.88——**本庫計算：相關性解釋約 63% 的落差（而且因 KC 貼到天花板，這是上界），其餘約 24% 來自細胞數與反應寬度本身**。最關鍵的對照是**人工去相關對 KC 幾乎沒有效果**：KC 那一層本來就幾乎完全去相關了 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **第一筆分型別量的編碼水準。** 在三條分型驅動品系（NP3061／c305a／GMR71G10）下各量 5 隻果蠅，把「有反應的 KC ÷ 該隻錄到的該型 KC」當成編碼水準，再分食物與非食物氣味兩組比較；有反應的門檻是 ≥ 4 個標準差且至少 2 輪 | **最高與最低差約四倍**：α′β′ 約 30%、αβ 約 10%、γ 約 7%（**依作者公開的軌跡重算**，食物／非食物分別為 αβ 0.156／0.109、α′β′ 0.291／0.210、γ 0.096／0.070）。食物氣味的編碼水準在三型都較高，而且**比值幾乎相同**（1.44／1.39／1.37） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **不量稀疏編碼，而是論證它不夠**：那約 15% 微弱不穩定反應的 KC 一樣滿足巧合條件，所以稀疏編碼本身消不掉非專一學習；要壓住它需要一個額外的、與 KC 活動成反比的膽鹼性側向抑制 | 模型的族群稀疏度隨 mAChR-B 活性升高（封包補充圖 S1B–S1D）：敲降 **0.825** → 野生型 **0.932** → 過度表現 **0.951**；CS⁺／CS⁻ 的樣式相關係數同時由 0.101 降到 0.039 與 0.024。※ 推論：這也是本篇沒有解釋的「活動依賴側向抑制反而讓 CS⁺ 學更多」（0.4234 → 0.4606）的可能來源，但論文沒有做這個分解 |
+| [[s-chen-2026-sleep-sk-pattern-separation]] | **庫內第一筆把稀疏度當成依變數、拿一個生理狀態去推它的來源。** 全 KC 驅動（[[e-mb010b]]）表現 GCaMP6f，單一成像面取 150–200 顆細胞體，七種刺激各兩次（只取第二次），反應門檻為超過基線 3 個標準差；以 Vinje & Gallant 2000 的**族群稀疏度**指數量化 | 12 小時睡眠剝奪使族群稀疏度由約 **0.938** 降到 **0.902**，補眠三小時回到 **0.945**（※ 從圖 2D 判讀；縱軸只有 0.80–1.00，視覺落差被放大五倍）。**本庫換算成「有反應的細胞比例」約 6.7% → 10.3% → 6.0%**（※ 推論，見該頁 3.3）——**論文從未量過有反應的細胞數**，摘要那句「活躍的 KC 數目增加」只有代表性影像為據。相似氣味對的相關由 *r* ≈ 0.48 升到 0.77、補眠後 0.51；**而本庫對圖 2C 的色標量測顯示，與礦物油空白的相關也同步上升（0.37 → 0.48 → 0.36），論文沒有提過這一列** |
 
 > 參數見 [[numbers]]。
 
@@ -82,10 +83,16 @@ confidence: medium
 
 12. **編碼水準的「食物氣味較高」在三型都成立，所以它不能用來支持接線偏誤。** [[s-chan-2026-biased-connectivity-categorization]] 的圖 3E 顯示食物氣味的編碼水準在三型都比非食物高，而且**比值幾乎相同**（αβ 1.44、α′β′ 1.39、γ 1.37；※ 推論，由該頁重算值相除）——**包括沒有偏誤也沒有分類能力的 γ。** 真正只在 αβ 成立的是**反應強度**（0.179 對 0.132；另兩型不顯著，而且方向是食物略低）。引用時要分清這兩個量。
 
+13. **「稀疏度指數下降」與「有反應的細胞變多」不是同一句話，而本庫目前只有一篇能把兩者接起來。** [[s-chen-2026-sleep-sk-pattern-separation]] 量的是族群稀疏度指數（0.938 → 0.902），**全篇沒有任何一張圖量過有反應的細胞數或比例**，摘要卻寫「活躍的 Kenyon 細胞數目增加」。本庫以指數定義反推得到約 6.7% → 10.3%（※ 推論，理想化下的下界）。**引用時要分清：指數是論文報的，百分比是本庫算的。**
+
+14. **兩道「活動依賴的側向抑制」已經各有一篇來源，而沒有人做過能分辨它們的實驗。** 2026 年同一本期刊的兩篇都主張蕈狀體裡有一道隨活動調節的側向抑制在維持稀疏與專一：[[s-manoim-2026-voltage-dependent-machr-b]] 指認 **KC 之間**由 mAChR-B 媒介的膽鹼性抑制（強度由接收端的膜電位決定），[[s-chen-2026-sleep-sk-pattern-separation]] 指認 **APL → KC** 的 GABA 回饋抑制（強度由 APL 自己的 SK 通道決定）。**兩者不互斥，但也沒有任何一篇做過能分辨兩者貢獻的實驗**，而且兩篇互相沒有引用。這不是矛盾（沒有對同一個量給出牴觸的值），是一個空缺。
+
+15. **「一種氣味活化 5%–10% 的 KC」這個引文在庫內已經有三個版本，而三篇引的是同一批文獻。** [[s-chen-2026-sleep-sk-pattern-separation]] 引言寫 **5%–10%**（引 Turner 2008、Honegger 2011、Lin 2014）；[[s-manoim-2026-voltage-dependent-machr-b]] 引言寫 **5%–10% 與 15%–20%** 兩個區間；本頁開頭沿用的庫內舊說法是「5% 強而可靠、15% 弱而不可靠」。**三者都是二手轉引，而原始量測（Honegger 2011）至今仍在 `papers/` 裡沒有收錄**，所以哪一組才是原文的數字：`？待查`。**這是庫內最常被引用、卻從沒有人看過原文的一組數字。**
+
 ## 相關
 
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-neurotransmitter-prediction]]
-- 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]
+- 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-mb010b]]
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chen-2026-sleep-sk-pattern-separation]]（睡眠狀態改變稀疏度）
