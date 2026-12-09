@@ -392,7 +392,7 @@ CAMEL 是一段只在 CREB 活化時發出 GFP 的轉殖構築，主要表現在
 - 直接相關的來源：[[s-wang-2023-forgotten-memory-retrieval]]（庫內另一篇做蛋白質合成抑制的）、[[s-zimmerman-2026-larval-mb-laterality]]（同樣用 R14H06-GAL4，但在幼蟲）、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - [[e-canton-s]]（本篇是 Canton-S／Oregon-R 混合背景，不是純 Canton-S）
 - [[numbers]] — 本篇貢獻了轉錄體的基因計數、CXM 與 RNAi 的記憶指數、以及三個轉錄因子的結合廣度
-- 待開頁面：[[c-courtship-conditioning]]（求偶制約；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、[[e-intact]]（標記細胞核分離法；[[s-jones-2026-bap60-swi-snf-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、`e-camel`（CREB 活化報告子）、`e-creb`、`e-hr38`、`e-sr`、[[c-activity-regulated-gene]]（神經活動調控基因；2026-12-04 開頁）、`e-atac-seq`、`e-smart-seq2`、`e-diopt`
+- 待開頁面：[[c-courtship-conditioning]]（求偶制約；[[s-kurata-2026-clock-neuron-octopamine-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、[[e-intact]]（標記細胞核分離法；[[s-jones-2026-bap60-swi-snf-ltm]] 於 2026-12-04 成為第二篇使用者，已開頁）、`e-camel`（CREB 活化報告子）、[[e-creb]]（2026-12-10 已開頁）、`e-hr38`、`e-sr`、[[c-activity-regulated-gene]]（神經活動調控基因；2026-12-04 開頁）、`e-atac-seq`、`e-smart-seq2`、`e-diopt`
 
 ## 出處
 

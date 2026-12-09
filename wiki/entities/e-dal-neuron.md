@@ -48,4 +48,4 @@ confidence: low
 - 對照的腦區：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon-alpha3]]
 - 來源：[[s-hsu-2026-lead-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]
 - [[numbers]]
-- 待開頁面：`e-creb`、`e-kaede`、`e-rogfp2-orp1`、`e-per-gal4`、`e-camkii-gal4`
+- 待開頁面：[[e-creb]]（2026-12-10 已開頁）、`e-kaede`、`e-rogfp2-orp1`、`e-per-gal4`、`e-camkii-gal4`

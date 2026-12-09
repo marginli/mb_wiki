@@ -2,6 +2,29 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-10] ingest | Krashes & Waddell 2008（每日自動收錄第 1 篇）
+
+- 起因：排程的「步驟三：收錄一篇」，今天第 1／3 篇（第 1 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 壞連結 0。`STATE.md` 建議的下一篇（Honegger 2011）已於 12-09 收完，所以依「登記日期早的先」改取 2026-12-07 登記的 `2008-Rapid Consolidation to a radish...pdf`。
+- 新開來源頁 [[s-krashes-2008-appetitive-ltm-single-session]]（*J Neurosci* 28(12):3103–3113）。**庫內被轉述最多、卻從來沒有人看過原文的一篇**：收錄前 `grep`「Krashes & Waddell 2008」命中 **28 處、散在 15 個檔**（來源頁 17／概念頁 6／實體頁 2／`numbers.md` 3；驗收輪以 `git grep -o` 逐檔重數，初稿寫 27 低估 1 處），沒有一處來自原文。
+- **`intake.md` 原本寫「14 處引用、散在 25 頁以上」，兩個數字都不對**（實為 28 處、15 個檔），已在該列更正。
+- **授權更正**：`intake.md` 原登記 CC BY-NC-SA，但 PDF 版權欄與 PMC 文章頁都只有 "Copyright © 2008 Society for Neuroscience"、零 CC 字樣，PMC 開放取用服務查 PMC2516741 回 404；**只有 Europe PMC 的檢索欄位回 `cc by-nc-sa`，而同筆記錄 `isOpenAccess` 為 `N`**，全文 XML 取不到。按付費期刊處理（與 [[s-honegger-2011-sparse-coding-population]] 同一判準），並在頁上標 `？待查`。
+- **回頭對帳的結果（來源頁 3.9 節）**：六條實質說法裡，**四條相符**（單次 2 分鐘糖訓練形成 24 小時記憶、α′β′ 管鞏固、αβ 管提取、阻斷 α′β′ 不影響提取）；**一條要加限定**（「獎賞記憶鞏固得比嫌惡快」——本篇沒有在同一篇裡用同一套方法測嫌惡記憶來比）；**一條要把合引的歸屬拆開**（[[s-ichinose-2015-reward-recurrent-circuit]] 引言的「有營養的糖一次就誘發 LTM、沒營養的只誘發 STM」是三篇合引，本篇只提供前半：`grep` arabinose／sorbitol／fructose／caloric 全文零命中，**本篇只用過蔗糖**）。
+- **填掉庫內三處長期的 `？待查`**：[[c-performance-index]]、[[e-t-maze]] 與 [[s-felsenberg-2017-re-evaluation]] 都記著「PI 換算公式該篇沒寫，只引 Krashes & Waddell 2008」。本篇方法節寫了：**PI ＝（走向制約氣味隻數 − 走向非制約氣味隻數）÷ 實驗總隻數；一個 PI ＝ 同基因型兩群互換 CS+／CS− 的平均**。三處已改為「依被引文獻」，**沒有寫成那三篇自己寫的**。
+- **依開頁門檻新開兩個實體頁**：[[e-radish]]（本篇＋[[s-wang-2023-forgotten-memory-retrieval]]＋[[s-matsuno-2026-age-related-memory-generalization]] 三篇實際使用；先前被兩頁點名為待開）與 [[e-creb]]（本篇＋Wang 2023＋[[s-jones-2025-memory-transcriptome-time-course]] 三篇實際使用；先前被兩頁點名）。後者並釐清庫內 `dCreb2`／`CrebB`／`CrebA` 三種寫法——**前兩者是同一個基因的新舊名（※ 推論），`CrebA` 是另一個基因**。
+- 七張圖以 `pdfimages -j` 抽出（本篇的圖是內嵌點陣圖，抽得完整，不需整頁渲染）。表 1 依原表逐列重製為中文表，並補上論文沒有並列的三件事。
+- **本頁稽核出來、論文自己沒處理的最重要一條**：圖 6 用三條橢球體品系（`c547`、`Ruslan`、`Feb170`）去排除「圖 5C 的 αβ 缺陷其實來自 `c739` 的橢球體表現」這個可能，**而圖說自己寫明三條品系標的是 R2/R4、`c739` 標的是 R1/R3，且後者的影像是 "data not shown"**——也就是沒有測到想排除的那一群。
+- **另外四條稽核**：(1) 圖 6D 的 `c547;uas-shi` 是**顯著的負值（約 −0.277）**，正文只說「受損」、沒提方向；(2) 正文說 `c547;uas-shi` 嗅覺敏感度不合格並指向表 1，**表 1 沒有這一列**；(3) 圖 6F 只有 6 組、沒測 `Ruslan`，而正文據以說它運動正常；(4) 圖 5C 縱軸上限 0.45、圖 5A/5B 是 0.35，三格並列但尺度不同。
+- **論文自陳的一處不一致**（非跨來源矛盾，不需裁決）：冷休克說鞏固在訓練後 2 小時近乎完成、`rsh` 在 3 小時就有缺陷，**而 dCreb2-b 與 CXM 在 3 小時都還沒有差異**。作者稱之為 "a slight discrepancy"，並以早期／晚期長期記憶的猜想處理（零檢驗）。
+- **不開矛盾**：本篇與 Tully et al. 1994／Isabel et al. 2004 對「ARM 與 LTM 可否分離」的歧異，被牴觸的那一方庫內都沒有收，**沒有兩個本庫來源要選**，所以依規則記在 [[e-radish]] 與 [[c-arm-asm]]，不進 [[syn-contradictions]] 的跨來源矛盾清單。等 Tully 1994 進庫要重新判定。
+- **否定句逐條 `grep` 驗證**（庫內已踩過三次的坑）：Bonferroni／correction／corrected／multiple compar／Holm／power analysis／statistical power／effect size／deposit／accession／`Figure S`／`Table S`／supporting **全部零命中**；`available` 命中 1 處（討論的「可供研究的時間窗」，不是資料聲明）、`supplement` 命中 1 處（引言的 nutritional supplement）、`data not shown` 命中 **2 處**——三者都已照實寫出命中內容，不寫成零命中。
+- 主題層：本篇與既有四條主題線都沾不上邊，依門檻不開新線；掛在 [[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-arm-asm]]、[[c-spaced-training]]、[[c-performance-index]] 底下。
+- 更新了 14 個既有頁：[[c-appetitive-memory]]（＋1 列、＋1 條陷阱、第 3 條陷阱補上合引歸屬）、[[c-memory-consolidation]]（＋1 列、＋1 條陷阱）、[[c-arm-asm]]（＋1 列）、[[c-spaced-training]]（＋2 列、＋1 條陷阱）、[[c-performance-index]]（兩張表各＋1 列）、[[e-t-maze]]（＋2 列）、[[e-cycloheximide]]（＋1 列）、[[e-canton-s]]（＋1 列）、[[e-shibire-ts]]、[[e-dpm-neuron]]、[[e-c739-gal4]]、[[e-c316-gal4]]、[[e-c305a-gal4]]、[[e-mb247-gal4]]、[[e-ellipsoid-body]] 各＋1 列。
+- **庚類修正 6 處**（表格長大了敘述留在原地）：[[c-arm-asm]] 五篇四篇→**六篇五篇**（另有三句敘述跟著改）、[[c-spaced-training]] 九篇→**十篇**（含「來源（九篇）」那一行）、[[c-performance-index]] 40 列→**41 列**（並點明頁內有兩張表）、[[e-cycloheximide]] 四篇→**五篇**（含縮寫段、第 1 條、第 4 條、第 5 條）、[[e-canton-s]] 24/23 篇→**25/24 篇**且「二十三篇」→「二十四篇」、`index.md` 首段 229 頁→**234 頁**。
+- **`index.md` 首段另有一個先前就存在的錯**：2026-12-09 改成「38 個概念」時，`links.py` 已經是 39（當天開的 `c-population-sparseness` 沒被算進去）。本次一併更正，並在該句註明。
+- `numbers.md` 新增「Krashes & Waddell 2008」一節（**52 列**，表頭與分隔線不計；收工前以腳本回數該節）。
+- `index.md`：「記憶寫入之後」加本篇段落（該節未落在主題線上的篇數七篇→**八篇**）、總表加一列、工具節新增兩個實體頁。
+- 收工對帳：`tools/scan.py` 異常 0、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0；`tools/build_site.py` 完整重建（新增 7 張圖，不加 `--fast`）。**本次沒有 commit、沒有 push。**
+
 ## [2026-12-09] ingest | Honegger, Campbell & Turner 2011（每日自動收錄第 3 篇）
 
 - 起因：排程的「步驟三：收錄一篇」，今天第 3／3 篇（第 3 次嘗試）。開工對帳 `scan.py` 異常 0、`links.py` 乾淨；依 `STATE.md` 的收錄順序取 `2011-Cellular-Resolution Population Imaging Reveals Robust Sparse Coding in the Drosophila Mushroom Body.pdf`。
@@ -1510,3 +1533,14 @@ fictive chemotaxis 對 fictive tropotaxis、「最多 5 個突觸」在討論節
 - `index.md`：「記憶寫入之後」加本篇段落、來源行與總表各加一列、工具節新增兩個實體頁、首段規模改為 **226 頁**（64 來源／8 主題／38 概念／114 實體／2 綜述）。
 - `README.md` 的全頁目錄以 `tools/toc.py --write` 補上三個新頁。
 - 收工對帳：`tools/scan.py` 異常 0（疑似重複 2 組皆已判定）、`tools/links.py` 壞連結 0／反引號 0／孤兒頁 0；`tools/build_site.py` 完整重建（新增 5 張圖，產出 230 個頁面／457 張圖，沒有用 `--fast`）。**本次沒有 commit、沒有 push。**
+
+## [2026-12-10] verify | Krashes & Waddell 2008 驗收輪（每日自動收錄第 1 篇）
+
+- 派一個從未看過該頁的新代理，讀 [[s-krashes-2008-appetitive-ltm-single-session]] 整頁（含專業文與「圖」一節）並對照 `.cache/.../text.txt`、`assets/krashes2008-fig1..7.jpg` 與表 1 的裁切圖。回報 **14 項**，分四類（事實錯誤 3、誤導性寫法 3、頁內矛盾 4、看不懂 4）。
+- **逐條回查原文後全部採納**，但其中兩項讀者自己的數字也錯，改用本庫重數的值：
+  - 轉述處數：讀者說「27 處、來源頁 16 處」，本庫以 `git grep -o "Krashes & Waddell 2008" HEAD` 逐檔重數為 **28 處、15 個檔**（來源頁 17／概念頁 6／實體頁 2／`numbers.md` 3）。六個檔七處全部改過。
+  - `n ⱖ` 的計數：讀者建議「七個地方」，本庫實數為 **14 次**（散在 13 行：表 1 腳注一行兩次，其餘是圖 1–6 的圖說）。
+- **最嚴重三項：** (1) 「為什麼重要」寫「記憶**撐得過**蛋白質合成抑制劑、CREB 抑制、兩個突變株」，而論文的結果是這四樣**全都把 24 小時記憶打掉**——方向寫反（戊 302）；(2) 限制第 12 條寫「**論文自己沒有處理**」橢球體亞群不對應，而作者結果節結論句有一句讓步子句承認它（Although these lines may inactivate different subsets of EB neurons），討論節還有本頁整篇漏掉的補強論證（`Ruslan-GAL4` 與 `c305a` 也在環狀神經元、阻斷不影響提取）（辛 83）；(3) `crammer`／`tequila` 寫成「點突變」，原文明寫是**低效型轉位子插入**，而同一頁方法節自己寫對了；`rsh` 更是原文未描述突變型態（壬 91–92）。
+- 其餘：引言「五例」的歸併張冠李戴且把 Fanselow 1980 誤放在引言（實為討論節，戊 303）；表 1 的 `c739;uas-dCreb2-b` MCH SEM 0.05 → **0.04**（戊 304）；`available` 那句寫「討論裡」實為**結果節末段**（戊 306）；蔗糖敏感度區塊「17 列」而列出 20 筆（庚 131）；「六條轉述裡四條相符」而表裡五條（庚 132）；「2 × 2」實為 **3 × 2**（庚 134）；「全篇唯一一組負值」而同一節往上兩段就是另一個負值（丙 71，**本庫第九次宣稱唯一性**）。
+- **補登一處論文自身不一致**：圖 5B 的儲存時間正文寫 23 h、圖說與全篇其他地方寫 24 h（戊 307）。**移出一項**：圖 6D 的 `c547;uas-shi` 負值不算自身不一致（負的 PI 確實算 impaired 的一種），改記為本庫稽核的空缺。
+- 連帶更新：[[e-radish]]（「點突變」→「突變株」）、[[s-ichinose-2015-reward-recurrent-circuit]]（補記三篇合引的歸屬拆分）、`intake.md`、`numbers.md`、`log.md`、[[syn-contradictions]] 第二節新增一列（4 項）、[[syn-changelog]]（更正 14 條：丙 71、戊 302–307、庚 131–134、辛 83、壬 91–92；「規模的演進」表補上漏登的 Honegger 2011 一列與本批，229 → 231 → **234**）。

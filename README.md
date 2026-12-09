@@ -106,6 +106,9 @@
 - [s-manoim-2026-voltage-dependent-machr-b](wiki/sources/s-manoim-2026-voltage-dependent-machr-b.md)：Manoim 2026, *Current Biology*
 - [s-stea-2026-choice-dynamics](wiki/sources/s-stea-2026-choice-dynamics.md)：Stea 2026, **J Exp Biol**
 - [s-warnecke-2026-us-re-exposure-devaluation](wiki/sources/s-warnecke-2026-us-re-exposure-devaluation.md)：Warnecke 2026, *Current Biology*
+- [s-krashes-2008-appetitive-ltm-single-session](wiki/sources/s-krashes-2008-appetitive-ltm-single-session.md)：Krashes 2008, *J Neurosci*
+- [s-honegger-2011-sparse-coding-population](wiki/sources/s-honegger-2011-sparse-coding-population.md)：Honegger 2011, *J Neurosci*
+- [s-yamagata-2015-distinct-reward-dans](wiki/sources/s-yamagata-2015-distinct-reward-dans.md)：Yamagata 2015, *PNAS*
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -146,6 +149,7 @@
 - [c-activity-regulated-gene](wiki/concepts/c-activity-regulated-gene.md)：神經活動調控基因與即時早期基因（activity-regulated gene, ARG／immediate early gene, IEG）
 - [c-transcriptional-memory-trace](wiki/concepts/c-transcriptional-memory-trace.md)：轉錄記憶痕跡（transcriptional memory trace）
 - [c-operant-conditioning](wiki/concepts/c-operant-conditioning.md)：操作型制約（operant conditioning）
+- [c-population-sparseness](wiki/concepts/c-population-sparseness.md)：族群稀疏度（population sparseness）
 
 **實體**
 - [e-c739-gal4](wiki/entities/e-c739-gal4.md)：c739-GAL4 驅動品系（c739-GAL4）
@@ -262,6 +266,10 @@
 - [e-arabinose](wiki/entities/e-arabinose.md)：阿拉伯糖（arabinose，甜但無熱量的糖）
 - [e-gr64f-gal4](wiki/entities/e-gr64f-gal4.md)：Gr64f 驅動品系（Gr64f-GAL4 / Gr64f split-GAL4）
 - [e-r15a04-gal4](wiki/entities/e-r15a04-gal4.md)：R15A04 驅動品系（R15A04 driver lines）
+- [e-creb](wiki/entities/e-creb.md)：CREB／CrebB（果蠅的 cAMP 反應元件結合蛋白）
+- [e-gr43a-neuron](wiki/entities/e-gr43a-neuron.md)：腦內 Gr43a 果糖感測神經元（brain Gr43a neurons）
+- [e-mb299b](wiki/entities/e-mb299b.md)：MB299B（標 PAM-α1 的 split-GAL4 品系）
+- [e-radish](wiki/entities/e-radish.md)：radish（rsh，果蠅的抗麻醉記憶基因）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

@@ -45,6 +45,7 @@ confidence: high
 
 | 來源 | 關掉哪些神經元（品系） | 得到什麼 |
 |---|---|---|
+| [[s-krashes-2008-appetitive-ltm-single-session]] | DPM（`c316`、`Mz717` 兩條）、α′β′ KC（`c305a`）、αβ KC（`c739`）、橢球體環狀神經元（`c547`、`Ruslan`、`Feb170`） | **庫內最早一筆完整的「兩個時機 × 三群細胞」設計**：訓練後立刻阻斷 60 min 傷 DPM 與 α′β′、不傷 αβ；測驗前阻斷 15 min 只傷 αβ。⚠️ **限制溫度在該篇有兩個值**：方法節與圖說寫 **31 °C**，表 1 有兩列標 **29 °C**，圖 6 正文寫「29–31 °C」——而表 1 那兩列正是用來排除嗅覺缺陷的對照 |
 | [[s-yamagata-2015-distinct-reward-dans]] | PAM 群（`R58E02`）、stm-PAM（`R48B04`）、ltm-PAM（`R15A04`）、PAM-α1（`MB299B`）、腦內 Gr43a 神經元（`Gr43a`; `Cha^7.4kbp^-GAL80`） | 33 °C、**只在訓練期間**關閉。阻斷 stm-PAM 只傷立即記憶（STM −0.05，`***`；LTM 0.28，`ns`），阻斷 ltm-PAM 只傷 24 小時記憶（STM 0.275，`ns`；LTM 0.13，`**`），阻斷整群兩者都傷。**兩個「ns」組其實都略低於對照**，所以選擇性是統計上的、不是數值上的歸零 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | PAM-α1（MB299B）、MBON-α1（MB310C、MB323B）、α/β KC（c739、MB008B） | 訓練時或訓練後 1 h 內關掉三者任一，24 小時記憶受損，22 h 後才關則不受損；提取需要 MBON-α1、不需要 PAM-α1（見 [[c-memory-consolidation]]） |
 | [[s-felsenberg-2017-re-evaluation]] | PPL1（TH-GAL4、MB504B）、PAM（R58E02）、PPL1-γ2α′1（MB296B、R73F07）、V2 群 MBON（MB052B）、MBON-γ2α′1（MB077C）等 | 獎賞記憶的消退需要 PPL1 與 V2；再鞏固需要 MBON-γ2α′1、PPL1-γ2α′1，以及再聞之後的 PAM（見 [[c-memory-extinction]]） |

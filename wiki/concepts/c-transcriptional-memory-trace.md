@@ -64,4 +64,4 @@ confidence: medium
 - 實體：[[e-intact]]（兩篇共用的細胞核純化法）、[[e-r14h06-gal4]]（兩篇共用的驅動品系）、[[e-gal80ts]]、[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-jones-2026-bap60-swi-snf-ltm]]
 - [[numbers]]、[[syn-contradictions]]
-- 待開頁面：`e-hr38`、`e-sr`、`e-creb`、`e-atac-seq`、`e-cut-and-run`、`c-chromatin-accessibility`
+- 待開頁面：`e-hr38`、`e-sr`、[[e-creb]]（2026-12-10 已開頁）、`e-atac-seq`、`e-cut-and-run`、`c-chromatin-accessibility`

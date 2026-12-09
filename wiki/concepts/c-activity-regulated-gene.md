@@ -50,4 +50,4 @@ confidence: medium
 - 實體：[[e-gal80ts]]（三篇都用它把操作限制在成蟲期或訓練期）、[[e-r14h06-gal4]]、[[e-intact]]、[[e-mushroom-body]]
 - 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-matsuno-2026-age-related-memory-generalization]]
 - [[numbers]]
-- 待開頁面：`e-hr38`、`e-sr`、`e-kayak`、`e-creb`、`e-pros`
+- 待開頁面：`e-hr38`、`e-sr`、`e-kayak`、[[e-creb]]（2026-12-10 已開頁）、`e-pros`

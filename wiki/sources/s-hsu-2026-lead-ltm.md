@@ -395,7 +395,7 @@ ICP-MS 量全腦消化液的鉛濃度（每組 24 顆腦，n ＝ 7、7、4）：
 - [[e-t-maze]]、[[e-canton-s]] — 行為裝置與野生型品系
 - [[s-tully-1985-classical-conditioning]] — 本篇的行為程序引它（ref 20）
 - [[s-barnstedt-2016-kc-cholinergic]] — 本篇引它（ref 17）支持「乙醯膽鹼神經元在學習記憶中的中心角色」
-- 待開頁面：`c-oxidative-stress-memory`、`e-rogfp2-orp1`、`e-kaede`、`e-cha-gal4`、`e-per-gal4`、`e-camkii-gal4`、`e-egcg`、`e-mitotempo`、`e-icp-ms`、`e-creb`、`e-dlg`
+- 待開頁面：`c-oxidative-stress-memory`、`e-rogfp2-orp1`、`e-kaede`、`e-cha-gal4`、`e-per-gal4`、`e-camkii-gal4`、`e-egcg`、`e-mitotempo`、`e-icp-ms`、[[e-creb]]（2026-12-10 已開頁）、`e-dlg`
 
 ## 出處
 
