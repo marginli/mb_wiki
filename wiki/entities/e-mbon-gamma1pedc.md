@@ -1,7 +1,7 @@
 ---
 title: MBON-γ1pedc（MVP2）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: high
 ---
@@ -43,6 +43,7 @@ confidence: high
 | Felsenberg 2018 | MB112C-GAL4 | 活體鈣成像、解剖 |
 | Huang 2024 | MB085C | TnT 阻斷（圖 4i）、CsChrimson 活化（圖 4k–m）；電壓成像用的品系在延伸表 1，未印出（？待查） |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `MB112C`（方法節的 BDSC 編號印成「BDSC#6MBON 11」，⚠️ 排版錯誤） | 行為：沉默與光活化 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **以「MBON11」的名字出現。** 三條並用：[[e-mb085c]]、[[e-mb112c]]、[[e-mb262b]]（主文只印 MB085C；另兩條在補充表 S1）。**該篇的補充表 S1 是本庫第一份含插入位點的完整基因型紀錄**：MB085C ＝ `R52H01-AD @VK00027, R52B07-DBD @attP2`；MB112C ＝ `R93D10-AD @VK00027, R13F04-DBD @attP2`；MB262B ＝ `R52B07-AD @attP40, R52H01-DBD @attP2` | 行為：雙向光遺傳（CsChrimson／GtACR1）與熱遺傳（dTrpA1／Kir2.1）；鈣與 cAMP 成像；活體全細胞記錄；受體 RNAi |
 
 ⚠️ Felsenberg 2017 的品系名前後不一（MB112C vs MB122C，單篇自身不一致）。細胞數：Felsenberg 2018 的電顯追蹤分出左右腦各一顆（MVP2(L)、MVP2(R)）。
 
@@ -67,6 +68,7 @@ confidence: high
 | [[s-reyes-2026-vpm3-sleep-arousal]] | `MB112C` 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（`24E06-LexA;LexAop-dTRPA1`，n ＝ 50） | **庫內第一筆以行為必要性否證連結體下游預測的紀錄**（2026-12-04 以 `grep -rn '解剖上.*功能\|接得到.*用不到' wiki/` 清點；前例 [[s-perisse-2016-feedforward-inhibition-toggle]] 否證的是「解剖上鄰接」與「功能上有連線」，讀數是離體鈣訊號而不是行為）：阻斷它完全沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`），而該篇的電顯資料把它列為 VPM3 的下游。同圖的 `MB078C`（正文稱 MBON10／β′1，n ＝ 32）同樣無效，而 `MB011B` 與 `MB298B` 有效。**讀數是睡眠，不是記憶** |
 | [[s-barnstedt-2016-kc-cholinergic]] | MB112C 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼到它的樹突（圖 3F） | 有反應，但三個腦的幅度差很大（約 55%、40%、不到 5% ΔF/F₀，※ 從圖判讀）。本篇對這張圖沒有任何定量或統計 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | **以「MBON 11」的名字出現。** `MB112C` 驅動 shibire^ts1^ 沉默或 ChR2-XXL 活化，讀數是 T 迷宮對 OCT 的躲避分數 | **沉默它廢掉 4 分鐘氣味暴露造成的習慣化**（67 對 71.5，n ＝ 16），而電擊造成的習慣化不受影響；**活化天真果蠅降低躲避**。這是庫內第一次把它接到非聯結式學習上——此前它在庫內的角色全是聯結式記憶（嫌惡記憶的門、消退、前饋抑制的開關）。該篇的機制推測是「MBON 11 抑制 APL」，依據是 Li 2020 的連結體而非該篇的量測 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **以「MBON11」的名字出現，而讀數是攻擊、不是記憶。** 三條 split-GAL4（[[e-mb085c]]、[[e-mb112c]]、[[e-mb262b]]）雙向光遺傳與熱遺傳；γ1-pedc 樹突鈣成像（`jGCaMP7f`）；雙色成像（`jRGECO1a`）；**活體全細胞記錄＋電流階注射**；`G-Flamp1` cAMP 成像；Dop1R1／Dop1R2 的 RNAi | **這是本庫第一篇量到這顆細胞的膜興奮性被內在狀態調節的來源。** 活化 → 食物圓室裡撲擊放大約十倍（1.18 ± 0.09 對 0.10 ± 0.03 s/min，*P* ＝ 1.64 × 10⁻⁹）；抑制 → 下降。**飢餓時放電率對電流的斜率 0.47、吃飽 0.35**（*P* ＝ 5.00 × 10⁻³，8 隻對 4 隻），首次放電潛時變短、後超極化變淺。它對食物的鈣反應在飢餓時較大（*P* ＝ 2.04 × 10⁻⁵）。噴 10 mM 多巴胺使它超極化並壓低所有電流下的放電（*P* ＝ 1.50 × 10⁻⁴，n ＝ 5），**作用持續一兩百秒**。敲低 Dop1R1 提高撲擊、敲低 Dop1R2 降低撲擊（*P* ＝ 3.58 × 10⁻¹¹ 與 4.29 × 10⁻¹⁷） |
 
 > [[s-aso-2016-dan-cell-type-rules]] 只在圖 5B 示意圖畫出它的 GABA 前饋連結，用來解釋同時活化兩型 DAN 時的結果，沒有操作或量它，所以不列入表。
 
@@ -83,12 +85,14 @@ confidence: high
 - **Huang 2024 的 CS− 也在變。** 圖 3f 中它對 CS−（沒配電擊的吸引氣味）的反應在訓練中途（Mid）也顯著下降，正文只寫 CS+ 下降，模型歸因於感覺適應。這一格與 Huang 模型「DAN 安靜時連結變強」的規則方向相反，見 [[syn-contradictions]] 1.9。
 - **Huang 2024 的阻斷從發育期就開始。** TnT 不是只在訓練時關掉它，而且阻斷後 PPL1-α3 在訓練**前**對吸引氣味的下降就不見了（圖 4i）。只在訓練時操作的證據是 CsChrimson 那組，而那組只測了 3 小時一個長時間點。
 - ⚠️ Felsenberg 2018 的方法表寫 MVP2→M6L 16 個突觸，圖 S4B 只畫 15 個（單篇自身不一致）。
+- **「突觸傳遞變弱」與「膜興奮性變高」，在這顆細胞上還沒有被同一個實驗分開。** [[s-hige-2015-heterosynaptic-plasticity]] 量的是學習造成的 KC→MBON 突觸電流下降（**那一類讀數本身分不開突觸前與突觸後**，見 [[syn-contradictions]] 1.12）；[[s-wang-2026-hunger-aggression-mbon11]] 量的是內在狀態造成的膜興奮性改變，是繞過突觸、直接打電流進細胞本體量到的。兩者在同一顆細胞上測量的是不同的量，而 Wang 2026 的作者在討論節自己把「兩者的普遍性與可能的交互作用」列為未來工作。**本庫目前沒有任何來源同時量過這兩者**（已登記為 [[syn-contradictions]] 空缺 3.79）。
+- **睡眠（陰性）與攻擊（陽性）落在同一顆細胞上，本庫不裁決。** [[s-reyes-2026-vpm3-sleep-arousal]] 的圖 6F 以 `MB112C>Shi^ts1^` 阻斷它，**沒有**救回 VPM3 造成的夜間失眠（`ns`，n ＝ 50）；[[s-wang-2026-hunger-aggression-mbon11]] 以三條品系雙向操作它，**改變**攻擊。兩篇的工具（shibire^ts^ 對 CsChrimson／GtACR1）、時間窗（31 °C 整夜對行為中的分鐘級光刺激）與行為讀數都不同，**所以這不是跨來源矛盾，是一個還沒有人在同一批果蠅身上檢驗過的空缺**。
 
 ## 相關
 
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]（它前饋抑制的兩型就是這兩型）、[[e-mbon-gamma2alpha1]]；相鄰的細胞體群：[[e-mbon-v2-cluster]]
-- 品系：[[e-mb112c]]（2026-12-04 開頁，九篇來源用過）
+- 品系：[[e-mb112c]]（2026-12-04 開頁）、[[e-mb085c]]、[[e-mb262b]]（兩者 2026-12-10 開頁）
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-feedforward-inhibition]]、[[c-valence-coding]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-memory-updating]]、[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]
-- 來源：[[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 新增）、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]
+- 來源：[[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 新增）、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-gkanias-2022-incentive-circuit]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-wang-2026-hunger-aggression-mbon11]]（2026-12-10 新增）
 

@@ -1,7 +1,7 @@
 ---
 title: PPL1-γ1pedc 多巴胺神經元（PPL1-γ1pedc, MB-MP1）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -33,8 +33,9 @@ confidence: medium
 
 | 品系 | 來源 | 說明 |
 |---|---|---|
-| **MB320C**（split-GAL4；TH-p65ADZp／22B12-ZpGAL4DBD） | Hige 2015 自述「we created」；Aso 2016 圖 1C 圖說把其影像指向 Aso et al. 2014a；Aso 2014b 圖 6K 已用它標這一型做雙色標記；Aso 2019 圖 6D | 只標這一型 |
-| MB438B（split-GAL4；AD R30E11／DBD R22B12） | Aso 2014a 表 1 列為這一型的品系；Aso 2014b 用於阻斷與熱活化 | 依 Aso 2014b 表 2：標這一型，**另弱標 PPL1-α2α′2**（括號＝弱、隨機或只在部分報導基因下可見） |
+| **[[e-mb320c]]**（split-GAL4；TH-p65ADZp／22B12-ZpGAL4DBD，即 `ple-AD @attP40, R22B12-DBD @attP2`） | Hige 2015 自述「we created」；Aso 2016 圖 1C 圖說把其影像指向 Aso et al. 2014a；Aso 2014b 圖 6K 已用它標這一型做雙色標記；Aso 2019 圖 6D；[[s-wang-2026-hunger-aggression-mbon11]] 補充表 S1 印出含插入位點的完整基因型 | 只標這一型。BDSC **#68253**（依 [[s-charonitakis-2026-dishabituation-circuit]]）。**本庫被引用最多的 DAN 品系（八篇）** |
+| [[e-mb438b]]（split-GAL4；AD R30E11／DBD R22B12，即 `R30E11-AD @attP40, R22B12-DBD @attP2`） | Aso 2014a 表 1 列為這一型的品系；Aso 2014b 用於阻斷與熱活化；[[s-wang-2026-hunger-aggression-mbon11]] 用它驅動 GtACR1 | 依 Aso 2014b 表 2：標這一型，**另弱標 PPL1-α2α′2**（括號＝弱、隨機或只在部分報導基因下可見）。⚠️ **它與 MB320C 共用同一個 DBD（`R22B12-DBD @attP2`），只有 AD 不同**——※ 推論：所以「兩條都看到效果」在排除脫靶上的力道有限（2026-12-10 由 Wang 2026 補充表 S1 的完整基因型比對得出；本庫未見任何來源討論） |
+| [[e-mb502b]]（split-GAL4；`R52H03-AD @attP40, R14E06-DBD @attP2`） | [[s-wang-2026-hunger-aggression-mbon11]] 圖 4b 圖說明寫它標 PPL101，補充表 S1 印出完整基因型；[[s-huang-2024-dopamine-memory-dynamics]] 只把它列在品系清單裡、**沒有指派細胞型** | **三條之中唯一 AD 與 DBD 都與另兩條不同的一條**，※ 推論：因此是最能提供獨立確認的一條 |
 | VT045661-LexA | Aso 2016 圖 4A；Aso 2019 圖 6B、6C 與 TH 突變組 | 另一套表現系統，用來與 α1 的 DAN 同時活化（Aso 2016）、在 TH 突變背景下活化（Aso 2019） |
 | c061-GAL4;MBGAL80 | Burke 2012；Felsenberg 2017 延伸圖 6f | 用於阻斷 MB-MP1 或在其中表現 RNAi |
 | MB504B、TH-GAL4 | Felsenberg 2017 延伸圖 6b–c；Hige 2015；Huang 2024 圖 1b（MB504B 同時標它與 PPL1-γ2α′1、-α′2α2）；Mao 2009、Dylla 2017（TH-GAL4） | 涵蓋它的較廣品系（見 [[e-mb504b]]、[[e-th-gal4]]）；TH-GAL4 也標到同樣支配 γ1 的 PPL1-γ1 |
@@ -57,6 +58,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 電壓成像量它在頭固定、腳踩小球的活果蠅上的單次放電；模型中的 Dγ1（短期記憶模組 γ1 的 DAN） | 自發約 20 次／s；單下電擊（20 V、0.2 s）時約 22 → 50 次／s、最高點約 60；吃糖約 17 → 13（皆 ※ 從圖判讀）；吸引氣味讓它放電下降；氣味加 5 下電擊約等於兩者分別給的相加（延伸圖 8d–g，14 隻）。6 回合訓練後 CS+ 對 CS− 的偏差全程不顯著——這一型自己沒有「學到」CS+ |
 | [[s-ullah-2025-contradictory-memory]] | MB320C 驅動 shi^ts^ 或 TrpA1，在牴觸訓練後 20 分鐘開始操作 3 小時（或延後到訓練後 3 小時才操作） | **方向不對稱：拉得低、拉不高。** 抑制它 3 小時使 24 小時記憶更趨近（R + P：P ＝ 0.034、0.020；P + R：0.029），**活化它完全沒有效果**（三個 P 值 0.885、0.999、0.999）。把同樣的操作延後到訓練後 3 小時才做，效果消失（四個 P 值皆 0.999），所以作用窗只在前 3 小時。1 小時記憶那一組：訓練後立刻抑制會減弱躲避、活化不會。作者由此提出「它的活性在訓練後先低、再逐漸升高」的假說，**但本篇沒有量過它在這 3 小時裡的活動** |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `MB320C>ChR2-XXL`，在對 OCT 習慣化的果蠅身上以三種光強度活化，取代去習慣化刺激（圖 7D–7F） | **兩種強度都只部分恢復躲避**（與習慣化組有差、與天真組也有差）。另有一格證明它會讓**天真**果蠅變得不躲 OCT（圖 7F）——**所以同一型 DAN 在天真與習慣化果蠅身上作用方向相反**，該篇把這個反轉當成核心觀察之一，而它只有行為證據 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **以「PPL101」的名字出現，而讀數是攻擊、不是記憶。** 三條 split-GAL4（[[e-mb502b]]、[[e-mb320c]]、[[e-mb438b]]）驅動 `GtACR1` 抑制或 `CsChrimson` 活化；Caspase-3 或 Reaper＋Grim 消除；γ1-pedc 軸突鈣成像（`jGCaMP7f`）；**細胞外多巴胺成像（`gDA3m`／`gDA3h`）**；在它裡面以 RNAi 壓低酪胺酸羥化酶（TH） | **這是本庫第一篇直接量到它釋放多巴胺的來源，而方向是「吃飽多、飢餓少」。** 抑制它 → 撲擊**上升**（*P* 介於 1.40 × 10⁻⁴ 與 2.77 × 10⁻⁶，三條品系）；活化它 → 撲擊**下降**（*P* ＝ 8.00 × 10⁻³）；**殺掉它 → 撲擊大幅下降**（*P* 介於 8.90 × 10⁻⁷ 與 2.48 × 10⁻⁵，方向與抑制相反）。鈣反應吃飽 > 飢餓（*P* ＝ 1.20 × 10⁻²）；誘發多巴胺釋放吃飽 > 飢餓（*P* ＝ 3.40 × 10⁻²，9 隻對 12 隻）；**自發釋放持續存在**，壓低 TH 後大幅下降（*P* ＝ 1.05 × 10⁻¹⁰，43 對 63 **試次**）。在它裡面壓低 TH → 撲擊下降（*P* ＝ 6.52 × 10⁻⁵、1.60 × 10⁻⁴） |
 
 數值見各來源頁與 [[numbers]]。Felsenberg 2018 只經由 MB504B（含這一型在內的四型 PPL1）阻斷，沒有單獨操作它，不列入表。
 
@@ -70,12 +72,14 @@ confidence: medium
 - **它不是只放多巴胺。** Aso 2019 證明它同時以一氧化氮（NO）為共同傳遞物，NO 的作用與多巴胺相反、較慢。凡是用它做「多巴胺訊號」的實驗（本庫 Hige 2015、Aso 2016、Huang 2024），結果都含有 NO 的成分；短訓練下 NO 幾乎還沒作用（Aso 2019 圖 6B），長訓練與長時距下則不能忽略。
 - **廣泛品系動到的不只它一型。** γ1 格另有一型 PPL1-γ1（Aso 2014a 表 1，無專屬品系），TH-GAL4 兩型都標；Dylla 2017 的 γ1 區訊號就是兩型混在一起。用 TH-GAL4 或 c061-GAL4;MBGAL80 這類品系「活化／阻斷 γ1pedc 的 DAN」時，可能同時動到 PPL1-γ1。Aso 2014b 的阻斷品系 MB438B 另弱標 PPL1-α2α′2。
 - **它出現在獎賞迴路裡，是被調節的對象。** Burke 2012 是本庫唯一讓它出現在獎賞記憶裡的來源；該篇自己的解釋與「它傳遞懲罰」不牴觸，引用時要寫清楚它是被章魚胺調節的對象，不是獎賞的傳遞者。
+- **「抑制它提高攻擊」與「殺掉它降低攻擊」方向相反，而沒有實驗能分辨兩種解釋。** [[s-wang-2026-hunger-aggression-mbon11]] 的圖 3d（GtACR1 抑制 → 撲擊上升）與圖 3f（Caspase-3 或 Reaper＋Grim 消除 → 撲擊下降）、圖 7m（在它裡面壓低 TH → 撲擊下降）方向相反。作者以「動態的多巴胺變化調節強度，而基礎量的多巴胺使攻擊得以發生」調和，**但該篇沒有做能分辨兩者的實驗**（例如 TH 的劑量－反應，或在不同基線多巴胺上做急性抑制）。引用該篇時不要只引其中一格。
+- **它的自發多巴胺釋放有兩格是以「試次」為分析單位。** [[s-wang-2026-hunger-aggression-mbon11]] 的圖 7e（43 對 63 試次）與圖 7g（88 對 103 試次），而該篇方法節寫「每隻果蠅拍三到六個試次」；**論文沒有報告果蠅隻數，也沒有做個體層次的統合**（偽重複的風險）。方向在原始軌跡上肉眼可見，但 *P* 值會被高估。
 - **放電率要註明條件。** Huang 2024 的電擊是 20 V、每下 0.2 s，比 T 迷宮慣用的 60–90 V、1.25 s 弱得多；基線也隨時間窗不同（圖 1d 約 20、圖 2d 約 22、圖 2e 約 17，※ 從圖判讀）。不能把這組數字直接當成 T 迷宮電擊下的放電率。
 
 ## 相關
 
 - 同格輸出：[[e-mbon-gamma1pedc]]；同群其他型：[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]；細胞群：[[e-dopaminergic-neuron]]
-- 品系：[[e-split-gal4]]、[[e-mb504b]]、[[e-mb099c]]、[[e-th-gal4]]；工具：[[e-cschrimson]]、[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-mcfo]]、[[e-grasp]]
+- 品系：[[e-split-gal4]]、[[e-mb320c]]、[[e-mb438b]]、[[e-mb502b]]（三條專一品系，2026-12-10 開頁）、[[e-mb504b]]、[[e-mb099c]]、[[e-th-gal4]]；工具：[[e-cschrimson]]、[[e-gtacr1]]、[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-mcfo]]、[[e-grasp]]
 - 概念：[[c-cs-us-timing]]、[[c-kc-mbon-plasticity]]、[[c-us-substitution]]
 - 主題：[[t-timing-rules]]、[[t-memory-updating]]；矛盾：[[syn-contradictions]]
-- 來源：[[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 新增：它的持續性活動是飽足壓抑糖記憶的通道）、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]
+- 來源：[[s-perisse-2016-feedforward-inhibition-toggle]]（2026-12-04 新增：它的持續性活動是飽足壓抑糖記憶的通道）、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-felsenberg-2017-re-evaluation]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-wang-2026-hunger-aggression-mbon11]]（2026-12-10 新增：它的多巴胺釋放帶著飽足訊號）

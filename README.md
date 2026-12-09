@@ -109,6 +109,7 @@
 - [s-krashes-2008-appetitive-ltm-single-session](wiki/sources/s-krashes-2008-appetitive-ltm-single-session.md)：Krashes 2008, *J Neurosci*
 - [s-honegger-2011-sparse-coding-population](wiki/sources/s-honegger-2011-sparse-coding-population.md)：Honegger 2011, *J Neurosci*
 - [s-yamagata-2015-distinct-reward-dans](wiki/sources/s-yamagata-2015-distinct-reward-dans.md)：Yamagata 2015, *PNAS*
+- [s-wang-2026-hunger-aggression-mbon11](wiki/sources/s-wang-2026-hunger-aggression-mbon11.md)：Wang 2026, **Nature Communications**
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -270,6 +271,12 @@
 - [e-gr43a-neuron](wiki/entities/e-gr43a-neuron.md)：腦內 Gr43a 果糖感測神經元（brain Gr43a neurons）
 - [e-mb299b](wiki/entities/e-mb299b.md)：MB299B（標 PAM-α1 的 split-GAL4 品系）
 - [e-radish](wiki/entities/e-radish.md)：radish（rsh，果蠅的抗麻醉記憶基因）
+- [e-gtacr1](wiki/entities/e-gtacr1.md)：GtACR1（光控氯離子通道，抑制用的光遺傳工具）
+- [e-mb085c](wiki/entities/e-mb085c.md)：MB085C 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
+- [e-mb262b](wiki/entities/e-mb262b.md)：MB262B 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
+- [e-mb320c](wiki/entities/e-mb320c.md)：MB320C 驅動品系（PPL1-γ1pedc，即 MB-MP1、PPL101）
+- [e-mb438b](wiki/entities/e-mb438b.md)：MB438B 驅動品系（PPL1-γ1pedc，另弱標 PPL1-α2α′2）
+- [e-mb502b](wiki/entities/e-mb502b.md)：MB502B 驅動品系（PPL1-γ1pedc，即 PPL101）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

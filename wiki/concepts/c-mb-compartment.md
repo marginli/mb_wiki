@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體區室（MB compartment）
 created: 2026-10-25
-updated: 2026-12-02
+updated: 2026-12-10
 tags: [concept, active, mb-learning]
 confidence: high
 ---
@@ -60,6 +60,7 @@ confidence: high
 | [[s-owald-2015-mbon-activity-behavior]] | 只用到「葉末端那幾格」這個尺度：β2、β′2、γ5 三格的 MBON 樹突，與同格的 PAM 軸突 | **本篇的 GRASP 替「一格之內 DAN 與 MBON 貼在一起」提供了早期的形態證據**，另外在 **SMP**（葉之外）看到 MBON 軸突與 DAN 樹突的接觸——**所以回饋迴路不在區室裡，而在區室外**。本篇沒有用「區室」這個詞做定量分析，格與格之間也沒有比較 |
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲的 11 格**：以 `MB247-RFP` 當解剖標記，逐格畫 ROI 量 MBIN 與 MBON 的突觸前鈣（單側氣味刺激） | 11 格的解剖縮寫為 CA（萼部）、IP（中柄）、LP（下柄）、LA（側附區）、UVL／IVL／LVL（上／中／下垂直葉）、SHA（幹部）、IT／LT（中／下趾）、UT（上趾）；**IT 與 LT 在活體記錄中分不開，資料呈現時合併成一欄**，所以圖 2D–G 是 10 欄涵蓋 11 格。MBIN 在各格的同側／對側反應全部不顯著（已對稱化），MBON 則依型而異。圖 3B 另給出本庫目前唯一的「哪一型 MBON 落在哪一格」對照，但只有五型（a2↔CA、c1↔LP、h1/h2↔SHA、i1↔UT；m1 跨 IVL／LVL／LA 三格）。**與 [[s-franke-2026-octopamine-tunes-dan]] 的 a–k 字母命名沒有任何一篇逐格對照過** |
 | [[s-yamagata-2026-nachr-dan-odor-choice]] | **γ5、β′1、α1 三格**，以 PAM 末梢的活性區鈣訊號為讀數 | 本篇給出一組區室層次的刺激分工：**氣味**在 β′1 與 α1 有反應、γ5 弱或無；**糖**在 α1 與 γ5 有反應、β′1 無顯著興奮性反應。**也就是 α1 兩種都收、β′1 偏氣味、γ5 偏糖**（對照果蠅，N ＝ 5–7） |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 以 hemibrain 與 FlyWire 畫出 PPL101 軸突與 MBON11 樹突在 γ1 與 pedc 的突觸分布（圖 3c）；所有成像以整個 γ1-pedc 為單一 ROI | **圖 3c 是「區室是一個整體的功能單位」最直接的形態證據**：PPL101–MBON11 的突觸（紅點）密集而均勻地分布在整個區室裡，不集中在某一點。該篇把 γ1pedc 這一格的功能從學習記憶擴到內在狀態的增益控制，**而這一格在本庫現在同時掛著三種讀數：記憶、睡眠（陰性）、攻擊（陽性）** |
 
 > 數值見 [[numbers]]。
 

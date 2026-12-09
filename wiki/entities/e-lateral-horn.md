@@ -1,7 +1,7 @@
 ---
 title: 側角（lateral horn, LH）
 created: 2026-12-03
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -53,6 +53,7 @@ confidence: medium
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 只當平行類比 | 每一顆進到萼部的視覺投射神經元都另有分枝投到別的腦區（PLP、SLP 等），該來源頁指出這與嗅覺投射神經元另有一支到側角的安排是平行的 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 只在圖說裡當位置標籤 | 圖 1 圖說：投射神經元把嗅覺資訊從嗅葉送到蕈狀體的萼與側角 |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | **被當成候選、然後被自己的實驗排除，最後又被討論節重新點名** | 以 `LH989-GAL4`／`SS04956`（BDSC_86697）驅動 `UAS-shi^ts^` 阻斷 PD2a1/b1 側角輸出神經元：擋不住糖造成的記憶貶值（補充圖 S2N，n ≥ 11）。**這一格只有實驗基因型的兩根柱，沒有同圖的基因對照**，是該篇九格篩選中對照最少的兩格之一。儘管如此，討論節仍把側角列為「貶值可能發生在蕈狀體之外」的首選位置——**所以剩下的候選只能是側角裡的其他細胞** |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 只在連結體層次出現：MBON11 → 側角（hemibrain 199、FlyWire 63 個突觸） | 側角是 MBON11 的一個較小的下游標的（相較於往上原腦的 3,751）。該篇沒有操作或量側角 |
 
 數值見 [[numbers]]。
 

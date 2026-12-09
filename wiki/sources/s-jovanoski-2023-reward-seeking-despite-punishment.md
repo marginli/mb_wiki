@@ -394,7 +394,7 @@ R48B04-GAL4 標到約 55 顆 PAM DAN（另有約 12 顆 TH 陰性的神經元）
 - 概念：[[c-performance-index]]、[[c-appetitive-memory]]、[[c-us-substitution]]、[[c-valence-coding]]、[[c-mb-compartment]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-r58e02]]、[[e-r48b04-gal4]]、[[e-th-gal4]]、[[e-mb504b]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-hemibrain]]、[[e-neuprint]]、[[e-t-maze]]、[[e-split-gal4]]、[[e-mushroom-body]]、[[e-kenyon-cell]]
 - 矛盾與空缺：[[syn-contradictions]] 1.20（抑制 MB504B 的四型 PPL1，天生電擊迴避會不會變弱——與 Vogt 2014 牴觸）、1.5（R58E02 標到誰）、3.34（獎賞 DAN 到 PPL1 的那一步沒有人量過）
-- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：`e-0273-gal4`（Fer2 插入品系）、`e-fer2`、`e-gtacr1`、[[e-pam-cluster]]、`c-deprivation-state`（飢餓與脫水狀態的操作型定義）、`c-compulsive-like-behaviour`、`e-vpm4`（章魚胺神經元）、`e-single-cell-rnaseq`、`e-mb056b`、`e-mb316b`、`e-vt006202-gal4`、`e-r15a04-gal80`
+- 待開頁面（本庫尚未建立的頁面名稱；`e-` 開頭為實體頁，`c-` 開頭為概念頁）：`e-0273-gal4`（Fer2 插入品系）、`e-fer2`、[[e-gtacr1]]、[[e-pam-cluster]]、`c-deprivation-state`（飢餓與脫水狀態的操作型定義）、`c-compulsive-like-behaviour`、`e-vpm4`（章魚胺神經元）、`e-single-cell-rnaseq`、`e-mb056b`、`e-mb316b`、`e-vt006202-gal4`、`e-r15a04-gal80`
 
 ## 出處
 

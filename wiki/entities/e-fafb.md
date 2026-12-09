@@ -1,7 +1,7 @@
 ---
 title: FAFB 全腦電顯影像體積（FAFB）
 created: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -35,6 +35,7 @@ FAFB 的體素大小、影像張數與全腦神經元數，庫內沒有任何來
 | [[s-ganguly-2024-visual-inputs-to-kc]] | FAFB 是本篇主資料集 FlyWire 所依據的原始影像；該篇直接採用 Codex 中已列出的 Eckstein 等人預測結果 | 傳遞物質預測的逐突觸準確率：**FAFB 88%、hemibrain 79%** |
 | [[s-frances-2026-sugar-sensor-ltm]] | 經 [[e-flywire]] 查詢，找出接到 dFB 神經元的上游；**本篇自己不做任何重建或校對**，只取現成的分段結果與預測的傳遞物質（細節在該篇未公開於本機 PDF 的 Supplementary Note） | FB.5/6 → dFB 共 **89 個突觸**，位於不對稱體後部；未報告 FlyWire 版本，也未報告分母 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 經 [[e-flywire]] 的 codex 介面查詢，與 hemibrain、雄性 CNS 並用；**本篇自己不做任何重建或校對** | 討論節寫「依成蟲雌性腦（FAFB）連結體，VPM3 接受 FB6 層的大量輸入」，互惠夥伴特別多的是 **FB6A 與 FB6D**；而結果節依 hemibrain 寫的是 **FB6A 與 FB6C**。**論文沒有說明兩個資料集為什麼給出不同的夥伴清單**（⚠️ 見該頁不一致表第 9 條）。未報告版本 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 經由 FlyWire v783（FAFB 的重建版本）取 MBON11 的上下游突觸數 | **本頁的「成年雌果蠅全腦」這一點在這篇特別要緊**：該篇所有行為實驗都做雄蠅（撲擊是雄蠅之間的行為），而圖 3b 與補充圖 3b 的接線圖來自雌性腦，**論文沒有在任何地方標註這個差異**。只有 MBON11 → CRE021 → TkFruM 那一段用了 male-cns v0.9 |
 
 各篇引用的數字見 [[numbers]]。
 

@@ -1,7 +1,7 @@
 ---
 title: 傳遞物質預測（neurotransmitter prediction）
 created: 2026-11-21
-updated: 2026-12-06
+updated: 2026-12-10
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -31,6 +31,7 @@ confidence: medium
 | [[s-aso-2023-upwind-neurons]] | 以預測值標示 MBON-α1 與 MBON-α3 下游中間神經元的傳遞物質（圖 3D） | MBON-α1 為麩胺酸、MBON-α3 為乙醯膽鹼，與該篇電生理量到的抑制／興奮符號相符。**這是庫內唯一一次預測值與同篇的生理量測對得上** |
 | [[s-li-2020-mb-connectome]] | **預測不是在 hemibrain 上跑的。** 作法是先把每一型典型與非典型 MBON 在 **FAFB**（另一份成蟲全腦電顯體積）裡跨資料集認出對應的神經元，再依特徵性的 T-bar 形態取**至少 100 個**突觸位置，丟給 Eckstein et al. 2020 的模型。作者說明理由：抗體染色或 RNA profiling 需要的專一 GAL4 驅動品系還不存在 | 34 型 MBON 的傳遞物質標註，後續全部的「推拉」「興奮還是抑制」推論都建立在這上面。**14 型非典型 MBON 裡只有 MBON10 是實測（圖 8 的實線外框），其餘 13 型全是預測（虛線）。** 引用時另有兩點：Eckstein et al. 2020 在本篇引用時**還是 bioRxiv 預印本**；圖上的標法各圖不同（圖 7、8 用虛線／實線，圖 17、19、26 用底線或空心圓） |
 | [[s-minnick-2026-untrained-connectome]] | 把連結體附帶的自動預測欄當成整個脈衝網路每顆神經元的正負號來源（全腦加腹神經索 172,433 顆） | 嗅葉局部神經元分成麩胺酸性 161、GABA 性 146、膽鹼性 105、血清素性 14、章魚胺性 3。**也製造了該篇最大的一個已知缺陷**：兩顆 [[e-apl-neuron]] 被預測成膽鹼性（興奮性），而真果蠅的 APL 是 GABA 性、正是壓低 Kenyon 細胞編碼密度的抑制回饋。同一份連結體的「已驗證」欄把 APL 列為 GABA，兩欄互相衝突，該篇所有主結果採用預測欄 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 用兩個不同門檻：**FlyWire 0.8、hemibrain 0.6**（作者寫明 hemibrain 用較低門檻是因為該資料集上這組突觸的預測型別更雜）；另用 male-cns v0.9 預測中間神經元 CRE021 的身分 | FlyWire 裡約 **80%** 的 PPL101–MBON11 突觸被判為多巴胺性，hemibrain 裡是 **40%**，其餘被判為血清素或章魚胺。⚠️ **本庫稽核出的一條：補充圖 3b 的圖說寫「CRE021 is *predicted* as GABAergic」，而正文沒有指名這顆細胞、也沒有標示那是預測**，只泛稱「a GABAergic interneuron」並據此直接斷言「MBON11 去抑制 TkFruM」——而「MBON11 去抑制 TkFruM」這整條機制說明就建立在這個預測上，沒有藥理或電生理驗證 |
 
 數值見 [[numbers]]。
 

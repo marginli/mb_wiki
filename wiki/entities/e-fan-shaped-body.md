@@ -1,7 +1,7 @@
 ---
 title: 扇形體（fan-shaped body, FB）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -34,6 +34,7 @@ confidence: medium
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 連結體顯示 VPM3 最強的輸入來自扇形體神經元；以 GRASP（`23E10-LexA` × `24E06-GAL4`）確認接觸位在 **FB 第 6 層**；再以 `23E10-LexA>CsChrimson` 刺激 dFB、量 VPM3 的 GCaMP6s | **dFB 抑制促醒的章魚胺神經元**：紅光刺激使 VPM3 的 ΔF/Fo 最低點約 −15.8%（對照 +3.8%，Mann–Whitney U，p ＝ 0.014，n ＝ 8 個腦）。⚠️ 互惠夥伴的名單在該篇結果節寫 FB6A ＋ FB6C（hemibrain）、討論節寫 FB6A ＋ FB6D（FAFB），論文沒有說明差異。該篇討論節另引文獻 18、83–85 說 **FB6 層的切線神經元與橢球體的 ER5 構成一個互連的網路控制睡眠—清醒狀態**（純引用，無本篇量測；橢球體那一側見 [[e-ellipsoid-body]]） |
 | [[s-dylla-2017-trace-conditioning-dan-plasticity]] | **陰性對照**：在痕跡制約的鈣成像裡把扇形體 FB1、FB2 的多巴胺神經元與橢球體一起當成對照區 | 三格的配對—不配對差值都在 ±0.05 內且不顯著，而蕈狀體九區中有八區顯著（圖 6A）。**這組對照在同一隻果蠅身上，排除的是「全腦 DAN 一起變」這個解釋** |
 | [[s-aso-2023-upwind-neurons]] | **庫內唯一一筆「活化扇形體神經元並量行為」**：光遺傳篩選中以 `SS49899`（hDeltaB/D/E，扇形體**柱狀**神經元）共同活化；另以 hemibrain 查 UpWiN 的下游 | 活化引發迎風行為，**經多重比較校正後仍顯著**。連結體那一側，UpWiN 的主要下游含 **FB6D、FB6I、FB6T**——**FB6D 正是 [[s-reyes-2026-vpm3-sleep-arousal]] 討論節（依 FAFB）點名的 VPM3 互惠夥伴之一**，而該篇結果節（依 hemibrain）寫的是 FB6C。兩篇在 FB6 這一層上碰頭，但一邊量迎風、一邊量睡眠 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 只在連結體層次出現：MBON11 → 扇形體（hemibrain **208**、FlyWire **12** 個突觸） | **這是本庫目前兩份連結體差距最大的一條連線（比值 17.3）**，由本庫逐條並列圖 3b 與補充圖 3b 算出；論文從未並列這兩張圖。引用「MBON11 投射到扇形體」時必須註明資料集 |
 
 另有三篇只是提到：[[s-ofstad-2011-visual-place-learning]] 在討論中央複合體時並列扇形體與橢球體；[[s-mao-2009-dopaminergic-neuron-types]] 的圖 3D 顯示 `TH-GAL4` 的突觸標記在扇形體與橢球體有密集點狀結構；[[s-aso-2014-mbon-valence]] 把扇形體列為 MBON 讀取下游的首要候選（純推測，無資料）。**三者都沒有操作扇形體。**
 

@@ -1,7 +1,7 @@
 ---
 title: CsChrimson（紅光活化通道）
 created: 2026-10-25
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -67,6 +67,7 @@ confidence: high
 | [[s-barnstedt-2016-kc-cholinergic]] | **不是 DAN，是 KC**：247-LexA::VP16 驅動 lexAop-CsChrimson，或 R13F02-GAL4 驅動 UAS-CsChrimson | 直接點亮 KC，在 M4/6 突觸前末梢量鈣，證明 KC 引起的反應走菸鹼型受體（250 µM mecamylamine 廢除）並依賴 KC 的 VAChT。630 nm、0.85 mW/mm²、40 Hz × 10 ms 共 200 ms；餵 1 mM 視黃醛 1–3 天。**以雙光子取像以降低成像光對通道蛋白的非專一活化** |
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **活化的不是 DAN 而是 KC**（`lexAop-CsChrimson::tdTomato`，引 Hoopfer et al. 2015） | 用來**驗證 ATP／P2X₂ 的結果**，因為該篇發現 P2X₂ 在 PPL1 有漏表現（見 [[e-p2x2]]）。光參數：617 nm、果蠅頭部處 1 mW/mm²、40 Hz、每脈衝 10 ms、總長 200 ms，Arduino Uno 控制；視黃醛暗中飼養 0.2 mM、羽化後 0.5 mM 餵 2–5 日；**參數逐條引 [[s-barnstedt-2016-kc-cholinergic]]**。以雙光子成像減少非專一光活化。⚠️ **全部結果都在圖 2—圖補充 3B–E，本庫未取得**，只能轉述正文（KC 有強反應、無 Chrimson 的對照無反應、PPL1 有強反應、500 µM mecamylamine 抑制 >85%） |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | `R58E02-GAL4`（PAM）；634 nm、500 Hz、20 mW/cm²；實驗前 3 天餵 125 mM 全反式視黃醛、養在暗處 | 以光活化 PAM **代替糖**做人工訓練，形成 6 小時記憶；訓練後 3 小時再活化 30 分鐘會削弱它（約 0.22 → 0.025），而**同時以 `shi^ts^` 阻斷囊泡釋放就擋住了這個削弱**（約 0.26，圖 2H，n ≥ 6）。**注意這一格用的是人工記憶不是糖記憶**——共表現 CsChrimson 與 `shi^ts^` 的果蠅「無法從糖學習」（正文寫 data not shown），作者自陳了這個限制 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | MBON11（[[e-mb085c]]、[[e-mb112c]]、[[e-mb262b]]）、PPL101（[[e-mb502b]]、[[e-mb320c]]、[[e-mb438b]]）、`TkFruM`、`Trh-GAL4`、`Tdc2-GAL4`、`MB022B`／`MB021B`（OA-VPM3/4）、`P1a` | **680 nm**（作者寫明紅移到這個波長是為了「果蠅幾乎看不見」）；標準協定 5 分鐘適應後「照 1 分鐘、休息 2 分鐘」重複 8 次，50 Hz 的 10 ms 脈衝、一般 **0.5 mW/cm²**；分級組用 0.5／1／2 mW/cm²；餵 **0.4 mM 全反式視黃醛**、藍光下飼養。另與 `GtACR1`（520 nm）**雙通道併用**（見 [[e-gtacr1]]）；雙光子版本用 1045 nm、約 100 mW、1 秒 |
 
 ## 已知的問題
 

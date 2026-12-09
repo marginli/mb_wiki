@@ -1,7 +1,7 @@
 ---
 title: MB112C 驅動品系（MBON-γ1pedc>α/β，即 MVP2）
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -41,6 +41,7 @@ confidence: medium
 | [[s-ullah-2025-contradictory-memory]] | 「`MB112C` → MBON-γ1pedc>αβ」 | shibire^ts^ 阻斷（只在測驗時） | **BDSC #68263** |
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 方法節的驅動品系清單列出它，沒有寫它標到哪一型 | **哪一格實驗用了它，正文與各圖說都沒有指出**；本庫取得的 PDF 不含補充圖，無從查核：？待查 | 未印 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | 「MBON 11」（＝ MBON-γ1pedc>α/β），GABA 性，在 α/β 與 γ 的 KC 軸突上分支 | 沉默與光活化（行為） | 方法節印成「BDSC#6MBON 11」（⚠️ 明顯的排版錯誤，正確編號本庫無法從該篇確定：`？待查`） |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 「MBON11」（＝ MBON-γ1pedc>α/β），GABA 性 | `CsChrimson`／`GtACR1`／`dTrpA1`／`Kir2.1`；Dop1R2 RNAi 的複驗品系（補充圖 9c） | 未印編號，但**補充表 S1 印出含插入位點的完整基因型：`R93D10-AD @VK00027, R13F04-DBD @attP2`**（本庫第一份這樣的紀錄） |
 
 > **九篇之中有八篇指明了它標到哪一型，而這八篇的說法一致**（都是 MBON-γ1pedc>α/β，寫法差在 `>α/β` 與 `>αβ`）；第九篇（Pribbenow 2022）只把它列在品系清單裡，沒有寫對應的細胞型。**這一點與 [[e-mb011b]] 不同**——那一條品系在庫內有五種互不相同的細胞範圍描述，所以那一頁必須擋住誤讀；MB112C 不需要那種警告。
 
@@ -59,6 +60,7 @@ confidence: medium
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 驅動 `UAS-Shi^ts1^` 在 31 °C 阻斷，同時活化章魚胺神經元 VPM3（n ＝ 50） | **阻斷它沒有救回 VPM3 造成的夜間失眠（圖 6F `ns`）**，而該篇的電顯資料把 MBON11 列為 VPM3 的下游——庫內第一筆用這條品系做出的「解剖上接得到、功能上用不到」（2026-12-04 清點本表各列；讀數是睡眠而不是記憶，與 [[s-perisse-2016-feedforward-inhibition-toggle]] 那一筆「解剖鄰接但功能無連線」不是同一種否證，後者量的是離體鈣訊號） |
 | [[s-barnstedt-2016-kc-cholinergic]] | 以 MB112C 驅動 GCaMP6f，在離體腦對 MVP2 的樹突噴 1 mM 乙醯膽鹼（圖 3F） | MVP2 對乙醯膽鹼有反應（三個腦，無定量、無統計）。**意義在於 KC 的膽鹼訊號同時推動興奮性與抑制性的輸出**；本圖不說明兩者的相對權重 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `MB112C>shibire^ts1^` 沉默（圖 9B）；`MB112C>ChR2-XXL` 藍光活化，分別在習慣化後（圖 9C）與天真果蠅（圖 9D） | **沉默廢掉對 OCT 的習慣化**（HAB 柱升到與天真柱齊平，67 對 71.5，n ＝ 16），而以電擊或酵母味的習慣化與去習慣化不受影響。習慣化後活化三種光強度都無法恢復躲避（n ＝ 20）；**天真果蠅活化降低 OCT 躲避**（三種強度皆然，n ＝ 20）。該篇據此把 MBON 11 放在「促進習慣化」那一側，並推測它經由抑制 APL 解除 APL 對 α′β′ 的抑制——**中間兩步沒有測量** |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 三驅動品系矩陣之一（與 [[e-mb085c]]、[[e-mb262b]] 並用）：`CsChrimson` 活化、`GtACR1` 抑制；另有 `dTrpA1`／`Kir2.1` 的熱遺傳版本。**讀數是攻擊（撲擊頻率），不是記憶** | 活化 → 食物圓室裡撲擊比值上升；抑制 → 下降。十二組兩兩比較的 *P* 介於 1.60 × 10⁻⁴ 與 4.06 × 10⁻¹⁹。**這是本庫第一筆用這條品系操作攻擊的紀錄**；該篇另以它驅動 Dop1R2 的 RNAi 複驗受體效果（補充圖 9c） |
 
 ## 引用時的陷阱
 
@@ -76,4 +78,4 @@ confidence: medium
 - 概念：[[c-feedforward-inhibition]]、[[c-acquisition-vs-retrieval]]、[[c-performance-index]]
 - 主題：[[t-mbon-to-action]]、[[t-memory-updating]]、[[t-dopamine-to-plasticity]]
 - 來源：見上方兩張表
-- 待開頁面：`e-mb085c`、`e-mb262b`、`e-r83a12-gal4`、`e-r12g04-lexa`
+- 待開頁面：[[e-mb085c]]、[[e-mb262b]]、`e-r83a12-gal4`、`e-r12g04-lexa`

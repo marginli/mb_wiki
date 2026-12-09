@@ -1,7 +1,7 @@
 ---
 title: neuPrint 連結體查詢介面（neuPrint）
 created: 2026-11-24
-updated: 2026-12-01
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -37,6 +37,7 @@ confidence: medium
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | 以 NeuPrint 分析 PAM-α1–DPM 的連結並產圖（圖 8A 的 3D 視圖與桑基圖）；**未寫版本號、未寫查詢條件** | 得到 14 顆 PAM-α1 對 2 顆 DPM 的連結圖。桑基圖上**沒有標任何數字**，所以正文列出的突觸數無法從圖上驗算——這是「用 NeuPrint 產圖但不報查詢參數」的一個實例 |
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | hemibrain **v1.2.1**（庫內少數寫出版本號的一篇），以 Python 的 NAVis 1.3.0 查詢；分群用 natverse，網路圖用 Cytoscape 3.9.1，熱圖用 ComplexHeatmap 1.10.2 | 撈出 β′2、γ4、γ5 共 86 顆 DAN 的全部樹突上游（1,996 顆），並以 0.4% 樹突輸入為門檻畫出網路圖。**門檻是掃過 0.1–5%、每 0.1% 一格之後以輪廓法選的**，而集群數目會隨門檻改變 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 正文寫「我們用成蟲電顯資料集（hemibrain、**NeuPrint**、雄性 CNS）定義 VPM3 的連結性」；**版本號未寫、查詢門檻未寫**（該篇唯一寫出門檻的是圖 9F 的 FlyWire 篩選，10 個以上突觸） | 前幾名輸出含兩型 MBON、數類 KC 與數群多巴胺神經元，最強輸入來自扇形體背側與腹側神經元。**突觸數全在本庫未取得的表 S1**，所以本庫一個突觸數都沒有登記；另見 [[e-hemibrain]]、[[e-flywire]]、[[e-fafb]] |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 查 hemibrain v1.2.1 的連結與傳遞物質預測；以 [[e-navis]] 重建骨架、`navis-flybrains` 做模板轉換 | 圖 3b 的突觸數。傳遞物質預測門檻在 hemibrain 設 **0.6**（作者寫明比 FlyWire 的 0.8 低，是因為該資料集上這組突觸的預測型別更雜） |
 
 各篇引用的數字見 [[numbers]]。
 

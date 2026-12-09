@@ -1,7 +1,7 @@
 ---
 title: Tdc2 驅動品系（Tdc2-GAL4 / Tdc2-LexA）
 created: 2026-12-03
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -31,6 +31,7 @@ confidence: medium
 | [[s-franke-2026-octopamine-tunes-dan]]（幼蟲） | `Tdc2-GAL4` 驅動 chop2^XXL^ 或 chop2^XXM^（通道視紫質變體）做光取代學習；另與 `R58e02-LexA`＋`lexAOp-reaper` 併用，一邊活化一邊切除 pPAM | 在 10⁻¹ 與 10⁻⁴ mW/mm² 兩種光強下，平均而言都**測不到**記憶（約 0.01、約 −0.06）；**但同一批資料按「光配在第一個還是第二個氣味」拆開之後，CS1 約 ＋0.09、CS2 約 −0.23（組間 P < 0.0001）**。這個順序效應在 `R58e02`（獎賞型多巴胺神經元）上沒有翻號（P ＝ 0.0806）。另以 shibire^ts^、Kir2.1（[[e-kir2-1]]）、破傷風毒素（[[e-tnt]]）干擾同一群細胞，都不影響幼蟲的氣味—鹽嫌惡記憶（SI 圖 S3，本庫未取得） |
 | [[s-reyes-2026-vpm3-sleep-arousal]]（成蟲） | **不直接用 `Tdc2-GAL4` 做實驗**，但用的 split-GAL4 `MB022B` 的一半就是 `TDC2-ZpGdbd`（另一半是 `24E06-p65ADZp`），所以該條品系的 VPM3＋VPM4 專一性有一半來自 Tdc2 的調控區 | 正文引 Crocker & Sehgal 2008 與 Seidner 等 2015 說**廣活化 `Tdc2-GAL4` 會壓制睡眠**，並以此對比自己的結果：廣活化促醒但壓制補眠，而單對 VPM3 的活化在促醒之外還看得到補眠。**該篇據此主張廣群操作會蓋掉次群的專一功能**——這是本頁另外三列（都用廣群操作）要一併記住的限制 |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | `Tdc2-GAL4`（BDSC_9313；關鍵資源表誤印為 `Tcd2`）驅動 `UAS-shi^ts^` | 在糖再暴露的 30 分鐘內阻斷章魚胺神經元，擋不住記憶貶值（補充圖 S2M，n ≥ 12）。**純陰性篩選**：該篇沒有驗證阻斷生效，也沒有用它做任何正向操作 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | `Tdc2-GAL4` 全面光活化（`CsChrimson`）量撲擊；另以鈣成像量 Tdc2 神經元對營養專一飢餓的反應 | 活化 → 撲擊**下降**（補充圖 3h），且壓低 MBON11（補充圖 3i）。但 **Tdc2 的鈣反應在兩種飼養條件下沒有差異**（補充圖 3k），**也就是章魚胺這一側不帶營養專一的飢餓訊號**——該篇正是以這一條陰性結果把機制歸給多巴胺而不是章魚胺 |
 
 數值見 [[numbers]]。
 

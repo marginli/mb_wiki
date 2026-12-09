@@ -1,7 +1,7 @@
 ---
 title: FlyWire 全腦連結體與平台（FlyWire）
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -38,6 +38,7 @@ FlyWire 的體素大小、神經元總數與校對人時，庫內沒有任何來
 | [[s-minnick-2026-untrained-connectome]] | **只用平台**：資料是 BANC（雌果蠅的腦與腹神經索重建），經 FlyWire 平台發布、由 BANC-FlyWire Consortium 校對與標註 | 整份腦與腹神經索的脈衝網路模擬；**與 FlyWire 連結體不是同一隻果蠅** |
 | [[s-frances-2026-sugar-sensor-ltm]] | **當查詢工具**：在 FAFB／FlyWire 中找出接到 dFB 神經元的上游，鎖定一對預測為膽鹼性的 FB.5／FB.6 神經元（細節在該篇的 Supplementary Note 與 Supplementary Tables 7、8，**本庫 2026-12-01 已取得**） | FB.5/6 → dFB 共 **89 個突觸**，位於不對稱體後部；圖上另畫了 7 顆 dFB 的取樣。**未報告版本。** 補充資料補上的型別與分母：dFB ＝ **vDeltaA** 型別、作者認定 21 顆；FB.5/6 ＝ **CB.FB2G0** 型別，對那 21 顆的突觸共 **147 個（佔牠們全部輸入的 7%）**，其中 13 顆直接接受輸入；FB.5/6 自己的總輸出仍未報告 |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **當查詢與作圖工具**：以 codex.flywire.ai 產生 OA-VPM3 的骨架重建圖（圖 5C），並以「10 個以上突觸」為門檻篩出關鍵輸入／輸出（圖 9F） | **該篇唯一寫出來的連結體門檻就是這個 10 個突觸**；其餘關於「前幾名」的敘述都沒有給門檻。**未報告版本。** 本庫補一條：圖 5C 的骨架來自 FlyWire（雌性全腦），而同一張圖其餘各格的功能影像是雄蠅腦，該篇沒有標註這個差異 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **v783**。畫 MBON11 的上下游接線圖（補充圖 3b 左半，與 hemibrain 的圖 3b 對應）；傳遞物質預測門檻設 **0.8**（hemibrain 那邊設 0.6） | 同樣以 PPL101 為最大單一輸入（**894 個突觸**）。**約 80% 的 PPL101–MBON11 突觸被判為多巴胺性**（hemibrain 在 0.6 門檻下是 40%）。⚠️ 與 hemibrain 的差距可達 17 倍（見 [[e-hemibrain]] 與該來源頁 3.11）；**FlyWire 那一張圖沒有畫 DAN^feedback^ 節點**，所以兩張圖的節點數是 13 對 12 |
 
 各篇引用的數字見 [[numbers]]。
 

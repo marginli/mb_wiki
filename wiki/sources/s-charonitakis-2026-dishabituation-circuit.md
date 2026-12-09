@@ -550,7 +550,7 @@ flowchart TD
 - 概念：[[c-nonassociative-learning]]（本篇把習慣化由對照改成研究對象）、[[c-sparse-coding]]、[[c-feedforward-inhibition]]、[[c-performance-index]]、[[c-valence-coding]]、[[c-acquisition-vs-retrieval]]、[[c-mb-compartment]]
 - 實體：[[e-apl-neuron]]、[[e-lateral-horn]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-pam-cluster]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-gamma2alpha1]]、[[e-ppl1-alpha3]]、[[e-mb058b]]、[[e-mb504b]]、[[e-mb112c]]、[[e-mb027b]]、[[e-mb110c]]、[[e-mbon-gamma1pedc]]、[[e-mbon-alpha2sc]]、[[e-mbon-v2-cluster]]、[[e-shibire-ts]]、[[e-chr2-xxl]]、[[e-gal80ts]]、[[e-t-maze]]、[[e-ellipsoid-body]]、[[e-tbh]]、[[e-split-gal4]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-vt30604-gal4]]、[[e-canton-s]]、[[e-orco]]（嗅覺受體共受體，**2026-12-08 開頁**，本篇的 `Orco²` 無嗅覺對照是四篇中唯一把它當研究對象的）
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
-- 待開頁面：`c-dishabituation`（去習慣化：本庫目前只有本篇實際研究它）、`c-habituation-latency`（習慣化潛伏期，本篇引前作而未測）、`e-rdl-gal4`、`e-dnc-gal4`、`e-17d-gal4`、`e-vt044966-gal4`、`e-mb050b`、`e-mb296b`、`e-mb320c`、`e-mb630b`、`e-apl-gal4`、`e-mbon-gamma3`（MBON 8／9）、`e-crepine`（冠狀區）、`e-lhcent`（側角中央神經元）、`e-gad-gal4`、`e-dryad`
+- 待開頁面：`c-dishabituation`（去習慣化：本庫目前只有本篇實際研究它）、`c-habituation-latency`（習慣化潛伏期，本篇引前作而未測）、`e-rdl-gal4`、`e-dnc-gal4`、`e-17d-gal4`、`e-vt044966-gal4`、`e-mb050b`、`e-mb296b`、[[e-mb320c]]、`e-mb630b`、`e-apl-gal4`、`e-mbon-gamma3`（MBON 8／9）、`e-crepine`（冠狀區）、`e-lhcent`（側角中央神經元）、`e-gad-gal4`、`e-dryad`
 
 ## 出處
 

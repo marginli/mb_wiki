@@ -1,7 +1,7 @@
 ---
 title: KC 上的多巴胺受體（dopamine receptors DopR1／DopR2）
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -56,6 +56,7 @@ confidence: medium
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。把 Handler 2019 的 DopR1／DopR2 改寫成兩條時間常數不同的多巴胺成分 D_▽（壓低）與 D_△（抬高），兩者相減即多巴胺因子 δ | 在壓低型 DAN 末梢，D_▽ 峰值高、約 0.5 秒走完，D_△ 低而慢、約 1 秒；兩條交叉的時間點就是順向／逆向制約的分界。作者註明兩者「假定」對應 DopR1 與 DopR2，也可能涉及一氧化氮等共同傳遞物（引 Aso 2019）。**這個對應是模型假設，本篇沒有操作任何受體** |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 `kayak-GAL4` 標到的記憶痕跡細胞裡分別敲低四種受體（配 GAL80^ts^，升溫只在訓練期間），並以 D2 拮抗劑舒必利（5 µM，訓練後餵到測驗）驗證 | **庫內第一筆把 Dop2R 放在因果鏈上的來源。** 老果蠅：只有敲低 Dop2R 讓 24 小時 PI 回升（約 4 → 14，`*`）並讓類化消失；Dop1R1、Dop1R2、DopEcR 都無效。年輕果蠅：敲低 Dop1R1、Dop1R2、Dop2R 三者**都**損害 LTM（Dop2R 約 38 → 14），DopEcR 無效。**所以「D2 專一」只在「救援老年類化」這個方向上成立，不能寫成「只有 D2 參與記憶」**；而 Dop2R 敲低把兩個年齡都壓到同一個值（約 14），不是把老年拉回年輕 |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **不操作受體**，只把 Dop1R1–Gs 當成把 γ KC 的 cAMP 拉高的手段：浴灌 5 mM 多巴胺，以 G-Flamp1 讀 cAMP，再吹乙醯膽鹼讓 mAChR-B（Gi/o）把 cAMP 壓回去 | 多巴胺造成的 cAMP 上升在有無氣味時相同（封包重算 0.713 ± 0.103 對 0.708 ± 0.122，n ＝ 5／組，圖上標 n.s.），所以氣味不影響 cAMP 的產生端，只影響 mAChR-B 的作用。**受體歸屬（Dop1R1 偶聯 Gs）只引本篇參考文獻 58，本篇自己沒有驗證** |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 在 MBON11 裡以 RNAi 分別敲低 **Dop1R1、Dop1R2、Dop2R、DopEcR** 四種，量撲擊頻率；再以鈣（`jGCaMP7f`）與 cAMP（`G-Flamp1`）成像量兩種受體的第二信使 | **四種裡只有前兩種有強效果，而方向相反**：敲低 Dop1R1 大幅提高撲擊（*P* ＝ 3.58 × 10⁻¹¹），敲低 Dop1R2 大幅降低（4.29 × 10⁻¹⁷）；Dop2R 與 DopEcR 不顯著或較弱。灌流實驗顯示 **Dop1R1 偵測多巴胺上升、Dop1R2 偵測多巴胺下降**（交叉對照皆 `ns`）。第二信使那一層只有一半顯著：Dop1R2–鈣 *P* ＝ 1.10 × 10⁻³、Dop1R1–cAMP 6.00 × 10⁻⁴，而兩個交叉格是 0.83 與 0.10（`ns`） |
 
 數值見 [[numbers]]。
 

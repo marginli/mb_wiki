@@ -1,7 +1,7 @@
 ---
 title: NAVis（神經解剖分析的 Python 套件）
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -25,6 +25,7 @@ NAVis（**N**euron **A**nalysis and **Vis**ualization）是 natverse 這一套�
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | **1.3.0** | 以 Python 查 hemibrain v1.2.1，撈出 β′2／γ4／γ5 共 86 顆 DAN 的上游；分群另用 natverse（R），網路圖用 Cytoscape 3.9.1 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | **1.3.1**（另有 `fafbseg-py` 1.13.0、`flybrains` 0.2.6、`neuprint-python` 0.4.25） | 把 FlyWire 的視覺 KC 與投射神經元轉到 JRC2018F，再 NBLAST 對 hemibrain 全庫做一對一指派（可信度只有 66%，見該頁） |
 | [[s-chan-2026-biased-connectivity-categorization]] | **⚠️ 同篇兩個值**：關鍵資源表寫 **v1.10.0**，參考文獻 60 寫 **Version 1.11.0**（Zenodo doi:10.5281/zenodo.18801093） | 以 neuprint 介面查 hemibrain v1.2.1 與 male-cns v0.9：50 型單小球 PN → 全部 KC 的連結矩陣（門檻權重 > 4）與鈕扣的三維座標 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 版本號未印出：`？待查` | 重建 MBON11 與 PPL101 的骨架與體積圖（圖 3a、3c、圖 5a 內嵌圖）；搭配 `navis-flybrains` 在 hemibrain、FlyWire 與 male-cns 三份連結體之間做模板轉換 |
 
 **庫內沒有任何一篇說明版本差異會不會改變結果**：`？待查`。從 1.3.x 到 1.10／1.11 跨了好幾個主版本，而 Ganguly 2024 的跨資料集配對正是最可能受影響的那一類分析。
 

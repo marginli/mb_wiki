@@ -1,7 +1,7 @@
 ---
 title: 多巴胺神經元（dopaminergic neuron, DAN）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -54,6 +54,7 @@ confidence: medium
 | [[s-toshima-2026-individual-dan-multifunction]] | **沒有量任何 DAN 的活動。** 以 [[e-chr2-xxl]]（藍光）或 [[e-cschrimson]]（紅光）逐顆活化，另以 TH-RNAi（*ple* dsRNA）與 [[e-3iy]] 壓低多巴胺合成 | **幼蟲**：DL1 群的 DAN-d1、f1、g1（每半腦各一顆）與 pPAM（`R58E02`，3 顆）。**本篇把「聯結記憶」與「即時爬行」兩類功能放在同一組細胞上逐顆測**（庫內另有 [[s-jovanoski-2023-reward-seeking-despite-punishment]] 在成蟲身上同時測聯結記憶與先天迴避，作業與層次都不同，不可並比），結論是每一顆的功能組合不同而互有重疊（圖 10A 的 5×5 總表）。**本頁要記的限制**：對**逐顆**的 DL1 三顆，兩類功能來自互斥的光強度（學習 120 µW/cm²、爬行 1000 µW/cm²），而該篇報告 DAN-d1 在十倍強光下做不出記憶、逐顆 DAN 在弱光下做不出爬行效果——**所以「單一顆細胞同時兼任兩職」沒有在任何單一條件下被驗證過**（見 [[syn-contradictions]] 空缺 3.57）。**整群的 `TH-Gal4` 與 `R58E02` 不受此限**：該篇用 120 µW/cm² 重做了整群的爬行實驗，並以一整節（圖 6）處理「活化這群細胞會停止前進，幼蟲怎麼還能趨近或迴避氣味」這個張力。機制層面全無：為什麼一顆細胞能做這麼多事，作者明言未解 |
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **不給多巴胺，而是看 DAN 收到什麼**：活化 KC（ATP／P2X₂）或直接把乙醯膽鹼噴到 DAN 末梢上，量末梢的 cAMP 與鈣 | `TH-lexA`（圖 1B 顯示支配八格）與 `TH-gal4` 讀數；`R82C10-lexA` 做活體末梢成像；`MB058B` 做單型（PPL1-α′2α2）的受體敲低。量到的四格是 α3、α′3、α2α′2、γ2α′1，**全部屬 PPL1 群（懲罰型）** |
 | [[s-charonitakis-2026-dishabituation-circuit]] | ChR2-XXL 光活化（460 nm、3 秒、三種強度），取代去習慣化刺激；或 shibire^ts1^ 沉默 | 全 DAN `ple-Gal4`；PAM 全群 `0273-Gal4`（130 顆）；PPL1 四型 `MB504B`；PPL1 分型 `MB296B`（γ2α′1）、`MB320C`（γ1pedc）、`MB058B`（α2α′2）、`MB630B`（α3） |
+| [[s-wang-2026-hunger-aggression-mbon11]] | 光遺傳活化（`CsChrimson`）、抑制（`GtACR1`）、消除（Caspase-3 或 Reaper＋Grim）、在細胞內以 RNAi 壓低 TH；**另以 `gDA3m`／`gDA3h` 直接量細胞外多巴胺** | PPL101（[[e-mb502b]]、[[e-mb320c]]、[[e-mb438b]]）。**本庫第一篇量到某一型 DAN 的自發多巴胺釋放、而且證明它帶內在狀態訊號的來源**：誘發釋放吃飽 > 飢餓（*P* ＝ 3.40 × 10⁻²），自發釋放吃飽 > 飢餓（8.51 × 10⁻⁵，以**試次**為單位）。⚠️ 抑制它提高攻擊、殺掉它或壓低 TH 降低攻擊，方向相反（見 [[e-ppl1-gamma1pedc]] 的「已知的問題」） |
 
 品系的專一性問題見 [[e-split-gal4]]。
 

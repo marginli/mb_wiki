@@ -1,7 +1,7 @@
 ---
 title: hemibrain 連結體資料集（hemibrain）
 created: 2026-11-13
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -51,6 +51,7 @@ confidence: medium
 | [[s-jovanoski-2023-reward-seeking-despite-punishment]] | 只當工具，但**版本號寫得最清楚的一篇**（v1.2.1）：撈出 β′2（PAM02、PAM05、PAM06）、γ4（PAM08）、γ4<γ1γ2（PAM07）、γ5（PAM01）、γ5β′2a（PAM15）共 86 顆 DAN 的全部樹突上游 | 1,996 顆上游神經元（已排除 KC、其他 PAM、PPL、APL、DPM 與三型提供軸突對軸突輸入的 MBON：MBON05、MBON11、MBON09），其中 1,718 顆連到 β′2 或 γ4。上游集群只連一格的占多數（40 群只連 β′2、8 群只連 γ4、33 群只連 γ5），同時連 β′2 與 γ4 的只有 24 群、其中只有 2 群是 SEZ 輸出神經元。**全部落在葉外，屬於本頁下一節所說要打折的那一類** |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 只當工具：查章魚胺神經元 OA-VPM3（**hemibrain 編號 329566174、5813061260**）的輸入與輸出，依突觸數排序；**版本號未寫、查詢門檻未寫** | 前幾名輸出含兩型 MBON、數類 KC 與數群多巴胺神經元，最強輸入來自扇形體神經元（FB6A、FB6C）。**全部的排名與突觸數都在未取得的表 S1 裡**，正文與圖 6B 的放射狀圖都沒有印數字，所以本庫無法登記任何突觸數。⚠️ 該篇討論節改用 FAFB，互惠夥伴寫成 FB6A 與 FB6D，與結果節的 FB6C 不同 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **v1.2.1（寫明）** | 50 型單小球嗅覺 PN → 全部 KC 的連結矩陣（門檻：權重 > 4），以及鈕扣的三維座標（用來算 Wasserstein 距離）；另以 male-cns v0.9 複驗。**庫內第一篇把 hemibrain 與雄性連結體並列的來源** |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **v1.2.1**。畫 MBON11 的上下游接線圖（圖 3b，**排除 Kenyon 細胞**），線寬取突觸數的對數；另與 FlyWire v783 畫同一張圖（補充圖 3b）；以 [[e-navis]] 重建骨架 | 排除 KC 後 **PPL101 是 MBON11 最大的單一輸入（1,964 個突觸）**；MBON11 往上原腦 3,751、往 MBON^feedback^ 1,521。**本庫從兩張圖逐條並列算出 hemibrain 與 FlyWire 的突觸數差距可達 17 倍**（MBON11 → 扇形體 208 對 12），而論文從未把兩張圖並列或討論差異（見該來源頁 3.11） |
 
 ## 已知的問題
 

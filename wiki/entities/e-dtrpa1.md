@@ -1,7 +1,7 @@
 ---
 title: 熱活化通道（dTrpA1）
 created: 2026-11-13
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -50,6 +50,7 @@ confidence: medium
 | [[s-ullah-2025-contradictory-memory]] | PPL1-γ1pedc（MB320C）；KCγ（R16A06）；MBON-β′1（MB057B） | 31 °C。**三組活化裡只有兩組有效，而最關鍵的那一組無效**：活化 PPL1-γ1pedc 3 小時對 24 小時牴觸記憶完全沒有影響（三個 P 值 0.885、0.999、0.999），而同一條品系接 shi^ts^ 的抑制組有效——作者自陳無法排除「過度刺激多巴胺神經元」的非專一效應。有效的兩組：活化 KCγ 使蛋白質合成依賴的記憶提早在 8 小時出現（圖 S5A），對 KCα′β′ 做同樣操作則無效（圖 S5B）；活化 MBON-β′1 在提取時加強對 CS+ 的偏好（圖 S4D） |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | 章魚胺神經元 VPM3（`SS46630`）與 VPM3＋VPM4（`24E06`、`MB022B` 等六條品系）；另以 `LexAop-dTRPA1` 搭 `24E06-LexA` 做上位實驗 | **讀數是睡眠（[[c-sleep-regulation]]），不是記憶。** 29 °C 活化一天使夜間睡眠由約 580 降到約 150 分鐘，白天不顯著。**該篇的圖 4B 提供了庫內最直接的一筆「升溫本身改變睡眠」的數字**：空白 split-GAL4 對照在活化日的夜間睡眠自己就掉了 132 與 154 分鐘，所以 VPM3 活化獨有的損失約 164 分鐘（本庫扣除），不是 307 分鐘。上位實驗改用 31 °C，因為同一批果蠅還要同時驅動 shibire^ts1^ |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | `R58E02`、`R48B04`、[[e-r15a04-gal4]]（三條 PAM 品系），對照為 `empty-GAL4`；方法節寫 32 °C、活化 30 分鐘，**圖面的溫度軸一律標 30 °C**（⚠️ 論文自身不一致） | 以活化時間點切出次群分工：訓練後 15 分鐘活化 `R48B04` 只傷 1 小時記憶、不傷 27 小時；活化 `R15A04` 兩者都傷；活化整群 `R58E02` 在 15 分鐘、3 小時、24 小時都有效。對照乾淨：四種基因型學習相當（補充圖 S2C）、`empty-GAL4` 在三種時程下升溫皆無效（補充圖 S2D）、野生型升溫無效（補充圖 S2E、S2F） |
+| [[s-wang-2026-hunger-aggression-mbon11]] | MBON11 三條品系（[[e-mb085c]]、[[e-mb112c]]、[[e-mb262b]]），29 °C 活化 | **用途是「換一種工具複驗光遺傳的結果」**：熱活化三條品系都重現了光活化造成的撲擊上升（補充圖 2b）。這是本庫少數把 dTrpA1 當成光遺傳的獨立複驗、而不是主操作的用法 |
 
 數值見 [[numbers]]。
 
@@ -70,4 +71,4 @@ confidence: medium
 - 概念：[[c-us-substitution]]、[[c-octopamine-reward-signal]]、[[c-appetitive-memory]]、[[c-valence-coding]]
 - 主題：[[t-mbon-dan-feedback]]、[[t-mbon-to-action]]、[[t-visual-learning-circuits]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-aso-2014-mbon-valence]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-yan-2026-pam-dpm-sleep-ltm]]
-- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]、`e-mb438b`、[[c-sleep-regulation]]（2026-12-04 已開頁）
+- 待開頁面：[[e-tdc2-gal4]]（2026-12-03 已開頁）、[[e-mb310c]]、[[e-mb438b]]、[[c-sleep-regulation]]（2026-12-04 已開頁）

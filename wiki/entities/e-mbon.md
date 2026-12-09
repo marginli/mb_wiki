@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體輸出神經元（mushroom body output neuron, MBON）
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -53,6 +53,7 @@ confidence: medium
 | [[s-barnstedt-2016-kc-cholinergic]] | 六組：MBON-β′2mp、MBON-β2β′2a、MBON-γ5β′2a、MBON-α′3ap＋α2sc、MBON-α′3ap＋α′3m、MBON-γ1pedc>αβ | 涵蓋麩胺酸性（走開）、膽鹼性、GABA 性三類 | 離體腦噴 1 mM 乙醯膽鹼到樹突，GCaMP6f 寬場成像，每組三個腦 | **六組全部有反應**，涵蓋五條主要葉。但沒有定量、沒有統計，而每組三個腦的幅度差距可達十倍以上 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | MBON 11（γ1pedc>α/β，`MB112C`）、16／17（α′3ap、α′3m，`MB027B`）、18（α2sc，`MB050B`）、8／9（γ3、γ3β′1，`MB110C`） | **該篇不以趨避分類，而以「促進習慣化」與「促進去習慣化」分成兩側**：11、16、17 在習慣化側，18、8、9 在去習慣化側 | **只有行為**（T 迷宮 PI）：shibire^ts1^ 沉默與 ChR2-XXL 光活化，沒有任何成像或電生理 | 沉默習慣化側的三組都廢掉習慣化；活化去習慣化側的兩組都（部分）恢復躲避。**同一群細胞被拆成功能相反的兩側，而兩側之間的交互作用只有連結體層級的假說**（圖 13） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **只有模型裡的兩顆抽象 MBON**：MBON⁺（媒介趨近）與 MBON⁻（媒介躲避），不對應任何實際型別 | MBON⁺ ＝ 靠近、MBON⁻ ＝ 走開（模型設定，引本篇參考文獻 14–17） | **完全沒有量 MBON**：700 顆 KC 前饋興奮這兩顆，可塑權重 w_i 設在 KC 鈕扣與 MBON 之間，DAN⁻ 另收 MBON⁺ 的興奮與 MBON⁻ 的抑制 | ⚠️ 圖 2A 圖說寫可塑突觸在 KC 與 **MBON⁻** 之間，正文與圖上的連線都是 **MBON⁺**（單篇自身不一致；本庫採正文與圖） |
+| [[s-wang-2026-hunger-aggression-mbon11]] | **MBON11（＝ MBON-γ1pedc>α/β）** | 該篇不處理價性，處理的是「增益」：它把攻擊強度寫成「食物價值 × 增益」，而增益就是 MBON11 的膜興奮性 | 三條 split-GAL4 雙向光遺傳與熱遺傳；γ1-pedc 樹突鈣與 cAMP 成像；**活體全細胞記錄＋電流階注射**；連結體 | **本庫第一篇量到 MBON 的膜興奮性被內在狀態調節的來源。** 飢餓時放電率對電流的斜率 0.47、吃飽 0.35（*P* ＝ 5.00 × 10⁻³）。另由圖 3b 算出 MBON11 的輸出總量約 **7,653** 個突觸、排除 KC 後的輸入約 **4,036**（比值約 1.9，本庫相加，論文未給總和） |
 
 數字（降幅、n、協定）見 [[numbers]] 與 [[c-kc-mbon-plasticity]]。
 

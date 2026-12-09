@@ -1,7 +1,7 @@
 ---
 title: 連結體導出的計算模型（connectome-constrained model）
 created: 2026-12-02
-updated: 2026-12-08
+updated: 2026-12-10
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -40,6 +40,7 @@ confidence: medium
 | [[s-minnick-2026-untrained-connectome]] | BANC（腦＋腹神經索） | 接線與**強度都照連結體**（突觸數 × 0.275 mV）；正負號用**自動預測**，沒有預測值者一律記為興奮；神經元參數沿用 Shiu 等人已發表的值、一個都沒重調 | 172,433 顆神經元、3,570 萬個突觸的全網路模擬，不經任何訓練即產生感覺運動行為。**庫內唯一一篇強度也來自連結體的** |
 | [[s-gkanias-2022-incentive-circuit]] | 不直接用一份資料集，而是從六個既有出處的**描述**挑出 20 條連結（[[s-aso-2014-mb-architecture]] 17 條、[[s-li-2020-mb-connectome]] 5 條、McCurdy 2021 3 條、Pavlowsky 2018 2 條、[[s-cohn-2015-coordinated-neuromodulation]] 1 條、[[s-felsenberg-2018-memory-extinction]] 1 條；一條可引多篇） | 接線由解剖決定、**正負號由解剖決定、強度全部手調**（原文自陳 hand-tuned in order to get the desired result） | 12 顆神經元的動機迴路。模型輸出與 10 顆神經元的鈣成像並排比較（12 顆中只有 d_at 與 s_av 沒有資料；該篇另附 43 型神經元的成像資料集，但逐顆對照只用到其中 10 顆）；在 92 個干預實驗上得到 r ＝ 0.76。**庫內唯一一篇明說強度是手調的** |
 | [[s-chan-2026-biased-connectivity-categorization]] | [[e-hemibrain]] v1.2.1（只取爪數與連結權重的經驗分布，不照原樣接線） | **三種接線並列比較**：hemibrain 原樣、「非均勻隨機」（保留各型 PN 的連結機率差異）、「均勻隨機」（各型 PN 等機率）。強度照 hemibrain 的權重分布抽樣；KC 層對 PN 層的活動做線性加總，無正負號問題（全部興奮） | 三種接線的分類正確率差距極小：αβ 0.695／0.687／0.678（※ 從圖 4C 判讀），**總增益 1.7 個百分點，其中約一半由 PN 的連結豐度解釋**。論文正文一個數字都沒給，只寫 "clearly outperformed"。統計樣本是 200 次模擬重複，不是果蠅 |
+| [[s-wang-2026-hunger-aggression-mbon11]] | hemibrain v1.2.1 ＋ FlyWire v783 ＋ male-cns v0.9 三份並用 | 排除 Kenyon 細胞後畫 MBON11 的上下游；線寬取突觸數的對數；傳遞物質由預測決定（門檻 0.6／0.8） | 用連結體把候選上游縮到 PPL101（最大單一輸入），再以行為與生理驗證。**⚠️ 三份資料集的性別與涵蓋範圍不同**（hemibrain 單邊中央腦、FlyWire 成年雌全腦、male-cns 雄性全中樞），而該篇所有行為都做雄蠅；論文沒有標註這個差異。本庫逐條並列兩張接線圖，差距可達 17 倍（見該來源頁 3.11） |
 
 數值見各來源頁與 [[numbers]]。
 
