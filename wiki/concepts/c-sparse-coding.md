@@ -1,7 +1,7 @@
 ---
 title: 稀疏編碼（sparse coding）
 created: 2026-11-12
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [concept, active, mb-learning]
 confidence: medium
 ---
@@ -59,6 +59,7 @@ confidence: medium
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **不量稀疏編碼，而是論證它不夠**：那約 15% 微弱不穩定反應的 KC 一樣滿足巧合條件，所以稀疏編碼本身消不掉非專一學習；要壓住它需要一個額外的、與 KC 活動成反比的膽鹼性側向抑制 | 模型的族群稀疏度隨 mAChR-B 活性升高（封包補充圖 S1B–S1D）：敲降 **0.825** → 野生型 **0.932** → 過度表現 **0.951**；CS⁺／CS⁻ 的樣式相關係數同時由 0.101 降到 0.039 與 0.024。※ 推論：這也是本篇沒有解釋的「活動依賴側向抑制反而讓 CS⁺ 學更多」（0.4234 → 0.4606）的可能來源，但論文沒有做這個分解 |
 | [[s-chen-2026-sleep-sk-pattern-separation]] | **庫內第一筆把稀疏度當成依變數、拿一個生理狀態去推它的來源。** 全 KC 驅動（[[e-mb010b]]）表現 GCaMP6f，單一成像面取 150–200 顆細胞體，七種刺激各兩次（只取第二次），反應門檻為超過基線 3 個標準差；以 Vinje & Gallant 2000 的**族群稀疏度**指數量化 | 12 小時睡眠剝奪使族群稀疏度由約 **0.938** 降到 **0.902**，補眠三小時回到 **0.945**（※ 從圖 2D 判讀；縱軸只有 0.80–1.00，視覺落差被放大五倍）。**本庫換算成「有反應的細胞比例」約 6.7% → 10.3% → 6.0%**（※ 推論，見該頁 3.3）——**論文從未量過有反應的細胞數**，摘要那句「活躍的 KC 數目增加」只有代表性影像為據。相似氣味對的相關由 *r* ≈ 0.48 升到 0.77、補眠後 0.51；**而本庫對圖 2C 的色標量測顯示，與礦物油空白的相關也同步上升（0.37 → 0.48 → 0.36），論文沒有提過這一列** |
 | [[s-wang-2026-sp-convergence-divergence]] | 不談 Kenyon 細胞的稀疏編碼，而是處理另一種稀疏：**抑制性突觸的數目遠少於興奮性，為什麼還能壓得過它們** | 作者的答案有兩層：(1) 位置——麩胺酸性突觸集中在樹突主幹等近端位置，能分流掉遠端全部的興奮；(2) 單突觸強度——引 Ammer et al. 2023「GluClα 受體可比膽鹼性強十倍」，結構依據是圖 5G–5L 裡 LHPV4b2 的一個突觸對著 SMP353 樹突上的**棘狀突起**。⚠️ **這個論證壓在單一個突觸上，而補充圖 S8 的圖說自陳該突觸後緻密帶有一部分未被正確分段、「重建出來的棘狀突起比實際更小」，這句警告沒有進正文** |
+| [[s-lazar-2026-olfactory-intelligence]] | **把稀疏的成因單獨關掉再量一次，而且 APL 的方向是對的。** 庫內另一筆同型操作是 [[s-minnick-2026-untrained-connectome]]，但那篇的 APL 被自動預測成**興奮性**，沉默它會讓活化的 KC 由 68% 降到 61%——方向與本篇相反，因為被關掉的不是同一種東西。**兩篇都是模擬。** 把 APL 對 KC 的回饋寫成一個時空除法常態化項（[[c-divisive-normalization]]），再把那一項靜默 | 靜默之後**KC 樹突輸出重新隨濃度分開、不再稀疏**（圖 6C2、6C4）；**本庫從圖 6 第四欄量出發出第一個尖峰的 KC 數由約 145–193 升到約 488–733，約 3 到 4 倍**（論文沒有給這個數字；⚠️ 補充圖 S1 的 104 個氣味顯示這個倍率從「幾乎 1」到「3 倍以上」都有，不是通則）。⚠️ **論文自己沒有論證「稀疏是為了什麼」**：它只寫「沉默 APL 之後 KC 樹突輸出不再稀疏，在不同氣味之間也不再有區別」（第 2.5 節末），並沒有把稀疏與省能量或與可讀的順序對立起來。**「稀疏是為了讓先後順序可讀」是本庫先前加上去的解讀，2026-12-11 驗收輪撤回。** 可以照原文說的是：該篇全程用的讀數是**首次尖峰的排名**，不是活化比例 |
 
 > 參數見 [[numbers]]。
 
@@ -102,5 +103,6 @@ confidence: medium
 - 概念：[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-neurotransmitter-prediction]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-mb010b]]
 - 概念（量法）：[[c-population-sparseness]]
+- 概念（機制）：[[c-divisive-normalization]]（庫內唯一一筆把稀疏的成因關掉再量的來源 [[s-lazar-2026-olfactory-intelligence]] 用的就是這個寫法）
 - 綜述：[[syn-contradictions]]
 - 來源：[[s-honegger-2011-sparse-coding-population]]（**原始量測**）、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chen-2026-sleep-sk-pattern-separation]]（睡眠狀態改變稀疏度）

@@ -1,7 +1,7 @@
 ---
 title: Kenyon 細胞（Kenyon cell, KC）
 created: 2026-10-25
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -29,7 +29,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 
 ⚠️ **KCγd 的顆數三篇三個值**：Aso 2014a 約 75、Li 2020 為 99、Ganguly 2024 在 FlyWire 左半腦為 147（右 148）。三者的計數方法與分型依據都不同，已登記為 [[syn-contradictions]] 1.14，**本頁不裁決**。
 
-**每顆 KC 平均有幾個爪。** [[s-li-2020-mb-connectome]] 正文寫 **5.6 個**（⚠️ 同篇圖 2 圖說寫 **six**，`※ 推論`：由該篇三個大類的 bouton 均值加權平均得 5.9–6.0，兩種算法都不接近 5.6；論文沒有說 5.6 怎麼算的，也沒有區分「主萼內的爪數」與「全部 bouton 數」）。爪是 KC 樹突末端包住一個投射神經元突觸前小球的構造，**每個爪由單一一條投射神經元支配**——這是「一顆 KC 綜合幾路氣味訊息」的直接解剖讀數，也是與脊椎動物小腦苔狀纖維—顆粒細胞突觸最像的一點。
+**每顆 KC 平均有幾個爪。** [[s-li-2020-mb-connectome]] 正文寫 **5.6 個**（⚠️ 同篇圖 2 圖說寫 **six**，`※ 推論`：由該篇三個大類的 bouton 均值加權平均得 5.9–6.0，兩種算法都不接近 5.6；論文沒有說 5.6 怎麼算的，也沒有區分「主萼內的爪數」與「全部 bouton 數」）。爪是 KC 樹突末端包住一個投射神經元突觸前小球的構造，**每個爪由單一一條投射神經元支配**——這是「一顆 KC 綜合幾路氣味訊息」的直接解剖讀數，也是與脊椎動物小腦苔狀纖維—顆粒細胞突觸最像的一點。⚠️ **第三個值：[[s-lazar-2026-olfactory-intelligence]] 第 2.5 節寫「6 到 7 個爪」，而那一句沒有附任何引用**（[[s-caron-2013-random-convergence]] 的平均是 7，Li 2020 是 5.6／six）。該篇是模型論文，6–7 這個值直接決定了它每顆 KC 抽幾條通道，所以它不只是一句背景敘述。**本庫不裁決，但引用「果蠅 KC 有幾個爪」時不要引這一篇。**
 
 **三類**（依 [[s-tomchik-2009-camp-dynamics]]）：α/β、α′/β′、γ。前兩類的軸突分岔成垂直葉與水平葉，γ 類只有水平的 γ 葉。所以「量 α 葉」就是量 α/β KC 的軸突。[[s-aso-2014-mb-architecture]] 把這三類再細分成「數量」一節列的**七型**，依據是樹突在主萼還是副萼、軸突走葉的哪一層；[[s-li-2020-mb-connectome]] 再細分成**十四個亞型**（上表），依據是電顯重建的軸突形態分群（NBLAST）。
 
@@ -74,6 +74,7 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 | [[s-chan-2026-biased-connectivity-categorization]] | 全 KC `OK107-GAL4`（[[e-ok107-gal4]]）；αβ `NP3061-GAL4`；α′β′ `c305a-GAL4`（[[e-c305a-gal4]]）；γ `GMR71G10-GAL4` | **細胞體，分型別量**：雙光子 GCaMP6f ＋ NLS-mCherry，6 個 z 切面、約 0.96 Hz；每隻錄到 73–240 顆（表 2）。量平均反應強度與編碼水準 | 不刺激 KC，給真實氣味（12 種單分子 ＋ 礦物油，每種 2–4 輪） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | γ KC 用 `R71G10-GAL4`（[[e-gmr71g10-gal4]]，BDSC #39604）；發育期對照配 `tub-GAL80ts`（[[e-gal80ts]]） | **只有 γ 葉（軸突層）**：GCaMP6f 量鈣的 on 峰、off 峰與積分；G-Flamp1 量 cAMP。活性分布（圖 4E／4F）量的是**像素強度**（原文逐字 pixel intensity），不是分割出來的單顆 KC | 氣味（OCT、MCH、IAA；稀釋 10⁻⁵／10⁻³／10⁻¹，到達果蠅的終濃度 5×10⁻⁶／5×10⁻⁴／5×10⁻²）。cAMP 實驗另加藥理刺激：浴灌 5 mM 多巴胺把 cAMP 拉高，再局部吹 0.5 mM 乙醯膽鹼 |
 | [[s-chen-2026-sleep-sk-pattern-separation]] | split-GAL4：[[e-mb010b]]（全 KC，拆成 `R13F02-p65.AD` 與 `R52H09-GAL4.DBD` 寫在基因型裡）；電生理不用驅動品系判型，改以 biocytin 事後形態判型 | **兩種讀數**：(1) 活體鈣造影量**細胞本體**的 GCaMP6f（單一成像面 150–200 顆），算族群稀疏度與氣味間相關；(2) 離體全細胞膜片鉗量三型的內在電性（靜止電位、輸入電阻、放電門檻、膜時間常數、AHP、電流—放電率） | 造影：六種氣味 ＋ 礦物油空白，250 ms 脈衝、ISI 30 s，各兩次只取第二次。電生理：電流注入（斜波與階躍），不給氣味 |
+| [[s-lazar-2026-olfactory-intelligence]] | **純模擬，沒有果蠅、沒有驅動品系。** KC 是一組數學單元，接收 23 條投射神經元通道的輸入並**線性加總**（引 Gruntman & Turner 2013）。⚠️ **每顆 KC 在模型裡抓幾條通道，論文從未寫出來（？待查）**——該篇第 2.5 節的「平均每顆 KC 有 6 到 7 個爪、每個爪對應一個 PN 鈕扣」是解剖描述，原文把它和「約 2,000 顆 KC、約 50 型單嗅小球 PN」配在一起，不是和模型實跑的 23 條通道配在一起 | 量**樹突的膜電位輸出**與**首次尖峰的先後順序**（該篇稱 marked first spike sequence）。⚠️ **模型用了幾顆 KC 論文從未寫出來**：正文說萼裡約 2,000 顆，而圖 6 的「Rank of KC」軸只到 1000（？待查） | 不刺激 KC，刺激的是上游的氣味濃度波形：白噪音（圖 4C，取自 Kim 等 2011b）、丙酮的階梯波（圖 5C1，取自 Kim 等 2015）、以及 50／100／150／200 ppm 四個定值濃度（圖 6） |
 
 > 「驅動品系」是決定外加基因只在哪些細胞表現的果蠅品系；GAL4 與 LexA 是兩套互不干擾的系統，所以同一隻果蠅可以用一套標 DAN、另一套標 KC 或 MBON。split-GAL4 見 [[e-split-gal4]]。
 ## 已知的問題
@@ -97,5 +98,6 @@ FlyWire 全腦連結體數到的**視覺** KC 遠多於此：[[s-ganguly-2024-vi
 - 概念：[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-mb-compartment]]、[[c-presynaptic-calcium]]、[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]、[[c-acquisition-vs-retrieval]]
 - 品系與受體：[[e-c739-gal4]]、[[e-vt49246-gal4]]（αβ）、[[e-vt30604-gal4]]（α′β′）、[[e-r16a06-gal4]]（γ）、[[e-dopamine-receptor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
+- 模型中的 KC：[[s-lazar-2026-olfactory-intelligence]]（萼的除法常態化模型，[[c-divisive-normalization]]）
 - 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-aso-2014-mb-architecture]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（14 個亞型、1,927 顆）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-cervantes-sandoval-2017-kc-dan-reciprocal]]（2026-12-07 加入）
 

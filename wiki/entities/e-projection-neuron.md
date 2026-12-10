@@ -1,7 +1,7 @@
 ---
 title: 嗅覺投射神經元（olfactory projection neuron, PN）
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 tags: [entity, active, mb-odor-coding]
 confidence: medium
 ---
@@ -51,6 +51,7 @@ confidence: medium
 | [[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]] | **囊泡池的全部影像量測都做在 PN 的萼部膨體上**（Synapsin、Rab3、Syt1、Brp 的位置與共定位） | 這一篇因此留下一個細胞型的斷層：囊泡那一側量在 PN，記憶那一側（*synj*、*rab3*、*synapsin*）操作在 KC 或泛神經元，**沒有任何一項實驗在同一種細胞上同時做到兩件事** |
 | [[s-zimmerman-2026-larval-mb-laterality]] | 幼蟲的對應構造：21 顆單小球 PN 與嗅小球一對一 | 除對應 Or35a 通道的那一對之外，幼蟲 uPN 只投到**同側**的蕈狀體與側角（該篇引言，轉引他人；該篇明確掛 Berck 等 2016 的是「14 顆 mPN」與「同側突觸是對側的 18 倍」兩句）。**※ 推論：幼蟲與成蟲的 PN 規模差一個數量級**（21 顆幼蟲 uPN 對成蟲約 200 條全部 PN）——**兩個數的定義不同**（幼蟲另有 14 顆 mPN），兩邊來源都沒有做這個比較 |
 | [[s-wang-2026-sp-convergence-divergence]] | 把單一嗅覺投射神經元（uPN）當成先天價值的最上游來源，用「uPN → LHON」的連結矩陣（圖 4H、4I）反推每一型 LHON 代表什麼氣味意義 | **同一型 LHON 收到的 uPN 集合本身就構成一個語意群**：LHAD1b2 收的是酵母發酵路徑上連續幾個階段的化學物，LHPV4b2 收的是毒性細菌的揮發物。作者據此主張「單一分子的好壞含糊，組合起來才指向具體的東西」。圖 4I 比較全體乙醯膽鹼性與麩胺酸性 LHON 的 uPN 輸入差異 |
+| [[s-lazar-2026-olfactory-intelligence]] | **PN 是這篇的主角。** 一個嗅小球配一條 uPN，整個嗅葉被寫成 23 條平行通道；PN 的輸出同時承載兩種東西，由三型局部神經元分工抽出 | Pre-LN 的跨嗅小球突觸前抑制讓 PN 的**穩態**反應與濃度無關（＝氣味身分），Post-eLN／Post-iLN 讓 PN 的 ON／OFF **暫態**隨濃度變化（＝濃度波形）。⚠️ 通道數 23 與該篇自己引述的「嗅葉約 50 個嗅小球」差一倍以上，論文沒有解釋拿掉了哪些 |
 
 ## 引用時的陷阱
 
@@ -69,7 +70,7 @@ confidence: medium
 ## 相關
 
 - 主題：[[t-stereotypy-to-individualization]]、[[t-innate-learned-integration]]
-- 概念：[[c-sparse-coding]]、[[c-connectome-model]]
+- 概念：[[c-sparse-coding]]、[[c-connectome-model]]、[[c-divisive-normalization]]（PN 的濃度不變性在庫內唯一一篇模型裡就是靠它做出來的，見 [[s-lazar-2026-olfactory-intelligence]]）
 - 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-lateral-horn]]、[[e-accessory-calyx]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-visual-projection-neuron]]、[[e-hallem-carlson-2006]]（把嗅小球換成氣味反應的那張對照表）
 - 綜述：[[syn-contradictions]]
 - 來源：[[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2014-mb-architecture]]、[[s-minnick-2026-untrained-connectome]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-zimmerman-2026-larval-mb-laterality]]

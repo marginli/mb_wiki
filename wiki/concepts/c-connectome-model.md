@@ -1,7 +1,7 @@
 ---
 title: 連結體導出的計算模型（connectome-constrained model）
 created: 2026-12-02
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [concept, active, cross-domain]
 confidence: medium
 ---
@@ -42,6 +42,7 @@ confidence: medium
 | [[s-chan-2026-biased-connectivity-categorization]] | [[e-hemibrain]] v1.2.1（只取爪數與連結權重的經驗分布，不照原樣接線） | **三種接線並列比較**：hemibrain 原樣、「非均勻隨機」（保留各型 PN 的連結機率差異）、「均勻隨機」（各型 PN 等機率）。強度照 hemibrain 的權重分布抽樣；KC 層對 PN 層的活動做線性加總，無正負號問題（全部興奮） | 三種接線的分類正確率差距極小：αβ 0.695／0.687／0.678（※ 從圖 4C 判讀），**總增益 1.7 個百分點，其中約一半由 PN 的連結豐度解釋**。論文正文一個數字都沒給，只寫 "clearly outperformed"。統計樣本是 200 次模擬重複，不是果蠅 |
 | [[s-wang-2026-hunger-aggression-mbon11]] | hemibrain v1.2.1 ＋ FlyWire v783 ＋ male-cns v0.9 三份並用 | 排除 Kenyon 細胞後畫 MBON11 的上下游；線寬取突觸數的對數；傳遞物質由預測決定（門檻 0.6／0.8） | 用連結體把候選上游縮到 PPL101（最大單一輸入），再以行為與生理驗證。**⚠️ 三份資料集的性別與涵蓋範圍不同**（hemibrain 單邊中央腦、FlyWire 成年雌全腦、male-cns 雄性全中樞），而該篇所有行為都做雄蠅；論文沒有標註這個差異。本庫逐條並列兩張接線圖，差距可達 17 倍（見該來源頁 3.11） |
 | [[s-wang-2026-sp-convergence-divergence]] | 用三個虛無模型檢定「匯聚—發散」是不是真的結構，而不是連結數本身帶來的假象。**被檢定的量是每顆 SPIN 突觸權重分布的 Shannon 熵**，三個模型各對應一個熵的預測值：**標示線模型**（一對一專線，熵＝0）、**混合模型**（全連接，熵＝log₂N 的上限）、**隨機模型**（把連線矩陣重排一百次，比的是平均熵） | 真實資料與三者都顯著不同。**檢定法不是同一種**：前兩個是對 0 做單樣本 *t* 檢定（標示線是對熵本身、混合是對「熵虧損」），第三個是對重排分布做 z 檢定。**三個模型的指數差距本身就是結果**：隨機模型的 *P* 是 10⁻⁶¹／10⁻³⁶，混合模型是 10⁻²⁶⁷／10⁻²²⁸，**隨機模型是三個裡最接近真實資料的**。⚠️ 對標示線模型的 *P* 兩份資料都印成 `p = 0`（浮點下溢，不是有效的 *P* 值）。⚠️ 作者強調「幾乎全部 SPIN 都低於混合模型的上限」，而 FlyWire 有 **7.2%／12.3%** 不在範圍內 |
+| [[s-lazar-2026-olfactory-intelligence]] | **用連結體的「結構樣式」，不用它的突觸計數。** 該篇把連結體列為建模流程的第二步（原文 "the abstraction of the pathway structure of the connectome"），圖 5A、圖 6A 直接用連結體的形態重建畫迴路，並說局部神經元的功能假設是「依據嗅葉連結體裡觀察到的某些連接特徵」提出的。⚠️ **但它確實拒絕了逐一取用：**原文只說**局部神經元（LN）**的接線「appears to be too complex **to be used directly in revealing their individual functions**」——這句話的範圍是 LN、而且是「不能直接拿來讀出個別功能」，不是「整份連結體不能用」。**本庫先前把這句寫成「一份都不用」，2026-12-11 驗收輪更正。** 實際的接線強度與正負號不來自突觸計數 | 接線：23 條平行通道；**每顆 KC 在模型裡抓幾條 PN，論文從未寫出來（？待查）**——該篇第 2.5 節引述的「平均每顆 KC 有 6 到 7 個爪」是解剖描述，而且是和「約 2,000 顆 KC、約 50 型單嗅小球 PN」配在一起講的，不是和模型實跑的 23 條通道、約 1,000 顆 KC 配在一起。該篇只說 PN→KC 的連接「是隨機的、每隻果蠅不同」，**抽法、次數、隨機種子全篇都沒有交代**（`grep` 全文 `seed`、`instantiat`、`realizat`、`repeat` 皆無），而由除法常態化的方程式形式決定 | 得到濃度不變的氣味身分表徵與首次尖峰序列碼。**這是庫內「連結體模型」的反例，列在此處是為了對照**：同一個迴路（PN→KC→APL），[[s-chan-2026-biased-connectivity-categorization]] 從 hemibrain 取爪數與權重的經驗分布，本篇則一律用假設值，而兩篇都用除法常態化處理 APL |
 
 數值見各來源頁與 [[numbers]]。
 
@@ -62,5 +63,6 @@ confidence: medium
 - 主題：[[t-mbon-dan-feedback]]、[[t-dopamine-to-plasticity]]、[[t-memory-updating]]
 - 概念：[[c-neurotransmitter-prediction]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-sparse-coding]]、[[c-mb-compartment]]、[[c-eligibility-trace]]
 - 實體：[[e-hemibrain]]、[[e-fafb]]、[[e-flywire]]、[[e-neuprint]]、[[e-catmaid]]
+- 反例：[[s-lazar-2026-olfactory-intelligence]]（用連結體的通路結構與形態，但接線強度一律用假設值，不取突觸計數；該篇說「太複雜，無法直接拿來讀出個別功能」的只是嗅葉的局部神經元）、[[c-divisive-normalization]]
 - 來源：[[s-li-2020-mb-connectome]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-minnick-2026-untrained-connectome]]、[[s-gkanias-2022-incentive-circuit]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-jiang-2021-heterogeneous-dopamine-model]]（刻意不用連結體，見陷阱 7）
 - 綜述：[[syn-contradictions]]

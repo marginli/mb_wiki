@@ -1,7 +1,7 @@
 ---
 title: APL 神經元（anterior paired lateral neuron, MB-APL）
 created: 2026-11-13
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -53,6 +53,7 @@ confidence: medium
 | [[s-gkanias-2022-incentive-circuit]] | 模型（不量測）。**刻意不納入 APL**，並在討論裡說明理由 | 先前模型（Peng & Chittka 2017、Delahunt 2018）用 APL 的全域／局部抑制做增益控制，使不同刺激下放電的 KC 數目相近；本篇的 KC 活躍數已由 WTA 函數固定為前 50%，所以這個功能用不上。作者另提出 APL 加上 KC→KC 連結可能形成局部「贏者全拿」網路，使同一條 KC 軸突在某一格活躍、另一格不活躍（引 Bilz 2020），未檢驗。**KC→APL 之間有沒有可塑性仍是開放問題**（引 Zhou 2019） |
 | [[s-chan-2026-biased-connectivity-categorization]] | **只在詮釋裡出現，不量也不建模。** 用它解釋為什麼 α′β′ 的編碼水準（約 30%）遠高於另兩型：作者推測三型受 APL 抑制的程度不同 | 這一句在本篇沒有證據支持，是作者的推測（該頁已標 ※）。**庫內因此仍沒有任何一筆分型別量過 APL 抑制強度的資料** |
 | [[s-wang-2026-hunger-aggression-mbon11]] | 只在連結體層次出現：MBON11 → APL（hemibrain 574、FlyWire **1,095**）、APL → MBON11（175／214） | **這是兩份連結體差異方向相反的一組**：MBON11 → APL 在 FlyWire 比 hemibrain 多（比值 0.52），而大多數其他連線是 hemibrain 較多。該篇沒有操作或量 APL |
+| [[s-lazar-2026-olfactory-intelligence]] | **庫內第二篇在模型裡把 APL 關掉再量一次的來源**（第一篇是 [[s-minnick-2026-untrained-connectome]]，但該篇的模型把 APL 誤判成興奮性，所以沉默它反而讓活化的 KC 由 68% 降到 61%；本篇的 APL 方向正確）。**兩篇都是模擬，不是果蠅。** 把 APL 對 KC 的回饋寫成一個時空「差分除法常態化處理器」（[[c-divisive-normalization]]），再把那一項靜默，比較 KC 樹突輸出與首次尖峰序列 | 靜默之後 **KC 樹突輸出重新隨濃度分開、不再稀疏**（該篇圖 6C2、6C4）。**本庫從該篇圖 6 第四欄判讀：發出第一個尖峰的 KC 數由約 145–193 變成約 488–733，約 3 到 4 倍。** ⚠️ **但那只是圖 6 的兩個氣味**；補充圖 S1 把同樣的比較畫滿 104 個氣味，多數格子約 2–3 倍，**另有一批兩邊幾乎沒有差別**（γ-癸內酯、δ-癸內酯、辛酸）。 在分類作業上，有 APL 時不同氣味之間的距離中位數上升 0.08–0.11（本庫從圖 8 判讀）。⚠️ **但同一個氣味跨濃度的最大距離在有 APL 時沒有變小**（丙酮 0.018 對 0.011、丁酸乙酯 0.023 對 0.020；後者的差距在判讀誤差 ±0.005 之內，所以能穩穩說的是「沒有變小」而非「反而更大」）——**APL 拉開的是不同氣味，不是收緊同一個氣味的不同濃度**，而該篇只講了前者 |
 
 Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DPM、嗅葉等並列，引 Yu et al. 2003–2006、Wang et al. 2008、Liu & Davis 2009 一組文獻），Tomchik 2009 自己沒有量 APL，不列入表。
 
@@ -66,6 +67,7 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - **APL 的輸出突觸數是輸入的兩到三倍。** 由 Charonitakis 2026 圖 8I 的六格相加：雌 146,764 對 44,374（3.31 倍）、雄 192,706 對 85,907（2.24 倍）。**論文沒有算這個比值**，而「互相連結」這個常用的描述會讓人以為兩個方向對等。
 - **幼蟲的 APL 在本庫零筆，而它被點名為一條未測的路徑。** [[s-franke-2026-octopamine-tunes-dan]] 的討論節提出，章魚胺神經元對蕈狀體萼部的調節「可能經由 GABA 能的 APL 神經元」，並引連結體資料（該篇 refs 31、66）說這些章魚胺神經元與 APL 之間有直接突觸連結；**該篇沒有做任何 APL 實驗**，本頁也沒有任何一筆資料出自幼蟲。
 - **單數與複數。** 本庫 [[c-sparse-coding]] 與 Minnick 來源頁的用語表寫「一顆」，Minnick 正文是「兩顆」；以每半腦一顆讀即不衝突（※ 推論）。
+- **「APL 壓稀疏」這件事，2026-12-11 起庫內有了模型那一半，實驗那一半仍然空著。** [[s-lazar-2026-olfactory-intelligence]] 把模型裡的 APL 回饋關掉，活化的 KC 數變成約 3 到 4 倍（見上表）；但那是一條被移除的回饋項，不是被沉默的神經元。[[s-minnick-2026-untrained-connectome]] 更早做過同型操作，而它的 APL 在模型裡是興奮性的，所以方向相反。**庫內仍然沒有一篇在操弄真 APL 之後量過 KC 的稀疏度**——[[s-chen-2026-sleep-sk-pattern-separation]] 敲降 APL 的 SK 通道之後量的是行為，[[s-charonitakis-2026-dishabituation-circuit]] 沉默 APL 之後量的也是行為。
 
 ## 相關
 
@@ -73,5 +75,5 @@ Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DP
 - 概念：[[c-sparse-coding]]、[[c-neurotransmitter-prediction]]
 - 資料：[[e-hemibrain]]
 - 來源：[[s-chen-2026-sleep-sk-pattern-separation]]（第一筆電生理）、[[s-charonitakis-2026-dishabituation-circuit]]（第一筆行為操弄）、[[s-franke-2026-octopamine-tunes-dan]]（只提及，幼蟲）、[[s-aso-2014-mb-architecture]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-minnick-2026-untrained-connectome]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（四個萼的佔比）、[[s-tomchik-2009-camp-dynamics]]（只提及）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-gkanias-2022-incentive-circuit]]
-- 概念（新增）：[[c-connectome-model]]
+- 概念（新增）：[[c-connectome-model]]、[[c-divisive-normalization]]（[[s-lazar-2026-olfactory-intelligence]] 把 APL 回饋寫成除法常態化處理器）
 - 待開頁面：`e-banc`、`e-vt43924`（Chen 2026 標記 APL 的驅動品系，只有一篇）、`e-sk-channel`（只有一篇）；[[e-pa-gfp]]

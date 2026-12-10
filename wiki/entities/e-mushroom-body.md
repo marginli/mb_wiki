@@ -1,7 +1,7 @@
 ---
 title: 蕈狀體（mushroom body）
 created: 2026-10-25
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -72,6 +72,7 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 | [[s-chan-2026-biased-connectivity-categorization]] | **解剖層**：萼（calyx）裡的 PN 鈕扣與 KC 爪，切成 5×5×5 µm 的體素格算分布距離。**功能層**：三型 KC 的細胞體群 | 解剖 5 µm 體素；功能 100 × 100 × 25 µm 視野、6 個 z 切面（※ 由作者的 metadata 重建，實際 z 間隔 1.5–3 µm，見該頁限制 15） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **只有 γ 葉**（活體雙光子：GCaMP6f 的鈣、G-Flamp1 的 cAMP），其餘區室完全不量。模型層另建 700 顆 KC 的「萼內樹突區室 ＋ 葉內軸突區室」架構，葉內有 KC 之間相互的軸突側向抑制 | **整個 γ 葉一個視野，逐像素取強度**做機率分布分析；沒有單顆 KC 的分割，所以「高活性 KC 變多／變少」是從像素強度分布推來的 |
 | [[s-wang-2026-hunger-aggression-mbon11]] | **γ1 與 pedc 兩個區室**（MBON11 的樹突與 PPL101 的軸突） | 雙光子鈣／多巴胺／cAMP 成像以整個 γ1-pedc 為單一 ROI（128×128 px、84×84 µm、約 88 Hz）；另有單顆細胞的全細胞記錄。**該篇把蕈狀體的功能清單從學習記憶擴到「內在狀態的增益控制」**，而這是本庫少數不以學習為讀數的蕈狀體來源 |
+| [[s-lazar-2026-olfactory-intelligence]] | **只有萼（calyx），而且是模型不是果蠅。** 把 PN 鈕扣 → KC 爪 → APL 回饋寫成一組方程式，不碰葉、不碰 MBON、不碰多巴胺神經元 | 沒有空間解析度可言：解剖只進到「一顆 KC 有 6–7 個爪」這個層次，鈕扣與微嗅小球的幾何（引 Yasuyama 等 2002）只用來說明建模動機，沒有進方程式。PN 鈕扣與 APL 之間的交互作用論文明說「為求簡化此處略去」 |
 ## 已知的問題
 
 - **庫內只有兩篇量過這個構造「燒什麼燃料」，而兩篇量的不是同一個東西。** [[s-frances-2026-sugar-sensor-ltm]] 量垂直葉軸突的丙酮酸消耗速率，[[s-roussel-2026-nadph-flim-metabolism]] 量細胞本體區的 NAD(P)H 自由比例；部位、訓練協定、時窗與讀數四樣全部不同（[[syn-contradictions]] 3.52、[[c-energy-metabolism-memory]]）。
@@ -86,6 +87,6 @@ MBON 與 DAN 都以所在區室命名，例如 MBON-γ1pedc（γ1pedc 區的輸�
 ## 相關
 
 - 細胞：[[e-kenyon-cell]]、[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-ellipsoid-body]]（庫內唯一一個「不經過蕈狀體的學習」的腦區）
-- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-larval-chemotaxis]]
+- 概念：[[c-mb-compartment]]、[[c-kc-mbon-plasticity]]、[[c-ex-vivo-explant]]、[[c-larval-chemotaxis]]、[[c-divisive-normalization]]（萼裡的 APL 回饋，見 [[s-lazar-2026-olfactory-intelligence]]）
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-felsenberg-2017-re-evaluation]]、[[s-felsenberg-2018-memory-extinction]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-eschbach-2021-learned-innate-valence-integration]]、[[s-pribbenow-2022-postsynaptic-plasticity]]、[[s-ofstad-2011-visual-place-learning]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-ullah-2025-contradictory-memory]]

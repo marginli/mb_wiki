@@ -1,7 +1,7 @@
 ---
 title: 族群稀疏度（population sparseness）
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [concept, active, mb-odor-coding]
 confidence: medium
 ---
@@ -44,6 +44,7 @@ confidence: medium
 | [[s-chen-2026-sleep-sk-pattern-separation]] | **連續指數**（Vinje & Gallant 2000） | 睡飽約 **0.94**、剝奪睡眠後約 **0.90**、補睡回到 0.94。本庫換算成有反應比例的下界為 6.7% / 10.3% / 6.0% | 每隻果蠅取 150–200 顆 ROI |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **不量，指定** | 模型設定 5%（強而可靠）與 15%（弱而不可靠）；引言轉述文獻時寫的是 5%–10% 與 15%–20% | 模型的 KC 總數 |
 | [[s-hige-2015-heterosynaptic-plasticity]] | 計數法（本庫推算） | 約 12%–13%（※ 推論，見該頁 3.1） | 每隻果蠅圈出約 82 ± 9 顆 |
+| [[s-lazar-2026-olfactory-intelligence]] | **計數法，門檻是「有沒有發出第一個尖峰」**（本庫從圖 6 第四欄的平台高度判讀，論文沒有報告任何稀疏度數字） | 有 APL 約 145–193 顆、APL 靜默約 488–733 顆（⚠️ **只是圖 6 的兩個氣味**；補充圖 S1 的 104 個氣味顯示倍率從「幾乎 1」到「3 倍以上」都有） | **？待查——分母不明。** 正文寫萼裡約 2,000 顆 KC，圖 6 的「Rank of KC」軸只到 1000；取 1,000 則為約 15–19% 對約 48–73%，取 2,000 則各減半 |
 
 ## 引用時的陷阱
 
@@ -53,11 +54,13 @@ confidence: medium
 4. **要連空白對照一起引。** Honegger 2011 的空瓶對照在兩層門檻下是 **0.55%**、在逐試次算法下升到 **約 3.7%**（本庫量測，同篇圖 6 的「0」欄）。**不扣這個底線，弱氣味的比例會被高估**——該篇最弱的一種氣味（辛酸甲酯 0.52%）甚至低於空瓶。
 5. **族群稀疏度不是壽命稀疏度。** Honegger 2011 圖 4A 量的是壽命稀疏度（每顆細胞對幾成氣味有反應，約 82% 的細胞一種都沒有），[[s-hige-2015-individualized-mbon-tuning]] 在 MBON 上量的也是壽命稀疏度。**兩者是同一張矩陣的兩個方向，數值不可互相引用。**
 6. **「5%」這個數字本身是一組跨 17.7 倍區間的中心。** Honegger 2011 十一種氣味的總平均從 0.52% 到 9.21%。引用「一種氣味活化約 5% 的 KC」時，應知道它不是任何一種氣味的典型值。
+7. **模型裡的比例與果蠅身上的比例不要混放在一張表上。** 庫內有兩筆來自模擬的活化比例，而它們的門檻各自是別的東西：[[s-minnick-2026-untrained-connectome]] 的 **68%**（原樣版）與 **61%**（沉默一顆 APL）、**42%**（兩顆 APL 都改成抑制性），門檻是「在一次氣味呈現中有放電」；[[s-lazar-2026-olfactory-intelligence]] 的約 **15–19%** 與約 **48–73%**（本庫判讀，**分母 ？待查**），門檻是「在 15 ms 內發出第一個尖峰」。**兩者彼此也不可比**，而且 Minnick 2026 的 APL 在模型裡是興奮性的（該篇自陳是已知錯誤），所以兩篇「關掉 APL」的方向相反。
 
 ## 相關
 
 - [[c-sparse-coding]] — 現象與原理；本頁只管怎麼量
 - [[s-honegger-2011-sparse-coding-population]] — 庫內第一筆第一手的族群層級量測
 - [[e-kenyon-cell]]、[[e-apl-neuron]]、[[e-gcamp]]
+- [[c-divisive-normalization]] — [[s-lazar-2026-olfactory-intelligence]] 在模型裡把它關掉，是庫內唯一一筆有「無 APL」對照的稀疏度數字（但不是果蠅）
 - [[t-stereotypy-to-individualization]]
 - 待開頁面：`c-lifetime-sparseness`（壽命稀疏度，目前 [[s-honegger-2011-sparse-coding-population]] 與 [[s-hige-2015-individualized-mbon-tuning]] 各量過一次，**已達兩篇，但與本頁第 5 條高度重疊，是否另開待定**）
