@@ -47,6 +47,7 @@ confidence: medium
 
 ## 相關
 
+- 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 概念：[[c-octopamine-reward-signal]]、[[c-us-substitution]]、[[c-appetitive-memory]]
 - 實體：[[e-tbh]]（路徑上的下一個酵素，2026-12-04 開頁）、[[e-split-gal4]]、[[e-r58e02]]、[[e-chr2-xxl]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-kir2-1]]、[[e-tnt]]、[[e-grasp]]、[[e-dopaminergic-neuron]]、[[e-kenyon-cell]]
 - 主題：[[t-dopamine-to-plasticity]]

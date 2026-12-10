@@ -49,6 +49,7 @@ confidence: medium
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建兩顆的樹突輸入；光遺傳活化 PAM-α1 時以 GCaMP6s（52G04-LexA）與活體全細胞記錄量反應 | 每顆收 949 顆 KC 約 9,300 個突觸、PAM-α1 約 730 個（KC 輸入的 7.8–7.9%，α 葉最高）、DPM 134／111 個、APL 29／34 個；MBON-β1>α 的突觸集中在樹突根部。PAM-α1 光刺激 2 ms 即引起慢速去極化（數秒到峰、數十秒回落），阻斷放電與膽鹼傳遞後仍在，D1 拮抗劑使之大幅縮小（n＝4–7） |
 | [[s-yan-2026-pam-dpm-sleep-ltm]] | MB310C 驅動 dTrpA1（活化 1 h）或 shi^ts1^（阻斷 2.5 h），在飢餓與飽食下量睡眠，並量訓練後 24 h 趨向記憶 | **活化不改變睡眠、卻傷 24 h 記憶**（`*`，n = 17–20）；阻斷在飢餓與飽食下都減少睡眠、增加段數與 P(wake)，也傷記憶（`**`，n = 17–18）。阻斷的記憶結果與 Ichinose 2015 同方向，是本庫少數的跨篇重現。作者據此說它是平行於 PAM-α1–DPM 的另一條路 |
 | [[s-hige-2015-individualized-mbon-tuning]] | MB310C 驅動 GCaMP5，在樹突成像 10 個氣味的反應（每側兩顆，所以比的是**同側的兩顆**） | 反應寬；**跨蠅相關約 0.44**，在 17 型裡排倒數第三。同側兩顆的反應比跨蠅更相關（Extended Data Fig 8c、8f），**所以個體化不限於左右一對的情形**。另與 α2sc（MB319C ＋ MB080C）、與 β1 及 γ4（MB319C ＋ MB434B）在同一隻果蠅裡同時量過，用來驗證「虛擬果蠅」的拼接是否製造假相關 |
+| [[s-wang-2026-sp-convergence-divergence]] | **連結體**：在 SMP353 的輸入清單裡把 MBON07（＝MBON-α1）標成「嫌惡的」，依據只有傳遞物質是麩胺酸；並量它的突觸位在 SMP353 樹突的哪一段（圖 5M–5S） | 圖 4B 的 MBON07 線寬明顯粗於 MBON14，方向與本庫既有的 67 對 9 個突觸一致；**圖 5O 顯示一個麩胺酸性的 MBON07 突觸長在樹突主幹上**，這是本庫第一筆「MBON 的輸出被安在下游樹突哪一段」的資料。⚠️ **「嫌惡的 MBON07」與本頁上方 Aso 2014b（活化後測不到趨避）、Ichinose 2015（α1 是獎賞長期記憶所必需）都對不上**，已登記為 [[syn-contradictions]] 1.29，未裁決 |
 
 Aso 2016 與 Kaldun 2025 只在討論或引言引用 Ichinose 2015 的迴圈，沒有操作它，不列入表。
 
@@ -63,6 +64,7 @@ Aso 2016 與 Kaldun 2025 只在討論或引言引用 Ichinose 2015 的迴圈，�
 
 ## 相關
 
+- 腦區：[[e-superior-protocerebrum]]
 - 同格 DAN：[[e-pam-alpha1]]；末梢交會的另一型：[[e-mbon-alpha3]]；下游兩層：[[e-smp353-354]] → [[e-smp108]]；細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]
 - 品系與工具：[[e-split-gal4]]、[[e-shibire-ts]]、[[e-dtrpa1]]、[[e-cschrimson]]、[[e-grasp]]、[[e-hemibrain]]
 - 概念：[[c-appetitive-memory]]、[[c-memory-consolidation]]、[[c-us-substitution]]、[[c-second-order-conditioning]]、[[c-valence-coding]]、[[c-kc-mbon-plasticity]]

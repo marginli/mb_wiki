@@ -47,6 +47,7 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建兩顆的樹突輸入；光遺傳活化同格 DAN（MB630B）看記憶表現與偏好 | 每顆收 948 顆 KC 約 12,800–13,100 個突觸、PPL1-α3 約 450 個（3.4–3.6%）、兩型前饋 MBON 合計約 160 個（MBON-β1>α 約 100、MBON-γ1pedc>α/β 約 60）；測試時活化 PPL1-α3 使 1 天嫌惡記憶的表現變弱，未訓練果蠅偏好活化 PPL1-α3 的光（與 Aso 2014b 直接活化它沒有趨避效果並不一致，見該來源頁第五節第 11 條） |
 
 | [[s-wang-2023-forgotten-memory-retrieval]] | G0239 與 MB082C 驅動 shi^ts^ 分段阻斷；MB082C 驅動 Ricin^CS^ 阻斷蛋白質合成、驅動兩條 *orb* RNAi；G0239 驅動 GCaMP7f 做鈣成像 | 行為：訓練後 3 小時內阻斷（p ＝ 0.0006、<0.0001）、輕度再訓練時阻斷（p ＝ 0.0264）、測驗時阻斷（p ＝ 0.0423）都毀掉「忘掉的記憶」；只在 90 V 訓練時阻斷則不會。分子：在它裡面阻斷蛋白質合成或剔除 *orb* 都毀掉記憶，剔除 *crebB* 不會（對比 KCαβ 相反）。成像：一次 90 V 訓練後 3–4 小時對 CS+ 的鈣訊號高於 CS−（N ＝ 16，p ＝ 0.0036），24 小時與 8 天後都量不到；**輕度再訓練後立刻又出現**（N ＝ 10，p ＝ 0.0005），而 90 V 訓練後不會立刻出現 |
+| [[s-wang-2026-sp-convergence-divergence]] | **連結體**：把 MBON14（＝MBON-α3）標成「吸引的」，依據只有傳遞物質是乙醯膽鹼；它同時出現在 SMP353 與 SIP015 兩顆代表細胞的輸入清單裡 | 在 SMP353 上它是弱輸入（圖 4B 線寬明顯細於 MBON07）；在 SIP015 上它屬於作者點名的「垂直葉 V3/4 與 V2 群、與長期記憶提取有關」那一批興奮性 MBON 之一。⚠️ **「吸引的 MBON14」與本頁上方 Aso 2014b（MB082C、MB093C 兩條品系活化後都不顯著）對不上**，已登記為 [[syn-contradictions]] 1.29，未裁決 |
 
 數值見各來源頁與 [[numbers]]。Ichinose 2015（引 Plaçais 2013：它參與獎賞長期記憶的提取）與 Aso 2019（引 Pai 2013、Wu 2017：訓練後 3 小時它需要蛋白質合成）只轉述前人結果，不列入表。[[s-pribbenow-2022-postsynaptic-plasticity]] 研究的是 α′3 的 MBON（MB027B），不是本頁的細胞；它的 α3 指的是受體次單元 nAChR α3，也與本頁無關。
 
@@ -61,6 +62,7 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 
 ## 相關
 
+- 腦區：[[e-superior-protocerebrum]]
 - 同格 DAN：[[e-ppl1-alpha3]]；末梢交會的另一型：[[e-mbon-alpha1]]；上游回饋：[[e-mbon-gamma1pedc]]；同模型：[[e-mbon-alpha2sc]]
 - 細胞：[[e-mbon]]、[[e-dopaminergic-neuron]]；下游：[[e-smp353-354]]（SMP354 收它 319 個突觸）
 - 品系與工具：[[e-split-gal4]]、[[e-tnt]]、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-hemibrain]]

@@ -70,6 +70,7 @@ confidence: medium
 
 ## 相關
 
+- 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 主題：本庫目前**沒有**睡眠的 `t-` 主題頁。先前的理由是「五篇量的是五個不同的迴路、五種不同的角色」，**而 2026-12-08 收錄 [[s-chen-2026-sleep-sk-pattern-separation]] 之後這個理由弱了一半**：它與 [[s-yan-2026-pam-dpm-sleep-ltm]] 對同一件事（睡眠與記憶的因果方向）有實質而且**不一樣**的話要說——Yan 2026 講**學習之後**的睡眠被打碎會壞掉長期記憶，Chen 2026 講**學習之前**的睡眠維持編碼的稀疏度。依開頁門檻這已經過關，**本輪沒有開，留給下一次門檻回查**（候選頁名 `t-sleep-and-memory`）。
 - 實體：[[e-dtrpa1]]、[[e-kir2-1]]、[[e-shibire-ts]]、[[e-fan-shaped-body]]、[[e-octopamine-receptor]]
 - 概念：[[c-memory-consolidation]]（[[s-yan-2026-pam-dpm-sleep-ltm]] 把睡眠放進鞏固窗口）、[[c-sparse-coding]]（[[s-chen-2026-sleep-sk-pattern-separation]] 把稀疏度當成睡眠的下游讀數）

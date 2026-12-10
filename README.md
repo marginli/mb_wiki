@@ -110,6 +110,7 @@
 - [s-honegger-2011-sparse-coding-population](wiki/sources/s-honegger-2011-sparse-coding-population.md)：Honegger 2011, *J Neurosci*
 - [s-yamagata-2015-distinct-reward-dans](wiki/sources/s-yamagata-2015-distinct-reward-dans.md)：Yamagata 2015, *PNAS*
 - [s-wang-2026-hunger-aggression-mbon11](wiki/sources/s-wang-2026-hunger-aggression-mbon11.md)：Wang 2026, **Nature Communications**
+- [s-wang-2026-sp-convergence-divergence](wiki/sources/s-wang-2026-sp-convergence-divergence.md)：Wang 2026, **Frontiers in Systems Neuroscience**
 
 **概念**
 - [c-camp-signaling](wiki/concepts/c-camp-signaling.md)：cAMP 訊號（cAMP signaling）
@@ -277,6 +278,8 @@
 - [e-mb320c](wiki/entities/e-mb320c.md)：MB320C 驅動品系（PPL1-γ1pedc，即 MB-MP1、PPL101）
 - [e-mb438b](wiki/entities/e-mb438b.md)：MB438B 驅動品系（PPL1-γ1pedc，另弱標 PPL1-α2α′2）
 - [e-mb502b](wiki/entities/e-mb502b.md)：MB502B 驅動品系（PPL1-γ1pedc，即 PPL101）
+- [e-oa-vpm3](wiki/entities/e-oa-vpm3.md)：OA-VPM3（一對章魚胺神經元）
+- [e-superior-protocerebrum](wiki/entities/e-superior-protocerebrum.md)：上原腦（SP：SMP／SIP／SLP／CRE）
 
 **綜述與登記簿**
 - [syn-contradictions](wiki/synthesis/syn-contradictions.md)：矛盾、空缺與本庫的不確定性

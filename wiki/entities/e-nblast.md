@@ -32,6 +32,7 @@ confidence: medium
 |---|---|---|
 | [[s-li-2020-mb-connectome]] | 同一隻腦內分群。KC：**逐步人工 NBLAST ＋ 人工覆核**；DAN：NBLAST ＋ 人工檢視，圖 28 的階層分群用 Euclidean 距離 ＋ average linkage。所有 NBLAST 分群另以 **CBLAST 獨立驗證**，少數不一致以人工檢查解決 | **1,927 顆 KC 分成 14 個亞型**（10 個主型 ＋ 4 顆胚胎期生成的 KCγs）；15 個區室底下拆出 **40 個 DAN 亞型／功能群**（34 PAM ＋ 6 PPL1）。**人工介入的規模寫在方法節最末：KC 分型過程產生了 17 次重新指派，正文完全沒提** |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 跨連結體配對。先用全對全 NBLAST ＋ 階層分群定出 VPN／LVIN 的形態型別（再以人眼比對微調）；再用 `navis-flybrains` 把 FlyWire 左半腦的網格轉到 **JRC2018F** 模板，對 hemibrain 全庫比對，**取正反向分數平均、反覆指派到一對一** | 作者報告**對 66% 的 VPN／LVIN 找到可信對應（分數 > 0.5）**；配對成功者在兩份資料中對 KCγ-d 的突觸數「高度相關」（**但論文沒給相關係數或 p 值**），合併兩個連結體的 PCA 同樣看不出刻板性 |
+| [[s-wang-2026-sp-convergence-divergence]] | 用於把 FlyWire 的神經元與 hemibrain 的細胞型對應起來，使同一套 SPIN 篩選流程能在兩份資料上跑 | 兩份資料各自算出 1,411（hemibrain 右半腦）與 2,844（FlyWire 兩側）顆 SPIN。**細胞型的對應品質沒有報告任何數值**（沒有給相似度分數或錯配率），而 FlyWire 的分群數與參數都與 hemibrain 不同 |
 
 各篇引用的數字見 [[numbers]]。
 

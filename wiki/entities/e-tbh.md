@@ -59,6 +59,7 @@ confidence: medium
 
 ## 相關
 
+- 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 概念：[[c-octopamine-reward-signal]]、[[c-courtship-conditioning]]、[[c-memory-consolidation]]
 - 實體：[[e-tdc2-gal4]]（路徑上的前一個酵素與它的驅動品系）、[[e-octopamine-receptor]]（接收端）、[[e-gal80ts]]、[[e-shibire-ts]]、[[e-split-gal4]]
 - 來源：[[s-burke-2012-octopamine-dopamine-reward]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]。**庫內其餘各頁的情形**（以 `grep -rl 'Tβh\|Tbh' wiki/sources/` 清點）：只有 [[s-reyes-2026-vpm3-sleep-arousal]] 提到 Tβh，而且是引他人資料（*Tβh* 無效株的區室異質性消失），自己沒有操作過；[[s-franke-2026-octopamine-tunes-dan]] 做的是幼蟲章魚胺，但動的是受體，全篇沒有出現這個酵素

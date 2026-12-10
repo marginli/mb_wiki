@@ -76,6 +76,7 @@ confidence: medium
 
 ## 相關
 
+- 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 概念：[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-us-substitution]]、[[c-mb-compartment]]
 - 實體：[[e-tdc2-gal4]]、[[e-kenyon-cell]]、[[e-rutabaga]]、[[e-dunce]]、[[e-238y-gal4]]、[[e-epac-camp-sensor]]、[[e-dopaminergic-neuron]]、[[e-ppl1-gamma1pedc]]、[[e-gcamp]]、[[e-shibire-ts]]
 - 主題：[[t-dopamine-to-plasticity]]

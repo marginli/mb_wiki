@@ -59,6 +59,7 @@ confidence: medium
 | [[s-zimmerman-2026-larval-mb-laterality]] | **幼蟲；價值標定不是自己測的**：直接沿用 [[s-eschbach-2021-learned-innate-valence-integration]] 的 m1（正）與 a2（負），在同一批品系上加做**側別** | 只點亮左右一對 MBON 當中的一顆：推動趨近的 m1 使同向轉彎率下降得比反向多，推動躲避的 a2 使同向轉彎率上升得比反向多（圖 4D）。**所以價值這一維之外還有「讀的是哪一邊」這一維**，而庫內既有的價性分類全部不帶側別（見 [[t-mbon-to-action]]） |
 | [[s-toshima-2026-individual-dan-multifunction]] | **幼蟲、逐顆**：同一顆多巴胺神經元上同時量三種價性讀數——(1) 配對訓練後的偏好（懲罰記憶）、(2) 非配對訓練後的偏好（安全記憶）、(3) 半亮半暗皿上的即時光偏好 | **兩個結果值得分開記。其一，一顆細胞不只帶一種價性**：DAN-d1、f1、g1 單獨活化只建立**安全記憶**（非配對後偏好上升），建立不出懲罰記憶；要 `MB054B` 一次點亮 f1＋g1 才兩種都建立得出來（見 [[e-mb054b]]）。**其二，即時價性與聯結價性在本篇是同向的**：`TH-Gal4`（嫌惡型 DL1）活化讓幼蟲更迴避亮側，`R58E02-Gal4`（獎賞型 pPAM）活化讓牠迴避得較少。作者特別標出這一點，因為成蟲文獻（引 Rohrsen 等 2021、Mohammad 等 2024、Lozada-Perdomo 等 2025）報告兩者**常常不相關**。⚠️ 但本篇正文把 pPAM 那一格寫成「更趨近」，而該組中位數仍為負（約 −0.20），圖說寫的是「迴避較少」 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **價性完全由作者指定，不是測出來的**：把 12 種氣味依生態意義分成食物（4）、繁殖（4）、其他（4），再問 KC 的族群反應能不能分出前兩組；PN 的分組（九型 FPN、八型 RPN）沿用 Zheng et al. 2022 並改動兩型 | αβ 與 α′β′ 的反應可分出「食物」這一類（*p* < 0.01），γ 不行。**但本篇完全沒有行為實驗**，所以「食物氣味」在本篇只有生態學上的定義，沒有本篇自己測到的趨近／躲避讀數——**不能當成庫內的一筆價性量測**，只能當成「氣味被指定為某類」的一個例子（該頁限制第 2、9 條） |
+| [[s-wang-2026-sp-convergence-divergence]] | 把價值編碼推到突觸的空間位置這一層：主張「誰壓得過誰」不是看突觸數，而是看突觸長在樹突的哪一段（分流抑制的邏輯——近端的抑制可以把遠端所有興奮一次短路掉） | 在 SMP353 上，**MBON 突觸比 LHON 突觸更近端**（習得壓過先天）、**麩胺酸性比乙醯膽鹼性更近端**（嫌惡壓過吸引）；在 SIP015 上**兩個排列都反過來**（先天壓過習得、吸引壓過嫌惡），作者稱兩者是一組對偶。⚠️ **圖 7F 的圖說把 SMP353 的那個排列寫成通則，與 3.15 節的 SIP015 結果相反**（單篇自身不一致）。⚠️ 整條論證**沒有任何電生理或成像驗證**，分流抑制的強度也沒有建模 |
 ## 引用時的陷阱
 
 1. **MBON 的價值是人工活化的行為效果，不是它對好氣味、壞氣味的自然反應。** Aso 2014b 與 Eschbach 2021 都這樣定義。Huang 2024 甚至量到 MBON 對五種氣味的反應幅度與價值無關。
@@ -72,6 +73,7 @@ confidence: medium
 
 ## 相關
 
+- 腦區：[[e-superior-protocerebrum]]
 - 主題：[[t-innate-learned-integration]]、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]、[[t-memory-updating]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-appetitive-memory]]、[[c-prediction-error]]、[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-feedforward-inhibition]]、[[c-cs-us-timing]]
 - 實體：[[e-mbon]]、[[e-dopaminergic-neuron]]、[[e-mbon-gamma1pedc]]、[[e-mbon-gamma4]]、[[e-mbon-alpha1]]、[[e-mbon-alpha3]]、[[e-vt1211]]

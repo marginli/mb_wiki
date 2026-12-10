@@ -90,6 +90,7 @@ confidence: high
 
 ## 相關
 
+- 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 細胞：[[e-mbon]]、[[e-ppl1-gamma1pedc]]、[[e-ppl1-alpha3]]、[[e-ppl1-alpha2alpha2]]、[[e-mbon-gamma5beta2a]]、[[e-mbon-beta2mp]]（它前饋抑制的兩型就是這兩型）、[[e-mbon-gamma2alpha1]]；相鄰的細胞體群：[[e-mbon-v2-cluster]]
 - 品系：[[e-mb112c]]（2026-12-04 開頁）、[[e-mb085c]]、[[e-mb262b]]（兩者 2026-12-10 開頁）
 - 概念：[[c-kc-mbon-plasticity]]、[[c-mb-compartment]]、[[c-memory-extinction]]、[[c-feedforward-inhibition]]、[[c-valence-coding]]

@@ -54,6 +54,7 @@ confidence: medium
 | [[s-takemura-2017-alpha-lobe-connectome]] | 只在圖說裡當位置標籤 | 圖 1 圖說：投射神經元把嗅覺資訊從嗅葉送到蕈狀體的萼與側角 |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | **被當成候選、然後被自己的實驗排除，最後又被討論節重新點名** | 以 `LH989-GAL4`／`SS04956`（BDSC_86697）驅動 `UAS-shi^ts^` 阻斷 PD2a1/b1 側角輸出神經元：擋不住糖造成的記憶貶值（補充圖 S2N，n ≥ 11）。**這一格只有實驗基因型的兩根柱，沒有同圖的基因對照**，是該篇九格篩選中對照最少的兩格之一。儘管如此，討論節仍把側角列為「貶值可能發生在蕈狀體之外」的首選位置——**所以剩下的候選只能是側角裡的其他細胞** |
 | [[s-wang-2026-hunger-aggression-mbon11]] | 只在連結體層次出現：MBON11 → 側角（hemibrain 199、FlyWire 63 個突觸） | 側角是 MBON11 的一個較小的下游標的（相較於往上原腦的 3,751）。該篇沒有操作或量側角 |
+| [[s-wang-2026-sp-convergence-divergence]] | 把側角輸出神經元（LHON）當成先天價值的來源，追它們的上游單一嗅覺投射神經元（uPN），再看它們在上原腦匯聚細胞的樹突上落在哪一段 | **側角這一端的整合已經先做過一輪**：LHPV6a1 收二十幾個與腐爛水果相關的氣味通道、LHAD1b2 收酵母發酵路徑上多個階段的化學物（丙酮酸、乙偶姻、醋酸等）、LHPV4b2 專收毒性細菌訊號（土臭素、2-壬酮）。**價值的正負號與傳遞物質對應**：食物相關的走乙醯膽鹼、細菌與同種雄蠅相關的走麩胺酸（圖 4H 的綠框 vs 紅框、紫框）。LHPV4b9 同時收求偶脈衝歌的聽覺、費洛蒙嗅覺與顏色／動作／逼近的視覺特徵，指向「附近有另一隻雄蠅」。⚠️ 圖 4G 的彙總圓餅顯示單突觸感覺輸入約 **97% 是嗅覺**，與正文「多模態整合是一般特徵」方向不一致 |
 
 數值見 [[numbers]]。
 
@@ -77,6 +78,7 @@ confidence: medium
 
 ## 相關
 
+- 腦區：[[e-superior-protocerebrum]]
 - 主題：[[t-innate-learned-integration]]（側角與蕈狀體的分工是該頁的主軸）、[[t-mbon-to-action]]、[[t-mbon-dan-feedback]]
 - 概念：[[c-valence-coding]]、[[c-mb-compartment]]、[[c-larval-chemotaxis]]
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon]]、[[e-larval-l1-connectome]]、[[e-hemibrain]]、[[e-mbon-alpha2sc]]、[[e-smp108]]（LHPV10d1 是它的最大下游，也是 Charonitakis 2026 圖 13 裡 MBON 18 的靶標）
