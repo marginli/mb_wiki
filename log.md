@@ -2,6 +2,11 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-12] ingest | Marquilly 等 2026（Appl 與 Vnd 調控蕈狀體 β 葉軸突生長與成蟲 LTM；每日自動收錄第 1 篇）
+
+- 收錄 `2026-Amyloid precursor protein ortholog Appl acts with Vnd during mushroom body axon growth in Drosophila.pdf`（*GENETICS* 233(3): iyag112，CC BY-NC-ND 4.0，7 張主圖整張原樣重製為 `assets/marquilly2026-fig1..7.jpg`）→ [[s-marquilly-2026-appl-vnd-mb-axon]]。新立研究問題群 H2「蕈狀體的發育」（`mb-development`）。
+- 獨立驗收輪 1 輪：代理回報 10 項（事實錯誤 2、誤導性寫法 4、漏掉的限制 3、頁內前後不一致 1），逐條回查原文後全數採納、0 退回；單篇自身不一致 4 項。同步更新 [[numbers]]、[[index]]、[[syn-contradictions]]、[[syn-changelog]]、[[intake]]。規模 249 → **250 頁**（73 來源／8 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-11] verify | Cheng 等 2025 驗收輪（每日自動收錄第 3 篇）
 
 - 派獨立驗收代理逐字對照 [[s-cheng-2025-hybrid-pn-kc-networks]]、`text.txt` 與 `assets/cheng2025-fig1..4.jpg`。摘要與四段原圖說、所有核心統計數字與所有否定句均通過核對；四張圖裁切完整。
