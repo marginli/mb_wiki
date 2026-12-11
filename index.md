@@ -158,9 +158,11 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 
 **2026-12-11 這一群第一次有了一篇「從氣味分子算到 Kenyon 細胞誰先開口」的完整模型，而它把本群最核心的那個前提當成免費的。** [[s-lazar-2026-olfactory-intelligence]] 主張氣味的身分不寫在「哪些 KC 被活化」裡，而寫在**哪些 KC 先發出第一個尖峰**這個順序裡：同一個氣味的四個濃度順序幾乎相同，不同氣味差很多，104 種氣味兩兩比對的錯誤率 0.61%。它也把抑制性的 APL 回饋關掉再量一次（在模型裡，不在果蠅身上）——關掉之後 KC 不再稀疏、輸出重新隨濃度分開。庫內另一筆同型操作是 [[s-minnick-2026-untrained-connectome]]，但那篇的模型把 APL 誤判成興奮性，所以方向相反。**但該篇寫「每顆 KC 從 23 條通道抓 6–7 個爪」就直接開始算，抽法、次數、隨機種子全篇沒有交代**，而 0.61% 是在同一套接線上自己跟自己比出來的，所以它衡量的是代碼穩不穩，不是代碼換一隻果蠅還認不認得。本群的缺口清單因此多一條（見主題頁「第六個缺口」）。
 
-- 概念：[[c-sparse-coding]]、[[c-population-sparseness]]、[[c-mb-compartment]]、[[c-valence-coding]]、[[c-operant-conditioning]]、[[c-odor-generalization]]、[[c-connectome-model]]、[[c-divisive-normalization]]
+**2026-12-11 的第二篇把這一群的問題換了一個方向問：代碼固定與否不談，先問它寬一點窄一點有沒有差。** [[s-lin-2014-apl-sparse-decorrelation]] 是庫內**唯一一篇直接阻斷 KC–APL 回饋迴路、並在同一篇裡量到稀疏度、氣味間相關與行為三者**的來源（⚠️ 2026-12-11 收工前更正了一次過度宣稱：[[s-chen-2026-sleep-sk-pattern-separation]] 也以睡眠剝奪改變了稀疏度並量了行為辨別，所以本篇不是「唯一」。**本篇真正獨有的是操弄的層次**——直接阻斷 KC–APL 回饋迴路的突觸輸出，並在同一篇裡量到稀疏度、氣味間相關與行為三者；Chen 2026 操弄的是睡眠狀態，其 APL 專一的 SK 敲降組只量行為、沒有任何一組做鈣造影。）它把 [[e-apl-neuron]] 關掉：Kenyon 細胞的代碼變寬（族群稀疏度約 0.966 → 0.924）、不同氣味的樣式變像（相關約 0.097 → 0.235），而果蠅**只**學不會分辨兩種相似的氣味（23.1 掉到 5.9 個百分點），分辨不相似氣味的能力完全不受影響。**關鍵的設計是那個不相似的對照氣味**：作者從 [[e-hallem-carlson-2006]] 的受體反應表裡挑出整體活動最低的 δ-癸內酯，它在失去 APL 之後葉反應照樣變強，**但代碼沒有變寬、也沒有與對手變像，行為就沒事**。所以本篇的結論不是「稀疏重要」，而是**「稀疏之所以重要，只因為它讓表徵彼此不相關」**——這條區分已另立 [[c-pattern-separation]] 一頁收容。它同時關掉本群兩個掛了很久的缺口：[[e-apl-neuron]]「壓稀疏沒有直接證據」自此不成立（但「抑制有多強」仍然空著），而庫內出現「Lin … 2014」的 16 個檔裡，只有 7 個確定指本篇、**5 個確定指同年另一篇水獎賞論文**（另有 3 個只印作者姓與年份、無法判定，1 個是誤命中），已逐檔分清（該來源頁 3.9 節）。
+
+- 概念：[[c-sparse-coding]]、[[c-population-sparseness]]、[[c-pattern-separation]]、[[c-mb-compartment]]、[[c-valence-coding]]、[[c-operant-conditioning]]、[[c-odor-generalization]]、[[c-connectome-model]]、[[c-divisive-normalization]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-accessory-calyx]]、[[e-projection-neuron]]、[[e-hallem-carlson-2006]]、[[e-gmr71g10-gal4]]、[[e-apl-neuron]]、[[e-mb010b]]、[[e-ok107-gal4]]、[[e-gcamp]]
-- 來源：[[s-honegger-2011-sparse-coding-population]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-lazar-2026-olfactory-intelligence]]
+- 來源：[[s-honegger-2011-sparse-coding-population]]、[[s-aso-2014-mb-architecture]]、[[s-aso-2014-mbon-valence]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-li-2020-mb-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-lazar-2026-olfactory-intelligence]]、[[s-lin-2014-apl-sparse-decorrelation]]
 
 ---
 
@@ -305,6 +307,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-vogt-2014-shared-visual-olfactory-circuits]] — Vogt et al., *eLife*：透明電擊格柵讓顏色制約與氣味制約用同一種懲罰；顏色記憶需要同一批 PAM／PPL1 多巴胺神經元、KC 的 DopR 與 γ 葉，α′/β′ 只管氣味 · 2026-11-21
 - [[s-aso-2014-mb-architecture]] — Aso et al. 2014a, *eLife*：蕈狀體區室、DAN 與 MBON 型別與 split-GAL4 品系的解剖總圖譜，含新舊名對照表 · 2026-11-13
 - [[s-aso-2014-mbon-valence]] — Aso et al. 2014b, *eLife*：逐型活化 MBON，推動靠近或走開依傳遞物質分邊；各種學習作業需要哪些 MBON · 2026-11-13
+- [[s-lin-2014-apl-sparse-decorrelation]] — Lin et al., *Nat Neurosci*：第一篇把稀疏編碼與行為連起來的實驗——以隨機交集取得 APL 專一性，三路操弄確立 KC↔APL 的負回饋迴路；關掉 APL 使 Kenyon 細胞的代碼變寬、不同氣味的樣式變像，而果蠅**只**學不會分辨兩種相似氣味。**庫內「APL 把氣味編碼壓稀疏」這句話的原始出處**，收錄前已被七頁二手轉述 · 2026-12-11
 - [[s-yamagata-2015-distinct-reward-dans]] — Yamagata et al., *PNAS*：一口糖裡的兩種獎賞分給兩群 PAM——甜味那一份走 `R48B04` 標到的 stm-PAM 寫短期記憶，熱量那一份經腦內 Gr43a 果糖感測器走 `R15A04` 標到的 ltm-PAM 寫長期記憶，兩群只在 γ5 重疊；20 條 split-GAL4 的相關分析指向 PAM-α1。**庫內「stm-PAM／ltm-PAM」這組切法與 PAM-α1 傳遞長期記憶獎賞的原始出處**，收錄前已被三頁十餘處二手轉述 · 2026-12-09
 - [[s-hige-2015-heterosynaptic-plasticity]] — Hige et al., *Neuron*：活體記錄到多巴胺讓 KC→MBON 突觸長期抑制，區室專一、依賴順序 · 2026-10-25
 - [[s-cohn-2015-coordinated-neuromodulation]] — Cohn, Morantte & Ruta, *Cell*：多巴胺神經元整群協調活動；同一條 KC 軸突在各格的末梢鈣不同；沒有氣味時活化多巴胺神經元讓突觸變強 · 2026-10-25

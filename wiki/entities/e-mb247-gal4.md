@@ -1,7 +1,7 @@
 ---
 title: MB247-GAL4 驅動品系（MB247-GAL4）
 created: 2026-11-21
-updated: 2026-12-02
+updated: 2026-12-11
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -36,6 +36,7 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 
 | 來源 | 讓 KC 帶上什麼 | 得到什麼 |
 |---|---|---|
+| [[s-lin-2014-apl-sparse-decorrelation]] | **本篇用的是 `mb247-LexA::VP16`（LexA 版，不是 GAL4）**，由 Pitman 2011（本篇文獻 35）提供。帶上 `lexAop-GCaMP3`、`lexAop-shi^ts1^`、`lexAop-dTRPA1` 或 `lexAop-GAL80` | 四種用途：造影讀數、阻斷全部 KC、活化全部 KC、**以及把 KC 從 `OK107-GAL4` 的表現範圍裡減掉**（`mb247-LexA>GAL80`，圖 1c、1g 與補充圖 4）。論文據圖 1e 主張 `mb247-LexA` 在蕈狀體以外「幾乎沒有表現」——⚠️ **支撐這句話的只有一張代表性共軛焦投影**。另見 [[e-mb247-gal4]] 既有各列的範圍討論 |
 | [[s-krashes-2008-appetitive-ltm-single-session]] | `uas-dCreb2-b`（顯性負型 CREB） | 24 小時趨向記憶由對照 `MB247/+` 的約 0.256 掉到約 **0.098**（*p* < 0.03），3 小時記憶不受影響（八組全部 *p* > 0.3）。該篇用三條蕈狀體品系（本品系、`c739`、`c772`）得到幾乎相同的受損值（0.098／0.088／0.087），**所以結論只能到「蕈狀體裡需要 CREB」，到不了哪一條葉** |
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | (1) UAS-DopR⁺（在 *dumb²* 背景下救援，見 [[e-dumb2]]）；(2) UAS-shi<sup>ts1</sup>（阻斷 KC 輸出），全程、只在訓練、或只在測驗 | (1) *dumb²* 的兩種**顏色**記憶皆近零（+0.22／−0.21 → −0.01／−0.01），KC 中補回 DopR⁺ 後**嫌惡回復到約 97%、欲求只回到約 58%**（本庫計算；論文只寫 restores both forms，且只檢定「突變 vs 救援」）。(2) 全程阻斷：兩種顏色記憶都受損（圖 5A）。分時段：嫌惡在訓練與測驗時**都**必要（−0.13 → −0.02、−0.12 → 0.00，n ＝ 10–16），欲求同樣兩段都必要（+0.10 → 0.00、+0.06 → −0.03，n ＝ 10–28） |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | UAS-DopR1（在 *dumb²* 背景下救援） | 救援組的獎賞長期記憶與野生型「無顯著差異」，但**柱高約為野生型七成、n ＝ 7**，而且缺「*dumb²* 同型合子只帶 MB247、不帶 UAS」這個對照。另一組（*dumb²*/+ 雜合子帶 MB247）約 0.29，比救援組還低 |

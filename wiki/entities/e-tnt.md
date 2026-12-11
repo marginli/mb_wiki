@@ -1,7 +1,7 @@
 ---
 title: 破傷風毒素輕鏈（TNT / TeNT / TnT / TNTe）
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-11
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -40,6 +40,7 @@ confidence: medium
 
 | 來源 | 用來做什麼 | 得到什麼 |
 |---|---|---|
+| [[s-lin-2014-apl-sparse-decorrelation]] | 以 `OK107-GAL4`（全部 KC）與 APL 專一的交集策略各驅動一次，**都以 `tubP-GAL80^ts^` 把表現限制在成蟲期**（羽化 <1 天時 31 °C 加熱 16–24 h）。對照是催化失活的 TeTx（H233V, H237V） | **本篇用 TeTx 的目的是排除 `shi^ts1^` 的機制假象**（見 [[e-shibire-ts]]），兩者結果一致。KC 層：`OK107>TeTx` 的 α 葉反應約 1.19 對失活組 0.15；族群稀疏度 0.975 → 0.820。APL 層：TeTx 組 0.725，而失活 TeTx 組與同基因型未標記半球**都是 0.24**（圖 4g，本篇對照設計最完整的一格） |
 | [[s-aso-2023-upwind-neurons]] | 關掉 UpWiN，真糖訓練、一天後測迎風（圖 7A–B） | PA 為 CS+ 時迎風約：SS33917/+ 0.17、Empty/TNT 0.25、SS33917/TNT 0.12；EL 為 CS+ 時約 0.21、0.24、0.13；對 CS− 三組無差異（※ 從圖判讀）。記憶驅動的迎風被**削弱**而非消除（阻斷組對 CS+ 約 0.12 仍高於 CS− 約 0.05） |
 | [[s-yamada-2023-second-order-conditioning]] | 關掉 SMP108，測二階記憶（圖 7） | 二階記憶由 SS67221/+ 約 0.53 降到約 0.35、由 SS45234/+ 約 0.60 降到約 0.33（empty-split＋TNT 約 0.51；N＝10–12）；**一階記憶完全不受影響**。拿論文的數字回推，阻斷後仍保有約 54–69% |
 | [[s-yamada-2023-second-order-conditioning]] | 關掉 PAM-α1 或 MB196B 標的 PAM（圖 2D） | 關掉 PAM-α1：一天後 S1 偏好約 0.50（對照 0.81）、二階記憶約 0.19（對照 0.43）；關掉 MB196B：二階記憶降到約 0.25 但 S1 偏好不變 |

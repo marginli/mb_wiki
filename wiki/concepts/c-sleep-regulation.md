@@ -1,7 +1,7 @@
 ---
 title: 果蠅的睡眠與它的量法（sleep regulation and its measurement）
 created: 2026-12-04
-updated: 2026-12-08
+updated: 2026-12-11
 tags: [concept, active, sleep-arousal]
 confidence: medium
 ---
@@ -73,6 +73,6 @@ confidence: medium
 - 細胞：[[e-oa-vpm3]]（2026-12-10 開頁）
 - 主題：本庫目前**沒有**睡眠的 `t-` 主題頁。先前的理由是「五篇量的是五個不同的迴路、五種不同的角色」，**而 2026-12-08 收錄 [[s-chen-2026-sleep-sk-pattern-separation]] 之後這個理由弱了一半**：它與 [[s-yan-2026-pam-dpm-sleep-ltm]] 對同一件事（睡眠與記憶的因果方向）有實質而且**不一樣**的話要說——Yan 2026 講**學習之後**的睡眠被打碎會壞掉長期記憶，Chen 2026 講**學習之前**的睡眠維持編碼的稀疏度。依開頁門檻這已經過關，**本輪沒有開，留給下一次門檻回查**（候選頁名 `t-sleep-and-memory`）。
 - 實體：[[e-dtrpa1]]、[[e-kir2-1]]、[[e-shibire-ts]]、[[e-fan-shaped-body]]、[[e-octopamine-receptor]]
-- 概念：[[c-memory-consolidation]]（[[s-yan-2026-pam-dpm-sleep-ltm]] 把睡眠放進鞏固窗口）、[[c-sparse-coding]]（[[s-chen-2026-sleep-sk-pattern-separation]] 把稀疏度當成睡眠的下游讀數）
+- 概念：[[c-memory-consolidation]]（[[s-yan-2026-pam-dpm-sleep-ltm]] 把睡眠放進鞏固窗口）、[[c-sparse-coding]]（[[s-chen-2026-sleep-sk-pattern-separation]] 把稀疏度當成睡眠的下游讀數）、[[c-pattern-separation]]（**2026-12-11 開頁**，Chen 2026 加上 [[s-lin-2014-apl-sparse-decorrelation]] 與 [[s-lazar-2026-olfactory-intelligence]] 共三篇）
 - 來源：[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-aso-2014-mbon-valence]]
-- 待開頁面：`t-sleep-and-memory`（**已過門檻，待下次門檻回查**）、`c-pattern-separation`（樣式分離，目前只有 Chen 2026）、`e-ethoscope`（影像追蹤的睡眠量測，只有 Chen 2026）、`e-dam-system`（TriKinetics 的活動監測器，**四篇**用）、`c-arousal-threshold`（喚醒閾值）、`c-sleep-homeostasis`（睡眠恆定與補眠）、`e-thip`（促眠藥）
+- 待開頁面：`t-sleep-and-memory`（**已過門檻，待下次門檻回查**）、`e-ethoscope`（影像追蹤的睡眠量測，只有 Chen 2026）、`e-dam-system`（TriKinetics 的活動監測器，**四篇**用）、`c-arousal-threshold`（喚醒閾值）、`c-sleep-homeostasis`（睡眠恆定與補眠）、`e-thip`（促眠藥）

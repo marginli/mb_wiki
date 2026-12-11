@@ -1,7 +1,7 @@
 ---
 title: 溫度敏感型阻斷工具（shibire^ts1）
 created: 2026-10-25
-updated: 2026-12-09
+updated: 2026-12-11
 tags: [entity, active, mb-memory-dynamics]
 confidence: high
 ---
@@ -45,6 +45,7 @@ confidence: high
 
 | 來源 | 關掉哪些神經元（品系） | 得到什麼 |
 |---|---|---|
+| [[s-lin-2014-apl-sparse-decorrelation]] | **三個層次各一套。** (1) 全部 KC：`mb247-LexA>lexAop-shi^ts1^`；(2) 單類 KC：`c739`（αβ）、`R35B12`（α′β′）、`R64C08`（γ）各驅動 `UAS-shi^ts1^`；(3) **APL 專一**：`NP2631-GAL4 ∩ GH146-Flp` ＋ `tubP-FRT-GAL80-FRT` 驅動 `UAS-shi^ts1^`。32 °C 下至少 15 分鐘，並先給 10–15 次氣味脈衝耗盡囊泡池 | **本篇示範了 `shi^ts1^` 的一個特性被當成設計核心：它阻斷傳遞但不阻斷電活動**，所以可以同時用 GCaMP3 看被阻斷細胞自己的鈣反應。阻斷全部 KC 使 α 葉反應變成約 5.2 倍；阻斷 APL 使之變成約 3.1 倍（相對於同隻未標記半球）。⚠️ **論文明記恢復「多數但非全部完全」**，引 Thum 2006；圖 3e 的恢復只到原值約六成。另以 TeTx（阻斷胞吐）複製每一個結果，**排除「`shi^ts1^` 阻止膜回收、提高膜電容而改變突觸整合」這個替代解釋** |
 | [[s-krashes-2008-appetitive-ltm-single-session]] | DPM（`c316`、`Mz717` 兩條）、α′β′ KC（`c305a`）、αβ KC（`c739`）、橢球體環狀神經元（`c547`、`Ruslan`、`Feb170`） | **庫內最早一筆完整的「兩個時機 × 三群細胞」設計**：訓練後立刻阻斷 60 min 傷 DPM 與 α′β′、不傷 αβ；測驗前阻斷 15 min 只傷 αβ。⚠️ **限制溫度在該篇有兩個值**：方法節與圖說寫 **31 °C**，表 1 有兩列標 **29 °C**，圖 6 正文寫「29–31 °C」——而表 1 那兩列正是用來排除嗅覺缺陷的對照 |
 | [[s-yamagata-2015-distinct-reward-dans]] | PAM 群（`R58E02`）、stm-PAM（`R48B04`）、ltm-PAM（`R15A04`）、PAM-α1（`MB299B`）、腦內 Gr43a 神經元（`Gr43a`; `Cha^7.4kbp^-GAL80`） | 33 °C、**只在訓練期間**關閉。阻斷 stm-PAM 只傷立即記憶（STM −0.05，`***`；LTM 0.28，`ns`），阻斷 ltm-PAM 只傷 24 小時記憶（STM 0.275，`ns`；LTM 0.13，`**`），阻斷整群兩者都傷。**兩個「ns」組其實都略低於對照**，所以選擇性是統計上的、不是數值上的歸零 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | PAM-α1（MB299B）、MBON-α1（MB310C、MB323B）、α/β KC（c739、MB008B） | 訓練時或訓練後 1 h 內關掉三者任一，24 小時記憶受損，22 h 後才關則不受損；提取需要 MBON-α1、不需要 PAM-α1（見 [[c-memory-consolidation]]） |

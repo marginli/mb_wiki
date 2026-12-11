@@ -504,7 +504,7 @@ $$\mathrm{PI}=\frac{E_{CS+}-E_{CS-}}{E_{CS+}+E_{CS-}}$$
 - APL 的另一筆功能證據：[[s-charonitakis-2026-dishabituation-circuit]]
 - 數字：[[numbers]]
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
-- 待開頁面：`c-pattern-separation`（樣式分離，目前只有本篇）、`e-sk-channel`（SK 通道，只有本篇）、`e-ns8593`（SK 阻斷劑，只有本篇）、`e-ethoscope`（影像追蹤睡眠量測，只有本篇）、`e-idoc`（單隻果蠅嗅覺制約裝置，與本篇一對一，依但書不另開）、`e-vt43924`（APL 驅動品系，只有本篇）、[[e-sparc]]（隨機稀疏表現系統，**2026-12-08 開頁**：本篇與 [[s-zimmerman-2026-larval-mb-laterality]] 共兩篇）、[[c-population-sparseness]]（族群稀疏度，**2026-12-09 開頁**：本篇、[[s-honegger-2011-sparse-coding-population]] 與 [[s-manoim-2026-voltage-dependent-machr-b]] 共三篇，而**三篇用的算法不同**，該頁把三種算法並列）、[[e-r52h09-gal4]]（**2026-12-08 開頁**：本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 共兩篇）
+- 待開頁面：[[c-pattern-separation]]（樣式分離，**2026-12-11 開頁**：本篇與 [[s-lin-2014-apl-sparse-decorrelation]] 共兩篇，而**後者全文沒有用這個詞**，用的是 decorrelation 與 learned discrimination of similar odors）、`e-sk-channel`（SK 通道，只有本篇）、`e-ns8593`（SK 阻斷劑，只有本篇）、`e-ethoscope`（影像追蹤睡眠量測，只有本篇）、`e-idoc`（單隻果蠅嗅覺制約裝置，與本篇一對一，依但書不另開）、`e-vt43924`（APL 驅動品系，只有本篇）、[[e-sparc]]（隨機稀疏表現系統，**2026-12-08 開頁**：本篇與 [[s-zimmerman-2026-larval-mb-laterality]] 共兩篇）、[[c-population-sparseness]]（族群稀疏度，**2026-12-09 開頁**：本篇、[[s-honegger-2011-sparse-coding-population]] 與 [[s-manoim-2026-voltage-dependent-machr-b]] 共三篇，而**三篇用的算法不同**，該頁把三種算法並列）、[[e-r52h09-gal4]]（**2026-12-08 開頁**：本篇與 [[s-vogt-2014-shared-visual-olfactory-circuits]] 共兩篇）
 
 ## 出處
 

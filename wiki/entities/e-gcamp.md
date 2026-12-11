@@ -1,7 +1,7 @@
 ---
 title: GCaMP 系鈣感測器（GCaMP calcium indicators）
 created: 2026-10-25
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [entity, active, mb-learning]
 confidence: high
 ---
@@ -34,6 +34,7 @@ confidence: high
 
 | 來源 | 版本 | 表現在哪裡（驅動品系） | 量哪裡、怎麼讀 | 用它算出什麼 |
 |---|---|---|---|---|
+| [[s-lin-2014-apl-sparse-decorrelation]] | GCaMP3（另用 synapto-pHluorin 量囊泡釋放） | 全部 [[e-kenyon-cell]]（`mb247-LexA`，LexA 版）；PN（`NP225-GAL4`）；**APL**（`GH146-GAL4`，或 APL 專一的交集策略） | 活體，雙光子 910 nm（Chameleon Ultra II，140 fs）；Movable Objective Microscope ＋ Zeiss 20×/NA 1.0 W；GaAsP 光電倍增管；ΔF/F 以 ImageJ 手繪 ROI，5 幀移動平均、內插到 0.09 s | 兩類讀數：(1) 葉的最大 ΔF/F 與 32/22 °C 比值；(2) 細胞體活動圖的族群稀疏度與氣味間 Pearson 相關。⚠️ **本篇明確記下一個造影本身的溫度假象：對照果蠅在 22 → 32 °C 的反應下降約 45%**（圖 4d：0.28 → 0.155），論文列了三個可能原因（GCaMP3 的溫度依賴、細胞鈣動力學、KC 放電率）**而沒有分辨是哪一個**。本篇所有 32 °C 的結論都疊在這個下滑上 |
 | [[s-honegger-2011-sparse-coding-population]] | GCaMP3 | 全部 [[e-kenyon-cell]]（[[e-ok107-gal4]]） | 活體雌蠅，雙光子（Prairie Ultima ＋ Chameleon XR 調至 920 nm，樣品處 8–10 mW）；水浸 60×/NA 0.9 或 40×/NA 0.8；約 300 × 300 像素、像素駐留 1.6 µs、約 3.8 Hz；**量 KC 細胞體**，每顆畫 6–8 像素直徑的小 ROI；基線取刺激前 8 s，反應窗為刺激後 0.5–4.5 s | 單顆細胞的 dF/F 在 1–3 的量級，據此判定「有反應」（峰值 > 基線 2.33 SD，且五次中超過半數）。**本篇同時示範了一個容易混淆的地方**：該篇圖 1E 的「每像素平均 dF/F」是把整個區域（含大量不變的像素）一起平均，量級在 10⁻⁵，**與單顆細胞的 dF/F 相差五到六個數量級，不是同一個量** |
 | [[s-yamagata-2015-distinct-reward-dans]] | GCaMP3 | stm-PAM（`R48B04-GAL4`）與 ltm-PAM（`R15A04-GAL4`） | 活體，雌蠅；以微操作器送上 2 M 蔗糖、3 M 阿拉伯糖或 3 M 阿拉伯糖＋2 M 山梨醇的液滴（圖 S7，本庫未取得） | **結果是陰性的，而且沒有進入任何結論**：兩個次群對三種糖的反應輪廓「沒有明顯差異」，阿拉伯糖的反應與蔗糖相似、只是強度較低。**全篇唯一一次直接量兩群細胞的活動，而兩群分不出來** |
 | [[s-tomchik-2009-camp-dynamics]] | G-CaMP 1.6 | [[e-kenyon-cell]]（238Y） | 離體腦，共軛焦；α、α′ 葉與萼部；ΔF/F0（%） | 多巴胺、章魚胺本身幾乎不引起 KC 鈣上升；提高 cAMP 後，KC 對乙醯膽鹼的鈣反應變大 |

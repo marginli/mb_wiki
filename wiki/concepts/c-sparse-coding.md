@@ -17,7 +17,7 @@ confidence: medium
 - **活化比例**（active fraction）：某次刺激下有多少比例的 KC 在放電。這是「稀疏到什麼程度」的直接量度。
 - **重疊度**（overlap）：兩種氣味各自活化的 KC 有多少是同一批。算法各篇不同，見下方陷阱 1。
 - **類化**（generalization）：學會躲一種氣味之後，對相似的氣味也躲。
-- **APL**：蕈狀體裡一顆大型回饋神經元，在真果蠅中是抑制性的，被認為負責把 KC 的編碼壓稀疏。
+- **APL**：蕈狀體裡一顆大型回饋神經元（每半腦一顆），在真果蠅中是抑制性的，負責把 KC 的編碼壓稀疏（直接證據見 [[s-lin-2014-apl-sparse-decorrelation]]）。
 
 ## 怎麼算 / 怎麼判定
 
@@ -46,6 +46,7 @@ confidence: medium
 | 來源 | 怎麼用 | 得到什麼 |
 |---|---|---|
 | [[s-honegger-2011-sparse-coding-population]] | **庫內唯一一筆族群層級的第一手量測，也是上面那個 5% 的原始出處。** 雙光子鈣造影一次拍一個切面上約 100 顆 KC 的細胞體（`OK107-GAL4` 驅動 GCaMP3），以兩層門檻判定「有反應」（單次 2.33 SD ＋ 五次中超過半數），再量比例、空間排列、濃度與混合的效應 | **單體氣味平均約 5%**（8 隻、933 顆），**而十一種氣味的總平均從 0.52% 到 9.21%，差 17.7 倍**（本庫逐點量測圖 5A）；**空瓶對照 0.55%**，最弱的氣味比它還低。只套單次門檻時，一次試次約 **20%**（圖 2A：24/121）。有反應的 KC 在細胞體層**沒有空間群集**（18 隻中 1 隻 *p* ＝ 0.04，恰等於 α ＝ 0.05 下的運氣期望值），**調諧曲線相近的也沒有靠在一起**（18 隻全部不顯著），而 MDS 陽性對照證明這不是分析方法的無能。稀疏程度在濃度、人工混合與天然氣味下都維持住，**混合是次相加的**（73% 的細胞低於線性相加的預期） |
+| [[s-lin-2014-apl-sparse-decorrelation]] | **庫內唯一一筆直接阻斷 KC–APL 回饋迴路再量稀疏的來源，而且它把「稀疏」與「去相關」分開。**（⚠️ 2026-12-11 收工前更正了一次過度宣稱：[[s-chen-2026-sleep-sk-pattern-separation]] 也以睡眠剝奪改變了稀疏度並量了行為辨別，所以本篇不是「唯一」。**本篇真正獨有的是操弄的層次**——直接阻斷 KC–APL 回饋迴路的突觸輸出，並在同一篇裡量到稀疏度、氣味間相關與行為三者；Chen 2026 操弄的是睡眠狀態，其 APL 專一的 SK 敲降組只量行為、沒有任何一組做鈣造影。） 以 APL 專一的三路操弄（`dTRPA1` 活化、`shi^ts1^`／TeTx 阻斷）改變 KC 的反應，再問哪一種改變對應行為缺陷。**⚠️ 稀疏度與相關只在 `shi^ts1^` 與兩路阻斷上量過**（圖 5、圖 6）；`dTRPA1` 活化 APL 那一路量的是葉的反應幅度（圖 4e），不是稀疏度。稀疏度用 Vinje & Gallant 2000 的指數，**套在未分割的活動圖像素上**（不是細胞） | **行為缺陷跟著相關係數走，不跟著稀疏度走。** 阻斷 APL：稀疏度約 0.966 → 0.924、氣味間相關約 0.097 → 0.235，相似氣味的學習辨別由 23.1 掉到 5.9 個百分點；而不相似氣味（δ-癸內酯）的稀疏度與相關都不變、學習也不受影響——**即使它的葉反應同樣顯著上升**。**本庫由圖 5c、5d 算出的那組比較更直接**：阻斷 APL 的 Δ稀疏度只有阻斷全部 KC 的 **0.39 倍**，Δ相關卻是 **1.44 倍**，兩個量的大小關係相反（論文沒有算這個） |
 | [[s-hige-2015-heterosynaptic-plasticity]] | 拿「氣味與配對氣味的 KC 重疊程度」對「該氣味被抑制的比例」作圖，八個資料點（兩次配對實驗各量四種氣味） | 相關係數 0.90。重疊高的氣味一起被抑制，重疊低的不受影響；行為上也一起被躲開。**稀疏編碼因此被用來解釋記憶為什麼會類化、又為什麼不會全部混在一起** |
 | [[s-minnick-2026-untrained-connectome]] | 把連結體原樣跑成脈衝網路，量各層的活化比例與重疊度，再掃描嗅葉膽鹼性局部神經元的輸出增益，看編碼密度怎麼變 | **原樣版任一氣味都活化 68% 的 KC、重疊度 0.90，與實驗差一個數量級**；把增益調到 0.15 才落回果蠅的範圍。更關鍵的是：原樣版在完全沒有輸入時仍有 67% 的 KC 在放電 |
 | [[s-ganguly-2024-visual-inputs-to-kc]] | 在 FlyWire 全腦連結體中，數每顆視覺 Kenyon 細胞（KCγ-d）收到幾個不重複的視覺輸入，並以主成分分析、條件輸入分析與左右半腦配對檢定連法是否有結構 | **每顆 KCγ-d 只收 1–7 個輸入、中位數 3**（嗅覺 KC 為 5–6），這是**解剖層**的稀疏，與本頁其他兩篇的活動層稀疏不是同一個量。連法與隨機取樣相符，但可取樣的母體極窄（全腦 7,851 顆視覺投射神經元中只有 469 顆接到視覺 KC），參與比 9.1 遠低於嗅覺的 15.4 |
@@ -97,12 +98,19 @@ confidence: medium
     - **「5% 強而可靠、15% 弱而不可靠」這組點值不是量測值，而是 [[s-manoim-2026-voltage-dependent-machr-b]] 模型的設定值**（該頁 2026-12-08 的驗收輪已分清楚一次）。原始量測在該篇圖 2H 那隻果蠅身上是**通過可靠度門檻 17.0%、弱而不可靠 20.3%、完全不反應 62.6%**。
     - **三個版本之所以對不起來，根本原因是兩個不同的量被混用**：套不套「超過半數試次」這道可靠度門檻，差 2–4 倍。見 [[c-population-sparseness]] 的陷阱 1。
 
+16. **「稀疏編碼對學習有用」這句話，在庫內最直接的那筆證據裡被限縮成「去相關對學習有用」。** [[s-lin-2014-apl-sparse-decorrelation]] 的 δ-癸內酯對照顯示：**一個氣味的表徵變寬了，只要它與對手氣味仍然不相關，學習就完全不受影響**。所以引用本庫這條線時，正確的說法是「稀疏之所以重要，是因為它讓表徵彼此不相關」，**不是「活化的 KC 越少學得越好」**。量法與陷阱見 [[c-pattern-separation]]。
+
+17. ⚠️ **把 Lin 2014 當成「5%–10%」的出處是歸屬不當——那一篇自己也是轉引。** [[s-chen-2026-sleep-sk-pattern-separation]] 引言與 [[numbers]] 裡 [[s-bennett-2021-rpe-model]] 那一節都把 Lin 2014 列為這個比例的依據之一，而 [[s-lin-2014-apl-sparse-decorrelation]] 收錄後對帳確認：**該篇引言的 "~5–10%" 引的是 Perez-Orive 2002、Ito 2008、Honegger 2011、Turner 2008 四篇，它自己從未量過這個比例**（它量的是像素層次的稀疏度指數 0.82–0.98，不換算成百分比）。庫內這個數字的原始出處只有 [[s-honegger-2011-sparse-coding-population]]。
+
+18. ⚠️ **庫內出現「Lin … 2014」的地方，有一半指的不是稀疏編碼這一篇。** 收錄前清查 16 個命中檔（`git grep` 於 `wiki/`、`numbers.md`、`index.md`），扣掉 1 個誤命中（[[s-takemura-2017-alpha-lobe-connectome]] 引的是 Lin **2007**）之後：**7 個確定指稀疏編碼那篇、5 個確定指同年同期刊的水獎賞那篇**（Lin, Owald, Chandra, Talbot, Huetteroth & Waddell 2014，*Nat Neurosci* 17(11): 1536–1542；庫內 [[e-r48b04-gal4]]、[[s-aso-2023-upwind-neurons]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-yamagata-2015-distinct-reward-dans]]、[[s-owald-2015-mbon-activity-behavior]] 引的都是它）、**3 個無法判定**（[[numbers]] 的 Bennett 2021 那一格與 [[s-gkanias-2022-incentive-circuit]]、[[s-bennett-2021-rpe-model]] 的長串合引）。⚠️ **本條原寫「13 頁，其中只有 7 頁指本篇」，收工前重數為 16 個命中檔；「7 個指本篇」不變。****逐頁對照見 [[s-lin-2014-apl-sparse-decorrelation]] 第 3.9 節。**
+
 ## 相關
 
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]、[[t-visual-learning-circuits]]
 - 概念：[[c-kc-mbon-plasticity]]、[[c-odor-generalization]]、[[c-coincidence-detection]]、[[c-mb-compartment]]、[[c-neurotransmitter-prediction]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon]]、[[e-mushroom-body]]、[[e-gcamp]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-mb010b]]
 - 概念（量法）：[[c-population-sparseness]]
+- 概念（功能）：[[c-pattern-separation]]
 - 概念（機制）：[[c-divisive-normalization]]（庫內唯一一筆把稀疏的成因關掉再量的來源 [[s-lazar-2026-olfactory-intelligence]] 用的就是這個寫法）
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-honegger-2011-sparse-coding-population]]（**原始量測**）、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chen-2026-sleep-sk-pattern-separation]]（睡眠狀態改變稀疏度）
+- 來源：[[s-lin-2014-apl-sparse-decorrelation]]（**唯一一筆直接阻斷 APL 再量稀疏的實驗**；另有 [[s-chen-2026-sleep-sk-pattern-separation]] 以睡眠改變稀疏度）、[[s-honegger-2011-sparse-coding-population]]（**原始量測**）、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-minnick-2026-untrained-connectome]]、[[s-ganguly-2024-visual-inputs-to-kc]]、[[s-li-2020-mb-connectome]]（KC 取樣是否隨機）、[[s-takemura-2017-alpha-lobe-connectome]]、[[s-caron-2013-random-convergence]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-chen-2026-sleep-sk-pattern-separation]]（睡眠狀態改變稀疏度）

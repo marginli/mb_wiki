@@ -8,10 +8,11 @@ confidence: medium
 
 # 氣味類化（odor generalization）
 
-**果蠅學會對某個氣味靠近或躲開之後，對沒受訓、但相似的氣味也出現同樣的反應，叫類化。** 類化越強，記憶越不「專一」。庫內的用法表現在有**八列**，而它們問的不是同一件事（**2026-12-08 重寫本節：原文用「第三篇」「第五篇」「前四篇」這種序數指稱，而表格後來長到八列，序數早就對不上表上的順序**）。分成三群看：
+**果蠅學會對某個氣味靠近或躲開之後，對沒受訓、但相似的氣味也出現同樣的反應，叫類化。** 類化越強，記憶越不「專一」。庫內的用法表現在有**十列**，而它們問的不是同一件事（**2026-12-08 重寫本節：原文用「第三篇」「第五篇」「前四篇」這種序數指稱，而表格後來長到八列，序數早就對不上表上的順序。⚠️ 2026-12-11 再更正一次：同日收錄的 [[s-chen-2026-sleep-sk-pattern-separation]] 與 [[s-lin-2014-apl-sparse-decorrelation]] 加進表後是十列，而本段仍寫著八列、分群也只涵蓋八篇**）。分成**四群**看：
 
 - **依相似度問類化（三篇）：** [[s-hige-2015-heterosynaptic-plasticity]] 問類化從哪裡來（KC 樣式的重疊），[[s-ichinose-2015-reward-recurrent-circuit]] 問長期記憶是否比短期記憶更不專一，[[s-yamagata-2026-nachr-dan-odor-choice]] 拿相似氣味的混合比例當成排除替代解釋的手段。**只有這三篇把相似度當自變項。**
 - **不以相似度為自變項（三篇）：** [[s-huang-2024-dopamine-memory-dynamics]] 看到沒受訓的對照氣味一起改變，但不一定是類化（見陷阱 6）；[[s-matsuno-2026-age-related-memory-generalization]] 問老果蠅會不會對完全無關的新奇氣味也躲（見下一段）；[[s-manoim-2026-voltage-dependent-machr-b]] 把「不該學的氣味沾到負分」當成要被機制消掉的錯誤，而不是要被解釋的現象。
+- **從反面用它——量「分得開」而不是「分不開」（兩篇）：** [[s-chen-2026-sleep-sk-pattern-separation]] 與 [[s-lin-2014-apl-sparse-decorrelation]] 都訓練一個比例混合、再讓果蠅在比例相反的混合之間選，**所以「學不會」等於「類化過頭」**。兩篇都另配一對化學上無關的氣味當對照。這一群的概念頁是 [[c-pattern-separation]]。
 - **根本不測類化（兩篇）：** [[s-jiang-2021-heterogeneous-dopamine-model]] 把「不報告中性 CS 的價值」寫進模型的最佳化目標；[[s-chan-2026-biased-connectivity-categorization]] 測的是學習之前的「分類」。
 
 **Matsuno 2026 用的是另一種類化，讀這一頁時要先把兩者分開。** 上面第一群那三篇問的都是「相似的氣味」會不會一起被牽動，所以相似度（KC 重疊、混合比例）是自變項。Matsuno 2026 問的是老果蠅會不會對**完全無關的新奇氣味**也躲，它沒有量過任何一對氣味的相似度或 KC 重疊，而且它用的讀數不是 PI 而是 AI（單一氣味 vs 空氣）。兩種「類化」共用一個詞，但自變項、讀數與機制都不同（見陷阱 7、8）。
@@ -47,6 +48,7 @@ confidence: medium
 | [[s-yamagata-2026-nachr-dan-odor-choice]] | 以訓練氣味 4MCH 與相似氣味 2MCH 的三種混合比例（100:0／50:50／0:100）測類化，當成**排除替代解釋**的對照 | **Dα1 敲低沒有增加類化，方向反而相反**（交互作用 P ＝ 0.0447；但基因型主效應 P ＝ 0.5963，六個事後比較只有一個顯著）。論文用它反駁「氣味變糊」這個解釋，措辭維持否定句 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **不測類化，而是測學習之前的「分類」。** 在天真果蠅身上問 KC 的族群反應能不能把 12 種氣味分成食物／非食物兩類（PCA、PERMANOVA、線性分類器三種量度） | αβ 與 α′β′ 可以、γ 不行；而**分離來自反應總量而非反應樣式**（改用餘弦距離後三型全部不顯著）。**這與本頁的類化是兩個不同的量**：類化由學習造出來，本篇的分類在學習之前就在接線裡；庫內沒有任何一篇把兩者放在同一個實驗（見 [[syn-contradictions]] 空缺 3.71） |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | **把非專一學習當成要被消掉的錯誤**，不是當成要被解釋的現象：只對 MCH 配電擊，再單獨測 OCT 對礦物油的價性，看它有沒有連帶變負 | **沒有連帶變負**（封包重算，平均 ± 標準誤）：w¹¹¹⁸ −35.28 ± 2.47 → −28.35 ± 1.87、VID −33.04 ± 2.71 → −30.30 ± 2.67，全部 n.s.；效應量 η² 在 CS⁺（MCH）那一組為 0.1433、在 CS⁻（OCT）那一組只有 0.0128（本頁由封包獨立重算，與論文的 0.1433／0.01282 相符）。**所以 VID 的缺陷是「學不夠」而不是「學錯」**；相反方向（敲降造成非專一學習）來自 Manoim 2022，本篇沒有重做 |
+| [[s-lin-2014-apl-sparse-decorrelation]] | **也是從反面用它**，而且與 Chen 2026 構成一組很乾淨的對照：訓練躲開 IA:EB 4:1，再讓果蠅在它與成分相同、比例相反的 1:4 之間選；另一套作業換成化學上無關的 δ-癸內酯。**⚠️ 而本篇把純 3-辛醇（OCT）對純 4-甲基環己醇（MCH）當成「dissimilar odors」（原文逐字）**，而 [[s-chen-2026-sleep-sk-pattern-separation]] 把同樣這兩種化學物的 4:1／1:4 混合當成「相似對」——**同兩種分子，取純的算不相似、取混合比例就算相似** | 阻斷 APL 的果蠅在相似那一對上只剩約 5.9 個百分點（對照 23.1，\*\*\*），在 δ-癸內酯那一對與 OCT／MCH 那一對上都與對照無異（後者在補充圖 6a，本庫未取得）。**所以「類化過頭」在本篇是被侷限在比例混合這種極端相似的情形上，不是全面的辨別缺陷** |
 | [[s-chen-2026-sleep-sk-pattern-separation]] | **從反面用它**：本篇要量的是「分得開」（樣式分離），也就是類化的反面。作業是訓練躲開 4OCT:1MCH，再讓果蠅在它與成分相同、比例相反的 1OCT:4MCH 之間選 | 睡飽的果蠅分得開，一夜沒睡的分不開（＝類化過頭），補眠三小時恢復；化學上無關的一對氣味（4OCT:1MCH 對乙酸戊酯）則兩組都分得開。**同一批果蠅的 KC 層級量測顯示，相似氣味對的反應相關由 *r* ≈ 0.48 升到 0.77**——這是庫內第一筆把「類化變強」與「KC 表徵變像」在同一個處理下一起量到的來源（但不是同一批果蠅，見該頁討論 2）。⚠️ 行為那一半只做組內前後比較，本庫補做的跨組檢定不顯著（*p* ＝ 0.1025） |
 
 > [[s-aso-2016-dan-cell-type-rules]] 圖 3F 把「未受訓的那一對氣味」放進測驗（接近 0），用來**排除**類化對「記住兩組配對」的解釋；它沒有量類化本身，故不列入表。[[s-yamada-2023-second-order-conditioning]] 同理不列入表：二階制約實驗每組有一半把 PA 與 EL 的角色對調、圖上報兩半平均，作者說這樣可抵銷位置偏差、先天偏好與 S1（MCH）類化到 PA 或 EL 的成分；它沒有量類化的大小。其不配對對照組 PI 約 0.12 而非 0，作者在方法中歸因於餓過的果蠅對 MCH 的先天偏好，不是類化。數值見 [[numbers]]。
@@ -67,7 +69,7 @@ confidence: medium
 
 ## 相關
 
-- 概念：[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-spaced-training]]
+- 概念：[[c-pattern-separation]]（類化的反面，三篇）、[[c-kc-mbon-plasticity]]、[[c-coincidence-detection]]、[[c-memory-consolidation]]、[[c-performance-index]]、[[c-spaced-training]]
 - 實體：[[e-kenyon-cell]]、[[e-mbon-gamma1pedc]]、[[e-ppl1-gamma1pedc]]、[[e-pam-alpha1]]、[[e-mbon-alpha2sc]]、[[e-dopamine-receptor]]、[[e-mb060b]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-hige-2015-heterosynaptic-plasticity]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-yamada-2023-second-order-conditioning]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-lin-2014-apl-sparse-decorrelation]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-yamada-2023-second-order-conditioning]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-matsuno-2026-age-related-memory-generalization]]

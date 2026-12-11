@@ -1,7 +1,7 @@
 ---
 title: 熱活化通道（dTrpA1）
 created: 2026-11-13
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -38,6 +38,7 @@ confidence: medium
 
 | 來源 | 活化哪些神經元（品系） | 得到什麼 |
 |---|---|---|
+| [[s-lin-2014-apl-sparse-decorrelation]] | 兩個方向各一次：(1) `mb247-LexA>lexAop-dTRPA1` 加熱活化全部 KC，同時看 APL；(2) APL 專一的交集策略驅動 `UAS-dTRPA1`，同時看 KC | (1) 活化 KC 使 APL 的鈣 ΔF/F 達 1.90 ± 0.44（無驅動子對照 −0.27 ± 0.05）、囊泡釋放 0.68 ± 0.09（對照 0.06 ± 0.007）。(2) 活化 APL **幾乎抹平** KC 的氣味反應（α 葉 32/22 比值約 0.22，同隻未標記半球 0.55）。⚠️ **圖 3c、3d 的每條軌跡是一個「環」**（升溫與降溫走不同路徑），看起來像兩條線，**不看圖說會把 n 數成兩倍** |
 | [[s-yamagata-2015-distinct-reward-dans]] | PAM 群（`R58E02-GAL4`）、stm-PAM（`R48B04-GAL4`）、ltm-PAM（`R15A04-GAL4`）、PAM-α1（`MB299B`），另有 20 條 split-GAL4 的篩選 | 33 °C、配著氣味活化（圖上標 2 min）。**活化 ltm-PAM 造出 24 小時記憶卻造不出立即記憶**（立即三組都在 0 以下，`ns`；24 小時約 0.38，`***`），活化 stm-PAM 相反。這是庫內最乾淨的一組「US 替代」雙向解離。活化溫度與時長以外的參數全在 SI，本庫未取得 |
 | [[s-burke-2012-octopamine-dopamine-reward]] | 章魚胺神經元（Tdc2-GAL4、Tdc2-LexA） | 不給糖也植入了欲求記憶，**而且果蠅是飽足的**：立即（3 分鐘）記憶顯著高於全部其他組（p < 0.001，n ≥ 14），30 分鐘仍顯著（p < 0.05）。在 *dumb¹*（DopR 突變）或 *oamb* 突變背景中植入不成，所以章魚胺的增強走多巴胺的下游（見 [[c-us-substitution]]） |
 | [[s-aso-2014-mbon-valence]] | PPL1-γ1pedc（MB438B）取代電擊 | 3 分鐘記憶約 −0.53（對照約 0）。MB438B 依該篇表 2 也弱標 PPL1-α2α′2，效果可能部分來自這型 DAN |
