@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-11（每日自動收錄 **3/3 篇完成**。第 3 篇是 Cheng 等 2025 *Sci Adv*，以保留各嗅小球連結數的洗牌在 hemibrain 上測出 L 形混合網路，並以 200 顆降採樣重現 Caron 2013 的隨機結果，直接回應矛盾 1.28。驗收輪 1 輪，獨立代理回報 14 項全部採納。規模 248 → **249 頁**，72 來源。）
+更新：2026-12-12（每日自動收錄 **3/3 篇完成**。第 1 篇 Marquilly 等 2026 *GENETICS* 成立第九個研究問題群「蕈狀體的發育（`mb-development`）」；第 2 篇 Kumar 等 2026 *PLoS Genet* 歸入 `sleep-arousal` 並更新 [[c-sleep-regulation]]；第 3 篇 Chen, Man 等 2026 *eLife* 歸入 `mb-development`。三篇皆完成獨立驗收輪。規模 249 → **252 頁**，75 來源。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-12（3/3 篇全數完成）：**
+  1. **Marquilly 等 2026（*GENETICS* 233(3): iyag112，CC BY-NC-ND 4.0，7 張主圖整張原樣重製）** → [[s-marquilly-2026-appl-vnd-mb-axon]]。新立第九個研究問題群「蕈狀體的發育（`mb-development`）」；以 `Appl^C2.1` 證明 β 葉軸突生長主要由外圍神經元 `vnd-A` 非細胞自主調控，並將成蟲 24 h 嫌惡 LTM 需求與發育期 β 葉缺失（9%）解離。獨立驗收 1 輪（10 項全採納），單篇自身不一致 4 項。
+  2. **Kumar 等 2026（*PLoS Genet* 22(11): e1012363，CC BY 4.0，8 張主圖 300 dpi 裁切）** → [[s-kumar-2026-amp-sleep-plasticity]]，歸入 `sleep-arousal`。系統檢驗四群 AMP 缺失突變株之睡眠、DART 喚醒閾值、SNAP 補眠、四套睡眠可塑性、Brp 與味覺短期記憶；Group C（*Mtk* + *Drs*）睡得最少卻唯一保留正常味覺記憶且中樞腦 Brp 較低，*Mtk*／*Drs* 主要在膠細胞作用；Gaboxadol（THIP）或 L14:D10 可救回 Bomanin 突變株記憶。正文完全不提蕈狀體；同步更新 [[c-sleep-regulation]]（表增為 6 列、喚醒閾值實測 1→2 篇、明寫 5 分鐘閾值 2→3 篇）。獨立驗收 1 輪（15 項全採納），單篇自身不一致 14 項。
+  3. **Chen, Man 等 2026（*eLife* 14: RP106732，VoR 2026-11-24，CC BY 4.0，6 張主圖 300 dpi 裁切為 `chen2026b-fig1..6.jpg`）** → [[s-chen-2026-kruppel-mb-neuroblast]]，歸入 `mb-development`（第 2 篇）。證明 *Krüppel* 在蛹期低量表現於 MBNB、推動 `Imp → Syp` 轉換並支持 `E93` 表現以促使其縮小與退場，與 `Kr-h1` 功能拮抗；零行為或學習記憶實驗。獨立驗收 1 輪（12 項全採納），單篇自身不一致 14 項（含圖 4B Syp 紅字與縱軸差逾百倍、圖 3C Cond 6 為 0 正文漏提、圖 6C 缺一列）。
+- **收工檢查全綠：** `scan.py` 異常 0（已收錄 75、待處理 3 含被擋的 Haynes 2015 與今日新找的 Wu 2025、Lin 2014 水獎賞、不收錄 4、疑似重複 2 皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`git ls-files` 無 PDF。規模 249 → **252 頁**（75 來源／8 主題／41 概念／126 實體／2 綜述）。明日（2026-12-13 週日）為門檻回查日（收錄 2 篇＋門檻回查 1 輪，優先補 Honegger 2011 驗收輪並檢視 `t-sleep-and-memory` 等已過門檻候選頁）。
 
 - **每日自動收錄 2026-12-11（第 3/3 篇）：Cheng、Charng、Chen、Feng、Chiang（江安世）、Lo（羅中泉）& Lee（李定國）2025（果蠅蕈狀體中的混合神經網路驅動嗅覺偏好）已收完** → [[s-cheng-2025-hybrid-pn-kc-networks]]。*Science Advances* 11(22): eadq9893，doi:10.1126/sciadv.adq9893，**CC BY 4.0**（4 張主圖 300 dpi 整頁渲染裁切存為 `assets/cheng2025-fig1..4.jpg`）。
 - **直接回應矛盾 1.28（[[s-caron-2013-random-convergence]] vs [[s-chan-2026-biased-connectivity-categorization]]）：** 在 [[e-hemibrain]] v1.2.1（52 嗅小球、106 uPN、1,745 KC）上沿用與 Caron 2013 相同、保留各嗅小球與各 KC 總連結數的洗牌（1,000 次），仍測出強烈的「L 形混合網路」——Cluster 1（21 球，含費洛蒙吸引球 DA1、VA1d）集中匯聚至 γ KC，Cluster 3（15 球，14/15 ＝ 93.3% 食物相關）發散至三類 KC 並由 α/β 專收（$G_\gamma$ vs $G_{\alpha/\beta}$ $r = -0.96, P < 0.001$）。降採樣至 Caron 2013 規模（200 顆、部分連結）時結構消失；與 [[e-fafb]] 差異可由 hemibrain 的 γ 爪數 ~1.94 倍與 α/β 細胞數 1.69 倍解釋。矛盾 1.28 暫維持未裁決、交由人類決定是否結案。
