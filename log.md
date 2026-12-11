@@ -2,6 +2,16 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-11] verify | Cheng 等 2025 驗收輪（每日自動收錄第 3 篇）
+
+- 派獨立驗收代理逐字對照 [[s-cheng-2025-hybrid-pn-kc-networks]]、`text.txt` 與 `assets/cheng2025-fig1..4.jpg`。摘要與四段原圖說、所有核心統計數字與所有否定句均通過核對；四張圖裁切完整。
+- 代理回報 **14 項**（事實錯誤 4：Mermaid 誤寫雙光子、圖 3H 橫軸實為 47 球非 45 球、Cluster 1 正相關實為 7 球漏 `VC5`、圖 3D 橫軸範圍 −4 到 +13；誤導性寫法 2：圖 2C D/V 比僅限神經突、圖 1C Cluster 3 α/β 中位數約 3；漏掉的限制 4：兩份連結體皆為單一雌蠅缺雄蠅對照、圖 3C 13 組檢定未做多重比較校正、DoOR 缺失值填 0 偏誤、原文式 (3) 與式 (5) 誤植；頁內前後不一致 4：科普文維度倍數措辭、式 (3) 與式 (5) 照抄致語意矛盾、Mermaid 與方法正文一致化）。逐條回查原文與原圖後**全部採納、0 退回**；單篇自身不一致由 6 項增為 8 項，同步更新 [[syn-contradictions]] 與 [[syn-changelog]]。
+
+## [2026-12-11] ingest | Cheng 等 2025（蕈狀體 L 形混合網路與跨腦區空間分隔；每日自動收錄第 3 篇）
+
+- 收錄 `2025-Hybrid neural networks in the mushroom body drive olfactory preference in Drosophila.pdf`（Cheng, Charng, Chen, Feng, Chiang, Lo & Lee 2025, *Science Advances* 11(22): eadq9893，CC BY 4.0）→ [[s-cheng-2025-hybrid-pn-kc-networks]]。4 張主圖（300 dpi 整頁渲染裁切）存為 `assets/cheng2025-fig1..4.jpg`。
+- 更新 [[numbers]]、[[t-stereotypy-to-individualization]]、[[syn-contradictions]]（補入矛盾 1.28 與第三節洗牌對照表、第二節單篇自身不一致 6 項）、[[e-hemibrain]]、[[e-projection-neuron]]、[[index]]、[[syn-changelog]]。規模 248 → **249 頁**（72 來源／8 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-11] verify | Lin 等 2014 驗收輪（每日自動收錄第 2 篇）
 
 - 派一個從未看過該頁的新代理，讀 [[s-lin-2014-apl-sparse-decorrelation]] 整頁（含專業文與八張圖），對照 `.cache/.../text.txt`、29 頁作者稿與 `assets/lin2014-fig1..8.jpg`。**讀者回報 18 項，逐條回查原文後全部採納、沒有退回**；其中 **2 項改用本庫自己的複量值**（圖 2c 的 α′β′ 取 0.57 而非讀者的 0.58、All 取 5.17 而非 5.16），另 1 項（「Lin … 2014 共 13 頁」）**本庫在驗收回來之前已自查改掉**，讀者獨立數到同樣的結論。登記本庫更正 **15 條**（[[syn-changelog]] 甲 58、乙 84–86、丙 83、戊 332–335、庚 146–147、辛 95–96、壬 98–99；逐類相加 1＋3＋1＋4＋2＋2＋2 ＝ 15）。**連同收錄中自查的 13 條與收工後清點新增的 1 條（庚 148），本輪共 29 條。**

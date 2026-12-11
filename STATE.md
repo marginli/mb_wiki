@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-11（每日自動收錄 **2/3 篇**。第 2 篇是 Lin 等 2014，**庫內掛最久的那個前提終於有了第一手來源**——[[e-apl-neuron]] 整頁建立在「APL 把 Kenyon 細胞壓稀疏」上，而在這一篇進庫之前庫內沒有一筆直接證據。驗收輪已跑完，讀者 18 項全部採納，連同自查共更正自己 29 次，其中**兩次是宣稱唯一性、兩次的反例都是同一篇 Chen 2026**。）
+更新：2026-12-11（每日自動收錄 **3/3 篇完成**。第 3 篇是 Cheng 等 2025 *Sci Adv*，以保留各嗅小球連結數的洗牌在 hemibrain 上測出 L 形混合網路，並以 200 顆降採樣重現 Caron 2013 的隨機結果，直接回應矛盾 1.28。驗收輪 1 輪，獨立代理回報 14 項全部採納。規模 248 → **249 頁**，72 來源。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-11（第 3/3 篇）：Cheng、Charng、Chen、Feng、Chiang（江安世）、Lo（羅中泉）& Lee（李定國）2025（果蠅蕈狀體中的混合神經網路驅動嗅覺偏好）已收完** → [[s-cheng-2025-hybrid-pn-kc-networks]]。*Science Advances* 11(22): eadq9893，doi:10.1126/sciadv.adq9893，**CC BY 4.0**（4 張主圖 300 dpi 整頁渲染裁切存為 `assets/cheng2025-fig1..4.jpg`）。
+- **直接回應矛盾 1.28（[[s-caron-2013-random-convergence]] vs [[s-chan-2026-biased-connectivity-categorization]]）：** 在 [[e-hemibrain]] v1.2.1（52 嗅小球、106 uPN、1,745 KC）上沿用與 Caron 2013 相同、保留各嗅小球與各 KC 總連結數的洗牌（1,000 次），仍測出強烈的「L 形混合網路」——Cluster 1（21 球，含費洛蒙吸引球 DA1、VA1d）集中匯聚至 γ KC，Cluster 3（15 球，14/15 ＝ 93.3% 食物相關）發散至三類 KC 並由 α/β 專收（$G_\gamma$ vs $G_{\alpha/\beta}$ $r = -0.96, P < 0.001$）。降採樣至 Caron 2013 規模（200 顆、部分連結）時結構消失；與 [[e-fafb]] 差異可由 hemibrain 的 γ 爪數 ~1.94 倍與 α/β 細胞數 1.69 倍解釋。矛盾 1.28 暫維持未裁決、交由人類決定是否結案。
+- **本頁最重的四條稽核：** (1) 圖 3I 的行為偏好加權相關（$r_s = 0.59$）用同一批 46 種氣味估 47–52 個權重又重測，無交叉驗證（樣本內過擬合）；(2) 圖 3G 顯示整群層級只有 Cluster 1 有負相關（約 −0.32），Cluster 3 幾乎為零（約 +0.01）；(3) 活體鈣造影（$n=10$）在 β 對 γ 只呈現 5 種氣味，且圖 3D 回歸（$r^2=0.57$）高度受 EP 單點拉動、13 組檢定未做多重比較校正；(4) 單篇自身不一致 8 項（含方法節 488 nm 寫成紅光、light onset、GCaMP6 未列品系、cVA 9 對 8 氣味、式 (3) 與式 (5) 誤植）。補充資料（Figs. S1–S29、Tables S1–S10）未取得。
+- **驗收輪 1 輪（獨立代理）：** 回報 14 項（事實錯誤 4、誤導性寫法 2、漏掉的限制 4、頁內前後不一致 4），逐條回查原文與原圖後全部採納、0 退回。冷讀未做（依每日自動流程）。
+- **收工檢查全綠：** `scan.py` 異常 0（已收錄 72、待處理 4 含被擋的 Haynes 2015、不收錄 4、疑似重複 2 皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0。規模 248 → **249 頁**（72 來源／8 主題／41 概念／126 實體／2 綜述）。
 
 - **每日自動收錄 2026-12-11（第 2/3 篇）：Lin、Bygrave、de Calignon、Lee & Miesenböck 2014（稀疏、去相關的氣味編碼提升學到的辨別力）已收完** → [[s-lin-2014-apl-sparse-decorrelation]]。*Nat Neurosci* 17(4):559–568，doi:10.1038/nn.3660。**非 CC**（PMC 的 HHS Public Access 作者稿，29 頁；作者稿上沒有印版權持有者的名字，本庫不代為指名）。
 - **為什麼非收不可：[[e-apl-neuron]] 整頁的前提在它進庫之前沒有第一手來源。** 庫內一直寫「APL 把 KC 的氣味編碼壓稀疏」，而依據是轉引 Lin 2014 與 Amin 2020，兩篇都沒收；[[syn-contradictions]] 3.74 把這件事記成缺口。**本篇把缺口填了一半**——「操弄 APL → KC 稀疏度改變」有了，**「APL 送給 KC 的抑制有多強」仍然是空的**（沒有量過電流或電導，也沒有分辨單突觸與多突觸）。
@@ -342,6 +348,14 @@
 - 規模 127 頁（來源 31、主題 8、概念 24、實體 62、綜述 2）。收工檢查全綠：`scan.py` 異常 0、`links.py` 壞連結 0／孤兒頁 0、git 內無 PDF。
 
 ## 下一步
+
+- **`papers/` 待處理 4 篇（可收 3 篇 ＋ 被擋的 Haynes 2015），2026-12-11 三篇全部收完後的狀態。**
+- **依登記日期排序（3 篇可收）：**
+  1. `2026-Amyloid precursor protein ortholog Appl acts with Vnd during mushroom body axon growth in Drosophila.pdf`（2026-12-09 登記，*GENETICS*，CC BY-NC-ND）
+  2. `2026-Mutations in antimicrobial peptides differently affect sleep and plasticity.pdf`（2026-12-09 登記，*PLoS Genet*，CC BY，接得上既有的 `sleep-arousal` 問題群）
+  3. `2026-Krüppel regulates cell cycle exit and limits adult neurogenesis of mushroom body neural progenitors in Drosophila.pdf`（2026-12-10 登記，*eLife*，CC BY）
+  - （註：Appl/Vnd 與 Krüppel 均屬蕈狀體發育，收第一篇時需在 `index.md` 新立「發育」研究問題群 H2。）
+- **Cheng 2025 留下的待開頁面：** `e-door-database`（與 Lazar 2026 湊到兩篇，但與 [[e-hallem-carlson-2006]] 為包含關係，留待門檻回查決定）、`e-vt57244-gal4`、`c-glomerulus`（已過門檻，排入下一次門檻回查）、`c-peters-rule`、`c-coding-dimensionality`。
 
 - **`papers/` 待處理 5 篇（可收 4 篇 ＋ 被擋的 Haynes 2015），2026-12-11 第 2 篇收完後的狀態。**
 - **建議的第 3 篇：`2025-Hybrid neural networks in the mushroom body drive olfactory preference in Drosophila.pdf`**（登記最久的一篇；主題與今天這兩篇同屬蕈狀體的氣味編碼，收完可以一起回頭看 `mb-odor-coding` 這一群）。
