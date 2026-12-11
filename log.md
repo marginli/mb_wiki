@@ -2,6 +2,11 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-12] ingest | Kumar 等 2026（抗菌胜肽突變對睡眠、喚醒閾值、Brp 與味覺記憶的影響；每日自動收錄第 2 篇）
+
+- 收錄 `2026-Mutations in antimicrobial peptides differently affect sleep and plasticity.pdf`（*PLoS Genetics* 22(11): e1012363，CC BY 4.0，8 張主圖 300 dpi 裁切重製為 `assets/kumar2026-fig1..8.jpg`）→ [[s-kumar-2026-amp-sleep-plasticity]]，歸入 `sleep-arousal`。
+- 同步更新 [[c-sleep-regulation]]、[[numbers]]、[[index]]、[[syn-contradictions]]、[[syn-changelog]]、[[intake]]。獨立驗收輪 1 輪（代理回報 15 項全數採納、0 退回：修正來源頁 2 處事實錯誤〔圖 6I 剝奪時長為 12 h 非 48 h、脂肪體敲降 S12 未測 48 h 補眠〕與 [[c-sleep-regulation]] 4 處五篇時期計數殘留，補齊 2 處細節與 5 項單篇自身不一致及 2 項補充圖統計限制），單篇自身不一致由 9 項增為 14 項。規模 250 → **251 頁**（74 來源／8 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-12] ingest | Marquilly 等 2026（Appl 與 Vnd 調控蕈狀體 β 葉軸突生長與成蟲 LTM；每日自動收錄第 1 篇）
 
 - 收錄 `2026-Amyloid precursor protein ortholog Appl acts with Vnd during mushroom body axon growth in Drosophila.pdf`（*GENETICS* 233(3): iyag112，CC BY-NC-ND 4.0，7 張主圖整張原樣重製為 `assets/marquilly2026-fig1..7.jpg`）→ [[s-marquilly-2026-appl-vnd-mb-axon]]。新立研究問題群 H2「蕈狀體的發育」（`mb-development`）。
