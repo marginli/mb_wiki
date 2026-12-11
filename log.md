@@ -2,6 +2,11 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-12] ingest | Chen, Man 等 2026（Krüppel 調控蕈狀體神經母細胞退場與成蟲神經發生；每日自動收錄第 3 篇）
+
+- 收錄 `2026-Krüppel regulates cell cycle exit and limits adult neurogenesis of mushroom body neural progenitors in Drosophila.pdf`（*eLife* 14: RP106732，Version of Record 2026-11-24，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/chen2026b-fig1..6.jpg`）→ [[s-chen-2026-kruppel-mb-neuroblast]]，歸入 `mb-development`。
+- 同步更新 [[numbers]]、[[index]]、[[syn-contradictions]]、[[syn-changelog]]、[[intake]]。獨立驗收輪 1 輪（代理回報 12 項全數採納、0 退回：修正 2 處事實錯誤〔圖 3C Cond 9 `*` 括號對象為 Cond 8 非 Cond 3、圖 2B `p < 0.0001` 僅標 4–6 日齡〕、2 處表述與 2 處頁內口徑，補入 5 項單篇自身不一致與 1 項 `Gal80^ts^` 限制），單篇自身不一致由 9 項增為 14 項。規模 251 → **252 頁**（75 來源／8 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-12] ingest | Kumar 等 2026（抗菌胜肽突變對睡眠、喚醒閾值、Brp 與味覺記憶的影響；每日自動收錄第 2 篇）
 
 - 收錄 `2026-Mutations in antimicrobial peptides differently affect sleep and plasticity.pdf`（*PLoS Genetics* 22(11): e1012363，CC BY 4.0，8 張主圖 300 dpi 裁切重製為 `assets/kumar2026-fig1..8.jpg`）→ [[s-kumar-2026-amp-sleep-plasticity]]，歸入 `sleep-arousal`。

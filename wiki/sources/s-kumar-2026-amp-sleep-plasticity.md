@@ -7,7 +7,7 @@ confidence: medium
 citation: "Kumar R, Madhav G, Balasubramanian P, Tadimalla A, Lakhiani R, Joshi M, Jaggi V, Pal A, Khan I, Melnattur K (2026). Mutations in antimicrobial peptides differently affect sleep and plasticity. PLoS Genetics 22(11): e1012363. doi:10.1371/journal.pgen.1012363. 全文（PMC13787814，CC BY 4.0）：https://pmc.ncbi.nlm.nih.gov/articles/PMC13787814/"
 ---
 
-<!-- 本機 PDF：2026-Mutations in antimicrobial peptides differently affect sleep and plasticity.pdf -->
+<!-- 本機 PDF：papers/2026-Mutations%20in%20antimicrobial%20peptides%20differently%20affect%20sleep%20and%20plasticity.pdf -->
 
 # Kumar et al. (2026) — 抗菌胜肽突變對睡眠與學習可塑性的分歧影響
 
