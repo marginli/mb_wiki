@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-13] lint | 週日門檻回查（補完 Honegger 2011 與 c-population-sparseness 驗收；新開主題頁 t-sleep-and-memory）
+
+- **第一類（積欠驗收補完）**：派獨立驗收代理對照原文（`.cache/honegger2011_verify/text.txt`）與八張主圖（`assets/honegger2011-fig1..8.jpg`），補驗收 [[s-honegger-2011-sparse-coding-population]] 與 [[c-population-sparseness]]。全數採納修正：更正禮堂比喻量級錯置、修正「20%→5%」簡化歸屬、移除不成立的「唯一的陰性結論」、統一圖 7I 天然氣味數值（`0.059 / 0.065 / 0.081 / 0.084`）、修圖 7D–F 與圖 8D 措辭；[[c-population-sparseness]] 將「庫內的用法」拆為「果蠅實測」與「模型與模擬」（補入 [[s-minnick-2026-untrained-connectome]]）兩表以消除陷阱 7 自相矛盾。補登授權更正與驗收紀錄於 [[syn-changelog]] 與 [[intake]]。
+- **第二類（依門檻開新頁）**：新開主題頁 [[t-sleep-and-memory]]（並排 [[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]），跑獨立驗收代理 1 輪並全數採納（修正 APL 非放電特性、Yan 2026 五項脫鉤操弄清單、拆清 PAM-α1 活化與 DPM 阻斷、Chen 2026 圖判讀補「約」、加 APL→KC 與 THIP 限定、移除內部工作流字詞）。同步更新 [[index]]、[[c-sleep-regulation]]、[[s-kumar-2026-amp-sleep-plasticity]] 與 [[syn-changelog]]。規模 254 → **255 頁**（77 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-13] ingest | Lin 等 2014（口渴果蠅水獎賞學習 PAM-γ4 與天生尋水 PAM-β′2 之迴路分離；每日自動收錄第 2 篇）
+
+- 收錄 `2014-Neural correlates of water reward in thirsty Drosophila.pdf`（*Nature Neuroscience* 17(11): 1536–1542，非 CC 作者稿，4 張主圖 300 dpi 裁切重製為 `assets/lin2014b-fig1..4.jpg`）→ [[s-lin-2014-water-reward-thirsty-drosophila]]，歸入 `mb-learning`、`mb-memory-dynamics`。
+- 同步更新 [[e-r48b04-gal4]]（補入本篇並更正 `R48B04-LexA::P65` 與 `R15A04-GAL80` 原始出處）、[[numbers]]、[[index]]、[[syn-contradictions]]（單篇自身不一致 6 項、新增空缺 3.86）、[[intake]]。獨立驗收輪 1 輪（代理回報 5 項細部瑕疵與科普文微潤飾，逐條回查原文後全數採納、0 退回）。規模 253 → **254 頁**（77 來源／8 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-13] ingest | Wu 等 2025（章魚胺訊號經 Octβ2R/cAMP 調控 γ KC 軸突內源 Brp 區室異質性；每日自動收錄第 1 篇）
+
+- 收錄 `2025-Octopamine signaling regulates the intracellular pattern of the presynaptic active zone scaffold within Drosophila mushroom body neurons.pdf`（*PLoS Biology* 23(10): e3003449，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/wu2025-fig1..6.jpg`）→ [[s-wu-2025-octopamine-brp-heterogeneity]]，歸入 `mb-learning`。
+- 同步更新 [[e-oa-vpm3]]、[[e-tbh]]、[[numbers]]、[[index]]、[[syn-contradictions]]（單篇自身不一致 10 項、新增空缺 3.85）、[[intake]]。獨立驗收輪 1 輪（代理回報 5 項細部瑕疵與科普文可讀性建議，逐條回查原文後全數採納、0 退回）。規模 252 → **253 頁**（76 來源／8 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-12] ingest | Chen, Man 等 2026（Krüppel 調控蕈狀體神經母細胞退場與成蟲神經發生；每日自動收錄第 3 篇）
 
 - 收錄 `2026-Krüppel regulates cell cycle exit and limits adult neurogenesis of mushroom body neural progenitors in Drosophila.pdf`（*eLife* 14: RP106732，Version of Record 2026-11-24，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/chen2026b-fig1..6.jpg`）→ [[s-chen-2026-kruppel-mb-neuroblast]]，歸入 `mb-development`。

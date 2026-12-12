@@ -154,7 +154,7 @@ citation: "Kumar R, Madhav G, Balasubramanian P, Tadimalla A, Lakhiani R, Joshi 
 ## 6. 與本庫既有內容的接點
 
 - **[[c-sleep-regulation]]**：本篇是該頁「庫內的用法」第 **6** 列，並改寫三項庫內統計：(1) 成為繼 [[s-reyes-2026-vpm3-sleep-arousal]] 之後**第二篇**以震動刺激實測喚醒閾值的來源（採用 DART 平台而非低音喇叭）；(2) 成為**第三篇**在方法節明寫「連續 5 分鐘不動」閾值的來源（併同 Aso 2014b、Chen 2026）；(3) 成為**第五篇**使用 TriKinetics DAM 的來源。
-- **[[s-yan-2026-pam-dpm-sleep-ltm]] 與 [[s-chen-2026-sleep-sk-pattern-separation]]**：三篇合起來為即將開立的 `t-sleep-and-memory` 提供三種不同面向——Yan 2026 測學習**後**睡眠碎裂與嗅覺 24 小時 LTM（並以 THIP 救回）；Chen 2026 測學習**前** 12 小時剝奪與嗅覺相似氣味辨別；Kumar 2026 則一方面以 Gaboxadol（即 THIP）在 Bomanin 突變株重現「增眠救回記憶」，另一方面以 **Group C（*Mtk* + *Drs*）證明慢性遺傳短眠可與味覺短期記憶及 Brp 累積完全解離**。三篇實驗範式、時間尺度與操弄層次不同，**不構成跨來源矛盾**，但對「少睡必然傷記憶」提供了明確反例。
+- **[[s-yan-2026-pam-dpm-sleep-ltm]] 與 [[s-chen-2026-sleep-sk-pattern-separation]]**：三篇合起來為 [[t-sleep-and-memory]] 提供三種不同面向——Yan 2026 測學習**後**睡眠碎裂與嗅覺 24 小時 LTM（並以 THIP 救回）；Chen 2026 測學習**前** 12 小時剝奪與嗅覺相似氣味辨別；Kumar 2026 則一方面以 Gaboxadol（即 THIP）在 Bomanin 突變株重現「增眠救回記憶」，另一方面以 **Group C（*Mtk* + *Drs*）證明慢性遺傳短眠可與味覺短期記憶及 Brp 累積完全解離**。三篇實驗範式、時間尺度與操弄層次不同，**不構成跨來源矛盾**，但對「少睡必然傷記憶」提供了明確反例。
 - **[[e-w1118]]**：本篇所有突變株與主要 RNAi 品系均以 Bruno Lemaitre 實驗室的 `iso w1118` 為統一背景與野生型對照（無 BDSC 編號），屬該頁角色 (1) 與 (3)。
 - **[[e-ellipsoid-body]]**：本篇以 `R58H05-GAL4` 在橢球體 R5 神經元敲降 *Mtk* + *Drs*，僅見夜間睡眠小幅減少約 40 分鐘、不影響總睡眠或 48 小時補眠（S11M、S11O Fig，圖檔未取得）。
 
@@ -206,4 +206,4 @@ citation: "Kumar R, Madhav G, Balasubramanian P, Tadimalla A, Lakhiani R, Joshi 
 - 來源：[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-aso-2014-mbon-valence]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
 - 登記簿：[[numbers]]、[[intake]]
-- 待開頁面：`t-sleep-and-memory`（已有 Yan 2026、Chen 2026、Kumar 2026 三篇形成三角對話，待週日門檻回查開頁）、`e-thip`（Gaboxadol／THIP，已有 Yan 2026 與本篇兩篇實際使用，達門檻）、`c-arousal-threshold`（喚醒閾值，已有 Reyes 2026 與本篇兩篇實測，達門檻）、`c-sleep-homeostasis`、`e-dam-system`、`e-repo-gal4`、`c-gustatory-conditioning`
+- 待開頁面：`e-thip`（Gaboxadol／THIP，已有 Yan 2026 與本篇兩篇實際使用，達門檻）、`c-arousal-threshold`（喚醒閾值，已有 Reyes 2026 與本篇兩篇實測，達門檻）、`c-sleep-homeostasis`、`e-dam-system`、`e-repo-gal4`、`c-gustatory-conditioning`

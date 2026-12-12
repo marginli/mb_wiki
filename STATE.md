@@ -1,7 +1,15 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-12（每日自動收錄 **3/3 篇完成**。第 1 篇 Marquilly 等 2026 *GENETICS* 成立第九個研究問題群「蕈狀體的發育（`mb-development`）」；第 2 篇 Kumar 等 2026 *PLoS Genet* 歸入 `sleep-arousal` 並更新 [[c-sleep-regulation]]；第 3 篇 Chen, Man 等 2026 *eLife* 歸入 `mb-development`。三篇皆完成獨立驗收輪。規模 249 → **252 頁**，75 來源。）
+更新：2026-12-13（週日門檻回查日：**收錄 2/2 篇＋門檻回查 1 輪全數完成**。第 1 篇 Wu 等 2025 *PLoS Biology* 歸入 `mb-learning`；第 2 篇 Lin 等 2014 *Nat Neurosci* 水獎賞歸入 `mb-learning`、`mb-memory-dynamics`；週日門檻回查補完積欠的 Honegger 2011 與 [[c-population-sparseness]] 獨立驗收輪，並依門檻新開主題頁 [[t-sleep-and-memory]] 並完成獨立驗收。規模 252 → **255 頁**，77 來源／9 主題。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄＋週日門檻回查 2026-12-13（全數完成）：**
+  1. **Wu 等 2025（*PLoS Biology* 23(10): e3003449，CC BY 4.0，6 張主圖 300 dpi 裁切為 `assets/wu2025-fig1..6.jpg`）** → [[s-wu-2025-octopamine-brp-heterogeneity]]，歸入 `mb-learning`。證明章魚胺（[[e-tbh]]、[[e-oa-vpm3]]）經 γ KC 上的 Octβ2R/cAMP 調控同一條軸突內源主動區支架蛋白 Brp 的區室異質性（γ1→γ5 梯度）。獨立驗收 1 輪（5 項全採納），單篇自身不一致 10 項，新增空缺 3.85。
+  2. **Lin 等 2014 水獎賞（*Nature Neuroscience* 17(11): 1536–1542，非 CC 作者稿，4 張主圖 300 dpi 裁切為 `assets/lin2014b-fig1..4.jpg`）** → [[s-lin-2014-water-reward-thirsty-drosophila]]，歸入 `mb-learning`、`mb-memory-dynamics`。確立口渴果蠅的水獎賞學習由 PAM-γ4 傳遞（與驅動天生尋水的 PAM-β′2 迴路分離，需 `DopR`、不需 `OAMB`）；同步更新 [[e-r48b04-gal4]]（更正 `R48B04-LexA::P65` 與 `R15A04-GAL80` 原始出處）。獨立驗收 1 輪（5 項全採納），單篇自身不一致 6 項，新增空缺 3.86。
+  3. **週日門檻回查（1 輪）**：
+     - **第一類（積欠驗收補完）**：補跑 [[s-honegger-2011-sparse-coding-population]] 與 [[c-population-sparseness]] 的獨立驗收輪（原 12-09 逾時中止），全數採納修正（更正禮堂比喻量級、「20%→5%」簡化歸屬、移除不成立的「唯一陰性結論」、統一圖 7I 天然氣味數值、[[c-population-sparseness]] 用法表拆為「果蠅實測」與「模型與模擬」兩表消除與陷阱 7 矛盾），並於 [[syn-changelog]] 與 `intake.md` 補登授權更正與驗收紀錄。
+     - **第二類（依門檻開新頁）**：新開主題頁 [[t-sleep-and-memory]]（並排 Yan 2026、Chen 2026、Kumar 2026、Wu 2025、Kurata 2026 五篇來源），獨立驗收 1 輪全數採納（修正 APL 非放電神經元、Yan 2026 五項脫鉤操弄清單、拆清 PAM-α1 活化與 DPM 阻斷、Chen 2026 圖判讀補「約」、補 APL→KC 與 THIP 限定）。
+- **收工檢查全綠：** `scan.py` 異常 0（已收錄 77、待處理 3 含被擋的 Haynes 2015 與今日新找的 Lozada-Perdomo 2025、Huetteroth 2015、不收錄 4、疑似重複 2 皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建（**259 頁、542 張圖**）、`git ls-files` 無 PDF。規模 252 → **255 頁**（77 來源／9 主題／41 概念／126 實體／2 綜述）。
 
 - **每日自動收錄 2026-12-12（3/3 篇全數完成）：**
   1. **Marquilly 等 2026（*GENETICS* 233(3): iyag112，CC BY-NC-ND 4.0，7 張主圖整張原樣重製）** → [[s-marquilly-2026-appl-vnd-mb-axon]]。新立第九個研究問題群「蕈狀體的發育（`mb-development`）」；以 `Appl^C2.1` 證明 β 葉軸突生長主要由外圍神經元 `vnd-A` 非細胞自主調控，並將成蟲 24 h 嫌惡 LTM 需求與發育期 β 葉缺失（9%）解離。獨立驗收 1 輪（10 項全採納），單篇自身不一致 4 項。
@@ -354,6 +362,14 @@
 - 規模 127 頁（來源 31、主題 8、概念 24、實體 62、綜述 2）。收工檢查全綠：`scan.py` 異常 0、`links.py` 壞連結 0／孤兒頁 0、git 內無 PDF。
 
 ## 下一步
+
+- **`papers/` 待處理 3 篇（可收 2 篇 ＋ 被擋的 Haynes 2015），2026-12-13 週日全數完成後的狀態。**
+- **依規則排序（2 篇可收，皆於 2026-12-13 找文登記）：**
+  1. `2025-Dual roles of Drosophila reward-encoding dopamine neurons in regulating innate and learned behaviors.pdf`（Lozada-Perdomo 等 2025, *iScience* 28(11): 113817，CC BY 4.0，PMC12661156）
+  2. `2015-Sweet Taste and Nutrient Value Subdivide Rewarding Dopaminergic Neurons in Drosophila.pdf`（Huetteroth 等 2015, *Current Biology* 25(6): 751–758，CC BY 4.0，PMC4372253；庫內 ≥6 頁引用的重要舊論文）
+- **下週日（2026-12-20）門檻回查待辦：**
+  - 積欠驗收補完：2026-12-04 連帶開出但尚未獨立驗收的 [[c-convergence-neuron]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]]。
+  - 已過門檻候選頁：`e-thip`、`c-arousal-threshold`、`e-male-cns`、`e-g-flamp1`、`e-ym-254890`、`e-sorbitol`、`e-cha-gal80`、`c-glomerulus`、`e-crispr-cas9`、`e-attp40`、`e-door-database`。
 
 - **`papers/` 待處理 4 篇（可收 3 篇 ＋ 被擋的 Haynes 2015），2026-12-11 三篇全部收完後的狀態。**
 - **依登記日期排序（3 篇可收）：**

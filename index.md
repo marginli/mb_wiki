@@ -3,7 +3,7 @@
 **[[syn-changelog|更新履歷]]**：這座知識庫怎麼長成現在的樣子，以及它更正過自己幾次
 **[[syn-contradictions|矛盾與空缺]]**：論文之間說法不同、等人裁決的地方，以及沒有人做過的實驗
 
-範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。**2026-12-04 另成立「睡眠與激發狀態」**——那一群收的是蕈狀體（與中央複合體）在睡眠／清醒上的角色，完全不談學習，依本庫範圍的「蕈狀體本身，即使不談學習」一條收進來。**2026-12-10 又以同一條理由成立「攻擊行為與內在狀態」**（由 [[s-wang-2026-hunger-aggression-mbon11]] 逼出來：同一批細胞與驅動品系，量的是雄蠅之間的打架）。目前 **75 篇來源**、8 條主題、**41 個概念**、**126 個實體**、2 個綜述（合計 **252 頁**），分屬**九個**研究問題群。（2026-12-12 收錄 Chen, Man 等 2026 後以 `python3 tools/links.py` 重算。）
+範圍是果蠅（*Drosophila*）的學習與記憶研究，以及蕈狀體（mushroom body）本身的研究（2026-11-12 由只收蕈狀體擴大而來）。蕈狀體是果蠅腦中負責「把氣味和好壞結果連起來」的區域，是研究學習與記憶最常用的模型，也是目前已收論文的共同主軸；蕈狀體以外的學習記憶研究（例如中央複合體的空間學習、求偶制約、幼蟲的學習）收到論文後會各自成為新的研究問題群，**第一個這樣的問題群已在 2026-11-21 成立**（下方的「視覺的學習與記憶」，由中央複合體的視覺位置學習開張）。**2026-12-04 另成立「睡眠與激發狀態」**——那一群收的是蕈狀體（與中央複合體）在睡眠／清醒上的角色，完全不談學習，依本庫範圍的「蕈狀體本身，即使不談學習」一條收進來。**2026-12-10 又以同一條理由成立「攻擊行為與內在狀態」**（由 [[s-wang-2026-hunger-aggression-mbon11]] 逼出來：同一批細胞與驅動品系，量的是雄蠅之間的打架）。目前 **77 篇來源**、**9 條主題**、**41 個概念**、**126 個實體**、2 個綜述（合計 **255 頁**），分屬**九個**研究問題群。（2026-12-13 週日門檻回查新開 [[t-sleep-and-memory]] 後更新。）
 
 **怎麼讀這份索引。** 第一層是**研究問題群**，第二層是**主題**。主題頁（`t-`）回答「這批論文對這件事說了什麼、彼此怎麼對話」，用白話寫成，是讀者的入口。概念頁（`c-`）與實體頁（`e-`）掛在主題底下，供查詞。來源頁（`s-`）是一篇論文一頁，含科普文、專業文與每張主圖的解讀。完整的來源清單在文末。
 
@@ -27,7 +27,7 @@
 
 - 概念：[[c-cs-us-timing]]、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-us-substitution]]、[[c-performance-index]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]]、[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-lin-2014-water-reward-thirsty-drosophila]]
 
 ### [[t-dopamine-to-plasticity]]｜從多巴胺到突觸改變：KC 軸突怎麼讀出增強訊號
 
@@ -170,7 +170,9 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 
 **同一批細胞，換一個讀數。** 這是 2026-12-04 成立的問題群（tag `sleep-arousal`），由 [[s-reyes-2026-vpm3-sleep-arousal]] 逼出來：本庫既有的頁面把 γ 型 Kenyon 細胞、PAM 與 PPL1 多巴胺神經元、MBON5（γ4>γ1γ2）、MBON11（γ1pedc>α/β）寫成學習的零件，而這一群的來源用同一批驅動品系、同一批細胞，量的是**睡多久**。這不是學習那一側的延伸，是另一套讀數——所以它自成一群，而不是掛在既有的主題底下。
 
-**本群 2026-12-08 長到三篇，主題頁的門檻也在這一天過了，但本輪刻意沒有開。** 先前兩篇量的不是同一件事：[[s-yan-2026-pam-dpm-sleep-ltm]] 把睡眠當成「多巴胺干擾為什麼會壞掉長期記憶」的中介變數，是學習那一側的實驗；[[s-reyes-2026-vpm3-sleep-arousal]] 不談學習，從一對章魚胺神經元（VPM3）追出促醒的下游與抑制它的上游。**新收的 [[s-chen-2026-sleep-sk-pattern-separation]] 使門檻成立**——它與 Yan 2026 對同一件事（睡眠與記憶之間的因果方向）有實質而且不一樣的話要說：Yan 2026 講**學習之後**的睡眠被打碎會壞掉長期記憶，Chen 2026 講**學習之前**的睡眠替腦維持編碼的稀疏度。依規則這已過關，**留給下一次門檻回查處理**（候選頁名 `t-sleep-and-memory`）。
+### [[t-sleep-and-memory]]｜睡眠與記憶：睡不夠一定記不住嗎？
+
+2026-12-13 週日門檻回查正式開頁，並排五篇來源回答同一個問題的不同面向：[[s-yan-2026-pam-dpm-sleep-ltm]] 講**學習之後**的睡眠干擾如何影響長期記憶，但同時給出五項將「睡不夠」與「記不住」脫鉤的操弄；[[s-chen-2026-sleep-sk-pattern-separation]] 講**學習之前**一夜不睡如何經由 [[e-apl-neuron]] 上的 SK 通道加深後超極化、削弱 Kenyon 細胞稀疏編碼，只損及相似氣味的辨別（但跨組直接檢定未達顯著，救回那一步達顯著）；[[s-kumar-2026-amp-sleep-plasticity]] 系統檢驗四群抗菌胜肽缺失突變株，發現突變株睡得少但味覺短期記憶與多項睡眠可塑性大多正常，睡眠與記憶在多個層次上可各自獨立；另並排 [[s-wu-2025-octopamine-brp-heterogeneity]]（γ 葉內源 Brp 區室梯度與章魚胺調控）與 [[s-kurata-2026-clock-neuron-octopamine-ltm]]（把睡眠當作排除混淆的對照）。
 
 **第三篇把這一群的問題換了一個方向：睡眠在學習之前做了什麼。** Chen 2026 讓果蠅一夜不睡，牠分不開**相似**的兩種氣味（**同樣兩種成分 OCT 與 MCH，只是比例一個 4:1、一個 1:4**），分得開不相似的；打開腦看，Kenyon 細胞的族群稀疏度從 0.938 掉到 0.902，兩種相似氣味點亮的細胞群變得更像；Kenyon 細胞自己的內在電性沒有變，變的是壓它們的那顆抑制性神經元——[[e-apl-neuron]] 身上由 **SK 通道**（小電導鈣活化鉀通道）媒介的後超極化在剝奪後變大（−2.5 → −6.1 mV）、補眠後變小，而**只在 APL 裡敲掉 SK 就把剝奪後的辨別力救回來**。**本庫的稽核另外指出：行為那一側的結論全部建立在組內的訓練前後比較上，直接的組間檢定（有睡 vs 剝奪）*p* ＝ 0.1025 與 0.1267 都不顯著，而救回那一步的組間檢定（*p* ＝ 0.0347）成立**——細節與引用建議見該頁「問題與限制」。
 
@@ -381,6 +383,8 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-marquilly-2026-appl-vnd-mb-axon]] — Marquilly, Busto, Pasquer, Zinzen, Hassan, Fradkin, Preat, Boulanger & Dura, *GENETICS*（CC BY-NC-ND 4.0，**禁止改作**）：**第九個問題群「蕈狀體的發育」第一篇。** 以 CRISPR/Cas9 做出不傷及鄰近基因 *vnd* 的乾淨等位 `Appl^C2.1`（~47 kb），證明舊突變株 `Appl^d` 連帶損害 *vnd*；蕈狀體 β 葉軸突生長主要由蕈狀體外圍神經元的 `vnd-A` 非細胞自主調控（MARCM 32 個純合選殖全正常）。`Appl^C2.1` 雄蠅電擊與氣味反應正常，卻完全喪失 24 小時嫌惡長期記憶，且僅於成蟲期在蕈狀體補回 `Appl+` 即可完全救回，將成蟲記憶功能與 9% 發育期 β 葉缺失解離 · 2026-12-12
 - [[s-kumar-2026-amp-sleep-plasticity]] — Kumar, Madhav, Balasubramanian, Tadimalla, Lakhiani, Joshi, Jaggi, Pal, Khan & Melnattur, *PLoS Genetics*（CC BY 4.0）：**系統檢驗四群抗菌胜肽（AMP）缺失突變株的睡眠、喚醒閾值（DART）、補眠、睡眠可塑性、Brp 突觸量與嫌惡味覺短期記憶。** 四群皆減少基線睡眠，其中缺 *Mtk* 與 *Drs* 的 Group C 睡得最少卻有 48 小時過度補眠（~91% 對 ~50%），且唯一保留正常 5–30 分鐘味覺記憶、中樞腦 Brp 反而較低；*Mtk*／*Drs* 主要在膠細胞作用（`repo-GAL4` 敲降重現睡眠與補眠表型、未測記憶）。以 Gaboxadol（THIP）或 L14:D10 增眠可改善 Bomanin 突變株味覺記憶。正文完全不提蕈狀體；單篇自身不一致 14 項 · 2026-12-12
 - [[s-chen-2026-kruppel-mb-neuroblast]] — Chen, Man, Shu, Shi, Xia, Abula & Kimata, *eLife*（CC BY 4.0，Version of Record 2026-11-24）：**「蕈狀體的發育」問題群第二篇；零行為或記憶實驗。** 證明轉錄因子 *Krüppel*（*Kr*）在蛹期低量表現於蕈狀體神經母細胞（MBNBs），推動 `Imp → Syp` 轉換並支持 `E93` 表現以促使 MBNB 縮小與清除；敲降 *Kr* 或顯性錯亂表現突變 `Kr^If-1^` 使 MBNB 留存至成蟲 19–21 日齡並持續產生 `Elav+` 神經元，共敲降 `Imp` 完全壓制、`Kr-h1` 敲降部分救回而過表現誘發類腫瘤增生。單篇自身不一致 14 項（含圖 4B Syp 紅字與縱軸差逾百倍、圖 3C Cond 6 為 0 正文漏提、圖 6C 缺一列） · 2026-12-12
+- [[s-wu-2025-octopamine-brp-heterogeneity]] — Wu, Eno, Jinnai, Abe, Saito, Maekawa, Williams, Yamagata, Kondo & Tanimoto, *PLoS Biology*（CC BY 4.0）：**以 CRISPR split-GFP 標記內源活性區支架蛋白 Bruchpilot（Brp::rGFP），在單一 γ KC 軸突內量出由 γ1 往 γ5 遞增近三倍的 Brp 區室梯度與同向靜息基礎鈣梯度。** 敲降三種多巴胺受體無效；活性區集中於 γ1 的章魚胺神經元經由 Octβ2R 與 Rutabaga/cAMP 調控此異質性，且 48 h 禁食與 12 h 睡眠剝奪會縮小落差（*Tβh* 突變株中不顯著）。限制：零行為／電生理、未做基因型×壓力雙因子交互作用檢定、單篇自身不一致 10 項 · 2026-12-13
+- [[s-lin-2014-water-reward-thirsty-drosophila]] — Lin, Owald, Chandra, Talbot, Huetteroth & Waddell, *Nature Neuroscience*（非 CC 作者稿，圖前綴 `lin2014b-`）：**庫內 5 頁長期二手引述的水獎賞經典，亦為 `R48B04-LexA::P65` 與 `R15A04-GAL80` 原始出處。** 確立口渴與飢餓獨立門控水與糖記憶提取，並以交集減法將 `R48B04` 拆為水獎賞學習（PAM-γ4，需 PPK28 與 γ 葉 DopR1、不需章魚胺，不同於 `0104` 糖 DAN）與天生口渴尋水（PAM-β′2，不需 PPK28 與 DopR1，不參與習得尋水）。單篇自身不一致 6 項（摘要 `<40` 顆無正文計數、圖 3k/4e 誤寫 `UAS-shits1`、625 vs 620 nm 等）；補充圖 S1–S9 未取得 · 2026-12-13
 
 ---
 
