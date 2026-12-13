@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-13（週日門檻回查日：**收錄 2/2 篇＋門檻回查 1 輪全數完成**。第 1 篇 Wu 等 2025 *PLoS Biology* 歸入 `mb-learning`；第 2 篇 Lin 等 2014 *Nat Neurosci* 水獎賞歸入 `mb-learning`、`mb-memory-dynamics`；週日門檻回查補完積欠的 Honegger 2011 與 [[c-population-sparseness]] 獨立驗收輪，並依門檻新開主題頁 [[t-sleep-and-memory]] 並完成獨立驗收。規模 252 → **255 頁**，77 來源／9 主題。）
+更新：2026-12-14（平日收錄日：**收錄 3/3 篇全數完成**。第 1 篇 Lozada-Perdomo 等 2025 *iScience* 歸入 `mb-learning`、`mb-memory-dynamics`；第 2 篇 Huetteroth 等 2015 *Current Biology* 補齊庫內 ≥6 頁二手引述；第 3 篇 Chung 等 2026 *eLife* 歸入 `mb-development` 第 3 篇。三篇均完成獨立驗收輪與全數修正。規模 255 → **258 頁**，80 來源／9 主題。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-14（3/3 篇全數完成）：**
+  1. **Lozada-Perdomo 等 2025（*iScience* 28(11): 113817，CC BY 4.0，6 張主圖 300 dpi 裁切為 `assets/lozada2025-fig1..6.jpg`）** → [[s-lozada-perdomo-2025-pam-dual-roles]]，歸入 `mb-learning`、`mb-memory-dynamics`。光活化全體 PAM（`R58E02`）在進食、固定伸喙反射、空間光偏好與運動四套範式均驅動急性趨避並壓過習得趨近與 `Gr64f` 甜味吸引，但七條 PAM 次群皆不重現急性趨避（`MB213B`/`MB196B` 反呈吸引）。同步更新 [[t-innate-learned-integration]] 與 [[e-r58e02]]；獨立驗收 1 輪（7 項全採納）。
+  2. **Huetteroth 等 2015（*Current Biology* 25(6): 751–758，CC BY 4.0，4 張主圖 300 dpi 裁切為 `assets/huetteroth2015-fig1..4.jpg`）** → [[s-huetteroth-2015-sweet-nutrient-pam]]，歸入 `mb-learning`、`mb-memory-dynamics`。補齊庫內 ≥6 頁長期二手引述，確立章魚胺/OAMB 經 β′2am/γ4 驅動飢餓無關甜味 STM、γ5b 為蔗糖 LTM 所必需、α1/β1/β2 足以人工植入 24 h LTM 且獲得與／或提取受飢餓門控（唯 `0273` 可飽食植入 7 天記憶）。獨立驗收 1 輪（7 項全採納）。
+  3. **Chung 等 2026（*eLife* 14: RP108173，VoR 2026-02-27，CC BY，5 張主圖 300 dpi 裁切為 `assets/chung2026-fig1..5.jpg`）** → [[s-chung-2026-e93-kc-identity]]，歸入 `mb-development`（第 3 篇）。推翻晚生 α/β KC 為預設身分之假說，確立 E93 主動開啟 α/β 分子標記（含 `Ca-α1T`）與壓抑早生 `Ab`，由幼蟲期 Chinmo 與蛹期 Mamo 接力壓抑；零學習記憶與標準睡眠量測、圖 2I 缺乏正文統計檢定、單篇自身不一致 6 項。獨立驗收 1 輪（6 項＋2 處微潤飾全採納）。
+- **收工檢查全綠：** `scan.py` 異常 0（已收錄 80、待處理 2 含被擋的 Haynes 2015 與今日新找的 Eschbach 2020、不收錄 4、疑似重複 2 皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。規模 255 → **258 頁**（80 來源／9 主題／41 概念／126 實體／2 綜述）。
 
 - **每日自動收錄＋週日門檻回查 2026-12-13（全數完成）：**
   1. **Wu 等 2025（*PLoS Biology* 23(10): e3003449，CC BY 4.0，6 張主圖 300 dpi 裁切為 `assets/wu2025-fig1..6.jpg`）** → [[s-wu-2025-octopamine-brp-heterogeneity]]，歸入 `mb-learning`。證明章魚胺（[[e-tbh]]、[[e-oa-vpm3]]）經 γ KC 上的 Octβ2R/cAMP 調控同一條軸突內源主動區支架蛋白 Brp 的區室異質性（γ1→γ5 梯度）。獨立驗收 1 輪（5 項全採納），單篇自身不一致 10 項，新增空缺 3.85。

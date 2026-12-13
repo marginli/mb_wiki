@@ -27,7 +27,7 @@
 
 - 概念：[[c-cs-us-timing]]、[[c-coincidence-detection]]、[[c-kc-mbon-plasticity]]、[[c-us-substitution]]、[[c-performance-index]]
 - 實體：[[e-dopaminergic-neuron]]、[[e-mbon]]、[[e-kenyon-cell]]
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]]、[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-lin-2014-water-reward-thirsty-drosophila]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-hige-2015-heterosynaptic-plasticity]]、[[s-cohn-2015-coordinated-neuromodulation]]、[[s-aso-2016-dan-cell-type-rules]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-tumkaya-2025-synthetic-memory-inception]]、[[s-huang-2024-dopamine-memory-dynamics]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-gkanias-2022-incentive-circuit]]、[[s-jiang-2021-heterogeneous-dopamine-model]]、[[s-franke-2026-octopamine-tunes-dan]]、[[s-toshima-2026-individual-dan-multifunction]]、[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-lin-2014-water-reward-thirsty-drosophila]]、[[s-lozada-perdomo-2025-pam-dual-roles]]、[[s-huetteroth-2015-sweet-nutrient-pam]]
 
 ### [[t-dopamine-to-plasticity]]｜從多巴胺到突觸改變：KC 軸突怎麼讀出增強訊號
 
@@ -228,7 +228,7 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 **蕈狀體怎麼長出來、軸突怎麼延伸、神經母細胞何時停止分裂。** 這是 2026-12-12 成立的第九個研究問題群（tag `mb-development`），依本庫範圍「蕈狀體本身，即使不談學習」收進來。目前有兩篇來源：[[s-marquilly-2026-appl-vnd-mb-axon]] 以 CRISPR/Cas9 做出不連帶傷及鄰近基因 *vnd* 的乾淨無效等位 `Appl^C2.1`，證明 β 葉軸突生長主要由蕈狀體外圍神經元的 `vnd-A` 非細胞自主調控，並將 *Appl* 在成蟲蕈狀體 24 小時長期記憶中的必要性與發育期軸突缺陷（9%）徹底解離；[[s-chen-2026-kruppel-mb-neuroblast]] 則聚焦於製造 Kenyon 細胞的蕈狀體神經母細胞（MBNBs），證明轉錄因子 *Krüppel*（*Kr*）在蛹期低量表現並透過推動 `Imp → Syp` 轉換與支持 `E93` 表現來促使 MBNB 縮小與退場，與 `Kr-h1` 功能拮抗（零行為或記憶實驗）。
 
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-ok107-gal4]]、[[e-mb247-gal4]]、[[e-gal80ts]]
-- 來源：[[s-marquilly-2026-appl-vnd-mb-axon]]、[[s-chen-2026-kruppel-mb-neuroblast]]
+- 來源：[[s-marquilly-2026-appl-vnd-mb-axon]]、[[s-chen-2026-kruppel-mb-neuroblast]]、[[s-chung-2026-e93-kc-identity]]
 
 ---
 
@@ -385,6 +385,9 @@ MBON 的活動怎麼變成果蠅的動作？成蟲的逐型活化顯示推動靠
 - [[s-chen-2026-kruppel-mb-neuroblast]] — Chen, Man, Shu, Shi, Xia, Abula & Kimata, *eLife*（CC BY 4.0，Version of Record 2026-11-24）：**「蕈狀體的發育」問題群第二篇；零行為或記憶實驗。** 證明轉錄因子 *Krüppel*（*Kr*）在蛹期低量表現於蕈狀體神經母細胞（MBNBs），推動 `Imp → Syp` 轉換並支持 `E93` 表現以促使 MBNB 縮小與清除；敲降 *Kr* 或顯性錯亂表現突變 `Kr^If-1^` 使 MBNB 留存至成蟲 19–21 日齡並持續產生 `Elav+` 神經元，共敲降 `Imp` 完全壓制、`Kr-h1` 敲降部分救回而過表現誘發類腫瘤增生。單篇自身不一致 14 項（含圖 4B Syp 紅字與縱軸差逾百倍、圖 3C Cond 6 為 0 正文漏提、圖 6C 缺一列） · 2026-12-12
 - [[s-wu-2025-octopamine-brp-heterogeneity]] — Wu, Eno, Jinnai, Abe, Saito, Maekawa, Williams, Yamagata, Kondo & Tanimoto, *PLoS Biology*（CC BY 4.0）：**以 CRISPR split-GFP 標記內源活性區支架蛋白 Bruchpilot（Brp::rGFP），在單一 γ KC 軸突內量出由 γ1 往 γ5 遞增近三倍的 Brp 區室梯度與同向靜息基礎鈣梯度。** 敲降三種多巴胺受體無效；活性區集中於 γ1 的章魚胺神經元經由 Octβ2R 與 Rutabaga/cAMP 調控此異質性，且 48 h 禁食與 12 h 睡眠剝奪會縮小落差（*Tβh* 突變株中不顯著）。限制：零行為／電生理、未做基因型×壓力雙因子交互作用檢定、單篇自身不一致 10 項 · 2026-12-13
 - [[s-lin-2014-water-reward-thirsty-drosophila]] — Lin, Owald, Chandra, Talbot, Huetteroth & Waddell, *Nature Neuroscience*（非 CC 作者稿，圖前綴 `lin2014b-`）：**庫內 5 頁長期二手引述的水獎賞經典，亦為 `R48B04-LexA::P65` 與 `R15A04-GAL80` 原始出處。** 確立口渴與飢餓獨立門控水與糖記憶提取，並以交集減法將 `R48B04` 拆為水獎賞學習（PAM-γ4，需 PPK28 與 γ 葉 DopR1、不需章魚胺，不同於 `0104` 糖 DAN）與天生口渴尋水（PAM-β′2，不需 PPK28 與 DopR1，不參與習得尋水）。單篇自身不一致 6 項（摘要 `<40` 顆無正文計數、圖 3k/4e 誤寫 `UAS-shits1`、625 vs 620 nm 等）；補充圖 S1–S9 未取得 · 2026-12-13
+- [[s-lozada-perdomo-2025-pam-dual-roles]] — Lozada-Perdomo, Chen, Jacobs, Yeo, Yang, Bhalerao & Devineni, *iScience*（CC BY 4.0）：**光活化全體 PAM（`R58E02`）在進食（optoPAD）、固定伸喙反射、空間光偏好與運動四套範式均驅動急性趨避，同時卻建立強烈食慾學習（終值 PI 約 0.58）；測驗期重啟 PAM 完全壓過習得趨近與 `Gr64f` 甜味吸引。** 七條 PAM 次群皆不重現急性趨避（`MB213B`/`MB196B` 反呈空間吸引），顯示天生與習得效應可分離。稽核：圖 3E 40% 光強對 `UAS-Chrim/+` 為 `ns`、圖 4 總進食柱狀圖全為 `ns`、與 Mohammad 2024 相反結果未解 · 2026-12-14
+- [[s-huetteroth-2015-sweet-nutrient-pam]] — Huetteroth, Perisse, Lin, Klappenbach, Burke & Waddell, *Current Biology*（CC BY 4.0）：**庫內 ≥6 頁長期二手引述的 PAM 功能細分經典，定義 `oambP-GAL4`（`R48B04`）與 `γ5n`/`γ5b`。** 確立章魚胺經 OAMB 驅動 β′2am/γ4 甜味短期記憶（不依賴飢餓），γ5b 為蔗糖長期記憶所必需，而 α1/β1/β2 雖非必需卻足以人工植入 24 h 長期記憶且獲得與／或提取受飢餓狀態門控（唯 `0273` 可在飽食下植入維持 7 天之記憶）。補充圖 S1–S4 與表 S1 未取得 · 2026-12-14
+- [[s-chung-2026-e93-kc-identity]] — Chung, Ku, Chu, Chen & Yu（游宏祥，中央研究院）, *eLife*（CC BY，Version of Record 2026-02-27）：**「蕈狀體的發育」問題群第三篇；推翻晚生 α/β KC 為「預設身分」假說。** 確立轉錄因子 Eip93F（E93）主動開啟晚生 α/β 分子標記（含 T 型鈣通道 `Ca-α1T` 與 `44E04-LexA`）並壓抑早生 γ 標記 `Ab`，由幼蟲期 Chinmo 與蛹期 Mamo 接力壓抑。α/β 敲降 E93 或 `Ca-α1T` 伴隨夜間提早達最低速（2–4 h vs 8 h），但**零學習記憶與標準睡眠量測、圖 2I 缺乏正文統計檢定**；單篇自身不一致 6 項，15 張 figure supplements 未下載 · 2026-12-14
 
 ---
 

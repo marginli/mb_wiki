@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-14] ingest | Chung 等 2026（E93 確立晚生 α/β KC 分子身分與 Ca-α1T 表現；每日自動收錄第 3 篇）
+
+- 收錄 `2026-Genetic network shaping Kenyon cell identity and function in Drosophila mushroom bodies.pdf`（*eLife* 14: RP108173，Version of Record 2026-02-27，CC BY，5 張主圖 300 dpi 裁切重製為 `assets/chung2026-fig1..5.jpg`）→ [[s-chung-2026-e93-kc-identity]]，歸入 `mb-development`（第三篇）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]、[[syn-changelog]]。獨立驗收輪 1 輪（代理回報 6 項與 2 處微潤飾，逐條回查原文與原圖後全數採納、0 退回）。規模 257 → **258 頁**（80 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-14] ingest | Huetteroth 等 2015（甜味與營養價值細分獎賞 PAM 多巴胺神經元；每日自動收錄第 2 篇）
+
+- 收錄 `2015-Sweet Taste and Nutrient Value Subdivide Rewarding Dopaminergic Neurons in Drosophila.pdf`（*Current Biology* 25(6): 751–758，CC BY 4.0，4 張主圖 300 dpi 裁切重製為 `assets/huetteroth2015-fig1..4.jpg`）→ [[s-huetteroth-2015-sweet-nutrient-pam]]，歸入 `mb-learning`、`mb-memory-dynamics`，完成庫內 ≥6 頁二手引述對帳。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]、[[syn-changelog]]。獨立驗收輪 1 輪（代理回報 7 項，逐條回查原文與原圖後全數採納、0 退回）。規模 256 → **257 頁**（79 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-14] ingest | Lozada-Perdomo 等 2025（獎賞 PAM 多巴胺神經元調控天生趨避與習得趨近之雙重角色；每日自動收錄第 1 篇）
+
+- 收錄 `2025-Dual roles of Drosophila reward-encoding dopamine neurons in regulating innate and learned behaviors.pdf`（*iScience* 28(11): 113817，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/lozada2025-fig1..6.jpg`）→ [[s-lozada-perdomo-2025-pam-dual-roles]]，歸入 `mb-learning`、`mb-memory-dynamics`。
+- 同步更新 [[t-innate-learned-integration]]、[[e-r58e02]]、[[numbers]]、[[index]]、[[intake]]、[[syn-changelog]]。獨立驗收輪 1 輪（代理回報 7 項，逐條回查原文與原圖後全數採納、0 退回）。規模 255 → **256 頁**（78 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-13] lint | 週日門檻回查（補完 Honegger 2011 與 c-population-sparseness 驗收；新開主題頁 t-sleep-and-memory）
 
 - **第一類（積欠驗收補完）**：派獨立驗收代理對照原文（`.cache/honegger2011_verify/text.txt`）與八張主圖（`assets/honegger2011-fig1..8.jpg`），補驗收 [[s-honegger-2011-sparse-coding-population]] 與 [[c-population-sparseness]]。全數採納修正：更正禮堂比喻量級錯置、修正「20%→5%」簡化歸屬、移除不成立的「唯一的陰性結論」、統一圖 7I 天然氣味數值（`0.059 / 0.065 / 0.081 / 0.084`）、修圖 7D–F 與圖 8D 措辭；[[c-population-sparseness]] 將「庫內的用法」拆為「果蠅實測」與「模型與模擬」（補入 [[s-minnick-2026-untrained-connectome]]）兩表以消除陷阱 7 自相矛盾。補登授權更正與驗收紀錄於 [[syn-changelog]] 與 [[intake]]。
