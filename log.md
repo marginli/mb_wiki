@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-15] ingest | Gruntman & Turner 2013（單顆 KC 樹突爪氣味整合、被動線性／次線性加總、多爪共活化放電閾值與 Mz19 偏置連結；每日自動收錄第 3 篇）
+
+- 收錄 `2013-Integration of the olfactory code across dendritic claws of single mushroom body neurons.pdf`（*Nature Neuroscience* 16(12): 1821–1829，非 CC 作者稿，5 張主圖 300 dpi 裁切為 `assets/gruntman2013-fig1..5.jpg` 教學引用）→ [[s-gruntman-2013-kc-claw-integration]]，歸入 `mb-odor-coding`，補齊庫內 9 頁長期二手引述。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（代理回報 9 項：事實錯誤 3、矛盾／過度推論 3、可改進 3，逐條回查原文與原圖後全數採納、0 退回）。規模 260 → **261 頁**（83 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-15] ingest | Lee 等 2025（口渴果蠅濕度記憶與水記憶交互作用，PAM-γ4 經 Dop1R1 寫入水記憶並經 Dop2R 主動抹除濕度記憶；每日自動收錄第 2 篇）
+
+- 收錄 `2025-Dynamics of two distinct memory interactions during water seeking in Drosophila.pdf`（*PNAS* 122(16): e2422028122，CC BY-NC-ND 4.0，8 張主圖整頁原樣重製為 `assets/lee2025-fig1..8.jpg`）→ [[s-lee-2025-humidity-water-memory-interaction]]，歸入 `mb-learning`、`mb-memory-dynamics`。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（代理回報 9 項：事實錯誤 3、矛盾／泛化 2、可改進 4，逐條回查原文與原圖後全數採納、0 退回）。規模 259 → **260 頁**（82 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-15] ingest | Eschbach 等 2020（幼蟲蕈狀體調節神經元上游多層回饋連結體、電生理、光遺傳與模型；每日自動收錄第 1 篇）
+
+- 收錄 `2020-Recurrent architecture for adaptive regulation of learning in the insect brain.pdf`（*Nature Neuroscience* 23(4): 544–555，非 CC 作者稿，7 張主圖 300 dpi 裁切為 `assets/eschbach2020-fig1..7.jpg` 教學引用）→ [[s-eschbach-2020-recurrent-mb-feedback]]，歸入 `mb-learning`、`mb-memory-dynamics`，補齊庫內 11 頁長期二手引述。
+- 同步更新 [[t-mbon-dan-feedback]]、[[e-mb054b]]、[[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（代理回報 11 項：事實錯誤 5、矛盾／過度推論 3、可改進 3，逐條回查原文與原圖後全數採納、0 退回）。規模 258 → **259 頁**（81 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-14] ingest | Chung 等 2026（E93 確立晚生 α/β KC 分子身分與 Ca-α1T 表現；每日自動收錄第 3 篇）
 
 - 收錄 `2026-Genetic network shaping Kenyon cell identity and function in Drosophila mushroom bodies.pdf`（*eLife* 14: RP108173，Version of Record 2026-02-27，CC BY，5 張主圖 300 dpi 裁切重製為 `assets/chung2026-fig1..5.jpg`）→ [[s-chung-2026-e93-kc-identity]]，歸入 `mb-development`（第三篇）。

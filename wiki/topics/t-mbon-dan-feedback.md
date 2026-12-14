@@ -1,7 +1,7 @@
 ---
 title: 輸出神經元回頭指揮多巴胺神經元：MBON→DAN 回饋迴路
 created: 2026-10-25
-updated: 2026-12-10
+updated: 2026-12-15
 tags: [topic, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -389,6 +389,7 @@ MBON-α1 在第一個難題裡回頭興奮 PAM-α1，維持獎賞訊號；Aso 20
 - [[s-yamada-2023-second-order-conditioning]]：二階制約；α1 的一階記憶經 SMP353/354 與 SMP108 兩層興奮性中間神經元，去活化別格的獎賞型 DAN；連結體、離體多巴胺成像、活體電生理與行為阻斷俱全，獨缺「MBON-α1 推動中間神經元」這一環
 - [[s-perisse-2016-feedforward-inhibition-toggle]]：**不是 MBON→DAN，而是本頁多處引用的那條 MBON→MBON 抑制的功能出處**（MVP2 → M4β′，光遺傳活化加鈣成像）；另把 MP1 的多巴胺同時當成嫌惡教學訊號與食慾動機的門控
 - [[s-aso-2023-upwind-neurons]]：MBON-α1（抑制）與 MBON-α3（興奮）匯聚到迎風神經元 UpWiN（11 顆、5 型，其中 [[e-smp353-354]] 佔 4 顆；[[s-yamada-2023-second-order-conditioning]] 稱的「SMP353/354」是這一群的子集，不是全部）；獎賞訓練後 UpWiN 對 CS+ 的反應增強；UpWiN 全部輸出到 SMP108，再經它間接連到 DAN（引 Yamada 2023）
+- [[s-eschbach-2020-recurrent-mb-feedback]]：幼蟲全體調節神經元上游第一份突觸級電顯連結體（102 對強連結中 61 對為一階／二階 MBON 回饋，多數 DAN 逾半數樹突輸入來自回饋）；並以離體全細胞記錄驗證 DAN-i1 接收同區室抑制與跨區室去抑制、以單型回饋神經元光遺傳誘導記憶、以連結體約束循環模型消融驗證多層與跨區室回饋對消退／二階／情境制約的貢獻
 - [[s-eschbach-2021-learned-innate-valence-integration]]：幼蟲；MBON 下游 167 型中約六成直接或經一層回到調控神經元，回饋的起點在 MBON 下游；只有解剖與前作的行為證據
 - [[s-li-2020-mb-connectome]]：成蟲連結體的普查——99/150 PAM ＋ 5/5 PPL1 收到直接 MBON 輸入，19/20 典型與 12/14 非典型 MBON 會接到 DAN，分同格／跨格／兩者三種模式；`※ 推論`約 50 顆 PAM 完全不收直接回饋；α1 那句「唯一」的主詞是**區室**不是 MBON 型。只有解剖，沒有功能
 - [[s-wang-2023-forgotten-memory-retrieval]]：同格 DAN 管提取——輕度再訓練時阻斷 PPL1-α3，已遺忘的記憶分數反而高於對照；它提出的 MBON-α3 → PPL1-α3 正回饋只是推測，本庫既有資料不支持該方向

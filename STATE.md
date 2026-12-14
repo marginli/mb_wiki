@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-14（平日收錄日：**收錄 3/3 篇全數完成**。第 1 篇 Lozada-Perdomo 等 2025 *iScience* 歸入 `mb-learning`、`mb-memory-dynamics`；第 2 篇 Huetteroth 等 2015 *Current Biology* 補齊庫內 ≥6 頁二手引述；第 3 篇 Chung 等 2026 *eLife* 歸入 `mb-development` 第 3 篇。三篇均完成獨立驗收輪與全數修正。規模 255 → **258 頁**，80 來源／9 主題。）
+更新：2026-12-15（平日收錄日：**收錄 3/3 篇全數完成**。第 1 篇 Eschbach 等 2020 *Nature Neuroscience* 補齊庫內 11 頁幼蟲回饋連結體二手引述；第 2 篇 Lee 等 2025 *PNAS* 建立濕度記憶與 PAM-γ4/Dop2R 主動遺忘；第 3 篇 Gruntman & Turner 2013 *Nature Neuroscience* 補齊庫內 9 頁單顆 KC 樹突爪整合二手引述。三篇均完成獨立驗收輪與全數修正。規模 258 → **261 頁**，83 來源／9 主題。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-15（3/3 篇全數完成）：**
+  1. **Eschbach 等 2020（*Nature Neuroscience* 23(4): 544–555，非 CC 作者稿，7 張主圖 300 dpi 裁切為 `assets/eschbach2020-fig1..7.jpg` 教學引用）** → [[s-eschbach-2020-recurrent-mb-feedback]]，歸入 `mb-learning`、`mb-memory-dynamics`。補齊庫內 11 頁長期二手引述與四條幼蟲 split-GAL4 品系原始出處，重建一齡幼蟲全體 MBIN 上游 102 對強連結（61 對為一階／二階回饋，多數垂直葉 DAN 逾半數輸入來自回饋），結合離體 DAN-i1 電生理、單型回饋神經元光遺傳學習與連結體約束模型；單篇自身不一致 7 項。同步更新 [[t-mbon-dan-feedback]]、[[e-mb054b]]；獨立驗收 1 輪（11 項全採納）。
+  2. **Lee 等 2025（通訊作者吳嘉霖，長庚大學；*PNAS* 122(16): e2422028122，CC BY-NC-ND 4.0，8 張主圖整頁原樣重製為 `assets/lee2025-fig1..8.jpg`）** → [[s-lee-2025-humidity-water-memory-interaction]]，歸入 `mb-learning`、`mb-memory-dynamics`。確立口渴果蠅經 `Ir40a/Ir93a → VP1m+VP5 ilPN → γ 葉 rut` 建立維持不到 30 分鐘的「濕度記憶」，而同一群 `PAM-γ4` 同時經 `Dop1R1` 寫入水記憶並經 `Dop2R` 主動抹除濕度記憶（沒喝水時配對後 0–30 分鐘自發慢振盪亦經 `Dop2R` 抹除）；受體親和力差未於果蠅實測，單篇自身不一致 11 項。獨立驗收 1 輪（9 項全採納）。
+  3. **Gruntman & Turner 2013（*Nature Neuroscience* 16(12): 1821–1829，非 CC 作者稿，5 張主圖 300 dpi 裁切為 `assets/gruntman2013-fig1..5.jpg` 教學引用）** → [[s-gruntman-2013-kc-claw-integration]]，歸入 `mb-odor-coding`。補齊庫內 9 頁長期二手引述，以單顆 KC 樹突爪鈣成像（n=34）與 `Mz19` 光遺傳全細胞記錄（批一 n=80/39 連結、批二 n=191/13 放電）證明多爪輸入被動線性／次線性加總、需過半數爪共活化才穩定放電（容許 2/191 單爪例外），並測得同細胞爪相關與 `Mz19` 多爪連結高於隨機預期（對位矛盾 1.28）；單篇自身不一致 5 項。獨立驗收 1 輪（9 項全採納）。
+- **收工檢查全綠：** `scan.py` 異常 0（已收錄 83、待處理 1 僅剩被擋的 Haynes 2015、不收錄 4、疑似重複 2 皆已判定）、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。規模 258 → **261 頁**（83 來源／9 主題／41 概念／126 實體／2 綜述）。
 
 - **每日自動收錄 2026-12-14（3/3 篇全數完成）：**
   1. **Lozada-Perdomo 等 2025（*iScience* 28(11): 113817，CC BY 4.0，6 張主圖 300 dpi 裁切為 `assets/lozada2025-fig1..6.jpg`）** → [[s-lozada-perdomo-2025-pam-dual-roles]]，歸入 `mb-learning`、`mb-memory-dynamics`。光活化全體 PAM（`R58E02`）在進食、固定伸喙反射、空間光偏好與運動四套範式均驅動急性趨避並壓過習得趨近與 `Gr64f` 甜味吸引，但七條 PAM 次群皆不重現急性趨避（`MB213B`/`MB196B` 反呈吸引）。同步更新 [[t-innate-learned-integration]] 與 [[e-r58e02]]；獨立驗收 1 輪（7 項全採納）。
