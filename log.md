@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-16] ingest | Yang, Chen 等 2026（多巴胺調控 MBON 媒介熱痛覺逃逸行為；bioRxiv 預印本；每日自動收錄第 3 篇）
+
+- 收錄 `2026-Dopaminergic Modulation of Mushroom Body Output Neurons Mediates Nociception-Induced Escape in Drosophila.pdf`（bioRxiv 2026.01.04.697536，未經同儕審查，All rights reserved 非 CC，5 張主圖整張原樣重製為 `assets/yang2026-fig1..5.jpg` 教學引用）→ [[s-yang-2026-dan-mbon-nociception-escape]]（`confidence: medium`，歸入 `mb-memory-dynamics`）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]、[[s-lu-2026-ai-csr-operant-ltm]]。獨立驗收輪 1 輪（回報 1 項事實錯誤、1 項頁內一致、4 項遺漏與 3 項可讀性／去快取行號建議，逐條回查原圖後全數採納、0 退回）。規模 263 → **264 頁**（86 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-16] ingest | Chang, Wu, Charng 等 2026（vSPIM 活體貝索光片成像、蕈狀體萼氣味價值分層與血清素依賴不對稱電擊後放電；bioRxiv 預印本；每日自動收錄第 2 篇）
+
+- 收錄 `2026-High-resolution volumetric intravital imaging reveals asymmetric serotonin-dependent post-shock activity in the Drosophila brain.pdf`（bioRxiv 2026.05.27.728105，未經同儕審查，CC BY-NC 4.0，果蠅 Fig. 1–4 重製為 `assets/chang2026-fig1..4.jpg`，小鼠 Fig. 5–6 簡述不重圖）→ [[s-chang-2026-vspim-serotonin-psf]]（`confidence: medium`，歸入 `mb-learning`、`mb-odor-coding`）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（回報 2 項事實錯誤、1 項頁內銜接、2 項遺漏與 3 項可讀性／排版建議，逐條回查原圖後全數採納、0 退回）。規模 262 → **263 頁**（85 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-16] ingest | Lu, Chen 等 2026（ALTOMS 雷射社交制約 AI-CSR 二階多項式尋優與全腦 scRNA-seq Hr38 擴張；bioRxiv 預印本；每日自動收錄第 1 篇）
+
+- 收錄 `2026-Long-term memory performance optimization via Neural network-based curve fitting in Drosophila.pdf`（bioRxiv 2026.06.22.733713，未經同儕審查，CC BY-NC-ND 4.0，4 張主圖整頁原樣重製為 `assets/lu2026-fig1..4.jpg`）→ [[s-lu-2026-ai-csr-operant-ltm]]（`confidence: medium`，歸入 `mb-memory-dynamics`）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（回報 2 項原圖判讀事實錯誤、4 項輕微遺漏與 2 處可讀性建議，逐條回查原圖後全數採納、0 退回）。規模 261 → **262 頁**（84 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-15] ingest | Gruntman & Turner 2013（單顆 KC 樹突爪氣味整合、被動線性／次線性加總、多爪共活化放電閾值與 Mz19 偏置連結；每日自動收錄第 3 篇）
 
 - 收錄 `2013-Integration of the olfactory code across dendritic claws of single mushroom body neurons.pdf`（*Nature Neuroscience* 16(12): 1821–1829，非 CC 作者稿，5 張主圖 300 dpi 裁切為 `assets/gruntman2013-fig1..5.jpg` 教學引用）→ [[s-gruntman-2013-kc-claw-integration]]，歸入 `mb-odor-coding`，補齊庫內 9 頁長期二手引述。
