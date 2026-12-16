@@ -2,6 +2,21 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-17] ingest | Lin, Chen, de Belle, Tully & Chiang 2021（DAL 神經元中 CREBA/CREBB 與膜興奮性門控長期記憶；每日自動收錄第 3 篇）
+
+- 收錄 `2021-CREBA and CREBB in two identified neurons gate long-term memory formation in Drosophila.pdf`（*PNAS* 118(37): e2100624118，CC BY-NC-ND 4.0，5 張主圖整頁原樣重製為 `assets/lin2021-fig1..5.jpg`）→ [[s-lin-2021-creba-crebb-dal-gating]]（歸入 `mb-memory-dynamics`）。
+- 同步更新 [[e-dal-neuron]]、[[e-g0431-gal4]]、[[e-creb]]（連同 Lin 2022、Hsu 2025 補入三列用法並關閉 `dCreb2`＝`CrebB` 命名待查，`confidence` 升至 `high`）、[[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（回報 5 項事實／刻度修正、2 項頁內矛盾／過度推論、4 項遺漏限制與 4 項可讀性建議，逐條回查原文與原圖後全數採納、0 退回）。規模 266 → **267 頁**（89 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-17] ingest | Lin, Chen, Jhang 等 2022（蕈狀體早期 α/β 葉 CREBB 壓抑 5-HT1A 門控長期記憶；每日自動收錄第 2 篇）
+
+- 收錄 `2022-CREBB repression of protein synthesis in mushroom body gates long-term memory formation in Drosophila.pdf`（*PNAS* 119(50): e2211308119，CC BY-NC-ND 4.0，4 張主圖整頁原樣重製為 `assets/lin2022-fig1..4.jpg`）→ [[s-lin-2022-crebb-5ht1a-mb-gating]]（歸入 `mb-memory-dynamics`）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（回報 3 項局部事實／格式問題、2 項前後矛盾／過度描述、2 項遺漏不一致、4 項遺漏限制與 4 項可讀性建議，逐條回查原文與原圖後全數採納、0 退回）。規模 265 → **266 頁**（88 來源／9 主題／41 概念／126 實體／2 綜述）。
+
+## [2026-12-17] ingest | Hsu, Chen, Hung 等 2025（Rrp1 透過氧化還原調控在 DAL 神經元驅動長期記憶形成；每日自動收錄第 1 篇）
+
+- 收錄 `2025-Redox regulation of memory formation by Rrp1 in Drosophila.pdf`（*PNAS* 122(48): e2507018122，CC BY-NC-ND 4.0，5 張主圖整頁原樣重製為 `assets/hsu2025-fig1..5.jpg`）→ [[s-hsu-2025-rrp1-redox-ltm]]（歸入 `mb-memory-dynamics`）。
+- 同步更新 [[e-dal-neuron]]（補上首筆 DAL 內部氧化還原操弄一手來源、`confidence` 由 `low` 升至 `medium`）、[[e-g0431-gal4]]、[[numbers]]、[[index]]、[[intake]]。獨立驗收輪 1 輪（回報 2 項輕微事實錯誤、3 項過度推論、4 項遺漏限制與 4 項可讀性建議，逐條回查原文與原圖後全數採納、0 退回）。規模 264 → **265 頁**（87 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-16] ingest | Yang, Chen 等 2026（多巴胺調控 MBON 媒介熱痛覺逃逸行為；bioRxiv 預印本；每日自動收錄第 3 篇）
 
 - 收錄 `2026-Dopaminergic Modulation of Mushroom Body Output Neurons Mediates Nociception-Induced Escape in Drosophila.pdf`（bioRxiv 2026.01.04.697536，未經同儕審查，All rights reserved 非 CC，5 張主圖整張原樣重製為 `assets/yang2026-fig1..5.jpg` 教學引用）→ [[s-yang-2026-dan-mbon-nociception-escape]]（`confidence: medium`，歸入 `mb-memory-dynamics`）。
