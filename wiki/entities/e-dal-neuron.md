@@ -1,7 +1,7 @@
 ---
 title: DAL 神經元（dorsal-anterior-lateral neuron）
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [entity, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -31,6 +31,7 @@ confidence: medium
 | [[s-hsu-2026-lead-ltm]] | **成像，不是操作。** 以 `G0431-Gal4`（見 [[e-g0431-gal4]]）在 DAL 表現粒線體氧化還原感測器 mito-roGFP2-Orp1；另以 *per-Gal4* 與 *CaMKII-Gal4* 驅動可光轉換的 KAEDE，量訓練誘導的新生蛋白質合成 | **庫內在 DAL 裡量到環境毒物氧化壓力的正向結果。** 成蟲餵 100 µM 鉛 3 天，DAL 的粒線體氧化程度由約 38% 升到約 68%（補充圖 S4B，n ＝ 70、48，\*\*\*）；10xS 訓練誘導的新生 KAEDE 在鉛暴露下由 ＋230%（*per*）／＋178%（*CaMKII*）掉到 −45%／−15%，共同給 EGCG 分別回到 ＋180%／＋68%（圖 5A、5B）。**但該篇從未在 DAL 內部做過任何遺傳操作**，所有鉛與抗氧化劑都是全身投藥 |
 | [[s-wang-2023-forgotten-memory-retrieval]] | **操作。** 在 23 條驅動品系的 Ricin^CS^ 篩檢中包含 `DAL-Gal4`（該篇致謝欄寫明這條品系由 Ann-Shyn Chiang 實驗室提供），於 90 V 單次訓練前 12 小時至訓練後 24 小時在 DAL 中阻斷蛋白質合成 | **陰性**：DAL 的蛋白質合成對「忘掉的記憶」不必要（補充圖 3b）。該篇自己把這一點寫成與長期記憶文獻（Chen 2012）的分道：**那筆記憶需要蛋白質合成，卻不走 DAL** |
 | [[s-matsuno-2026-age-related-memory-generalization]] | **操作。** 13 條驅動品系各自敲低 *klg*，其中 DAL 用的是 `G0431`（圖 3A，全圖 N ＝ 5–19） | **陰性**：DAL 敲低 *klg* 不顯著影響 24 小時記憶。該篇的五條顯著品系是 Eaat1、Alrm、TH、MB060B、vGlut1，DAL 不在其中 |
+| [[s-wu-2017-sequential-mbon-protein-synthesis]] | **解剖（GRASP）。** 以 `VT49239-LexA`（圖 5a）或未交代編號之 `DAL-Gal4`（圖 5e、5i）與三型 MBON 做跨突觸 GFP 重組 | 報告 [[e-mbon-alpha3]]（SMP/SIP）與 [[e-mbon-beta2mp]]（CRE）出現 GRASP 訊號、`MBON-γ3,γ3β′1` 無訊號，提出 `MB → MBON → DAL` 雙路匯聚（⚠️ 未測功能性突觸傳遞，且圖 5e–l 紅灰配色與圖說矛盾、5k 圈外亮點強於圈內） |
 
 > **只提到、未使用的來源**：[[s-ullah-2025-contradictory-memory]] 在限制節引 Chen 等 2012 指出「嫌惡長期記憶的蛋白質合成已知發生在蕈狀體外的 DAL 神經元」，並自陳**本篇沒有檢查 DAL**。[[c-memory-consolidation]] 與 [[e-ricin-cs]] 的 DAL 字樣都是轉述上表的 Wang 2023 那一列。
 
@@ -48,6 +49,6 @@ confidence: medium
 - 工具：[[e-g0431-gal4]]、[[e-ricin-cs]]、[[e-cycloheximide]]
 - 概念：[[c-memory-consolidation]]、[[c-spaced-training]]、[[c-arm-asm]]、[[c-transcriptional-memory-trace]]
 - 對照的腦區：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-mbon-alpha3]]
-- 來源：[[s-lin-2021-creba-crebb-dal-gating]]、[[s-lin-2022-crebb-5ht1a-mb-gating]]、[[s-hsu-2025-rrp1-redox-ltm]]、[[s-hsu-2026-lead-ltm]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]
+- 來源：[[s-lin-2021-creba-crebb-dal-gating]]、[[s-lin-2022-crebb-5ht1a-mb-gating]]、[[s-hsu-2025-rrp1-redox-ltm]]、[[s-hsu-2026-lead-ltm]]、[[s-wu-2017-sequential-mbon-protein-synthesis]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-ullah-2025-contradictory-memory]]
 - [[numbers]]
 - 待開頁面：[[e-creb]]（2026-12-10 已開頁）、`e-kaede`、`e-rogfp2-orp1`、`e-per-gal4`、`e-camkii-gal4`

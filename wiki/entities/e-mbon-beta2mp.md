@@ -1,7 +1,7 @@
 ---
 title: MBON-β′2mp（舊名 MB-M4、M4β′）
 created: 2026-12-04
-updated: 2026-12-09
+updated: 2026-12-18
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -27,7 +27,7 @@ confidence: medium
 
 **它是「M4/M6」這一對名字裡的 M4。** [[s-owald-2015-mbon-activity-behavior]] 把它與 M4β（MBON-β2β′2a）、M6（MBON-γ5β′2a）合稱 M4/6，並在同一篇裡並用新舊兩套名字（原文明寫 "We use both names here for clarity"）。該篇圖 1 的標題是「**Three Pairs** of Glutamatergic …」，也就是三型各在每半腦一顆，與 Aso 2014a 表 1 的 1 顆一致；**顆數只寫在圖說，正文沒有給**。
 
-**本庫為什麼需要這一頁：它在**九篇**來源裡出現，但幾乎每一次都是被別型帶著一起操作的。**（**2026-12-09 逐列數過後重數，本句原寫「五篇」**。） 本型與 [[e-mbon-gamma5beta2a]]（M6）常被一起阻斷或一起成像，所以「M4β′ 做了什麼」的證據多半是兩型合起來的；庫內要分辨「這一句能不能歸給它一型」時，必須回到品系涵蓋範圍。詳見下面兩張表。
+**本庫為什麼需要這一頁：它在**十一篇**來源裡出現，早期多被別型帶著一起操作，2016–2018 年起才有多篇單獨操作本型。**（2026-12-18 加入 [[s-wu-2017-sequential-mbon-protein-synthesis]] 與 [[s-yang-2016-additive-arm-mb-subsets]] 後重數。） 本型與 [[e-mbon-gamma5beta2a]]（M6）常被一起阻斷或一起成像，所以「M4β′ 做了什麼」的證據多半是兩型合起來的；庫內要分辨「這一句能不能歸給它一型」時，必須回到品系涵蓋範圍。詳見下面兩張表。
 
 ## 版本與規模（標記它的品系）
 
@@ -38,7 +38,8 @@ confidence: medium
 | MB002B（split-GAL4） | 括號標 MBON-γ5β′2a，另強標本型 | 同上表 2 |
 | R21D02-GAL4 | M4β＋本型＋M6（三型） | [[s-owald-2015-mbon-activity-behavior]] |
 | VT1211-GAL4／LexA | 本型＋M6，**不含** M4β | [[s-owald-2015-mbon-activity-behavior]]、[[s-felsenberg-2018-memory-extinction]]、[[s-pribbenow-2022-postsynaptic-plasticity]]；見 [[e-vt1211]] |
-| **R39A05-GAL4** | **只有本型** | [[s-felsenberg-2018-memory-extinction]] 的成像品系（圖 3、圖 6）。**這是庫內唯一一條只取用本型的品系** |
+| **R39A05-GAL4** | **只有本型** | [[s-felsenberg-2018-memory-extinction]] 的成像品系（圖 3、圖 6）、[[s-barnstedt-2016-kc-cholinergic]] |
+| **VT41043-GAL4／VT44170-GAL4** | **單獨標本型**（依該二篇全腦染色） | [[s-yang-2016-additive-arm-mb-subsets]]（`VT41043` 阻斷 3 h ARM 提取與敲低 `VGlut`）、[[s-wu-2017-sequential-mbon-protein-synthesis]]（兩條皆用於 `RICIN^CS` 4–16 h 阻斷、`orb^RNAi` 與 24 h LTM `shits` 提取） |
 
 > **「只標它一型」這一格是到 2018 年才被填上的。** [[s-owald-2015-mbon-activity-behavior]] 自己認為本型最關鍵（原文說它扮演 "particularly prominent role"），**而該篇三條品系的涵蓋範圍構成一個嵌套系列（M6 ⊂ 本型＋M6 ⊂ 三型），缺的正是「只有本型」那一格**；[[s-felsenberg-2018-memory-extinction]] 的 R39A05 才補上（見該頁 3.5 與 [[e-vt1211]]）。
 
@@ -57,6 +58,8 @@ confidence: medium
 | [[s-pribbenow-2022-postsynaptic-plasticity]] | 把它列在 M4/6 群內（原文列 MBON-γ5β′2a、MBON-β′2mp、MBON-β2β′2a、MBON-β′2mp bilateral）；實驗取用 M4/6 走 MB011B，基因型太複雜時改用 VT1211 | **本篇沒有單獨操作它。** 該頁另記一件事：**原文沒有指派「M4」具體指哪幾型**，只寫 M6 ＝ MBON-γ5β′2a，M4 被描述為「M4/6 群的另一型 MBON」（本庫 2026-11-26 把「M4 指 β′2mp」改標 ？待查）|
 | [[s-barnstedt-2016-kc-cholinergic]] | R39A05-GAL4 驅動 GCaMP6f，離體腦噴 1 mM 乙醯膽鹼（圖 3A）；另以 VT1211、R21D02 整群操弄 | 圖 3A 三個腦的峰值差距最大（約 70%、15%、不到 5% ΔF/F₀，※ 從圖判讀），是六格中跨腦差異最明顯的一格 |
 | [[s-warnecke-2026-us-re-exposure-devaluation]] | 與 MBON-γ5β′2a 一起由 `VT1211-GAL4` 驅動 `UAS-jGCaMP7s`（兩型合量），訓練後 2 小時量 CS+／CS− | 糖獎賞訓練後對 CS+ 的正規化反應低於 CS−；**訓練後 1 小時給糖、行為上記憶已消失的果蠅，這個差別仍在**（圖 3D，n ≥ 9）。該篇據此主張記憶痕跡未被抹除。**兩型合量，本篇分不出 β′2mp 自己的貢獻** |
+| [[s-wu-2017-sequential-mbon-protein-synthesis]] | 以 `VT41043-Gal4`、`VT44170-Gal4` 單獨驅動 `UAS-ricinCS`（鞏固期）、`orb^RNAi`（成蟲期）與 `UAS-shits`（24 h 提取期）；另以 `VT41043-LexA` 與 DAL 做 GRASP | **10xS 24 h LTM 在 4–16 h 需新蛋白合成與 ORB，提取期需突觸輸出；10xM 24 h ARM 完全無損**（圖 1b、2c、3b、4b）；GRASP 顯示與 [[e-dal-neuron]] 在 CRE 鄰接（圖 5k，但訊號微弱且配色與圖說矛盾） |
+| [[s-yang-2016-additive-arm-mb-subsets]] | 以 `VT41043-GAL4` 驅動 `Dscam::GFP`、`UAS-shits`（0–1 h 鞏固或 3 h 提取）與 `VGlut^RNAi` | **樹突專一分布於 β′ 中間層（`β′m`）；3 h 冷休克 ARM 提取期阻斷（*P = 0.0058）或敲低 `VGlut`（*P = 0.0022）皆顯著受損，且與 `MBON-β2β′2a` 雙敲低 `VGlut` 呈加成效果**（與 Wu 2017 的 24 h 10xM ARM 陰性形成範式分化） |
 
 數值見 [[numbers]]。[[s-takemura-2017-alpha-lobe-connectome]] 與 [[s-handler-2019-dopamine-receptor-timing]] 各只提到它一次，且都是轉述他人（前者引 Perisse 2016「MBON-γ1pedc>α/β 調控 β′2mp 的輸出而非樹突反應」，後者是本庫在該頁回查 MB011B 標記範圍時提到），兩篇都沒有操作或量它，不列入表。
 

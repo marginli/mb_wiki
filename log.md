@@ -2,6 +2,16 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-18] ingest | Yang, Shih, Chang, Chiang, Shih, Tsai, Chiang, Fu & Wu 2016（蕈狀體 αβ 與 α′β′ 兩條三層平行迴路加成表現 3 小時抗麻醉記憶；每日自動收錄第 2 篇，清空江安世優先佇列）
+
+- 收錄 `2016-Additive Expression of Consolidated Memory through Drosophila Mushroom Body Subsets.pdf`（*PLoS Genetics* 12(5): e1006061，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/yang2016-fig1..6.jpg`）→ [[s-yang-2016-additive-arm-mb-subsets]]（歸入 `mb-memory-dynamics`）。
+- 同步更新 [[e-c305a-gal4]]（關閉長期「標記範圍未量化」`？待查`：Table 1 實測 `362.00 ± 13.47` 顆）、[[e-radish]]（補入 αβ 專一敲低與 qPCR 驗證並移除「唯一做過效力確認」過度宣稱）、[[e-mbon-beta2mp]]、[[numbers]]、[[index]]、[[intake]]、[[syn-changelog]]。獨立驗收輪 1 輪（回報事實錯誤 6 項、頁內一致 4 項、遺漏限制與不一致 5 項、可讀性 4 項，逐條回查原文與原圖後全數採納、0 退回）。規模 268 → **269 頁**（91 來源／9 主題／41 概念／126 實體／2 綜述）。【江安世優先佇列】至此全數 8 篇收錄完畢。
+
+## [2026-12-18] ingest | Wu, Tai, Feng, Chen, Chen & Chiang 2017（三類蕈狀體輸出神經元依序於 0–12／2–14／4–16 h 仰賴 ORB 進行蛋白質合成鞏固長期記憶；每日自動收錄第 1 篇）
+
+- 收錄 `2017-Long-term memory requires sequential protein synthesis in three subsets of mushroom body output neurons in Drosophila.pdf`（*Scientific Reports* 7: 7112，CC BY 4.0，5 張主圖 300 dpi 裁切重製為 `assets/wu2017-fig1..5.jpg`）→ [[s-wu-2017-sequential-mbon-protein-synthesis]]（歸入 `mb-memory-dynamics`）。
+- 同步更新 [[e-mbon-beta2mp]]、[[e-dal-neuron]]、[[numbers]]、[[index]]、[[intake]]、[[syn-changelog]]。獨立驗收輪 1 輪（回報事實錯誤 7 項、頁內一致 2 項、遺漏限制與不一致 5 項、可讀性 2 項，逐條回查原文與原圖後全數採納、0 退回）。規模 267 → **268 頁**（90 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-17] ingest | Lin, Chen, de Belle, Tully & Chiang 2021（DAL 神經元中 CREBA/CREBB 與膜興奮性門控長期記憶；每日自動收錄第 3 篇）
 
 - 收錄 `2021-CREBA and CREBB in two identified neurons gate long-term memory formation in Drosophila.pdf`（*PNAS* 118(37): e2100624118，CC BY-NC-ND 4.0，5 張主圖整頁原樣重製為 `assets/lin2021-fig1..5.jpg`）→ [[s-lin-2021-creba-crebb-dal-gating]]（歸入 `mb-memory-dynamics`）。
