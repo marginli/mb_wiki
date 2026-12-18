@@ -1,7 +1,7 @@
 ---
 title: c739-GAL4 驅動品系（c739-GAL4）
 created: 2026-10-25
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -49,6 +49,7 @@ confidence: medium
 | [[s-frances-2026-sugar-sensor-ltm]] | 只在 α/β KC 敲低 Gpa2–Gpb5 的受體 Lgr1（兩個不重疊的 RNAi），並以 Lgr1–HA 敲入品系確認染色下降 | 24 h 嫌惡與趨向長期記憶都垮，立即與集中訓練的記憶不受影響；訓練後蕈狀體的丙酮酸與葡萄糖消耗上升也消失。Lgr1–HA 的訊號只見於 α 與 β 葉 |
 | [[s-ullah-2025-contradictory-memory]] | 以 shi^ts^（[[e-shibire-ts]]）在提取期阻斷 αβ KC 的輸出，測 **1 小時**的 R + P（先糖後電）記憶 | 躲避被破壞（圖 3I，n ＝ 7、6、7；P ＝ 0.0002），實驗組柱子約 −5、兩個對照約 −25 至 −45（※ 從圖判讀；該格縱軸 0 至 −50，與同圖其餘各格相反）。23 °C 常溫對照無變化（補充圖 S4F，本庫未取得該圖）。**同一篇的 24 小時實驗改用 [[e-vt49246-gal4]]，論文沒有說明為什麼換品系，也沒有在同一個時間點上拿兩條互相印證** |
 | [[s-charonitakis-2026-dishabituation-circuit]] | 標 αβ KC，與 `17d-Gal4` 互為第二條品系；沉默或光活化 | **沉默 αβ 只擋掉跨模態（電擊）的去習慣化、不擋同模態（酵母味）的**；活化 αβ 足以取代電擊恢復躲避。這與 γ 的分工相反，構成該篇在 KC 層次的雙重解離 |
+| [[s-nobel-2025-mate-copying-ltsm]] | 在 `rut^2080` 雌蠅中單獨於 α/β-KC 驅動 `UAS-rut+` 回補 `AC-Rut+`（活體示範交配模仿 22–25 h LTSM） | **陰性結果**：救援組 MCI 約 0.47（*n* = 64，二項 *P* = 0.708），與 `rut/rut; C739/+` 無異（Fisher *P* = 0.483）且顯著低於 `+/+; C739/+`（*P* = 0.004），顯示僅在 α/β 葉回補不足以形成長期社會記憶 |
 
 數值見 [[numbers]]。
 
@@ -65,4 +66,4 @@ confidence: medium
 - 細胞：[[e-kenyon-cell]]；品系：[[e-split-gal4]]、[[e-238y-gal4]]
 - 工具：[[e-epac-camp-sensor]]、[[e-shibire-ts]]、[[e-dopamine-receptor]]
 - 概念：[[c-coincidence-detection]]、[[c-camp-signaling]]、[[c-memory-consolidation]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ullah-2025-contradictory-memory]]
+- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-mao-2009-dopaminergic-neuron-types]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-ullah-2025-contradictory-memory]]、[[s-nobel-2025-mate-copying-ltsm]]

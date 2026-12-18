@@ -1,7 +1,7 @@
 ---
 title: 環己醯亞胺（cycloheximide, CHX／CXM）
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -22,7 +22,7 @@ confidence: medium
 
 ## 庫內的用法
 
-**五篇的濃度一律是 35 mM，而餵食窗、溶媒與對照設計各不相同**（2026-12-10 加入 [[s-krashes-2008-appetitive-ltm-single-session]] 後由四篇變五篇；**該篇是其中最早的一篇，也是庫內這個劑量最可能的源頭**——見「已知的問題」第 3 條）。
+**各篇的濃度一律是 35 mM，而餵食窗、溶媒與對照設計各不相同**（2026-12-10 加入 [[s-krashes-2008-appetitive-ltm-single-session]]、2026-12-18 加入 [[s-nobel-2025-mate-copying-ltsm]]；**Krashes 2008 是其中最早的一篇，也是庫內這個劑量最可能的源頭**——見「已知的問題」第 3 條）。
 
 | 來源 | 濃度與溶媒 | 餵食窗 | 用它做什麼 | 得到什麼 |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ confidence: medium
 | [[s-ullah-2025-contradictory-memory]] | 35 mM，溶於 **ddH₂O** | 訓練前 **16–18 小時**（圖 2I 的設計圖寫 16–20 小時，見該頁限制 7）與訓練後 24 小時 | 檢驗「牴觸訓練」形成的記憶在哪個時間點開始依賴蛋白質合成 | 24 小時記憶被破壞（圖 2H，P ＝ 0.030；圖 2I，P ＝ 0.038 與 0.014）；訓練後 8 小時還測不到依賴性（圖 S3D）。**這一格不是乾淨的 CHX 對照**——圖 2H 的三組是「冷休克 −／CHX −」「冷休克 ＋／CHX −」「冷休克 ＋／CHX ＋」，兩種處理一起做 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | 35 mM，加在 **1% 瓊脂糖 ＋ 5% 蔗糖**上 | 訓練前 1 天開始；三套設計（短期記憶全程餵、長期記憶訓練與休息都餵、長期記憶只在訓練期間餵） | 替求偶制約的長期記憶補上蛋白質合成依賴性的檢驗，並把必要時窗定在訓練後 | 求偶長期記憶需要訓練後的轉譯；三套設計的分工見該頁圖 2 |
 | [[s-hsu-2026-lead-ltm]] | 35 mM，溶於**溶媒（5% 葡萄糖 ＋ 3% 乙醇）** | 訓練前 1 天開始餵，維持到記憶測驗 | 檢驗 EGCG 對鉛所致長期記憶缺損的救援是否需要新生蛋白質合成（圖 3B） | **庫內唯一一筆「只餵藥、不給鉛」的對照**：PI 由無處理的約 24.3 掉到約 **2.6**（n ＝ 13、9）。而「鉛＋EGCG＋CXM」是約 2.3 |
+| [[s-nobel-2025-mate-copying-ltsm]] | 35 mM，溶於**蔗糖液**（未標濃度） | 示範前 **20–25 小時**餵食（訓練後未再明述給藥） | 檢驗 2D 照片示範誘發之 22–25 h 交配模仿長期社會記憶是否依賴新蛋白質合成（圖 2） | 野生型餵食 CXM 後 MCI 由約 0.71 降至約 **0.42**（*n* = 65，二項 *P* = 0.215；對未餵藥 WT Fisher *P* = 0.0008）。⚠️ 未設純蔗糖液載體對照，亦未對 `MB247` 救援組施藥 |
 
 > **只提到、未使用的來源**：[[s-felsenberg-2017-re-evaluation]] 在「未來」一節引 Lagasse 等 2009 的標題討論再鞏固是否需要蛋白質合成，**全篇沒有做過任何環己醯亞胺實驗**（該頁寫明：全文搜 cycloheximide、protein synthesis 只命中參考文獻 16、17 的標題）。
 
@@ -49,6 +50,6 @@ confidence: medium
 - 同屬長期記憶判準的其他工具：[[e-creb]]、[[e-radish]]
 - 概念：[[c-memory-consolidation]]、[[c-arm-asm]]、[[c-appetitive-memory]]、[[c-spaced-training]]、[[c-transcriptional-memory-trace]]、[[c-activity-regulated-gene]]
 - 細胞：[[e-dal-neuron]]、[[e-kenyon-cell]]、[[e-mbon-alpha3]]
-- 來源：[[s-krashes-2008-appetitive-ltm-single-session]]（2026-12-10 加入，庫內最早的一篇）、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-hsu-2026-lead-ltm]]、[[s-felsenberg-2017-re-evaluation]]
+- 來源：[[s-krashes-2008-appetitive-ltm-single-session]]（2026-12-10 加入，庫內最早的一篇）、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-hsu-2026-lead-ltm]]、[[s-nobel-2025-mate-copying-ltsm]]、[[s-felsenberg-2017-re-evaluation]]
 - [[numbers]]
 - 待開頁面：`e-actinomycin-d`、`e-puromycin`

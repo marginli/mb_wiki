@@ -1,7 +1,12 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-18（平日收錄日／【江安世優先佇列】第 3 日也是**收官日**：**收錄佇列最後 2/2 篇全數完成，江安世優先佇列 8/8 篇已 100% 清空**。第 1 篇 Wu 等 2017〔183 條 Gal4 篩選確立 `MBON-α3`、`MBON-γ3,γ3β′1`、`MBON-β′2mp` 於 0–12／2–14／4–16 h 依序仰賴 ORB 局部轉譯並於提取期輸出，GRASP 指向 `MBON-α3` 與 `MBON-β′2mp` 鄰接 DAL〕；第 2 篇 Yang 等 2016〔確立 `DPM–α/β(radish)–MBON-β2β′2a` 與 `APL–α′/β′(Octβ2R)–MBON-β′2mp` 兩條三層平行迴路加成表現 3 h 冷休克 ARM，Table 1 關閉 [[e-c305a-gal4]] 長期 `？待查` 並更新 [[e-radish]] 與 [[e-mbon-beta2mp]]〕。兩篇均完成獨立驗收輪全數修正。規模 267 → **269 頁**，91 來源／9 主題。一般待收錄清單 0 篇〔僅剩被安全機制擋下的 Haynes 2015〕，明日 2026-12-19 起自動恢復上網找新文流程。）
+更新：2026-12-18（使用者指定加收 3 篇完成：新增 [[s-nobel-2025-mate-copying-ltsm]]、[[s-qi-2025-dan-c1-d2r-larval-learning]]、[[s-weber-2025-larval-taste-punishment-dans]]，三篇均完成獨立驗收輪全數採納修正。規模 269 → **272 頁**，94 來源／9 主題／41 概念／126 實體／2 綜述；一般待收錄清單 0 篇〔僅剩被安全機制擋下的 Haynes 2015〕。）
 
 ## 現在在跑什麼
+
+- **2026-12-18 使用者指定加收 3 篇（全數完成）：**
+  1. **Nöbel, Danchin & Isabel 2025（*Scientific Reports* 15: 5262，CC BY 4.0，4 圖 `assets/nobel2025-fig1..4.jpg`）** → [[s-nobel-2025-mate-copying-ltsm]]（歸入 `mb-memory-dynamics`）。本庫首篇社會觀察學習（交配模仿）22–25 h 長期社會記憶來源，證實活體與 2D 照片示範皆需於 α/β 與 γ KC 同時回補 `AC-Rut+`（`MB247`）且對 35 mM CXM 敏感；更新 [[e-rutabaga]]、[[e-mb247-gal4]]、[[e-c739-gal4]]、[[e-cycloheximide]]；獨立驗收 1 輪（9 項全採納）。
+  2. **Qi, Qian, Steijvers, Colvin & Lee 2025（*eLife* 13: RP100890，CC BY 4.0，7 圖 `assets/qi2025-fig1..7.jpg`）** → [[s-qi-2025-dan-c1-d2r-larval-learning]]（歸入 `mb-learning`）。繪製三齡幼蟲 `D2R-GFP` 分布，證實 `DAN-c1` 敲低 D2R 專一損害奎寧嫌惡學習、`201Y` MBN 敲低 D2R 同時損害嫌惡與趨向學習並提出「雙重煞車」假說；更新 [[e-dopamine-receptor]]、[[e-r58e02]]；獨立驗收 1 輪（13 項全採納）。
+  3. **Weber, Vogt, Miroschnikow, Pankratz & Thum 2025（*eLife* 12: RP91387，CC BY 4.0，7 圖 `assets/weber2025-fig1..7.jpg`）** → [[s-weber-2025-larval-taste-punishment-dans]]（歸入 `mb-learning`）。整合 L1 鈣成像、L3 雙氣味互惠制約（凋亡／`ChR2^XXL`／`GtACR2`）與 L1 EM 連結體，確立幼蟲 DL1 四對 DAN 對高鹽懲罰之非均勻分工，指認 `DAN-g1` 為核心節點且與 `DAN-f1` 協同；更新 [[e-mb054b]]、[[e-r58e02]]；獨立驗收 1 輪（18 項全採納）。
 
 - **每日自動收錄 2026-12-18（【江安世優先佇列】最後 2/2 篇全數完成，佇列清空）：**
   1. **Wu, Tai, Feng, Chen, Chen & Chiang 2017（通訊作者江安世；*Scientific Reports* 7: 7112，CC BY 4.0，5 張主圖 300 dpi 裁切為 `assets/wu2017-fig1..5.jpg`）** → [[s-wu-2017-sequential-mbon-protein-synthesis]]（歸入 `mb-memory-dynamics`）。篩選 183 條 Gal4 確立三類 MBON（`MBON-α3`、`MBON-γ3,γ3β′1`、`MBON-β′2mp`）於 10xS 24 h LTM 鞏固期分別於 0–12 h、2–14 h、4–16 h 依序仰賴 ORB 局部轉譯且於 24 h 提取期皆需輸出（10xM 24 h ARM 無損），GRASP 指向 `MBON-α3` 與 `MBON-β′2mp` 鄰接 DAL；更新 [[e-mbon-beta2mp]] 與 [[e-dal-neuron]]。重大稽核含全部補充資料（含 183 品系清單與 8/10 h 數據）未附、圖 2 與 3c 缺對照、12 h vs 10 h 動力學悖論、圖 5e–l 紅灰配色與圖說矛盾且 Methods 漏寫 `DAL-Gal4` 品系；獨立驗收 1 輪（16 項全採納）。

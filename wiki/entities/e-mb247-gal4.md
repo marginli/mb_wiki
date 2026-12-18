@@ -1,7 +1,7 @@
 ---
 title: MB247-GAL4 驅動品系（MB247-GAL4）
 created: 2026-11-21
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -42,6 +42,7 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 | [[s-ichinose-2015-reward-recurrent-circuit]] | UAS-DopR1（在 *dumb²* 背景下救援） | 救援組的獎賞長期記憶與野生型「無顯著差異」，但**柱高約為野生型七成、n ＝ 7**，而且缺「*dumb²* 同型合子只帶 MB247、不帶 UAS」這個對照。另一組（*dumb²*/+ 雜合子帶 MB247）約 0.29，比救援組還低 |
 | [[s-matsuno-2026-age-related-memory-generalization]] | 在 13 條驅動品系的 *klg* 敲低篩選中當成蕈狀體的代表之一（圖 3A） | **陰性結果：不影響 24 小時記憶**（OK107、c309 同樣不顯著，見 [[e-ok107-gal4]]）。該篇沒有說明選這三條蕈狀體品系的理由，也沒有檢查敲低效率 |
 | [[s-zimmerman-2026-larval-mb-laterality]] | **用的不是 GAL4 版本，而是 `MB247-RFP`**：MB247 啟動子直接驅動 RFP 的報導基因，與 GAL4／UAS 無關 | **純粹當解剖標記。** 在幼蟲一齡腦的雙色體積成像中，用 RFP 標出的蕈狀體輪廓辨認 11 個區室的位置，再在另一個通道逐格量 MBIN 或 MBON 的突觸前鈣（圖 2A、2B）。本篇**沒有操弄 KC**，也沒有量它標到幾顆 |
+| [[s-nobel-2025-mate-copying-ltsm]] | `UAS-rut+`（在 `rut^2080` 突變雌蠅背景下同時於 α/β 與 γ-KC 回補 `AC-Rut+`） | 活體（*n* = 65，二項 *P* = 0.025；對突變對照 Fisher *P* = 0.034）與 2D 照片（*n* = 65，二項 *P* = 0.006；Fisher *P* = 0.008）皆救回 22–25 h 交配模仿長期社會記憶，且與陽性對照無異（*P* = 0.705／0.707）。⚠️ 未量細胞數、未控 `UAS-rut+ / +`，且照片組陽性對照改用 Canton-S WT 而非 `+/+;; MB247/+` |
 
 ## 已知的問題
 
@@ -57,5 +58,5 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 - 其他 KC 品系：[[e-ok107-gal4]]、[[e-c739-gal4]]、[[e-c305a-gal4]]、[[e-238y-gal4]]、[[e-mb008b]]；品系原理見 [[e-split-gal4]]
 - 工具與受體：[[e-dopamine-receptor]]、[[e-dumb2]]、[[e-shibire-ts]]、[[e-gal80ts]]
 - 概念：[[c-acquisition-vs-retrieval]]、[[c-mb-compartment]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-matsuno-2026-age-related-memory-generalization]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-nobel-2025-mate-copying-ltsm]]
 - 待開頁面：`e-mb247-gal80`、`e-mb247-switch`、`e-201y-gal4`、`e-mb247-dsred`

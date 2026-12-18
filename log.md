@@ -2,6 +2,14 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-18] ingest | 使用者指定加收 3 篇新論文（Nöbel 2025、Qi 2025、Weber 2025）
+
+- 自 12-11 候補清單下載並收錄 3 篇 2025 年 CC BY 4.0 同儕審查原著論文，各完成 1 輪獨立驗收並全數採納修正：
+  1. `2025-Long-term social memory of mate copying in Drosophila melanogaster is localized in mushroom bodies.pdf`（*Sci Rep* 15: 5262，4 圖 `assets/nobel2025-fig1..4.jpg`）→ [[s-nobel-2025-mate-copying-ltsm]]（歸入 `mb-memory-dynamics`；同步更新 [[e-rutabaga]]、[[e-mb247-gal4]]、[[e-c739-gal4]]、[[e-cycloheximide]]；驗收 9 項全採納）。
+  2. `2025-A pair of dopaminergic neurons DAN-c1 mediate Drosophila larval aversive olfactory learning through D2-like receptors.pdf`（*eLife* 13: RP100890，7 圖 `assets/qi2025-fig1..7.jpg`）→ [[s-qi-2025-dan-c1-d2r-larval-learning]]（歸入 `mb-learning`；同步更新 [[e-dopamine-receptor]]、[[e-r58e02]]；驗收 13 項全採納）。
+  3. `2025-Four individually identified paired dopamine neurons signal taste punishment in larval Drosophila.pdf`（*eLife* 12: RP91387，7 圖 `assets/weber2025-fig1..7.jpg`）→ [[s-weber-2025-larval-taste-punishment-dans]]（歸入 `mb-learning`；同步更新 [[e-mb054b]]、[[e-r58e02]]；驗收 18 項全採納）。
+- 同步更新 [[numbers]]、[[index]]、[[intake]]、`STATE.md`。規模 269 → **272 頁**（94 來源／9 主題／41 概念／126 實體／2 綜述）。
+
 ## [2026-12-18] ingest | Yang, Shih, Chang, Chiang, Shih, Tsai, Chiang, Fu & Wu 2016（蕈狀體 αβ 與 α′β′ 兩條三層平行迴路加成表現 3 小時抗麻醉記憶；每日自動收錄第 2 篇，清空江安世優先佇列）
 
 - 收錄 `2016-Additive Expression of Consolidated Memory through Drosophila Mushroom Body Subsets.pdf`（*PLoS Genetics* 12(5): e1006061，CC BY 4.0，6 張主圖 300 dpi 裁切重製為 `assets/yang2016-fig1..6.jpg`）→ [[s-yang-2016-additive-arm-mb-subsets]]（歸入 `mb-memory-dynamics`）。
