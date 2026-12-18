@@ -1,7 +1,7 @@
 ---
 title: PPL1-α3 多巴胺神經元（PPL1-α3）
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-19
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ confidence: medium
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | 以 `TH-lexA` 驅動 Epac1 與 GCaMP3，量 α3 這一格 DAN 末梢對人工活化 KC 的反應（離體，ATP／P2X₂）；functional GRASP 顯示 α3 有 KC↔DAN 的軸突對軸突接點 | cAMP 峰值約 **39** %ΔR/R₀、鈣峰值約 **103** %ΔF/F₀（2.5 mM ATP，※ 從圖判讀，*N* ＝ 9–16）。**cAMP 是四格中最小的一組之一**（α2α′2 約 67），論文因此沒有選它做後續實驗。⚠️ 讀數以區室定義、用的是群體品系 `TH-lexA`（該篇圖 1B 顯示它支配八格），所以歸給這一型靠的是「α3 只有它一型 DAN」這個解剖前提 |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `MB630B>ChR2-XXL`，在對 OCT 習慣化的果蠅身上以三種光強度活化（圖 7K） | **完全無效**（三種強度都沒有恢復躲避）。這一格與 `MB058B`（α2α′2，圖 7H）一起構成該篇最貼身的陰性對照：**同一群、相鄰的細胞體、同一套光強度、同一批作業，卻無效**，擋掉了「活化任何 PPL1 都有效」這個替代解釋 |
 | [[s-wang-2026-sp-convergence-divergence]] | 在圖 4B 的 SMP353 線路圖裡，PPL106（α3）是 SMP353 的**直接**下游 | 與 PAM11（α1）成對出現，兩條邊的突觸數都 `？待查`。論文沒有討論這兩條輸出的意義，本庫也沒有第二篇來源提過 SMP353 直接接 α3 的多巴胺神經元。見 [[syn-contradictions]] 空缺 3.80 |
+| [[s-feng-2021-npf-inhibits-dan-ltm]] | `MB630B` 驅動 `NPFR-RNAi`（成蟲 `tub-Gal80^ts` 行為；構成性細胞貼附 SFR）；500 nM NPF 灌流 | 500 nM NPF 過極化約 −7.1 mV（`***`，n=5–7）；成蟲期敲低 NPFR 破壞 10xS 1 天 LTM（PI 約 18→7，`***`，n=10，缺單親本對照）；10xS 後 SFR 呈上升趨勢但未達顯著（約 1.4 vs 2.2 Hz，p = 0.0522，n=5–7，缺未受訓對照） |
 
 數值見各來源頁與 [[numbers]]。
 

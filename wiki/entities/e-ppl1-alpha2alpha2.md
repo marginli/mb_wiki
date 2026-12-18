@@ -1,7 +1,7 @@
 ---
 title: PPL1-α′2α2 多巴胺神經元（PPL1-α′2α2, MB-V1）
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-19
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -52,6 +52,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 頭固定、腳踩小球的活果蠅上以電壓成像量單次放電；模型中的 Dα2 | 自發約 10 次／s；單下電擊（20 V、0.2 s）的實驗中基線約 7、電擊時無顯著變化；吃糖約 11 → 8（皆 ※ 從圖判讀）。6 回合電擊訓練後，它對吸引氣味 CS+ 的反應由下降轉為上升（Mid、5 分鐘時偏差顯著），1 小時回到下降；作者把它與 PPL1-α3 並列為受 MBON-γ1pedc>α/β 抑制、回饋減弱後才編碼淨價值的兩型 |
 | [[s-cervantes-sandoval-2017-kc-dan-reciprocal]] | **MB058B 驅動 nAChRα4 RNAi**，測 3 分鐘嫌惡記憶；另在 α2α′2 這一格量 KC 誘發的 cAMP 與鈣（但那部分用的是群體品系 TH-gal4／TH-lexA，不是 MB058B） | 單型敲低使 3 分鐘嫌惡記憶比 `MB058B/+` 低約 **18%**（*N* ＝ 6，※ 從圖判讀），**是庫內唯一一筆用單型品系操作它而得到顯著行為效果的結果**。另：α2α′2 是四格中 KC 誘發 cAMP 最大的一格（約為次高者的 1.7 倍）。⚠️ 但群體品系的結果不能歸給它——α2α′2 這一格在 Aso 2014a 裡只有它一型 DAN，而成像用的 TH-gal4 標的是整群 PPL1 |
 | [[s-takemura-2017-alpha-lobe-connectome]] | 電顯重建 2 顆在 α2 的末梢；MB058B 只標它（圖 8D） | 兩顆各接約一半的 KC，彼此獨立（Fisher p＝0.7）；同一對 DAN 同時接到 α2 的三型 MBON（MBON-α2sc 246、α2sp 91、α2p3p 26／12 個突觸）；只活化它（MB058B）時未訓練果蠅沒有顯著的光偏好 |
+| [[s-feng-2021-npf-inhibits-dan-ltm]] | `MB058B` 驅動 `NPFR-RNAi`（成蟲 `tub-Gal80^ts` 行為；構成性細胞貼附 SFR）；500 nM NPF 灌流；`GMR82C10-lexA` 標記並配 `DAL2 > CsChrimson` 光刺激 | 500 nM NPF 過極化約 −6.7 mV（`***`，n=5–7）；成蟲期敲低 NPFR 破壞 10xS 1 天 LTM（PI 約 19→0，`***`，n=8），且 10xS 後 WT SFR（約 2.1 Hz）顯著低於 NPFRi（約 3.8 Hz，`*`）；光刺激 DAL2 30 s 誘發約 −2.5 mV 持久過極化（NPFi 降至約 −0.7 mV，`**`，n=6）。⚠️ 行為缺單親本對照，且 20 °C／32 °C 均見 3 h 記憶異常升高 |
 
 數值見各來源頁與 [[numbers]]。
 

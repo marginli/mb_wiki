@@ -1,7 +1,7 @@
 ---
 title: MB504B 驅動品系（MB504B split-GAL4）
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-19
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -24,7 +24,7 @@ confidence: medium
 
 ## 是什麼
 
-**MB504B 是一個 split-GAL4 驅動品系，讓外加基因只在 PPL1 群（傳遞懲罰的那群多巴胺神經元，DAN）中的幾型表現。** split-GAL4 把開啟基因的 GAL4 拆成兩半，各由一段調控序列控制，兩半都在的細胞才有作用（見 [[e-split-gal4]]）。依 Handler 2019 的基因型表，MB504B 的兩半是 52H03-p65.AD 與 TH-Gal4.DBD（TH 是合成多巴胺所需酵素的調控序列），與原始發表 [[s-vogt-2014-shared-visual-olfactory-circuits]] 給的 R52H03-p65ADZp（attP40）＋TH-ZpGAL4DBD（attP2）完全一致。本庫九篇用它（下面的用法表共九列）：**八篇用來操作它**——七篇阻斷或抑制（shibire^ts1^ 或 GtACR1）、兩篇活化（CsChrimson 或 ChR2-XXL），其中 [[s-charonitakis-2026-dishabituation-circuit]] 兩者都做——另一篇用來表現電壓指示劑。
+**MB504B 是一個 split-GAL4 驅動品系，讓外加基因只在 PPL1 群（傳遞懲罰的那群多巴胺神經元，DAN）中的幾型表現。** split-GAL4 把開啟基因的 GAL4 拆成兩半，各由一段調控序列控制，兩半都在的細胞才有作用（見 [[e-split-gal4]]）。依 Handler 2019 的基因型表，MB504B 的兩半是 52H03-p65.AD 與 TH-Gal4.DBD（TH 是合成多巴胺所需酵素的調控序列），與原始發表 [[s-vogt-2014-shared-visual-olfactory-circuits]] 給的 R52H03-p65ADZp（attP40）＋TH-ZpGAL4DBD（attP2）完全一致。本庫十篇用它（下面的用法表共十列）：**九篇用來操作它**——八篇阻斷或抑制（shibire^ts1^、GtACR1 或 NPFR-RNAi）、三篇活化（CsChrimson、ChR2-XXL 或 dTrpA1），其中 [[s-charonitakis-2026-dishabituation-circuit]] 與 [[s-feng-2021-npf-inhibits-dan-ltm]] 兩者都做——另一篇用來表現電壓指示劑。
 
 ## 版本與規模（它標到誰）
 
@@ -62,6 +62,7 @@ confidence: medium
 | [[s-wang-2023-forgotten-memory-retrieval]] | shi^ts^ | 在 90 V 訓練時加訓練後 3 小時阻斷這四型 PPL1，八天後叫不回「忘掉的記憶」（p ＝ 0.0468，補充圖 2b）；同一組實驗阻斷 PAM 群（[[e-r58e02]]）則無影響。該篇另以單型品系 MB630B 指認出其中的 PPL1-α3（見 [[e-ppl1-alpha3]]） |
 | [[s-ullah-2025-contradictory-memory]] | shi^ts^ | 牴觸訓練（P + R）後阻斷這四型 PPL1 **2 小時**：未餵 CHX 時只有輕微下降（n ＝ 6、5、6；P ＝ 0.590、0.207），**餵了 CHX 就整個消失**（P ＝ 0.032、0.038）。作者的解讀是「原本屬於冷休克敏感的那筆記憶，現在變成蛋白質合成依賴的」。不在這四型之內的 PPL1-α′3（MB304B）沒有影響（圖 S6I）。⚠️ 這一格的對照命名與同圖其他各格不同（寫成 `MB504B-Gal4` 與 `UAS-shi^ts^`，而同圖 A–C 寫 `shi^ts^/2u` 與 `2u/MB320C`） |
 | [[s-charonitakis-2026-dishabituation-circuit]] | shibire^ts1^、ChR2-XXL | 沉默 PPL1 四型 → 只擋掉**電擊**（跨模態）的去習慣化，酵母味的不受影響（圖 5J，同一批果蠅的 UN／IN 對照）；活化 → 部分恢復躲避。把習慣化刺激換成酵母味、去習慣化換成 OCT 之後 PPL1 **兩種都壞**，所以它跟的是價性（嫌惡）而不是模態（圖 6） |
+| [[s-feng-2021-npf-inhibits-dan-ltm]] | shi^ts^、dTrpA1、NPFR-RNAi（± tub-Gal80^ts^） | 10xS（間隔 10 min）鞏固期 32 °C 阻斷四型 PPL1 提高 1 天 LTM（PI 約 12→17，`*`，n=20–22）、活化則損害 LTM（約 14–15→7，`*`，n=12–13），不影響 10xM；敲低四型 NPFR 損害 LTM（約 19→8，`*`），可被鞏固期 `shi^ts` 阻斷完全救回（圖 2M，`**`） |
 
 數值見各來源頁與 [[numbers]]。
 

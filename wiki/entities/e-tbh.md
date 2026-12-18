@@ -1,7 +1,7 @@
 ---
 title: 酪胺 β 羥化酶（Tβh / Tbh）與操作它的工具
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-19
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -35,6 +35,7 @@ confidence: medium
 | [[s-kurata-2026-clock-neuron-octopamine-ltm]]（成蟲） | **細胞專一 RNAi（兩條獨立品系：BDSC 67968、76062）**，搭 `tub-GAL80ts` 做 24 小時的時間限定敲低；另以 **Tbh-GFP 報導品系**（fly-TransgeneOme `fTRG 318242`，VDRC，內源啟動子驅動 C 端 sfGFP 融合蛋白）看表現細胞 | 哪幾群時鐘神經元的章魚胺合成是求偶長期記憶所必需的，以及作用在哪一個階段 | 在兩顆 LNd 或在 Pdf 神經元敲低，第 5 天記憶都消失（MI 由 0.23–0.47 掉到 −0.12 到 0.07）；時間限定敲低顯示 `R78G02` 的鞏固與維持兩段都壞、`Pdf-GAL4` 只壞鞏固。**敲低效率約 −70%（兩條 RNAi，以 `nSyb-GAL4` 泛神經元驅動測得；補充圖 S1，本庫未取得）** |
 | [[s-charonitakis-2026-dishabituation-circuit]] | `APL-Gal4; Gal80^ts^` 驅動兩條獨立的 `UAS-Tbh-RNAi`（VDRC #51667、BDSC #27667），18 °C 養到羽化、測試前 30 °C 兩天 | APL 的去習慣化功能靠 GABA 還是章魚胺？ | **主要不是章魚胺**：敲低 Tbh 之後兩種去習慣化都還在（約 64.5／61.5），只是酵母味那一格同時帶星號與匕首（恢復了但沒回到天真水準）。對照之下敲低 Gad 直接廢掉酵母味去習慣化。作者的措辭是「a minor effect」。**本庫把章魚胺在這裡的角色記為「比 GABA 小」，不是「沒有」** |
 | [[s-wu-2025-octopamine-brp-heterogeneity]]（成蟲） | CRISPR/Cas9 新建兩條移碼無效突變株：`TβhSK1-8`（10 bp 插入）與 `TβhSK2-4`（29 bp 缺失） | γ KC 內源 Brp 區室異質性的建立，以及 48 h 禁食／12 h 睡眠剝奪引發的異質性下降是否依賴章魚胺？ | 兩條突變株皆顯著降低 γ 葉 Brp 異質性 SD（*P* = 0.0442、0.0228；羽化 3 h 正常、第 5 天出現成熟受阻）；在 `TβhSK2-4` 中禁食與睡眠剝奪各別 Mann–Whitney U 檢定均不顯著（*P* > 0.05），但未做雙因子交互作用檢定且未做救援 |
+| [[s-zhou-2012-octopamine-oamb-courtship-conditioning]]（成蟲） | 全身突變株 *Tβh^nM18^*（雄蠅 `TβH^nM18/y`），並於 `Tdc2-Gal4` 驅動 `UAS-TβH` 回補（無 `Gal80^ts`） | 章魚胺合成是否為雄蠅短期求偶制約（性拒絕學習）所必需？ | *Tβh^nM18^* 雄蠅立即求偶記憶顯著受損（LI 約 0.19 vs 野生型約 0.49，*p* = 0.0051，N = 18）；於 `Tdc2-Gal4` 回補 `UAS-TβH` 可救回至約 0.56（顯著高於兩單親本突變對照，*p* < 0.001 與 *p* < 0.05，圖 1A） |
 
 數值見 [[numbers]]。
 

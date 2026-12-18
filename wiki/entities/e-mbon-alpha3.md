@@ -1,7 +1,7 @@
 ---
 title: MBON-α3（α3 輸出神經元）
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-19
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -48,8 +48,10 @@ Huang 2024 電壓成像用哪一條品系標它，來源頁沒有逐型列出（
 
 | [[s-wang-2023-forgotten-memory-retrieval]] | G0239 與 MB082C 驅動 shi^ts^ 分段阻斷；MB082C 驅動 Ricin^CS^ 阻斷蛋白質合成、驅動兩條 *orb* RNAi；G0239 驅動 GCaMP7f 做鈣成像 | 行為：訓練後 3 小時內阻斷（p ＝ 0.0006、<0.0001）、輕度再訓練時阻斷（p ＝ 0.0264）、測驗時阻斷（p ＝ 0.0423）都毀掉「忘掉的記憶」；只在 90 V 訓練時阻斷則不會。分子：在它裡面阻斷蛋白質合成或剔除 *orb* 都毀掉記憶，剔除 *crebB* 不會（對比 KCαβ 相反）。成像：一次 90 V 訓練後 3–4 小時對 CS+ 的鈣訊號高於 CS−（N ＝ 16，p ＝ 0.0036），24 小時與 8 天後都量不到；**輕度再訓練後立刻又出現**（N ＝ 10，p ＝ 0.0005），而 90 V 訓練後不會立刻出現 |
 | [[s-wang-2026-sp-convergence-divergence]] | **連結體**：把 MBON14（＝MBON-α3）標成「吸引的」，依據只有傳遞物質是乙醯膽鹼；它同時出現在 SMP353 與 SIP015 兩顆代表細胞的輸入清單裡 | 在 SMP353 上它是弱輸入（圖 4B 線寬明顯細於 MBON07）；在 SIP015 上它屬於作者點名的「垂直葉 V3/4 與 V2 群、與長期記憶提取有關」那一批興奮性 MBON 之一。⚠️ **「吸引的 MBON14」與本頁上方 Aso 2014b（MB082C、MB093C 兩條品系活化後都不顯著）對不上**，已登記為 [[syn-contradictions]] 1.29，未裁決 |
+| [[s-pai-2013-orb-mb-v3-ltm]] | `E0067`、`E1132`、`G0239-Gal4` 驅動 `RICIN^cs`（30 °C 抑蛋白合成，正文未標起迄時間窗）；`G0239 > shi^ts1` 分段阻斷（提取期、0–8／8–16／16–24 h）；`G0239 > GCaMP1.6` 樹突鈣成像；`G0239;Gal80^ts` 篩選 11 條 RNAi／阻斷子（8 分子） | 首度確立 MB-V3（MBON-α3）需新蛋白質合成以形成 ST 1 天 LTM（三品系 PI 降至 ~5–9，`***`）；`shi^ts1` 鎖定 8–16 h（*P* = 0.012）與提取期（*P* = 0.015）需神經傳導；ST 24 h 後 `log10(ΔF_CS+/ΔF_CS-)` 升至 ~0.20–0.21（`***`，⚠️ 未報原始 CS+／CS− 振幅）；依賴 `orb`、`CaMKII`、`fmr`、`stau`、`pum` 局部轉譯，不依賴 `creb2`、`NMDAR`、`orb2` |
+| [[s-wu-2017-sequential-mbon-protein-synthesis]] | `G0239-Gal4` 與 `MB082C` 驅動 `RICIN^cs`（滑動 12 h 時間窗）與 GRASP（指向 [[e-dal-neuron]]） | 鎖定 MBON-α3 蛋白質合成時間窗為訓練後 **0–12 h**（0–10 h 與 2–14 h 無效），為三類 MBON 接力中最早啟動者；GRASP 顯示其軸突與 DAL 鄰接 |
 
-數值見各來源頁與 [[numbers]]。Ichinose 2015（引 Plaçais 2013：它參與獎賞長期記憶的提取）與 Aso 2019（引 Pai 2013、Wu 2017：訓練後 3 小時它需要蛋白質合成）只轉述前人結果，不列入表。[[s-pribbenow-2022-postsynaptic-plasticity]] 研究的是 α′3 的 MBON（MB027B），不是本頁的細胞；它的 α3 指的是受體次單元 nAChR α3，也與本頁無關。
+數值見各來源頁與 [[numbers]]。Ichinose 2015（引 Plaçais 2013：它參與獎賞長期記憶的提取）只轉述前人結果，不列入表。⚠️ **2026-12-19 一手對帳更正**：[[s-aso-2019-nitric-oxide-cotransmitter]] 曾引 Pai 2013 與 Wu 2017 稱「訓練後頭 3 小時 MBON-α3 需要蛋白質合成」，經核對 [[s-pai-2013-orb-mb-v3-ltm]]（正文未標明時間窗亦未拆解蛋白質合成窗）與 [[s-wu-2017-sequential-mbon-protein-synthesis]]（時間窗為 0–12 h），「頭 3 小時」無一手數據支撐。[[s-pribbenow-2022-postsynaptic-plasticity]] 研究的是 α′3 的 MBON（MB027B），不是本頁的細胞；它的 α3 指的是受體次單元 nAChR α3，也與本頁無關。
 
 ## 已知的問題
 

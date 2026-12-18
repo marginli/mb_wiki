@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-18（使用者指定加收 3 篇完成：新增 [[s-nobel-2025-mate-copying-ltsm]]、[[s-qi-2025-dan-c1-d2r-larval-learning]]、[[s-weber-2025-larval-taste-punishment-dans]]，三篇均完成獨立驗收輪全數採納修正。規模 269 → **272 頁**，94 來源／9 主題／41 概念／126 實體／2 綜述；一般待收錄清單 0 篇〔僅剩被安全機制擋下的 Haynes 2015〕。）
+更新：2026-12-19（每日自動收錄 3 篇完成：新增 [[s-feng-2021-npf-inhibits-dan-ltm]]、[[s-pai-2013-orb-mb-v3-ltm]]、[[s-zhou-2012-octopamine-oamb-courtship-conditioning]]，三篇均完成獨立驗收輪全數採納修正。規模 272 → **275 頁**，97 來源／9 主題／41 概念／126 實體／2 綜述；待收錄清單剩 8 篇可收〔6 篇江安世專題＋今日新找 2 篇 Andrew C. Lin 實驗室論文〕＋被擋的 Haynes 2015。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-19（週六平日額度 3/3 篇全數完成；江安世優先佇列已清空故自動恢復每日找文，收錄依日期早先、發表年新先挑選）：**
+  1. **Feng, Weng, Chen ... Lien & Chiang 2021（*iScience* 24: 103506，CC BY-NC-ND 4.0，6 圖整頁原樣重製 `assets/feng2021-fig1..6.jpg`）** → [[s-feng-2021-npf-inhibits-dan-ltm]]（歸入 `mb-memory-dynamics`）。確立 10xS（間隔 10 min）活化一對 NPF 陽性 `DAL2` 神經元，經 NPF 抑制 `PPL1-α2α′2` 與 `PPL1-α3` 訓練後干擾活性以門控 LTM 鞏固，且 DAL2 輸出於鞏固與提取期均為必需；更新 [[e-mb504b]]（9→10 列）、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]；獨立驗收 1 輪（13 項全採納）。
+  2. **Pai, Chen, Lin ... Tully & Chiang 2013（*PNAS* 110(19): 7898–7903，非 CC，4 圖整頁原樣重製 `assets/pai2013-fig1..4.jpg` 教學引用）** → [[s-pai-2013-orb-mb-v3-ltm]]（歸入 `mb-memory-dynamics`）。補齊全庫逾 13 頁長期二手引述缺篇！確立每半腦 2 顆 MB-V3（[[e-mbon-alpha3]]）依賴 ORB/CaMKII/FMR/STAU/PUM 局部轉譯與 8–16 h／提取期輸出形成 ST 1 天 LTM；更新 [[e-mbon-alpha3]] 並完成兩項重要對帳（更正 Aso 2019 轉述「頭 3 小時蛋白質合成」之二手誤引；釐清圖 2D 僅報 `log10(CS+/CS-)` 未報原始振幅）；獨立驗收 1 輪（13 項全採納）。
+  3. **Zhou, Huang, Kim ... Chiang ... Rao 2012（*J Neurosci* 32(41): 14281–14287，非 CC，5 圖整頁原樣重製 `assets/zhou2012-fig1..5.jpg` 教學引用）** → [[s-zhou-2012-octopamine-oamb-courtship-conditioning]]（歸入 `mb-learning`、`mb-memory-dynamics`）。確立章魚胺（*Tβh^nM18^*、`Tdc2-Gal4`）與受體 OAMB（自製 knock-in `OAMB-Gal4` 專一標 α/β 葉、`oamb-/-`、`c739` 回補）參與雄蠅短期求偶制約與 cVA 反應增敏；更新 [[c-courtship-conditioning]]（3→4 篇）與 [[e-tbh]]；獨立驗收 1 輪（12 項全採納，含修正圖 4 最高濃度 5% SV）。
+- **收工檢查全綠：** `scan.py` 異常 0、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。明日（2026-12-20 週日）為門檻回查日（收錄 2 篇＋門檻回查 1 輪）。
 
 - **2026-12-18 使用者指定加收 3 篇（全數完成）：**
   1. **Nöbel, Danchin & Isabel 2025（*Scientific Reports* 15: 5262，CC BY 4.0，4 圖 `assets/nobel2025-fig1..4.jpg`）** → [[s-nobel-2025-mate-copying-ltsm]]（歸入 `mb-memory-dynamics`）。本庫首篇社會觀察學習（交配模仿）22–25 h 長期社會記憶來源，證實活體與 2D 照片示範皆需於 α/β 與 γ KC 同時回補 `AC-Rut+`（`MB247`）且對 35 mM CXM 敏感；更新 [[e-rutabaga]]、[[e-mb247-gal4]]、[[e-c739-gal4]]、[[e-cycloheximide]]；獨立驗收 1 輪（9 項全採納）。

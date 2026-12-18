@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-19] ingest | 每日自動收錄 3 篇（Feng 2021、Pai 2013、Zhou 2012）
+
+- 依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 3 篇，各完成 1 輪獨立驗收並全數採納修正（規模 272 → 275 頁；來源 94 → 97）：
+  1. `2021-Neuropeptide F inhibits dopamine neuron interference of long-term memory consolidation in Drosophila.pdf`（*iScience* 24: 103506，CC BY-NC-ND 4.0，6 圖整頁重製 `assets/feng2021-fig1..6.jpg`）→ [[s-feng-2021-npf-inhibits-dan-ltm]]（歸入 `mb-memory-dynamics`；同步更新 [[e-mb504b]]、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]；驗收 13 項全採納）。
+  2. `2013-Drosophila ORB protein in two mushroom body output neurons is necessary for long-term memory formation.pdf`（*PNAS* 110(19): 7898–7903，非 CC，4 圖教學引用 `assets/pai2013-fig1..4.jpg`）→ [[s-pai-2013-orb-mb-v3-ltm]]（歸入 `mb-memory-dynamics`；補齊全庫逾 13 頁二手引述缺篇；同步更新 [[e-mbon-alpha3]] 並更正「頭 3 小時蛋白質合成」二手誤引；驗收 13 項全採納）。
+  3. `2012-Molecular Genetic Analysis of Sexual Rejection Roles of Octopamine and Its Receptor OAMB in Drosophila Courtship Conditioning.pdf`（*J Neurosci* 32(41): 14281–14287，非 CC，5 圖教學引用 `assets/zhou2012-fig1..5.jpg`）→ [[s-zhou-2012-octopamine-oamb-courtship-conditioning]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 [[c-courtship-conditioning]]、[[e-tbh]]；驗收 12 項全採納）。
+
 ## [2026-12-18] ingest | 使用者指定加收 3 篇新論文（Nöbel 2025、Qi 2025、Weber 2025）
 
 - 自 12-11 候補清單下載並收錄 3 篇 2025 年 CC BY 4.0 同儕審查原著論文，各完成 1 輪獨立驗收並全數採納修正：
