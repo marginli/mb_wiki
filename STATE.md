@@ -1,7 +1,13 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-19（每日自動收錄 3 篇完成：新增 [[s-feng-2021-npf-inhibits-dan-ltm]]、[[s-pai-2013-orb-mb-v3-ltm]]、[[s-zhou-2012-octopamine-oamb-courtship-conditioning]]，三篇均完成獨立驗收輪全數採納修正。規模 272 → **275 頁**，97 來源／9 主題／41 概念／126 實體／2 綜述；待收錄清單剩 8 篇可收〔6 篇江安世專題＋今日新找 2 篇 Andrew C. Lin 實驗室論文〕＋被擋的 Haynes 2015。）
+更新：2026-12-20（週日門檻回查日全數完成：收錄 2/2 篇 [[s-lee-2011-serotonin-dpm-arm]]、[[s-tamura-2010-pqbp1-pn-acquisition]] 並各跑獨立驗收全數採納；門檻回查 1 輪補完 2026-12-04 積欠之 [[c-convergence-neuron]]、[[e-mbon-beta2mp]]、[[e-mbon-v2-cluster]] 三頁獨立驗收，積欠未驗收新頁正式歸零。規模 275 → **277 頁**，99 來源／9 主題／41 概念／126 實體／2 綜述；待收錄清單剩 8 篇可收〔4 篇江安世專題：2008 Wang、2007 Wu、2005 Xia、2004 Iijima ＋ 2 篇 12-19 新找 Andrew C. Lin 論文 ＋ 今日新找 2 篇 Pimenov 2026、Lee 2026〕＋ 被擋的 Haynes 2015。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄＋週日門檻回查 2026-12-20（週日額度 2/2 篇＋門檻回查 1 輪全數完成）：**
+  1. **Lee, Lin, Chang ... & Chiang 2011（*PNAS* 108(33): 13794–13799，非 CC，6 圖教學引用 `assets/lee2011-fig1..6.jpg`）** → [[s-lee-2011-serotonin-dpm-arm]]（歸入 `mb-memory-dynamics`）。確立中央腦與食道下神經節 ~52 顆血清素神經元中僅兩顆 [[e-dpm-neuron]] 合成並釋放 5HT，作用於 α/β 葉 `d5HT1A` 受體並沿 [[e-radish]] 同路徑形成 3 h 嫌惡 ARM；更新 [[e-dpm-neuron]]、[[c-arm-asm]]、[[e-radish]]；重大稽核含前言宣稱「不影響 LTM」無任何本篇數據支持、圖 1 圖說列不存在之 `3× ST`、圖 3A 圖說誤稱 `d5HT1B^RNAi` 亦損害記憶；獨立驗收 1 輪（15 項全採納）。
+  2. **Tamura, Horiuchi, Chen ... Chiang & Okazawa 2010（*J Neurosci* 30(42): 14091–14101，非 CC，8 圖教學引用 `assets/tamura2010-fig1..8.jpg`）** → [[s-tamura-2010-pqbp1-pn-acquisition]]（歸入 `mb-learning`）。確立 *dPQBP1* 在成蟲期投射神經元（`GH146`、`NP225`，非蕈狀體 `c747`/`OK107`）調控嫌惡嗅覺學習獲得，且突變株 PN 形態正常但嗅葉 GFP 與 `dNR1` 下降；更新 [[e-projection-neuron]]；重大稽核含摘要宣稱「PN 過量表現 NR1 救援」但圖 8A 實為全中樞內源強化子 `GAL4Δ` 驅動、正文誤引圖 6B 為 MB-RNAi、圖 7A–B 未與 PN 共染、多組比較改用未校正 Welch's *t* test；獨立驗收 1 輪（10 項全採納）。
+  3. **週日門檻回查 1 輪（第一順位：補完 2026-12-04 積欠之 3 個未驗收新頁，積欠歸零）**：對 [[c-convergence-neuron]]（更正 Wang 2026 `R² = 0.67/0.63` 對象、`SPIN` 全名、FlyWire *P* 值與過時 `？待查`）、[[e-mbon-beta2mp]]（更正 Felsenberg 2018 軸突實為陽性 CS+ > CS−、Barnstedt 2016 82%/12%/3%、補入 FAFB 47 突觸並清除過時 2018 宣稱）與 [[e-mbon-v2-cluster]]（更正 Hige 2015 品系為 `MB080C`/`MZ160-GAL4`、Gkanias 2022 實含圖 7D 鈣成像、Wang 2026 SIP015 為 3/5 型與 4–6 顆並清除過時作業範圍宣稱）完成三路獨立驗收並全數採納修正。
+- **收工檢查全綠：** `scan.py` 異常 0、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。明日（2026-12-21 週一）平日額度 3 篇，依序收錄 Wang 2008、Wu 2007、Xia 2005。
 
 - **每日自動收錄 2026-12-19（週六平日額度 3/3 篇全數完成；江安世優先佇列已清空故自動恢復每日找文，收錄依日期早先、發表年新先挑選）：**
   1. **Feng, Weng, Chen ... Lien & Chiang 2021（*iScience* 24: 103506，CC BY-NC-ND 4.0，6 圖整頁原樣重製 `assets/feng2021-fig1..6.jpg`）** → [[s-feng-2021-npf-inhibits-dan-ltm]]（歸入 `mb-memory-dynamics`）。確立 10xS（間隔 10 min）活化一對 NPF 陽性 `DAL2` 神經元，經 NPF 抑制 `PPL1-α2α′2` 與 `PPL1-α3` 訓練後干擾活性以門控 LTM 鞏固，且 DAL2 輸出於鞏固與提取期均為必需；更新 [[e-mb504b]]（9→10 列）、[[e-ppl1-alpha2alpha2]]、[[e-ppl1-alpha3]]；獨立驗收 1 輪（13 項全採納）。

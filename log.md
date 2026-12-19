@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-20] ingest + lint | 每日自動收錄 2 篇（Lee 2011、Tamura 2010）＋週日門檻回查（補完 12-04 三頁驗收）
+
+- 週日門檻回查日，依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 2 篇，各完成 1 輪獨立驗收並全數採納修正（規模 275 → 277 頁；來源 97 → 99）：
+  1. `2011-Serotonin-mushroom body circuit modulating the formation of anesthesia-resistant memory in Drosophila.pdf`（*PNAS* 108(33): 13794–13799，非 CC，6 圖教學引用 `assets/lee2011-fig1..6.jpg`）→ [[s-lee-2011-serotonin-dpm-arm]]（歸入 `mb-memory-dynamics`；同步更新 [[e-dpm-neuron]]、[[c-arm-asm]]、[[e-radish]]、`numbers.md`、`index.md`；驗收 15 項全採納）。
+  2. `2010-Drosophila PQBP1 Regulates Learning Acquisition at Projection Neurons in Aversive Olfactory Conditioning.pdf`（*J Neurosci* 30(42): 14091–14101，非 CC，8 圖教學引用 `assets/tamura2010-fig1..8.jpg`）→ [[s-tamura-2010-pqbp1-pn-acquisition]]（歸入 `mb-learning`；同步更新 [[e-projection-neuron]]、`numbers.md`、`index.md`；驗收 10 項全採納）。
+- **週日門檻回查 1 輪（第一順位：補完 2026-12-04 積欠之 3 個未驗收新頁，積欠歸零）**：對 [[c-convergence-neuron]]（8 事實錯誤、3 過時與不同步、3 內部矛盾、4 術語）、[[e-mbon-beta2mp]]（6 事實錯誤含更正 Felsenberg 2018 軸突實為陽性與補入 FAFB 47 突觸、3 過時唯一性、4 內部矛盾、4 術語）與 [[e-mbon-v2-cluster]]（4 事實錯誤含更正 Hige 2015 品系與 Gkanias 2022 實含鈣成像、3 過時、3 過度推論、11 術語）跑三路獨立驗收並全數採納修正。
+
 ## [2026-12-19] ingest | 每日自動收錄 3 篇（Feng 2021、Pai 2013、Zhou 2012）
 
 - 依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 3 篇，各完成 1 輪獨立驗收並全數採納修正（規模 272 → 275 頁；來源 94 → 97）：

@@ -1,7 +1,7 @@
 ---
 title: radish（rsh，果蠅的抗麻醉記憶基因）
 created: 2026-12-10
-updated: 2026-12-18
+updated: 2026-12-20
 tags: [entity, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -30,11 +30,12 @@ confidence: medium
 | [[s-krashes-2008-appetitive-ltm-single-session]] | **全身性的 `rsh` 突變株**（引 Folkers et al. 1993；**原文只寫「品系如先前所述」，沒有描述突變型態**，所以本頁不寫成點突變），單次氣味配蔗糖訓練 | 檢驗單次趨向訓練形成的長期記憶是不是不受 `radish` 影響——當時的預期是「不受影響」 | **24 小時記憶幾乎歸零**（PI 約 0.022 對野生型約 0.251，*p* < 0.0001，n ≥ 12，圖 4B）；**3 小時中期記憶也掉了約一半**（約 0.118 對約 0.261，*p* < 0.01，n ≥ 11，圖 4C）。表 1 顯示該品系的蔗糖敏感度正常（0.64 ± 0.06） |
 | [[s-wang-2023-forgotten-memory-retrieval]] | **成蟲蕈狀體神經元專一的 RNAi 剔除**，訓練前 8 天至訓練後 4 天 | 檢驗「忘掉的記憶」（第 8 天可被輕度再訓練叫回的那一筆）是不是 ARM | **剔除不影響那筆記憶**（圖 4c）。作者另外**驗證了同一套 RNAi 確實減少 ARM**（圖 4d，*p* ＝ 0.0127） |
 | [[s-matsuno-2026-age-related-memory-generalization]] | **全身性的 `rsh` 突變株** | 檢驗老化相關的記憶類化是不是來自 ARM 的缺陷 | **`rsh` 突變株照樣出現老化相關類化**（補充圖 S2C），與「ARM 本身不產生類化」（S2B）合起來，把老化類化與 ARM 脫鉤。**本庫只有這兩格的圖說，沒有原圖** |
+| [[s-lee-2011-serotonin-dpm-arm]] | **全身性 `rsh^1` 突變株**搭配 pCPA（5HT 合成抑制劑）餵食與訓練後 2 h 冷休克 | 檢驗 5HT 與 Radish 是否作用於同一條 3 h 嫌惡 ARM 路徑 | `rsh^1` 3 h 記憶仍受冷休克顯著扣分（約 25 → 約 11，`**`，n = 8），但餵食 pCPA 毫無進一步影響（約 24 vs 約 22，n = 8；遮蔽效應），反觀 `amn^X8` 對冷休克無感卻被 pCPA 顯著壓低（約 21 → 約 8，`**`），確立 5HT 與 Radish 同路徑 |
 | [[s-yang-2016-additive-arm-mb-subsets]] | **成蟲期分葉專一 RNAi（`tub-GAL80ts`，30 °C 7 天，`v39931` 經 qPCR 驗證見 S3A–B）** 與 **`rsh^1` 突變株背景組合** | 區分 `radish` 在 α/β、α′/β′、γ 哪一葉作用，並檢驗 `rsh^1` 殘餘 3 h ARM（PI ≈ 10–17）的來源 | **僅在 α/β（`VT49246`）敲低 `radish` 損害 3 h ARM**（*P = 0.0005），α′/β′ 與 γ 無損；在 `rsh^1` 背景下，阻斷 α′/β′ 輸出或敲低 α′/β′ 的 `octβ2R` 才進一步把殘餘 ARM 打至趨近零（圖 2A–C），確立 `radish` 專一作用於 α/β 路徑 |
 
 > **明確沒有使用的來源**：[[s-yamagata-2015-distinct-reward-dans]] 把「本篇的長期記憶是不是蛋白質合成依賴的那一種」列為未回答的問題，並明寫該篇沒有做 CXM 或 `radish` 的檢驗。
 
-**三篇的操作層次不同，引用時不要混用：** Krashes 2008 與 Matsuno 2026 用的是全身性突變株（整隻果蠅一輩子都缺），Wang 2023 用的是成蟲、蕈狀體專一、限定時窗的 RNAi。**「`radish` 不影響某筆記憶」這句話，在三篇裡指的不是同一個操作。**
+**五篇的操作層次不同，引用時不要混用：** Krashes 2008、Lee 2011 與 Matsuno 2026 用的是全身性突變株（整隻果蠅一輩子都缺），Wang 2023 與 Yang 2016 用的是成蟲、蕈狀體（或分葉）專一、限定時窗的 RNAi（Yang 2016 另結合 `rsh^1` 背景）。**「`radish` 不影響某筆記憶」這句話，在各篇裡指的不是同一個操作。**
 
 ## 已知的問題
 
@@ -49,6 +50,6 @@ confidence: medium
 - 概念：[[c-arm-asm]]（本基因是這個概念的操作型定義）、[[c-memory-consolidation]]、[[c-active-forgetting]]
 - 同類的分子工具：[[e-cycloheximide]]（區分 LTM 的另一把尺）、[[e-creb]]
 - 細胞：[[e-kenyon-cell]]、[[e-mushroom-body]]
-- 來源：[[s-krashes-2008-appetitive-ltm-single-session]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-yang-2016-additive-arm-mb-subsets]]、[[s-yamagata-2015-distinct-reward-dans]]（明寫沒做）
+- 來源：[[s-krashes-2008-appetitive-ltm-single-session]]、[[s-lee-2011-serotonin-dpm-arm]]、[[s-yang-2016-additive-arm-mb-subsets]]、[[s-wang-2023-forgotten-memory-retrieval]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-yamagata-2015-distinct-reward-dans]]（明寫沒做）
 - [[numbers]]
 - 待開頁面：`c-cold-shock-anaesthesia`、`c-synaptic-tagging`、`e-crammer`、`e-tequila`

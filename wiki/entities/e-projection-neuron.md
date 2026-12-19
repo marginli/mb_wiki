@@ -1,7 +1,7 @@
 ---
 title: 嗅覺投射神經元（olfactory projection neuron, PN）
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-20
 tags: [entity, active, mb-odor-coding]
 confidence: medium
 ---
@@ -43,6 +43,7 @@ confidence: medium
 
 | 來源 | PN 在該篇的角色 | 得到什麼 |
 |---|---|---|
+| [[s-tamura-2010-pqbp1-pn-acquisition]] | **學習獲得分子調控之目標細胞。** 以 `GH146-GAL4` 與不標記 APL 的 `NP225-GAL4` 專一敲低轉錄／剪接因子 *dPQBP1*（對照 MB 品系 `c747`、`OK107`），並於 `dPQBP1` 突變株計數 `NP225` PN 細胞數與量化嗅葉 GFP／dNR1 強度 | `dPQBP1` 突變株之 `NP225` PN 數目正常（79.7 ± 7.0 vs WT 82.2 ± 8.6 顆／半球，n = 3）且 iACT/mACT/MZ19 投射完整，但嗅葉 GFP 降 34%、dNR1（AL/SMP）降 35%；僅 PN（非 MB）敲低 `dPQBP1` 即重現 0 h 學習缺損（約 42／50 vs 70／81，*p* < 0.01）。⚠️ 摘要稱 PN 過量表現 NR1 救援，但圖 8A 實為全中樞內源強化子 `GAL4Δ` 驅動 |
 | [[s-lin-2014-apl-sparse-decorrelation]] | **當對照層，用來排除「回饋繞到上游」。** 以 `NP225-GAL4` 驅動 GCaMP3 看支配萼的 PN，同時以 `mb247-LexA` 驅動 `shi^ts1^` 阻斷全部 KC 的輸出。另以 `GH146-GAL4` 驅動報告子（該品系同時覆蓋 PN 與 APL，是 APL 交集策略的一半） | **阻斷 KC 輸出沒有提高 PN 的氣味反應**，兩組（有無 `mb247-LexA`）在升溫後都略降，降幅沒有差別（*P* ＝ 0.60），**所以回饋直接作用在蕈狀體上**。⚠️ 精確的說法是「PN 受溫度影響，但不受 KC 阻斷影響」，不是「PN 完全沒變」。論文另記 `GH146-GAL4` 標到約 **60% 的 PN，其中約 6 顆是 GABA 性的**（引 Wilson & Laurent 2005），這正是它不能單獨用來操弄 APL 的理由 |
 | [[s-chan-2026-biased-connectivity-categorization]] | **整篇的主角。** 把 50 型單小球 PN 依生態意義分成 9 型「食物氣味 PN」（FPN，每半腦 14–15 顆）與 8 型「繁殖氣味 PN」（RPN，22–23 顆），在兩份連結體上問三型 KC 各自接到幾條、權重多少；再用三種 PN→KC 接線邏輯建網路模型 | αβ 與 α′β′ 接 FPN 多於洗牌組、接 RPN 少於洗牌組（*p* < 0.001 至 *p* < 0.05），**γ 兩邊都不顯著**；雌雄兩份連結體一致。模型顯示這個偏誤只對 αβ 的分類有幫助（來源頁的像素量測：增益 1.7 個百分點，論文正文沒有給數字），**對 α′β′ 與 γ 反而減分** |
 | [[s-caron-2013-random-convergence]] | **逐爪追蹤 PN 的來源嗅小球**：在活腦上光標記單顆 KC，再把染料一爪一爪電穿進去逆向標出對應的嗅小球。200 顆 KC、683 條追到的輸入 | 找不到結構：重複輸入、特定配對、七種分組、無預設的 SVD 全部與洗牌相符。**唯一的結構是嗅小球分布不均勻**（DA1、DC3 各 5.1%，最低者 1–2 條），而洗牌模型把它保留了。摘要那句「不同類別的 KC 也**不像是**優先整合來自特定嗅小球組合的輸入」是 Chan 2026 直接挑戰的對象（[[syn-contradictions]] 1.28，未裁決；**引用時不要把 "do not appear to" 的 hedge 去掉**） |
@@ -75,5 +76,5 @@ confidence: medium
 - 概念：[[c-sparse-coding]]、[[c-connectome-model]]、[[c-divisive-normalization]]（PN 的濃度不變性在庫內唯一一篇模型裡就是靠它做出來的，見 [[s-lazar-2026-olfactory-intelligence]]）
 - 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-lateral-horn]]、[[e-accessory-calyx]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-visual-projection-neuron]]、[[e-hallem-carlson-2006]]（把嗅小球換成氣味反應的那張對照表）
 - 綜述：[[syn-contradictions]]
-- 來源：[[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2014-mb-architecture]]、[[s-minnick-2026-untrained-connectome]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-zimmerman-2026-larval-mb-laterality]]
+- 來源：[[s-tamura-2010-pqbp1-pn-acquisition]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2014-mb-architecture]]、[[s-minnick-2026-untrained-connectome]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-zimmerman-2026-larval-mb-laterality]]
 - 待開頁面：`c-microglomerulus`（微嗅小球；**來源頁只有 [[s-caron-2013-random-convergence]] 一篇提到**——2026-12-08 以 `grep -rln '微嗅小球\|microglomerul' wiki/` 確認，[[s-chan-2026-biased-connectivity-categorization]] 零命中；未過門檻）、`c-glomerulus`（嗅小球）、`e-gh146-gal4`
