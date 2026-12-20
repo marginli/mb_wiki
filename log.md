@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-21] ingest | 每日自動收錄 3 篇（Wang 2008、Wu 2007、Xia 2005）＋新開實體頁 `e-nmdar`＋新增跨來源矛盾 1.30
+
+- 平日收錄日，依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 3 篇，各完成 1 輪獨立驗收並全數採納修正（規模 277 → **281 頁**；來源 99 → **102**、實體 126 → **127**）：
+  1. `2008-Imaging of an Early Memory Trace in the Drosophila Mushroom Body.pdf`（*J Neurosci* 28(17): 4368–4376，非 CC，6 圖教學引用 `assets/wang2008-fig1..6.jpg`）→ [[s-wang-2008-early-memory-trace-mb]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 [[c-memory-engram]]、[[e-gcamp]]、[[e-238y-gal4]]、`numbers.md`、`index.md`；驗收 17 項全採納）。
+  2. `2007-Specific requirement of NMDA receptors for long-term memory consolidation in Drosophila ellipsoid body.pdf`（*Nat Neurosci* 10(12): 1578–1586，非 CC NIH-PA 作者稿，6 圖教學引用 `assets/wu2007-fig1..6.jpg`）→ [[s-wu-2007-ellipsoid-body-nmdar-ltm]]（歸入 `mb-memory-dynamics`、`mb-learning`；同步更新 [[e-ellipsoid-body]] 並於 [[syn-contradictions]] 新增跨來源未裁決矛盾 **1.30**〔`Feb170; shi^ts1` 29 °C 嗅覺趨避與提取功能與 [[s-krashes-2008-appetitive-ltm-single-session]] 直接對撞〕、`numbers.md`、`index.md`；驗收 15 項全採納）。
+  3. `2005-NMDA Receptors Mediate Olfactory Learning and Memory in Drosophila.pdf`（*Curr Biol* 15(7): 603–615，非 CC NIH-PA 作者稿，7 圖教學引用 `assets/xia2005-fig1..7.jpg`）→ [[s-xia-2005-nmda-receptors-olfactory-memory]]（歸入 `mb-learning`、`mb-memory-dynamics`；因庫內已累計 3 篇第一手來源〔Xia 2005、Wu 2007、Tamura 2010〕達門檻新開實體頁 [[e-nmdar]]；同步更新 [[s-wu-2007-ellipsoid-body-nmdar-ltm]]、`numbers.md`、`index.md`；驗收 18 項全採納）。
+
 ## [2026-12-20] ingest + lint | 每日自動收錄 2 篇（Lee 2011、Tamura 2010）＋週日門檻回查（補完 12-04 三頁驗收）
 
 - 週日門檻回查日，依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 2 篇，各完成 1 輪獨立驗收並全數採納修正（規模 275 → 277 頁；來源 97 → 99）：

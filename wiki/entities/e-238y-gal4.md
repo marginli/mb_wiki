@@ -34,6 +34,7 @@ confidence: medium
 
 | 來源 | 搭配的效應基因 | 製備 | 同篇並用的其他 KC 品系 |
 |---|---|---|---|
+| [[s-wang-2008-early-memory-trace-mb]] | `UAS-G-CaMP`（與 `238Y` 構成同型合子 `238Y; UAS-G-CaMP`），另共表現 `UAS-Gαs*` 或 `UAS-Gαs+` | 活體與離體腦，雙光子 910 nm | [[e-ok107-gal4]]（與 `238Y` 互換使用）、`G0050`（α′/β′） |
 | [[s-tomchik-2009-camp-dynamics]] | UAS-epac1-camps（cAMP）；UAS-G-CaMP 1.6（鈣） | 離體腦，共軛焦 | c739（α/β，[[e-c739-gal4]]）、c305a（α′/β′）、1471（γ） |
 | [[s-gervasi-2010-pka-dynamics]] | UAS-AKAR2（PKA，作者自建，10 個轉基因品系中挑表現最高的一個）。另一組鈣成像用 UAS-TN-XXL，正文沒寫搭配哪個驅動品系：？待查 | 活體，雙光子 | 無 |
 
@@ -41,6 +42,7 @@ confidence: medium
 
 | 來源 | 用來做什麼 | 得到什麼 |
 |---|---|---|
+| [[s-wang-2008-early-memory-trace-mb]] | 與 `OK107` 互換在蕈狀體量早期鈣記憶痕跡，並於離體腦共表現 `Gαs*`／`Gαs+` 檢驗 G 蛋白依賴性 | 離體腦 AN＋VNC 配對在兩組對照（`2202u`、`UAS-Gαs+`）的 α′/β′ 誘發約 0.21–0.26 對數比值增強，表現 `Gαs*` 後完全消失（α′ 約 −0.09、β′ 約 +0.01，n = 5/組）；未交代 `OK107` 與 `238Y` 在前幾張圖各自佔幾隻 |
 | [[s-tomchik-2009-camp-dynamics]] | 在 α、α′ 葉與萼部量 cAMP 的劑量反應、乙醯膽鹼＋多巴胺（或章魚胺）配對的協同；也量鈣 | 乙醯膽鹼＋多巴胺配對：α 葉約為兩者單獨相加的 1.53 倍、α′ 葉約 1.42 倍，萼部約 1.08（不顯著）；*rut¹* 中約 0.94，協同消失；乙醯膽鹼＋章魚胺為次加成（α 葉約 0.76） |
 | [[s-gervasi-2010-pka-dynamics]] | 在萼部與 α、β、γ 葉量 PKA；全篇所有成像實驗都用它，對照為 AKAR2/+;238Y/+ | forskolin 在葉約 15–17%、萼部約 10%；浴灌多巴胺只打開 α 葉（約 3.5%），章魚胺打開全部（約 4.7–6.0%）；α′、β′ 葉有表現但太暗、量不到 |
 
@@ -60,5 +62,5 @@ confidence: medium
 - 工具：[[e-epac-camp-sensor]]、[[e-gcamp]]
 - 概念：[[c-coincidence-detection]]、[[c-camp-signaling]]
 - 主題：[[t-dopamine-to-plasticity]]
-- 來源：[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]
+- 來源：[[s-wang-2008-early-memory-trace-mb]]（2026-12-21 加入）、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]
 - 待開頁面：`e-akar2`
