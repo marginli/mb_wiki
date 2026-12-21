@@ -1,7 +1,7 @@
 ---
 title: OK107-GAL4 驅動品系（OK107-GAL4）
 created: 2026-11-13
-updated: 2026-12-11
+updated: 2026-12-22
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -51,6 +51,7 @@ confidence: medium
 | [[s-caron-2013-random-convergence]] | 驅動 `UAS-GCaMP3` ×2，用於功能驗證（n ＝ 10）：刺激單一嗅小球後在萼部找出亮起來的微小球 | 這裡用它的理由是「KC 專一」而且**涵蓋廣**——要在萼部看到任何一顆被活化的 KC 爪，驅動品系必須標到大部分 KC。該篇沒有報告它在各類 KC 的涵蓋率（`？待查`），而同篇的主資料集改用泛神經元品系加 PA-GFP 逐顆標記，不經 OK107 |
 | [[s-barnstedt-2016-kc-cholinergic]] | 在 KC 裡驅動 ChAT^RNAi^、VAChT^RNAi^（以及 GAD、vGAT、vGlut 的 RNAi），做抗體定量與 3 分鐘嫌惡記憶 | anti-ChAT 與 anti-VAChT 訊號顯著下降；兩種 RNAi 的記憶都變差但**只是部分缺陷**（剩約 58% 與 68%，本庫換算）。GAD／vGAT／vGlut 的 RNAi 記憶與對照無法區分（圖 S2B，本庫未取得） |
 | [[s-chan-2026-biased-connectivity-categorization]] | **全部三型 KC**（該頁寫 "all KCs"），用來與三條分型品系對照 | `UAS-GCaMP6f` ＋ `UAS-NLS-mCherry`；5 隻果蠅，每隻錄到 140–240 顆細胞體 |
+| [[s-iijima-2004-abeta-drosophila-ad]] | 在蕈狀體優先表現人類 `UAS-Aβ42`，檢驗 45 天齡 Kenyon 細胞層神經退化空泡（圖 5I） | 僅附 45 天齡單張定性共軛焦圖（其餘年齡與對照標 `data not shown`），且**未用 OK107 做任何嗅覺學習測試** |
 
 數值見 [[numbers]]。
 

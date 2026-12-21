@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-22] ingest | 每日自動收錄 3 篇（Iijima 2004、Bergmann 2026、Greenin-Whitehead 2025）
+
+- 平日收錄日，依登記日期先後收錄 3 篇（2026-12-18 江安世專題最後 1 篇＋12-19 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 281 → **284 頁**；來源 102 → **105**）：
+  1. `2004-Dissecting the pathological effects of human Aβ40 and Aβ42 in Drosophila A potential model for Alzheimer's disease.pdf`（*PNAS* 101(17): 6623–6628，非 CC © 2004 NAS，5 圖教學引用 `assets/iijima2004-fig1..5.jpg`）→ [[s-iijima-2004-abeta-drosophila-ad]]（歸入 `mb-learning`；同步更新 [[e-ok107-gal4]]、`numbers.md`、`index.md`；驗收 25 項全採納）。
+  2. `2026-Conflicting local homeostatic adaptations in a feedback loop in the Drosophila mushroom body.pdf`（*J Physiol* 604(7): 3005–3031，CC BY 4.0，6 圖裁切 `assets/bergmann2026-fig1..6.jpg`）→ [[s-bergmann-2026-conflicting-adaptations-kc-apl]]（歸入 `mb-learning`、`mb-odor-coding`；同步更新 [[e-apl-neuron]]、`numbers.md`、`index.md`；驗收 22 項全採納）。
+  3. `2025-Homeostatic downregulation of the Drosophila sodium channel Para in Kenyon cells impairs olfactory learning.pdf`（*J Physiol* 603(19): 5565–5612，CC BY 4.0，9 圖裁切 `assets/greenin2025-fig1..9.jpg`）→ [[s-greenin-whitehead-2025-nachbac-kc-excitability]]（歸入 `mb-learning`；同步更新 [[e-r13f02]] 關閉長期 KC 細胞數待查、`numbers.md`、`index.md`；驗收 23 項全採納並重裁 fig4/fig7/fig8）。
+
 ## [2026-12-21] ingest | 每日自動收錄 3 篇（Wang 2008、Wu 2007、Xia 2005）＋新開實體頁 `e-nmdar`＋新增跨來源矛盾 1.30
 
 - 平日收錄日，依一般順序自 2026-12-18 使用者上傳之【江安世專題（使用者提供）】收錄 3 篇，各完成 1 輪獨立驗收並全數採納修正（規模 277 → **281 頁**；來源 99 → **102**、實體 126 → **127**）：

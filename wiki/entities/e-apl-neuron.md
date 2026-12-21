@@ -1,7 +1,7 @@
 ---
 title: APL 神經元（anterior paired lateral neuron, MB-APL）
 created: 2026-11-13
-updated: 2026-12-11
+updated: 2026-12-22
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -55,6 +55,7 @@ confidence: medium
 | [[s-chan-2026-biased-connectivity-categorization]] | **只在詮釋裡出現，不量也不建模。** 用它解釋為什麼 α′β′ 的編碼水準（約 30%）遠高於另兩型：作者推測三型受 APL 抑制的程度不同 | 這一句在本篇沒有證據支持，是作者的推測（該頁已標 ※）。**庫內因此仍沒有任何一筆分型別量過 APL 抑制強度的資料** |
 | [[s-wang-2026-hunger-aggression-mbon11]] | 只在連結體層次出現：MBON11 → APL（hemibrain 574、FlyWire **1,095**）、APL → MBON11（175／214） | **這是兩份連結體差異方向相反的一組**：MBON11 → APL 在 FlyWire 比 hemibrain 多（比值 0.52），而大多數其他連線是 hemibrain 較多。該篇沒有操作或量 APL |
 | [[s-lazar-2026-olfactory-intelligence]] | **庫內第二篇在模型裡把 APL 關掉再量一次的來源**（第一篇是 [[s-minnick-2026-untrained-connectome]]，但該篇的模型把 APL 誤判成興奮性，所以沉默它反而讓活化的 KC 由 68% 降到 61%；本篇的 APL 方向正確）。**兩篇都是模擬，不是果蠅。** 把 APL 對 KC 的回饋寫成一個時空「差分除法常態化處理器」（[[c-divisive-normalization]]），再把那一項靜默，比較 KC 樹突輸出與首次尖峰序列 | 靜默之後 **KC 樹突輸出重新隨濃度分開、不再稀疏**（該篇圖 6C2、6C4）。**本庫從該篇圖 6 第四欄判讀：發出第一個尖峰的 KC 數由約 145–193 變成約 488–733，約 3 到 4 倍。** ⚠️ **但那只是圖 6 的兩個氣味**；補充圖 S1 把同樣的比較畫滿 104 個氣味，多數格子約 2–3 倍，**另有一批兩邊幾乎沒有差別**（γ-癸內酯、δ-癸內酯、辛酸）。 在分類作業上，有 APL 時不同氣味之間的距離中位數上升 0.08–0.11（本庫從圖 8 判讀）。⚠️ **但同一個氣味跨濃度的最大距離在有 APL 時沒有變小**（丙酮 0.018 對 0.011、丁酸乙酯 0.023 對 0.020；後者的差距在判讀誤差 ±0.005 之內，所以能穩穩說的是「沒有變小」而非「反而更大」）——**APL 拉開的是不同氣味，不是收緊同一個氣味的不同濃度**，而該篇只講了前者 |
+| [[s-bergmann-2026-conflicting-adaptations-kc-apl]] | **庫內首篇活體檢驗 APL 恆定可塑性衝突的來源**：以 `VT43924-GAL4.2` 驅動 `GCaMP6f` 與 `CRTC::GFP` 追蹤 APL，並以 `NP2631-GAL4 ∩ GH146-FLP > UAS-Ort` 加 2 mM 組織胺急性沉默 APL，檢驗 24 h 過度活化 KC（`mb247-LexA > dTRPA1` 於 31 °C）後的回饋變化 | **局部降敏抵銷網路補償**：KC 24 h 維持活躍，但 APL 的 CRTC 核定位於 24 h 退回基準、熱反應下降（*P* = 0.0023）、7 氣味 APL/KC 斜率在萼部與 α′/β′/γ 葉顯著變平；急性以組織胺沉默 `APL>Ort` 後，原本被 APL 減弱所遮蔽的 KC 興奮性大幅下降在全部六區浮現（*P* ≤ 0.006），唯 α 與 β 葉仍保留殘餘 APL 抑制 |
 
 Tomchik 2009 只在背景介紹提到「APL 學習後有記憶痕跡」（與 DPM、嗅葉等並列，引 Yu et al. 2003–2006、Wang et al. 2008、Liu & Davis 2009 一組文獻），Tomchik 2009 自己沒有量 APL，不列入表。
 
