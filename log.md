@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-23] ingest | 每日自動收錄 3 篇（Pimenov 2026、Lee 2026、Sato 2026）
+
+- 平日收錄日，依登記日期先後收錄 3 篇（12-20 新找 2 篇＋12-21 新找第 1 篇），各完成 1 輪獨立驗收並全數採納修正（規模 284 → **287 頁**；來源 105 → **108**）：
+  1. `2026-Neprilysin 1 is regulated by cohesin to modulate dopamine signaling and suppress learning.pdf`（*Commun Biol* 9: 441，CC BY 4.0，8 圖裁切 `assets/pimenov2026-fig1..8.jpg`）→ [[s-pimenov-2026-nep1-cohesin-learning]]（歸入 `mb-learning`；同步更新 [[e-th-gal4]]、[[e-ppl1-gamma1pedc]]、`numbers.md`、`index.md`；驗收 16 項全採納並重裁 fig2/4/5/7）。
+  2. `2026-Dopamine neuron activity in the Drosophila mushroom body remains unchanged across physiological states in the absence of stimuli.pdf`（*Biomed J* 49: 100907，CC BY 4.0，4 圖裁切 `assets/lee2026-fig1..4.jpg`）→ [[s-lee-2026-dan-activity-physiological-states]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 `numbers.md`、`index.md`；驗收 13 項全採納）。
+  3. `2026-Role of dopamine signaling in male courtship suppression induced by confinement stress in Drosophila.pdf`（*iScience* 29: 115906，CC BY 4.0，5 圖裁切 `assets/sato2026-fig1..5.jpg`）→ [[s-sato-2026-confinement-stress-dopamine-courtship]]（歸入 `mb-memory-dynamics`、`mb-learning`；同步更新 [[e-3iy]]、[[c-courtship-conditioning]]、`numbers.md`、`index.md`；驗收 6 項全採納並重裁 fig2/4 去除頁首橫幅）。
+
 ## [2026-12-22] ingest | 每日自動收錄 3 篇（Iijima 2004、Bergmann 2026、Greenin-Whitehead 2025）
 
 - 平日收錄日，依登記日期先後收錄 3 篇（2026-12-18 江安世專題最後 1 篇＋12-19 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 281 → **284 頁**；來源 102 → **105**）：

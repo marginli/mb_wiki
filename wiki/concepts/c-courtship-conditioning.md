@@ -1,7 +1,7 @@
 ---
 title: 求偶制約與它的兩個指標（courtship conditioning, CI and MI）
 created: 2026-12-04
-updated: 2026-12-19
+updated: 2026-12-23
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -59,5 +59,5 @@ confidence: medium
 
 - 概念：[[c-performance-index]]（陷阱 16 說明兩套分數為什麼不能並排）、[[c-memory-consolidation]]（求偶記憶把鞏固與維持分成兩段）、[[c-acquisition-vs-retrieval]]、[[c-transcriptional-memory-trace]]（三篇裡有兩篇用這套測驗產生轉錄資料）
 - 實體：[[e-gal80ts]]（三篇都用它把操作限制在成蟲期）、[[e-r14h06-gal4]]、[[e-intact]]、[[e-canton-s]]（兩篇的背景品系都與 Canton-S 有關）、[[e-tnt]]（Jones 2025 的阻斷工具）、[[e-shibire-ts]]（Kurata 2026 的阻斷工具）
-- 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]
+- 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-zhou-2012-octopamine-oamb-courtship-conditioning]]；另見非聯結式拘束壓力誘發之雄性求偶抑制 [[s-sato-2026-confinement-stress-dopamine-courtship]]（同用 CI 與冷凍致死野生型處女雌蠅，但不涉及雌蠅拒絕學習）
 - 待開頁面：`c-ltm-maintenance`（維持期，目前只有 Kurata 2026 一篇實際操作）、`e-mated-female`（已交配母蠅這個 US 的性質）、`c-social-isolation`（訓練前的單獨飼養）

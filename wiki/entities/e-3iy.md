@@ -1,7 +1,7 @@
 ---
 title: 3IY（3-碘-L-酪胺酸，酪胺酸羥化酶抑制劑）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-23
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -33,6 +33,7 @@ confidence: medium
 |---|---|---|---|
 | [[s-matsuno-2026-age-related-memory-generalization]]（成蟲） | **5 mg/ml，訓練後**餵到測驗或成像；餵法是濾紙條浸藥液加 5% 蔗糖 | 老果蠅在鞏固期的異常多巴胺活動，是「老年記憶變得過度類化」的原因 | **只用在成像、沒有對應的行為實驗**（該來源頁的 3IY 只出現在圖 7C）：餵 3IY 讓老果蠅 MBON-α2sc 對 CS+／CS− 的鈣反應 log~10~ 比值回升。與美金剛、抑制型 DREADD 關掉 PPL1 並列為三種作用位置不同的救援手段，三者結果一致 |
 | [[s-toshima-2026-individual-dan-multifunction]]（幼蟲） | **5 mg/ml 拌進酵母糊，實驗前餵 4 小時** | 光活化多巴胺神經元造成的爬行改變，確實靠多巴胺 | 餵藥的動物在光刺激下彎曲增加得較少、尾速下降得也較少，**兩者都回到與遺傳對照沒有統計差異的水準**（圖 8L–8O），並在兩次獨立重複中複製。基線尾速**下降**，與 TH-RNAi 的方向相反 |
+| [[s-sato-2026-confinement-stress-dopamine-courtship]]（成蟲雄蠅） | **0.1 或 1.0 mg/mL 拌進標準食物，實驗前連續餵食 2 天（非禁食）** | 狹小空間拘束壓力（SS 壓力）後之雄性求偶抑制是否依賴多巴胺合成 | **0 h 立即抑制完全不受影響**（未餵／0.1／1.0 mg/mL 皆 *P* < 0.001，N = 48），但 **1 h 持續抑制完全消失**（0.1 mg/mL *P* = 0.700、1.0 mg/mL *P* = 0.697，未餵 *P* = 0.004，圖 2A），與全神經元 TH-RNAi #1/#2 結果完全一致 |
 
 數值見 [[numbers]]。
 
@@ -47,5 +48,5 @@ confidence: medium
 
 - 實體：[[e-th-gal4]]、[[e-dopaminergic-neuron]]、[[e-dopamine-receptor]]、[[e-mbon-alpha2sc]]
 - 概念：[[c-memory-consolidation]]、[[c-odor-generalization]]
-- 來源：[[s-matsuno-2026-age-related-memory-generalization]]、[[s-toshima-2026-individual-dan-multifunction]]
+- 來源：[[s-matsuno-2026-age-related-memory-generalization]]、[[s-toshima-2026-individual-dan-multifunction]]、[[s-sato-2026-confinement-stress-dopamine-courtship]]
 - 待開頁面：`e-ple`（酪胺酸羥化酶基因本身）、`e-th-rnai`
