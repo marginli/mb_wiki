@@ -1,7 +1,7 @@
 ---
 title: OK107-GAL4 驅動品系（OK107-GAL4）
 created: 2026-11-13
-updated: 2026-12-22
+updated: 2026-12-24
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -52,6 +52,7 @@ confidence: medium
 | [[s-barnstedt-2016-kc-cholinergic]] | 在 KC 裡驅動 ChAT^RNAi^、VAChT^RNAi^（以及 GAD、vGAT、vGlut 的 RNAi），做抗體定量與 3 分鐘嫌惡記憶 | anti-ChAT 與 anti-VAChT 訊號顯著下降；兩種 RNAi 的記憶都變差但**只是部分缺陷**（剩約 58% 與 68%，本庫換算）。GAD／vGAT／vGlut 的 RNAi 記憶與對照無法區分（圖 S2B，本庫未取得） |
 | [[s-chan-2026-biased-connectivity-categorization]] | **全部三型 KC**（該頁寫 "all KCs"），用來與三條分型品系對照 | `UAS-GCaMP6f` ＋ `UAS-NLS-mCherry`；5 隻果蠅，每隻錄到 140–240 顆細胞體 |
 | [[s-iijima-2004-abeta-drosophila-ad]] | 在蕈狀體優先表現人類 `UAS-Aβ42`，檢驗 45 天齡 Kenyon 細胞層神經退化空泡（圖 5I） | 僅附 45 天齡單張定性共軛焦圖（其餘年齡與對照標 `data not shown`），且**未用 OK107 做任何嗅覺學習測試** |
+| [[s-welch-2026-k394-tubulin-tau-mb]] | 在蕈狀體過量表現野生型 `UAS-αTub84B`（救援 `K394R`）、`UAS-HDAC6` 或 `UAS-tau::HA`（BDSC #854），檢驗 0–2 日齡雄腦 β 葉中線越線與畸形（Figs. 1e–f, 2, 4） | 野生型 `αTub84B` 將 `K394R` 完全越線由約 35% 壓回 <10%（*P* = 0.488）；`HDAC6 O/E` 誘發較弱越線；`tau O/E + K394R` 造成 91% 異常 β 葉。⚠️ 全篇過量表現組皆缺 `OK107/+` 與 `UAS/+` 單親本對照 |
 
 數值見 [[numbers]]。
 

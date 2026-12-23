@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-24] ingest | 每日自動收錄 3 篇（Welch 2026、Sachidanandan 2026、Shuai 2025）
+
+- 週四平日收錄日，依登記日期先後收錄 3 篇（12-21 新找餘 1 篇＋12-22 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 287 → **290 頁**；來源 108 → **111**）：
+  1. `2026-Regulation of axon outgrowth during mushroom body development by acetylated α-tubulin lysine 394 and Tau.pdf`（*GENETICS* 233(3): iyag124，CC BY-NC-ND 4.0，6 張整頁原樣重製 `assets/welch2026-fig1..5.jpg`）→ [[s-welch-2026-k394-tubulin-tau-mb]]（歸入 `mb-development`；同步更新 [[e-ok107-gal4]]、[[e-c305a-gal4]]、`numbers.md`、`index.md`；驗收 14 項全採納）。
+  2. `2026-Memory formation requires Rab3-mediated presynaptic depression.pdf`（*Nat Commun* 17: 12441，CC BY 4.0，7 圖裁切 `assets/sachidanandan2026-fig1..7.jpg`）→ [[s-sachidanandan-2026-rab3-presynaptic-depression]]（歸入 `mb-learning`；同步更新 [[e-r13f02]]、`numbers.md`、`index.md`；驗收 15 項全採納）。
+  3. `2025-Driver lines for studying associative learning in Drosophila.pdf`（*eLife* 13: RP94168，CC BY 4.0，8 圖裁切 `assets/shuai2025-fig1,3,7,8,9,10,11,12.jpg`）→ [[s-shuai-2025-associative-learning-drivers]]（歸入 `mb-learning`、`mb-odor-coding`；同步更新 [[e-gr64f-gal4]] 關閉長期器官與品系差異待查、`numbers.md`、`index.md`；驗收 18 項全採納）。
+
 ## [2026-12-23] ingest | 每日自動收錄 3 篇（Pimenov 2026、Lee 2026、Sato 2026）
 
 - 平日收錄日，依登記日期先後收錄 3 篇（12-20 新找 2 篇＋12-21 新找第 1 篇），各完成 1 輪獨立驗收並全數採納修正（規模 284 → **287 頁**；來源 105 → **108**）：
