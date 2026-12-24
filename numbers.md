@@ -4307,3 +4307,33 @@ PI ＝ 選無氣味臂的百分比 − 選氣味臂的百分比；\* ＝ 與同�
 | 形態錯位普查（Fig. 10E） | **1,241 半腦**（15 類 MB 細胞）：總樹突錯位 **3.14%**、總軸突錯位 **0.97%**（12/1,241）；最高：`MBON07` 樹突 22.9%（n=105）、`MBON22` 樹突 17.9%（n=56）、`MBON01` 軸突 12.5%（n=16）、`MB-DPM` 細胞數異常 8.3%／錯位 4.2%（n=48） | 共軛焦單細胞／品系影像人工判讀（伸出常規目標區外） | `MBON08/09` 須計為 2/338（0.6%）才吻合 12/1,241＝0.97%，但圖 11B 僅標單側 `n = 1` |
 | `MBON08`/`MBON09` 個體化（Fig. 11） | 169 顆腦（57 雄＋112 雌）皆 2 顆／半腦且雙側具 β′1；MCFO 檢出 **21 顆 `MBON08`**（左 8、右 13）vs **188 顆 `MBON09`**（總 10.0%，估算 **65%** 全 `09`、**35%** 至少一顆 `08`）；**雄蠅 14.0%（14/100）vs 雌蠅 6.4%（7/109），雙尾 Fisher *p* = 0.1052** | `MB083C-split-GAL4` 四種報告蛋白＋MCFO（71 雙色半腦：52 雙 `09`、19 `08+09`、0 雙 `08`） | 正文未檢定或討論性別比例差；圖 11C 與 11D 圖說與影像標籤對調 |
 | `split-LexA` 轉換率（Fig. 12） | **22 / 34（64.7%）**表現圖譜相似；12 / 34 過弱、無表現或非預期交集 | 替換 `Gal4DBD` 為 `LexADBD`（>20 條新 `LexADBD`） | — |
+
+
+### [[s-toppe-2026-mb-autophagy-prescale]]（Toppe, Huang, Lützkendorf ... & Sigrist 2026, *EMBO J* 45(17): 6054–6085）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 全腦 BRP 早期老化時程（Fig. 1） | `vt30559 > Atg5-RNAi`：5 d `*p = 0.0227`（n=14–16）、15 d `***p = 0.0004`（n=14–15）、30 d `ns`（n=15）；`vt30559 > GFP-Atg5`：5 d `*p = 0.0462`（顯著上升，n=14）、15 d `**p = 0.0015`（下降，n=14–15）、30 d `ns`（n=15） | 雌腦 anti-BRP^Nc82 全腦平均投影灰階正規化至 `vt30559/+`（未配對雙尾 t 檢定，mean ± SD） | 正文誤稱 5 d `GFP-Atg5` 無顯著；缺 `UAS/+` 單親本對照 |
+| 睡眠雙向調控（Fig. 2） | 15 d `vt30559 > Atg5-RNAi` 24 h 睡眠 `****p < 0.0001`（n=45–46）；5 d `sss^P1` 背景 24 h 與夜眠對 `sss^P1` 對照 `****p < 0.0001`（對 `w1118` 仍低：`**p = 0.0028` / `***p = 0.0007`, n=46–58）；5 d `Atg7^d77` 蕈狀體回補 24 h `****p < 0.0001`（n=22–45） | DAM 12:12 LD 連續 3 天平均（1 min 計次、≥5 min 無擋光判睡眠，one-way ANOVA + Tukey，mean ± SEM） | 全測雌蠅；`Atg7^d77` 回補缺 `vt30559/+` 對照 |
+| 壽命與 `1xBRP`（Fig. 3） | `elav > Atg5-RNAi` 雌雄短命 `****`（n=144–148）；`vt30559 > Atg5-RNAi` 兩批雄蠅延壽 `****`（n=236–254）；`1xBRP`（`brp^c04298/+`）雄蠅延壽歸零（`ns`）、雌蠅短命 `****`（n=234–251） | 25 隻／管（6–10 管／組），pairwise log-rank（Mantel–Cox） | `ok107 > Atg5-RNAi` 雌雄皆短命於 `UAS/+` 對照 |
+| AGES 時窗誘導（Fig. 4） | 幼蟲–15 d `vt30559,AGES > Atg5-RNAi`：BRP `*p = 0.0113`（n=13）、雄 `**p = 0.028`／雌 `****`（n=161–167）；1–15 d `elav;;AGES > BRP FlySam2.0`：BRP **`ns`**（n=7）、雌雄延壽 `****`（n=100–171） | 10 mM Auxin 誘導；雌蠅 `elav;;AGES > mcd8-GFP` ± Auxin 自身顯著縮短壽命 `****` | Fig. 4I BRP 上升未達顯著 |
+| 全腦蛋白體與頭部 RNA-seq（Figs. 5–7） | 質譜檢出 **~3,500** 蛋白：**13%（471）上升、5%（172）下降**（`-log10 p ≥ 1.75`）；RNA-seq 檢出 **10,262** 轉錄本：**2.2%（228）上升、2.6%（270）下降**（`padj < 0.10`）；跨組重疊 **<6%** | 10 d 雌性 `ok107 > Atg5-RNAi` vs `ok107/+`（29 °C，4 重複）；質譜 10 手剖腦／重複（未校正 t 檢定），RNA-seq ~50 整頭／重複 | `Slo` 顯著下降（`***p = 0.0006`）、`Shaw` 上升（`***p = 0.0009`）、`Shaker Iso T` 不顯著（`p = 0.06`） |
+
+
+### [[s-pavlowsky-2025-fatty-acid-oxidation-memory]]（Pavlowsky, Silva, Basu ... Plaçais & Preat 2025, *Nat Metab* 7: 2438–2450）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| MB 脂肪酸氧化 24 h 行為（Fig. 1b–d） | `CPT1` KD 5× massed `P = 0.017`（n=18）／spaced `P = 0.171`；`MTPα` KD massed `P = 0.016`（n=20–22）／spaced `P = 0.221`；`HAD1` KD massed `P = 0.0003`（n=18）／spaced `P = 0.812` | `tub-Gal80^ts;VT30559` 30 °C 誘導 2–3 d；one-way ANOVA + Newman–Keuls，mean ± s.e.m. | 均以第二條獨立 RNAi 或 `+/HAD1^nl` 突變株驗證（ED Fig. 1）；未做冷休克 |
+| 皮質膠細胞脂質供應與神經元攝入／脂解（Figs. 2–3） | 5× massed：`ACC` `P = 0.014`（n=14–15）、`Apolpp` `P = 0.013`（n=10）、`Apoltp` `P = 0.029`（n=15–16）、`LRP1` `P = 0.007`（n=10–15）、`Bmm` `P = 0.011`（n=11）、`FABP` `P = 0.002`（n=15）；5× spaced 皆 `NS` | `R54H02`（皮質膠細胞）與 `VT30559`（MB）；`Apolpp`/`Apoltp` 擴大 `BODIPY` 脂滴面積（`P = 0.012 / 0.013`） | `ACC`/`Apolpp`/`Apoltp`/`LRP1` 僅單一 RNAi；`BODIPY` `0.37 µm²` 下限與圖 2b–c 均值 `0.23/0.27 µm²` 數學矛盾 |
+| 活體 ATP 消耗斜率（Figs. 1e, 2g, 4c–d） | 對照 5× massed vs unpaired：胞體 `P = 0.0057`（n=12）與 `P = 0.0027`（n=12–14）、β′2 `P = 0.0243`（ED Fig. 2e）；`MTPα` KD `P = 0.956`、`LRP1` KD `P = 0.336`；`Drp1` KD 拉高基礎消耗（`P = 0.0067`），`Drp1+MTPα` 消除（`P = 0.0056`） | `UAS-AT1.03NL` ＋ 5 mM 疊氮鈉阻斷呼吸鏈後 90%–30% 下降斜率（`s⁻¹`，雌蠅） | 5× spaced 胞體 ATP 無顯著變化（ED Fig. 2g `P = 0.304`） |
+| 3D-STED 粒線體四分位與 `Drp1` 增強記憶（Fig. 4） | 四分位切點：`0.05`、`0.14`、`0.34 µm³`；5× massed 後 1 h Cat. 4 增加（`P = 0.0049`, n=14）、Cat. 1 減少；`Drp1` KD 提升 5× massed 記憶（`P = 0.0061`, n=21；`CPT1` KD 消除 `P = 3×10⁻⁸`、`PDH` KD 保留 `P = 8×10⁻⁵`） | Leica TCS SP8 STED 3X（`mtDsRed`）；行為為雌雄混合，影像全為雌蠅 | 代價：`Drp1`（兩條 RNAi）與 `Tango11` KD 均損害 5× spaced LTM（ED Fig. 6e–g `P = 0.0325 / 0.0176 / 0.0040`） |
+
+
+### [[s-du-2026-5ht2ar-fxs-learning]]（Du, Miller, Mellies & Broadie 2026, *Sci Rep* 16: 4450）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| `dfmr1` 與 `5-HT2AR` RNAi 缺陷（Fig. 1C） | 立即學習 `F(4,75)=16.54`：`5HT2AR` RNAi `p=2.588×10⁻⁴`、`dfmr1` `p=1.924×10⁻⁶`；24 h 記憶 `F(4,75)=36.21`：`5HT2AR` RNAi `p=6.347×10⁻³`、`dfmr1` `p=3.0×10⁻¹¹`（`SERT` RNAi `ns`） | 7–9 dpe 混合性別，~100 隻／組，n=16 組，T 迷宮 12×1.5 s 80 V 單次訓練立即／24 h，盲算 PI，one-way ANOVA + Tukey | 單次訓練 24 h 對照 `w1118` PI ≈ 0.36；缺感官對照 |
+| `Trhn` OE 與 `SERT` RNAi 救援（Figs. 2–4） | `UH1>Trhn` 學習 `p=3.367×10⁻⁹`／記憶 `p=2.645×10⁻⁶`；`UH1>SERT RNAi` 學習 `p=4.388×10⁻⁷`／記憶 `p=6.644×10⁻⁷`（n=16）；MB 5-HT：`Trhn` OE > `SERT` RNAi（三驅動子 `p ≤ 2.528×10⁻⁵`, n=10–15） | `UH1`（全身）／`elav`（全神經元）／`repo`（全膠細胞），無 `Gal80^ts` 與 MB 專一品系 | Fig. 4 圖說五處將顯著 two-way ANOVA F 值誤寫為 `no significant` |
+| `5-HT2AR` RNAi 與 OE（Figs. 5–6） | `dfmr1` MB `5-HT2AR` 下降（未受訓 `p=7.858×10⁻³`／受訓 `p=9.630×10⁻³`）；`UH1>5HT2AR` 救援學習 `p=2.404×10⁻⁵`（`UH1 > repo` `p=8.799×10⁻³`）、記憶 `p=2.762×10⁻⁴`（n=16） | anti-Trio 勾勒 MB ROI（α′, β′, γ 葉）＋ anti-5HT2AR（Abcam ab140524）盲測，n=10–15 單側 MB 葉 | Fig. 6D–E 圖說把顯著上升誤寫成 `decrease/loss`；Methods 稱 `mean pixel`、Results 稱 `sum of slices` |

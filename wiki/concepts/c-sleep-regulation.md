@@ -1,7 +1,7 @@
 ---
 title: 果蠅的睡眠與它的量法（sleep regulation and its measurement）
 created: 2026-12-04
-updated: 2026-12-12
+updated: 2026-12-25
 tags: [concept, active, sleep-arousal]
 confidence: medium
 ---
@@ -10,17 +10,17 @@ confidence: medium
 
 **這一頁講的是「果蠅的睡眠在實驗上到底是什麼」，以及本庫量過睡眠的來源彼此之間哪些數字可以比、哪些不能比。**
 
-**「庫內的用法」表目前有六列**（2026-12-12 由五列增為六列，加入 [[s-kumar-2026-amp-sleep-plasticity]]）。**但下面那張「為什麼這幾篇的分鐘數不能直接比」的對照表仍然只有三欄**：第四篇（[[s-kurata-2026-clock-neuron-octopamine-ltm]]）的睡眠圖本庫沒有取得，第五篇（Chen 2026）**根本不報分鐘數**——它只用「夜間睡眠有沒有超過 4.8 小時」把果蠅分成兩組；第六篇（Kumar 2026）雖以 DAM2 報總睡眠／夜眠分鐘數，但比較的是 `iso w1118` 與 AMP 缺失突變株（無升溫或急性迴路操作），與前三欄設計不同。
+**「庫內的用法」表目前有七列**（2026-12-25 由六列增為七列，加入 [[s-toppe-2026-mb-autophagy-prescale]]）。**但下面那張「為什麼這幾篇的分鐘數不能直接比」的對照表仍然只有三欄**：第四篇（[[s-kurata-2026-clock-neuron-octopamine-ltm]]）的睡眠圖本庫沒有取得，第五篇（Chen 2026）**根本不報分鐘數**——它只用「夜間睡眠有沒有超過 4.8 小時」把果蠅分成兩組；第六篇（Kumar 2026）雖以 DAM2 報總睡眠／夜眠分鐘數，但比較的是 `iso w1118` 與 AMP 缺失突變株（無升溫或急性迴路操作），與前三欄設計不同。
 
 果蠅會睡覺——牠在一段時間裡不動、對外界刺激的反應變遲鈍，被強迫不睡之後會補眠。這三件事合起來構成昆蟲睡眠的操作型定義。問題在於：**實驗室裡量到的「睡眠」幾乎都只取了第一件事**，也就是「不動」，而且是用一道紅外線光束有沒有被擋來判定。這一頁存在的理由是：下面對照表那三篇來源用的食物、溫度、性別、時段與統計單位都不同（[[s-yan-2026-pam-dpm-sleep-ltm]] 與 [[s-reyes-2026-vpm3-sleep-arousal]] 的玻璃管反而是同一個規格，65 × 5 mm；差的是管裡裝什麼），**把它們的分鐘數直接並排會得到錯誤的結論**。
 
 ## 怎麼量
 
-**裝置分兩種，而且判準不同。** 六篇裡有五篇用 TriKinetics 的 Drosophila Activity Monitor（DAM）：單隻果蠅關進一根細玻璃管，管中央有一道紅外線光束，果蠅每走過一次就計一次「擋光」，資料以 1 分鐘為格。**其中 [[s-chen-2026-sleep-sk-pattern-separation]] 用的不是 DAM，而是影像追蹤的 ethoscope**（取樣 2 Hz，由攝影機判定果蠅的位置）。
+**裝置分兩種，而且判準不同。** 七篇裡有六篇用 TriKinetics 的 Drosophila Activity Monitor（DAM）：單隻果蠅關進一根細玻璃管，管中央有一道紅外線光束，果蠅每走過一次就計一次「擋光」，資料以 1 分鐘為格。**其中 [[s-chen-2026-sleep-sk-pattern-separation]] 用的不是 DAM，而是影像追蹤的 ethoscope**（取樣 2 Hz，由攝影機判定果蠅的位置）。
 
 **兩者的差別不只是硬體。** 紅外線光束只在果蠅**走過管子中央**時才記到一次活動，所以牠在管的一端原地走動會被判成「不動」；影像追蹤則看得到整根管子裡的任何位移。**同一隻果蠅在兩種裝置下算出來的睡眠量不會相同**，而庫內沒有任何一篇比較過這兩種量法：`？待查`。
 
-**睡眠的判定。** 標準作法是「連續 5 分鐘以上沒有活動即算睡著」。**六篇裡有三篇把這個閾值寫出來**：[[s-aso-2014-mbon-valence]]、[[s-chen-2026-sleep-sk-pattern-separation]]（後者寫的是「連續不動 5 分鐘」，判定依據是影像而非擋光）與 [[s-kumar-2026-amp-sleep-plasticity]]（DAM2，1 分鐘分箱，連續 ≥ 5 分鐘無活動）；[[s-reyes-2026-vpm3-sleep-arousal]] 的方法節只說睡眠、P(wake)、P(doze) 與活動量「依 Sitaraman 等 2024、Vecsey 等 2024、Donelson 等 2012 的方法擷取」，沒有寫閾值（本庫已 `grep` 該篇全文的 `5 min`、`immobil`、`quiescen`，無結果）。引用這幾篇的分鐘數時，**只有 Aso 2014b、Chen 2026 與 Kumar 2026 的定義是可以直接查核的**。
+**睡眠的判定。** 標準作法是「連續 5 分鐘以上沒有活動即算睡著」。**七篇裡有四篇把這個閾值寫出來**：[[s-aso-2014-mbon-valence]]、[[s-chen-2026-sleep-sk-pattern-separation]]（後者寫的是「連續不動 5 分鐘」，判定依據是影像而非擋光）、[[s-kumar-2026-amp-sleep-plasticity]]（DAM2，1 分鐘分箱，連續 ≥ 5 分鐘無活動）與 [[s-toppe-2026-mb-autophagy-prescale]]（DAM，1 分鐘計次、連續 ≥ 5 分鐘無擋光，引 Shaw et al., 2000）；[[s-reyes-2026-vpm3-sleep-arousal]] 的方法節只說睡眠、P(wake)、P(doze) 與活動量「依 Sitaraman 等 2024、Vecsey 等 2024、Donelson 等 2012 的方法擷取」，沒有寫閾值（本庫已 `grep` 該篇全文的 `5 min`、`immobil`、`quiescen`，無結果）。引用這幾篇的分鐘數時，**只有 Aso 2014b、Chen 2026 與 Kumar 2026 的定義是可以直接查核的**。
 
 **三個常被混用的讀數。**
 
@@ -58,6 +58,7 @@ confidence: medium
 | [[s-kurata-2026-clock-neuron-octopamine-ltm]] | **排除性的對照**：用來證明「章魚胺敲低壞掉記憶」不是睡眠改變的副作用 | DAM 系統，12:12 LD（08:30 開燈）、25 °C 連測 3 天，5–7 日齡**雄蠅**；量總睡眠量（日／夜）、睡眠段數、段長度、清醒活動指數 | **兩組都寫成「影響很小」，而兩組都有對 GAL4 對照顯著的格。** LNd 敲低：日夜總睡眠量對 UAS 對照不顯著、對 GAL4 對照顯著；日間段數高於 GAL4 對照、低於 UAS 對照；**清醒活動指數只在日間升高**。Pdf 敲低：日間總睡眠量對 GAL4 對照顯著、對 UAS 對照不顯著，其餘指標對 UAS 對照皆不顯著。**⚠️ 兩張圖（S3、S6）本庫未取得，以上全部取自正文轉述** |
 | [[s-chen-2026-sleep-sk-pattern-separation]] | **自變數**：睡眠狀態是被操弄的那一端，用來問「學習**之前**的睡眠替嗅覺迴路準備了什麼」 | **ethoscope 影像追蹤**（2 Hz），連續不動 5 分鐘判為睡著；**閉迴路剝奪**（某一隻連續不動 10 s → 該管旋轉 1.5 s，ZT12–ZT24 共 12 h）；補眠組剝奪後再睡 3 h | **不報任何分鐘數**，只用「夜間睡眠 4.8 小時」這條事後門檻把果蠅分成正常睡眠（> 4.8 h）與剝奪（< 4.8 h）兩組。剝奪組在相似氣味的辨別學習上測不到學習、補眠三小時後恢復；蕈狀體 KC 的族群稀疏度由約 0.938 降到 0.902、補眠後回到 0.945；APL 神經元的後超極化變深變長、補眠後恢復。**⚠️ 全部行為結論都只做組內前後比較；本庫以作者公開資料補做的跨組檢定中，「剝奪造成缺損」不顯著（*p* ＝ 0.1025），「敲降 SK 救回來」顯著（*p* ＝ 0.0347）** |
 | [[s-kumar-2026-amp-sleep-plasticity]] | **主變項與功能解離檢驗**：檢驗四群先天免疫抗菌胜肽（AMP）缺失如何影響睡眠、睡眠可塑性、Brp 突觸量與味覺記憶 | DAM2（65 mm 玻璃管，玉米粉瓊脂飼料，25 °C，連續 ≥ 5 分鐘無活動判睡著）；DART 震動喚醒閾值；SNAP 夜間 12 h 剝奪＋48 h 補眠；Gaboxadol（THIP）0.1 mg/mL 或 L14:D10 增眠 | 四群突變株雌雄皆減少基線總睡眠與夜眠；唯獨睡得最少的 **Group C（*Mtk* + *Drs* 雙突變）** 出現 48 h 過度補眠（~91% vs ~50%），且**唯一保留正常 5–30 min 味覺短期記憶、中樞腦 Brp 訊號反而較低**；*Mtk*／*Drs* 主要在膠細胞作用（`repo-GAL4` 敲降重現睡眠與補眠表型、但未測記憶）。以 Gaboxadol 或 L14:D10 增眠可改善 Bomanin 突變株的味覺記憶。**⚠️ 正文完全不提蕈狀體；Brp 測雄蠅、記憶測已交配雌蠅** |
+| [[s-toppe-2026-mb-autophagy-prescale]] | **主讀數之一（韌性表型）**：檢驗蕈狀體局部自噬狀態如何雙向調控睡眠恆定（全篇未做學習或記憶實驗） | DAM（12:12 LD，25 °C，連續 3 天平均，1 分鐘計次、連續 ≥ 5 分鐘無擋光判睡著，30 min 分箱，SCAMP 分析）；全數僅測**雌蠅**（5 日齡或 15 日齡，n = 22–58）；未測喚醒閾值 | 15 日齡 `vt30559 > Atg5-RNAi` 24 h、日間與夜間睡眠皆顯著增加（24 h `****p < 0.0001`）；在 5 日齡短眠突變株 `sss^P1` 背景下部分拯救夜間與 24 h 睡眠（對 `sss^P1` 對照 `****p < 0.0001`）；反之，於全身缺自噬嗜睡的 `Atg7^d77` 突變株僅在蕈狀體回補 `UAS-Atg7` 即顯著將日夜睡眠壓回野生型方向（24 h `****p < 0.0001`）。**⚠️ 睡眠全測雌蠅（與雄蠅延壽最明顯呈性別錯位），且 `Atg7^d77` 回補組缺 `vt30559/+` 單親本對照** |
 
 ## 引用時的陷阱
 
@@ -75,5 +76,5 @@ confidence: medium
 - 主題：[[t-sleep-and-memory]]（2026-12-13 週日門檻回查開頁，整合 [[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-kumar-2026-amp-sleep-plasticity]] 與 [[s-wu-2025-octopamine-brp-heterogeneity]]）。
 - 實體：[[e-dtrpa1]]、[[e-kir2-1]]、[[e-shibire-ts]]、[[e-fan-shaped-body]]、[[e-octopamine-receptor]]
 - 概念：[[c-memory-consolidation]]（[[s-yan-2026-pam-dpm-sleep-ltm]] 把睡眠放進鞏固窗口）、[[c-sparse-coding]]（[[s-chen-2026-sleep-sk-pattern-separation]] 把稀疏度當成睡眠的下游讀數）、[[c-pattern-separation]]（**2026-12-11 開頁**，Chen 2026 加上 [[s-lin-2014-apl-sparse-decorrelation]] 與 [[s-lazar-2026-olfactory-intelligence]] 共三篇）
-- 來源：[[s-kumar-2026-amp-sleep-plasticity]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-aso-2014-mbon-valence]]
+- 來源：[[s-toppe-2026-mb-autophagy-prescale]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-aso-2014-mbon-valence]]
 - 待開頁面：`e-ethoscope`（影像追蹤的睡眠量測，只有 Chen 2026）、`e-dam-system`（TriKinetics 的活動監測器，**五篇**用）、`c-arousal-threshold`（喚醒閾值，**兩篇**實測）、`c-sleep-homeostasis`（睡眠恆定與補眠）、`e-thip`（促眠藥 Gaboxadol／THIP，**兩篇**使用：Yan 2026 與 Kumar 2026）

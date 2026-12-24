@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-25] ingest | 每日自動收錄 3 篇（Toppe 2026、Pavlowsky 2025、Du 2026）
+
+- 週五平日收錄日，依登記日期先後收錄 3 篇（12-23 新找 2 篇＋12-24 新找第 1 篇），各完成 1 輪獨立驗收並全數採納修正（規模 290 → **293 頁**；來源 111 → **114**）：
+  1. `2026-Local autophagy impairment triggers brain-wide presynaptic remodeling and resilience.pdf`（*EMBO J* 45(17): 6054–6085，CC BY 4.0，8 圖裁切 `assets/toppe2026-fig1..8.jpg`）→ [[s-toppe-2026-mb-autophagy-prescale]]（歸入 `sleep-arousal`，零學習記憶實驗；同步更新 [[c-sleep-regulation]]、[[e-ok107-gal4]]、`numbers.md`、`index.md`；驗收 17 項全採納並重裁 fig5）。
+  2. `2025-Neuronal fatty acid oxidation fuels memory after intensive learning in Drosophila.pdf`（*Nat Metab* 7: 2438–2450，CC BY 4.0，4 圖裁切 `assets/pavlowsky2025-fig1..4.jpg`）→ [[s-pavlowsky-2025-fatty-acid-oxidation-memory]]（歸入 `mb-memory-dynamics`；同步更新 [[c-energy-metabolism-memory]] 首度補上皮質膠細胞端實證、`numbers.md`、`index.md`；驗收 16 項全採納並重裁 fig3）。
+  3. `2026-Elevated serotonin receptor 2A signaling restores learning and memory in a Fragile X syndrome model.pdf`（*Sci Rep* 16: 4450，CC BY 4.0，6 圖裁切 `assets/du2026-fig1..6.jpg`）→ [[s-du-2026-5ht2ar-fxs-learning]]（歸入 `mb-learning`、`mb-memory-dynamics`，`confidence: medium`；同步更新 `numbers.md`、`index.md`；驗收 16 項全採納並重裁 fig6）。
+
 ## [2026-12-24] ingest | 每日自動收錄 3 篇（Welch 2026、Sachidanandan 2026、Shuai 2025）
 
 - 週四平日收錄日，依登記日期先後收錄 3 篇（12-21 新找餘 1 篇＋12-22 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 287 → **290 頁**；來源 108 → **111**）：
