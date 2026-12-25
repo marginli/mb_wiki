@@ -1,7 +1,7 @@
 ---
 title: OK107-GAL4 驅動品系（OK107-GAL4）
 created: 2026-11-13
-updated: 2026-12-25
+updated: 2026-12-26
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -54,6 +54,7 @@ confidence: medium
 | [[s-iijima-2004-abeta-drosophila-ad]] | 在蕈狀體優先表現人類 `UAS-Aβ42`，檢驗 45 天齡 Kenyon 細胞層神經退化空泡（圖 5I） | 僅附 45 天齡單張定性共軛焦圖（其餘年齡與對照標 `data not shown`），且**未用 OK107 做任何嗅覺學習測試** |
 | [[s-welch-2026-k394-tubulin-tau-mb]] | 在蕈狀體過量表現野生型 `UAS-αTub84B`（救援 `K394R`）、`UAS-HDAC6` 或 `UAS-tau::HA`（BDSC #854），檢驗 0–2 日齡雄腦 β 葉中線越線與畸形（Figs. 1e–f, 2, 4） | 野生型 `αTub84B` 將 `K394R` 完全越線由約 35% 壓回 <10%（*P* = 0.488）；`HDAC6 O/E` 誘發較弱越線；`tau O/E + K394R` 造成 91% 異常 β 葉。⚠️ 全篇過量表現組皆缺 `OK107/+` 與 `UAS/+` 單親本對照 |
 | [[s-toppe-2026-mb-autophagy-prescale]] | 驅動 `UAS-Atg5-RNAi`（BDSC #34899）做 10 日齡雌腦全腦無標記蛋白體、頭部 RNA-seq、全腦 `Ref(2)P` 染色與雌雄壽命（Figs. 3C–D, 5–7） | 全腦檢出 ~3,500 蛋白（471 升／172 降）與廣泛非細胞自主 `Ref(2)P` 堆積；但壽命上 `ok107 > Atg5-RNAi` 雌雄皆短命於 `UAS-Atg5-RNAi/+` 對照（僅更專一的 `vt30559` 雄蠅延壽），且蛋白體與 RNA-seq 皆缺 `UAS/+` 對照 |
+| [[s-martinez-cordera-2025-sucrose-preference-memory]] | 在 [[e-dumb2]]（`Dop1R1`）突變背景驅動內源 UAS 補回多巴胺 D1 受體（`dumb²/dumb²; OK107/+`），測 3 min 30:30 預暴露後 4:4 蔗糖偏好強化（Fig. 5） | 救援組由 Naive 25.41% 升至 Exp 41.44%（*p* = 0.0104，與 `OK107/+` 對照 26.07% → 43.53% 相當）；惟未檢定救援 Exp vs 突變 Exp 跨組差異，且未用 `Gal80^ts` 排除發育期或非蕈狀體表現 |
 
 數值見 [[numbers]]。
 

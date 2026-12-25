@@ -4337,3 +4337,34 @@ PI ＝ 選無氣味臂的百分比 − 選氣味臂的百分比；\* ＝ 與同�
 | `dfmr1` 與 `5-HT2AR` RNAi 缺陷（Fig. 1C） | 立即學習 `F(4,75)=16.54`：`5HT2AR` RNAi `p=2.588×10⁻⁴`、`dfmr1` `p=1.924×10⁻⁶`；24 h 記憶 `F(4,75)=36.21`：`5HT2AR` RNAi `p=6.347×10⁻³`、`dfmr1` `p=3.0×10⁻¹¹`（`SERT` RNAi `ns`） | 7–9 dpe 混合性別，~100 隻／組，n=16 組，T 迷宮 12×1.5 s 80 V 單次訓練立即／24 h，盲算 PI，one-way ANOVA + Tukey | 單次訓練 24 h 對照 `w1118` PI ≈ 0.36；缺感官對照 |
 | `Trhn` OE 與 `SERT` RNAi 救援（Figs. 2–4） | `UH1>Trhn` 學習 `p=3.367×10⁻⁹`／記憶 `p=2.645×10⁻⁶`；`UH1>SERT RNAi` 學習 `p=4.388×10⁻⁷`／記憶 `p=6.644×10⁻⁷`（n=16）；MB 5-HT：`Trhn` OE > `SERT` RNAi（三驅動子 `p ≤ 2.528×10⁻⁵`, n=10–15） | `UH1`（全身）／`elav`（全神經元）／`repo`（全膠細胞），無 `Gal80^ts` 與 MB 專一品系 | Fig. 4 圖說五處將顯著 two-way ANOVA F 值誤寫為 `no significant` |
 | `5-HT2AR` RNAi 與 OE（Figs. 5–6） | `dfmr1` MB `5-HT2AR` 下降（未受訓 `p=7.858×10⁻³`／受訓 `p=9.630×10⁻³`）；`UH1>5HT2AR` 救援學習 `p=2.404×10⁻⁵`（`UH1 > repo` `p=8.799×10⁻³`）、記憶 `p=2.762×10⁻⁴`（n=16） | anti-Trio 勾勒 MB ROI（α′, β′, γ 葉）＋ anti-5HT2AR（Abcam ab140524）盲測，n=10–15 單側 MB 葉 | Fig. 6D–E 圖說把顯著上升誤寫成 `decrease/loss`；Methods 稱 `mean pixel`、Results 稱 `sum of slices` |
+
+
+### [[s-martinez-cordera-2025-sucrose-preference-memory]]（Martinez-Cordera, Sakai, Saitoe & Ueno 2025, *Mol Brain* 18: 32）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 野生型 CS 孔位縮減雙選 PI（Fig. 1B） | `30:30` 85.92%（n=6）、`15:15` 67.32%（`ns, p = 0.2820`, n=9）、`4:4` 23.36%（`p < 0.0001`, n=10）、`2:2` 21.65%（`4:4 vs 2:2 ns, p = 0.9996`, n=8） | 飢餓 9 h、黑暗 15 min 雙選 150 vs 100 mM 蔗糖，PI = 100×(Nb−Nr)/(Nb+Nr+Np)；每點約 40 隻，圖說稱中位數 | 正文誤稱 15:15 顯著降低；原文未報 n（目視點數計）；部分圖說數值與箱線圖中位線略有出入 |
+| 3 min `30:30` 預暴露後 `4:4` 測試（Fig. 2） | 標準 4:4：29.58% → 42.08%（`p = 0.0029`）；染劑對調：9.59% → 33.02%（`p < 0.0001`）；2:2：17.86% → 49.26%（`p = 0.0278`）；4:4 位置對調：29.70% → 60.08%（`p = 0.0004`）；4:4→4:4：25.6% vs 25.15%（`p = 0.7663`） | 無染劑 30:30 預暴露 3 min → 含染劑測試盤 12 min（雙尾 Student's t 檢定） | 染劑對調基線降 ~20%；正文誤稱圖 2B 為 41% vs 25% |
+| 比較經驗保留時程（Fig. 2N） | Naive 25.14%、30 min 41.88%（`p = 0.0158`）、60 min 40.41%（`p = 0.0293`）、120 min 41.97%（`p = 0.0152`） | One-way ANOVA + Dunnett | 正文稱含立即組但圖面無 0 min；120 min 組無 11 h 飢餓對照 |
+| 單一濃度 vs 雙濃度預暴露（Fig. 3B） | `100/150 mM` 43.71%、僅 `100 mM` 9.08%、僅 `150 mM` 8.43%（均 `p < 0.0001`） | One-way ANOVA + Tukey | 缺同批 Naive 對照；單一濃度預暴露低於全篇 Naive 基線（22%–30%） |
+| 記憶突變株與 `OK107` 救援（Figs. 4–5） | `dumb^2`：25.64% → 27.22%（t 檢定 `p = 0.8004`／ANOVA `p = 0.9998`）；`rut^1`：22.91% → 24.99%（`p = 0.7092`）；`OK107/+`：26.07% → 43.53%（`p = 0.0127`）；`dumb^2/dumb^2; OK107/+`：25.41% → 41.44%（`p = 0.0104`） | 60 孔雙選；圖 4 稱 t 檢定、圖 5 為 ANOVA + Tukey | 圖 4C 圖說誤將 `rut^1` 30:30 抄為 85.92%（圖上實約 68%–70%）；圖 4B/5 重用 `dumb^2` 數據；無 `Gal80^ts` |
+
+
+### [[s-tamberg-2026-daughterless-olfactory-learning]]（Tamberg, Kiir, Tuvikene ... Koppel & Timmusk 2026, *eNeuro* 13(1): ENEURO.0051-25.2025）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 成蟲頭部 `3xFLAG-Da` ChIP-seq（Fig. 1） | 顯著峰 **2,553** 個、對應 **2,126** 基因；~75% 位於 TSS ≤1 kb；偏好 `CAGCTG`（20% vs 5%，OR = 4.35）、`CAGGTG`（OR = 3）、`CAGATG`（OR = 2.45） | 1–3 d 整頭（雌雄各半，n=2），DiffBind `log2FC ≥ 1`, `FDR ≤ 0.05` | 組織（整頭）與 RNA-seq（手剖腦）不一致 |
+| 活體 `12xE-box-min-luc` 與 `EmcOE` RNA-seq（Figs. 2–4） | 冷光活性降至 ~0.53（`p = 0.0013`, n=4；`min-luc` `p = 0.8534`）；DEG **772**（266 上調、506 下調）；與 ChIP 交集 **124**（36 上調 13.5% `p = 0.0372`、88 下調 17.4% `p = 2.04×10⁻⁸`） | 0–24 h 手剖腦（175 雄＋175 雌／重複，n=4），DESeq2 `|log2FC| ≥ 0.2`, `padj ≤ 0.05` | `elav^C155 > emc` 為全程持續抑制；缺 `UAS/+` 對照 |
+| 2 M 蔗糖獎賞學習與感官對照（Figs. 5–6） | `elav > emc` PI ~0 vs ~0.3（`p = 0.00323`, n=12；MCH/OCT/糖皆 `ns`）；`nSyb > da^RNAi` PI ~−0.13 vs ~0.14（`p = 0.0327`, n=12；**OCT 失靈 `p = 0.0357`**）；`ts-Gal80; elav > emc` 29 °C 24 h PI ~0.01 vs ~0.18（**`p = 0.175`**, n=12；*emc* mRNA ×1.5 `p = 0.0467`, n=3） | T 迷宮互惠立即學習（90 s 後測 2 min），雙尾 Wilcoxon rank-sum（n=12 學習、n=8 感官） | 成蟲專一誘導未達顯著；無蕈狀體專一品系 |
+| 離體 puromycin 整體轉譯速率（Fig. 7） | `DaOE` 下降約 20%（~0.80，`*p < 0.05`）；`EmcOE` 無顯著差異（~1.01，`ns`） | 3–4 h 齡腦 5 µM puromycin 1 h，anti-Puro/Coomassie WB（n=4，paired t） | 與轉錄體預測方向相反；方法稱 7 雄＋7 雌但 `DaOE` 結果稱無雄蠅羽化 |
+
+
+### [[s-de-queiroz-2025-axonal-rna-ltm]]（de Queiroz, Laghrissi, Rajeev ... Hubstenberger & Besse 2025, *Nat Commun* 16: 2560）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 突觸小體 RNA-seq 與 Imp 結合組（Figs. 1, 3） | 突觸富集 **879** RNA（`log2FC ≥ 0.85, Padj < 0.05`, n=3）；Imp iCLIP **1,577**（n=2）、MB γ RIP-chip **242**（`log2FC > 1`, n=2）；三路交集 24 基因（放寬突觸小體 `log2FC > 0`），驗證 10 種軸突標靶 | 400 mg 成蟲頭蔗糖梯度突觸小體；Airyscan 全腦 smFISH（γ 軸突 n=18–24 腦） | `act5C`/`eIF4A`/`eIF4E-1` 屬 `iCLIP ∩ synaptosome`（264），`arc1` 屬 `RIP ∩ synaptosome`（23） |
+| 3′UTR 充分性與 γ5 區室化（Figs. 4–5） | 四條 3′UTR（`lk6`/`pabp`/`prof`/`act5C`）均顯著提升 `gfp` 軸突點數（`p = 0.0097 / <0.0001 / 0.0377 / 0.0113`, n=8–14）；6 種標靶富集於 γ5（`act5C`/`arc1`/`pabp`/`eIF4A`/`prof`/`cg15098`）；`MB315C > Kir2.1` 使 *arc1* γ5 正規化富集由 100 降至約 60（`p < 0.0001`, n=16 vs 15） | Kruskal–Wallis + Dunn's；圖 5D 為雙尾 Mann–Whitney | `MB315C > Kir2.1` 無 `Gal80^ts` 且缺 `Gal4/+` 對照；圖 5 橫軸誤印 `cg15018`、`MB315>Kir2.1` |
+| `imp-ΔPLD` 結合與軸突定位（Fig. 6） | WT vs `imp-ΔPLD` 3′UTR iCLIP 決定係數 **`R² > 0.95`**；10 種標靶中 **5 種**軸突定位顯著下降（`arc1` `<0.0001` 近歸零、`eIF4A` `0.0058`、`cg15098` `0.0008`、`prof` `<0.0001`、`act5C` `0.0035`），另 5 種 `ns`（`p = 0.0719–0.9330`, n=17–25） | 雙尾 Mann–Whitney | 全篇未直接量測軸突局部蛋白質合成速率 |
+| `imp-ΔPLD` 求偶制約 STM/LTM 與 `201Y` 救援（Fig. 7） | LTM：CS 約 **0.18**（n=32）vs `imp-ΔPLD` 約 **0.00**（n=36，`p = 0.0024`）；STM：約 **0.42**（n=22）vs 約 **0.38**（n=24，`p = 0.4713`）；救援組 `201Y > gfp-imp` 約 **0.17**（n=67）vs CS 約 **0.14**（n=132, `p = 0.7706`）、vs `201Y/+` 約 **0.04**（n=52, `p = 0.0389`）、vs `UAS-gfp-imp/+` 約 **0.08**（n=108, **`p = 0.1547`**） | 3×2 h 間隔訓練，30 min STM / 24 h LTM；t 檢定（7A–B）與 ANOVA + Dunnett（7C） | ⚠️ 圖 7C 在 `UAS-gfp-imp/+` 上誤標 `*` 但圖說 `p = 0.1547`；縱軸誤標 `%`；未公布 `CI_naive` |

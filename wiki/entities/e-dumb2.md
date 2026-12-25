@@ -1,7 +1,7 @@
 ---
 title: dumb² 等位基因（*dumb²*）
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-26
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -22,6 +22,7 @@ PiggyBac 是一種轉位子；它插進 *DopR* 基因後讓該基因失效，而
 |---|---|---|
 | Vogt 2014 | 「DopR null mutant *dumb²*（which also allows *dumb* expression via GAL4）」 | MB247-GAL4，正文只寫「in the KCs」，未說涵蓋哪幾類 KC |
 | Ichinose 2015 | *dumb²*，在它的背景下以 MB247 驅動 UAS-DopR1 | MB247-GAL4；親本為 *UAS-DopR1;;dumb²* 或 Canton-S 雌 × *MB247-GAL4;dumb²* 或 *dumb²* 雄 |
+| Martinez-Cordera 2025 | *dumb²*（第一內含子 piggyBac 含 UAS 插入，雜交 GAL4 直接恢復內源 Dop1R1 表現） | [[e-ok107-gal4]]（基因型 `dumb²/dumb²; OK107/+`，泛蕈狀體，無 `Gal80^ts`） |
 
 數值見 [[numbers]]。
 
@@ -31,6 +32,7 @@ PiggyBac 是一種轉位子；它插進 *DopR* 基因後讓該基因失效，而
 |---|---|---|
 | [[s-vogt-2014-shared-visual-olfactory-circuits]] | **顏色**制約的欲求與嫌惡記憶（立即測，n ＝ 8–16） | *dumb²* 兩種記憶皆近零（野生型 +0.22／−0.21 → −0.01／−0.01）；KC 中補回 DopR⁺ 後**嫌惡回復到約 97%、欲求只回到約 58%**（本庫計算）。**關鍵對照**：表 1 顯示 *dumb²* 與救援組的天生電擊迴避**都**異常（−0.289 與 −0.255，野生型 −0.471），但救援組的記憶回來了，所以記憶缺陷不是感覺缺陷 |
 | [[s-ichinose-2015-reward-recurrent-circuit]] | 獎賞的長期記憶（氣味，24 小時） | 在 *dumb²* 背景下以 MB247 在 KC 補回 DopR1，長期記憶與野生型「無顯著差異」，但柱高約為野生型七成、n ＝ 7 |
+| [[s-martinez-cordera-2025-sucrose-preference-memory]] | 純味覺 150 vs 100 mM 蔗糖雙選（30:30 預暴露 3 min → 4:4 測試） | *dumb²* 保留高孔位即時辨別（30:30 96.81% vs CS 94.78%），但喪失預暴露強化（25.64% → 27.22%，`ns`）；以 `OK107-GAL4` 救援恢復強化（25.41% → 41.44%，*p* = 0.0104，圖 5）。⚠️ 未檢定救援 Exp vs 突變 Exp 跨組差異，圖 4B 與圖 5 重用同一批 `dumb²` 數據，且無 `Gal80^ts` |
 
 ## 已知的問題
 
@@ -46,5 +48,5 @@ PiggyBac 是一種轉位子；它插進 *DopR* 基因後讓該基因失效，而
 - 驅動品系：[[e-mb247-gal4]]、[[e-c739-gal4]]、[[e-mb008b]]、[[e-split-gal4]]
 - 細胞：[[e-kenyon-cell]]
 - 概念：[[c-appetitive-memory]]、[[c-camp-signaling]]
-- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-kaldun-2025-dop1r2-memory-phases]]
+- 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-kaldun-2025-dop1r2-memory-phases]]、[[s-martinez-cordera-2025-sucrose-preference-memory]]
 - 待開頁面：`e-dop1r2`、`e-piggybac`

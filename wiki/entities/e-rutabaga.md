@@ -1,7 +1,7 @@
 ---
 title: rutabaga 基因（rutabaga, rut）
 created: 2026-10-26
-updated: 2026-12-18
+updated: 2026-12-26
 tags: [entity, active, mb-learning]
 confidence: medium
 ---
@@ -52,6 +52,7 @@ confidence: medium
 | [[s-gervasi-2010-pka-dynamics]] | *rut2080*/Y 雄蠅（P 因子插入 *rut* 編碼區；作者引 Levin et al. 1992 稱為無效突變），帶 AKAR2 與 238Y（[[e-238y-gal4]]） | Canton-S 背景 | AKAR2/+;238Y/+；*rut2080*/+ 雌蠅 2 h 記憶與 forskolin 反應正常 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | ***Adcy1^2080^***（該篇一律寫成 *Adcy1*，並出現 *Adcyp1* 與 *Adyc1* 兩種誤拼） | 正文未述；該篇所用的驅動品系 R14H06-GAL4 本身就是 ***Adcy1* 的蕈狀體增強子**（見 [[e-r14h06-gal4]]） | 野生型受訓（WTT）與天真，三組一起做單細胞定序 |
 | [[s-nobel-2025-mate-copying-ltsm]] | *rut^2080^* 同型合子雌蠅（`rut/rut`）搭 `UAS-rut+` 與三條 KC 驅動品系（[[e-c739-gal4]]、`NP1131`、[[e-mb247-gal4]]） | Gal4 品系回交 `w^1118`（Canton-S 背景）至少 5 代 | `rut/rut; Gal4/+` 與 `+/+; Gal4/+`（活體）或 Canton-S WT（照片）；⚠️ 全文缺 `rut/rut; UAS-rut+ / +` 效應子單親本對照 |
+| [[s-martinez-cordera-2025-sucrose-preference-memory]] | *rut¹*（全身突變，未做蕈狀體救援） | 正文未述回交代數，對照為 Canton-S | 同配置 CS 野生型（30:30、15:15、4:4）及 *rut¹* 未受訓組 |
 
 表中四篇用到三種等位基因（*rut*^PS511、*rut¹*、*rut2080*），其中 *rut2080* 有兩篇用到（[[s-gervasi-2010-pka-dynamics]] 與 [[s-jones-2025-memory-transcriptome-time-course]]，後者寫成 *Adcy1^2080^*）。**三種是否同樣完全失去功能：？待查**——沒有任何一篇在自己的實驗裡驗證過剔除程度。另有 [[s-hige-2015-individualized-mbon-tuning]] 也用 *rut2080* 半合子雄蠅，列在下表。
 
@@ -65,6 +66,7 @@ confidence: medium
 | [[s-hige-2015-individualized-mbon-tuning]] | `rut2080` 半合子雄蠅（利用 `rutabaga` 在 X 染色體上）；GCaMP5 量 α2sc 的氣味反應，比較「同一隻左右兩側」與「不同果蠅之間」 | **庫內唯一一筆讓 `rutabaga` 負責「個體差異本身」的來源。** 突變體的跨蠅變異大幅消失，而**方向是變得更像**（跨蠅相關 0.15 → 0.60，對照的組內是 0.73、突變的組內是 0.62，兩者無顯著差異）。**所以「每隻果蠅不一樣」是一個需要 cAMP 訊號維持的狀態，不是接線的誤差。** 作者自陳兩條界線：突變體的反應仍與 KC 的整體反應不同（所以 `rutabaga` 不是唯一決定因素）；突變體的組內相關有下降趨勢但未達顯著 |
 | [[s-jones-2025-memory-transcriptome-time-course]] | **庫內第一次把這個突變株當成「記憶缺損對照」送進單細胞轉錄體**：以 CAMEL 分選 CREB 被活化的蕈狀體細胞，*Adcy1^2080^* 組 37 顆，與野生型受訓 104 顆、天真 48 顆一起分群 | **突變株的細胞不是分不開，而是偏到另一群**：它們佔第 3 群的多數（圖 5G），在移除蕈狀體基因後重做的分群裡構成 B 群的 51%（被描述為 αβ 神經元）。**本庫因此第一次有了這個突變株的轉錄體側寫**——庫內其餘各篇對它的描述全部停在行為與 cAMP／PKA 影像層次。⚠️ 但要注意該篇**沒有驗證 *Adcy1^2080^* 在這批細胞裡真的沒有功能**，也沒有量 *Adcy1* 自身的轉錄量 |
 | [[s-nobel-2025-mate-copying-ltsm]] | **社會觀察學習（交配模仿）22–25 h 長期社會記憶（LTSM）空間救援**：在 `rut^2080` 同型合子雌蠅中分別於 α/β（`C739`）、γ（`NP1131`）或 α/β＋γ（`MB247`）回補 `UAS-rut+`，並以 2D 交配照片驗證 `MB247` | 單獨回補 α/β（*P* = 0.708）或 γ（*P* = 0.457）皆不足以救回活體 LTSM，唯同時回補 α/β＋γ（`MB247`）可救援活體（*P* = 0.025；對突變對照 Fisher *P* = 0.034）與 2D 照片（*P* = 0.006；Fisher *P* = 0.008）LTSM。⚠️ 未測 α′/β′ 葉、無 `Gal80^ts` 成蟲限定、且缺 `UAS-rut+ / +` 對照 |
+| [[s-martinez-cordera-2025-sucrose-preference-memory]] | **純味覺 60 孔蔗糖雙選（150 vs 100 mM）**：測高孔位即時辨別（30:30、15:15、4:4）與「3 min 30:30 預暴露 → 4:4 測試」經驗強化記憶 | 未受訓高孔位辨別與 CS 無顯著差異（圖 4C，均 ns；惟圖說誤將 `rut¹` 30:30 抄成 85.92%，圖上實約 68%–70%），但預暴露後完全喪失 4:4 偏好強化（22.91% → 24.99%，*p* = 0.7092，圖 4D）。⚠️ 未做 `rut¹` 蕈狀體救援，亦未報樣本數 `n` |
 
 > 數值見 [[numbers]]。**只提到、未使用的來源**：[[s-ichinose-2015-reward-recurrent-circuit]] 在背景引 Trannoy et al. 2011，稱 *rut* 的環化酶在 α/β KC 中作用於長期記憶，本身沒有用 *rut* 突變。其餘來源頁以文字搜尋 `rutabaga`、`rut` 都找不到（2026-10-26 搜尋；之後收錄的 Tumkaya 2025、Minnick 2026 也不用 *rut* 突變）。2026-11-13 新收的 11 篇中另有兩篇只是提到：
 >
@@ -88,5 +90,5 @@ confidence: medium
 - 實體：[[e-dunce]]、[[e-238y-gal4]]、[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-epac-camp-sensor]]、[[e-t-maze]]、[[e-dopamine-receptor]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-timing-rules]]
 - 綜述：[[syn-contradictions]]（3.9 突變株的兩段式記憶衰減）
-- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-nobel-2025-mate-copying-ltsm]]
+- 來源：[[s-tully-1985-classical-conditioning]]、[[s-tomchik-2009-camp-dynamics]]、[[s-gervasi-2010-pka-dynamics]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-aso-2019-nitric-oxide-cotransmitter]]、[[s-dylla-2017-trace-conditioning-dan-plasticity]]、[[s-hige-2015-individualized-mbon-tuning]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-nobel-2025-mate-copying-ltsm]]、[[s-martinez-cordera-2025-sucrose-preference-memory]]
 - 待開頁面：`e-amnesiac`

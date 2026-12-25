@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-26] ingest | 每日自動收錄 3 篇（Martinez-Cordera 2025、Tamberg 2026、de Queiroz 2025）
+
+- 週六平日收錄日，依登記日期先後收錄 3 篇（12-24 新找餘 1 篇＋12-25 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 293 → **296 頁**；來源 114 → **117**）：
+  1. `2025-Comparative experience shapes sucrose preference through memory in Drosophila.pdf`（*Mol Brain* 18: 32，CC BY 4.0，5 圖裁切 `assets/martinez2025-fig1..5.jpg`）→ [[s-martinez-cordera-2025-sucrose-preference-memory]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 [[e-rutabaga]]、[[e-dumb2]]、[[e-ok107-gal4]]、`numbers.md`、`index.md`；驗收 1 輪全採納）。
+  2. `2026-The E-Protein Daughterless Regulates Olfactory Learning of Adult Drosophila melanogaster.pdf`（*eNeuro* 13(1): ENEURO.0051-25.2025，CC BY 4.0，7 圖裁切 `assets/tamberg2026-fig1..7.jpg`）→ [[s-tamberg-2026-daughterless-olfactory-learning]]（歸入 `mb-learning`，`confidence: medium`；同步更新 `numbers.md`、`index.md`；驗收 1 輪全採納並重裁 fig4）。
+  3. `2025-Axonal RNA localization is essential for long-term memory.pdf`（*Nat Commun* 16: 2560，CC BY 4.0，7 圖裁切 `assets/dequeiroz2025-fig1..7.jpg`）→ [[s-de-queiroz-2025-axonal-rna-ltm]]（歸入 `mb-memory-dynamics`；同步更新 [[c-courtship-conditioning]]、`numbers.md`、`index.md`；驗收 1 輪全採納並重裁 fig4/fig5）。
+
 ## [2026-12-25] ingest | 每日自動收錄 3 篇（Toppe 2026、Pavlowsky 2025、Du 2026）
 
 - 週五平日收錄日，依登記日期先後收錄 3 篇（12-23 新找 2 篇＋12-24 新找第 1 篇），各完成 1 輪獨立驗收並全數採納修正（規模 290 → **293 頁**；來源 111 → **114**）：
