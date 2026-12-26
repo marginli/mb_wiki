@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-27] ingest | 週日門檻回查日：收錄 2 篇（Perron 2026、Segu 2025）＋門檻回查新開 3 實體頁
+
+- 週日門檻回查日，收錄 2/2 篇並完成 1 輪門檻回查（新開 3 實體頁），均跑獨立驗收輪並全數核實採納（規模 296 → **301 頁**；來源 117 → **119**、實體 127 → **130**）：
+  1. `2026-Neuron-secreted chemokine-like Orion interacts with the glial receptor Draper during mushroom body neuronal remodeling in Drosophila.pdf`（*Front Cell Dev Biol* 13: 1664285，CC BY，4 圖裁切 `assets/perron2026-fig1..4.jpg`）→ [[s-perron-2026-orion-draper-mb-remodeling]]（零行為或學習實驗，歸入 `mb-development` 第 5 篇；同步更新 `numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2025-Tequila, the Serine Protease, Is Involved in Sleep-Dependent Memory Consolidation in Drosophila.pdf`（*eNeuro* 12(8): ENEURO.0566-24.2025，CC BY 4.0，5 圖裁切 `assets/segu2025-fig1..5.jpg`）→ [[s-segu-2025-tequila-sleep-memory]]（歸入 `mb-memory-dynamics`、`sleep-arousal`，`confidence: medium`；同步更新 [[c-sleep-regulation]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  3. **週日門檻回查 1 輪（第二類：已過門檻開新頁）**：開出 [[e-gh146-gal4]]（10 篇實際使用）、[[e-201y-gal4]]（8 篇實際使用）與 [[e-thip]]（3 篇實際使用），同步將全庫 20 個頁面之反引號轉為內部連結並登記於 `index.md`；三頁經獨立驗收輪 1 輪逐條核查全數採納修正（詳見 `work/20261227/review.md`）。
+
 ## [2026-12-26] ingest | 每日自動收錄 3 篇（Martinez-Cordera 2025、Tamberg 2026、de Queiroz 2025）
 
 - 週六平日收錄日，依登記日期先後收錄 3 篇（12-24 新找餘 1 篇＋12-25 新找 2 篇），各完成 1 輪獨立驗收並全數採納修正（規模 293 → **296 頁**；來源 114 → **117**）：

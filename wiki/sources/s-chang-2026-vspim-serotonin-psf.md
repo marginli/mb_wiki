@@ -183,7 +183,7 @@ flowchart TD
 - [[s-cheng-2025-hybrid-pn-kc-networks]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]] — 蕈狀體萼部氣味價值分區之連結體與功能對位
 - [[t-dopamine-to-plasticity]]、[[t-timing-rules]] — 跳脫經典多巴胺路徑之電擊後血清素訊號候選機制
 - [[e-projection-neuron]]、[[e-kenyon-cell]]、[[e-ok107-gal4]]、[[e-th-gal4]]、[[e-gcamp]] — 本篇使用之神經元族群與成像工具
-- 待開頁面：`e-vspim`、`e-gh146-gal4`、`e-serotonin`、`c-post-shock-firing`
+- 待開頁面：`e-vspim`、[[e-gh146-gal4]]、`e-serotonin`、`c-post-shock-firing`
 
 ## 出處
 

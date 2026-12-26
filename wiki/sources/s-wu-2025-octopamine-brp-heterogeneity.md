@@ -233,7 +233,7 @@ flowchart TD
 - [[c-sleep-regulation]] — 12 小時機械睡眠剝奪以 *Tβh* 依賴方式縮小 γ 葉 Brp 異質性
 - [[e-kenyon-cell]]、[[e-oa-vpm3]]、[[e-octopamine-receptor]]、[[e-tbh]]、[[e-tdc2-gal4]]、[[e-rutabaga]]、[[e-r13f02]]、[[e-r58e02]]、[[e-mb008b]]、[[e-gcamp]]、[[e-dopamine-receptor]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-th-gal4]]、[[e-hemibrain]]、[[e-mushroom-body]]
 - [[s-franke-2026-octopamine-tunes-dan]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-gervasi-2010-pka-dynamics]]、[[s-perisse-2016-feedforward-inhibition-toggle]]
-- 待開頁面：`e-brp`、`e-cacophony`、`e-mb009b`、`e-mb370b`、`e-mb022b`、`e-ok371-gal4`、`e-vt64246-gal4`、`e-gh146-gal4`、`e-crispr-cas9`、`c-active-zone-heterogeneity`
+- 待開頁面：`e-brp`、`e-cacophony`、`e-mb009b`、`e-mb370b`、`e-mb022b`、`e-ok371-gal4`、`e-vt64246-gal4`、[[e-gh146-gal4]]、`e-crispr-cas9`、`c-active-zone-heterogeneity`
 
 ---
 

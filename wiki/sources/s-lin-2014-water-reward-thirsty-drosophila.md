@@ -203,7 +203,7 @@ flowchart TD
 - [[c-appetitive-memory]]、[[c-mb-compartment]]、[[c-octopamine-reward-signal]]、[[c-acquisition-vs-retrieval]]
 - [[t-innate-learned-integration]]、[[t-mbon-to-action]]、[[t-memory-updating]]
 - [[s-lin-2014-apl-sparse-decorrelation]]（同年同期刊同第一作者姓氏之另一篇，勿混淆）、[[s-yamagata-2015-distinct-reward-dans]]、[[s-owald-2015-mbon-activity-behavior]]、[[s-jovanoski-2023-reward-seeking-despite-punishment]]、[[s-burke-2012-octopamine-dopamine-reward]]、[[s-krashes-2008-appetitive-ltm-single-session]]
-- 待開頁面：`e-ppk28`、`e-0104-gal4`、`e-0273-gal4`、`e-np1131-gal4`、`e-201y-gal4`、`e-r15a04-gal80`、`c-water-reward-learning`
+- 待開頁面：`e-ppk28`、`e-0104-gal4`、`e-0273-gal4`、`e-np1131-gal4`、[[e-201y-gal4]]、`e-r15a04-gal80`、`c-water-reward-learning`
 
 ---
 

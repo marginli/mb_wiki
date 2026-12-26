@@ -67,4 +67,4 @@ confidence: medium
 - 相關來源：[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-aso-2014-mbon-valence]]
 - 概念與實體：[[c-sleep-regulation]]、[[c-memory-consolidation]]、[[c-sparse-coding]]、[[c-pattern-separation]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-oa-vpm3]]、[[e-tbh]]
 - 綜述：[[syn-contradictions]]（空缺 3.74、3.85）
-- 待開頁面：`e-thip`（促眠藥 Gaboxadol／THIP，Yan 2026 與 Kumar 2026 兩篇使用）、`c-arousal-threshold`（喚醒閾值，Reyes 2026 與 Kumar 2026 兩篇實測）
+- 待開頁面：[[e-thip]]（促眠藥 Gaboxadol／THIP，Yan 2026 與 Kumar 2026 兩篇使用）、`c-arousal-threshold`（喚醒閾值，Reyes 2026 與 Kumar 2026 兩篇實測）

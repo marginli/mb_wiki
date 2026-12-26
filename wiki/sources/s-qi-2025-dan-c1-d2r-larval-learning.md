@@ -237,7 +237,7 @@ flowchart TD
 - [[s-weber-2025-larval-taste-punishment-dans]] — 同期研究顯示光遺傳活化 `DAN-c1` 無法取代高鹽懲罰，並比較四對 DL1 DAN 的味覺分工
 - [[c-sparse-coding]] — 訓練期全域光活化 `201Y` MBN 可能破壞氣味稀疏編碼而非等價於 D2R 缺失
 - [[s-poppinga-2026-no-memory-through-metamorphosis]] — 與本篇討論所引「幼蟲記憶可跨變態保留（Tully 1994）」形成對照
-- 待開頁面：`e-dan-c1`、`e-201y-gal4`、`e-r76f02-ad-r55c10-dbd`、`c-d2r-autoreceptor`
+- 待開頁面：`e-dan-c1`、[[e-201y-gal4]]、`e-r76f02-ad-r55c10-dbd`、`c-d2r-autoreceptor`
 
 ## 出處
 

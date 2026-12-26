@@ -77,4 +77,4 @@ confidence: medium
 - 實體：[[e-kenyon-cell]]、[[e-mushroom-body]]、[[e-lateral-horn]]、[[e-accessory-calyx]]、[[e-apl-neuron]]、[[e-hemibrain]]、[[e-visual-projection-neuron]]、[[e-hallem-carlson-2006]]（把嗅小球換成氣味反應的那張對照表）
 - 綜述：[[syn-contradictions]]
 - 來源：[[s-tamura-2010-pqbp1-pn-acquisition]]、[[s-chan-2026-biased-connectivity-categorization]]、[[s-caron-2013-random-convergence]]、[[s-li-2020-mb-connectome]]、[[s-aso-2014-mb-architecture]]、[[s-minnick-2026-untrained-connectome]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-zimmerman-2026-larval-mb-laterality]]
-- 待開頁面：`c-microglomerulus`（微嗅小球；**來源頁只有 [[s-caron-2013-random-convergence]] 一篇提到**——2026-12-08 以 `grep -rln '微嗅小球\|microglomerul' wiki/` 確認，[[s-chan-2026-biased-connectivity-categorization]] 零命中；未過門檻）、`c-glomerulus`（嗅小球）、`e-gh146-gal4`
+- 待開頁面：`c-microglomerulus`（微嗅小球；**來源頁只有 [[s-caron-2013-random-convergence]] 一篇提到**——2026-12-08 以 `grep -rln '微嗅小球\|microglomerul' wiki/` 確認，[[s-chan-2026-biased-connectivity-categorization]] 零命中；未過門檻）、`c-glomerulus`（嗅小球）、[[e-gh146-gal4]]

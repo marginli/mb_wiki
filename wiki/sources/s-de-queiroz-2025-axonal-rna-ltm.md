@@ -214,7 +214,7 @@ flowchart TD
 - 概念：[[c-courtship-conditioning]]、[[c-mb-compartment]]、[[c-memory-consolidation]]
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-kir2-1]]、[[e-gal80ts]]、[[e-pam-cluster]]
 - 來源：[[s-pai-2013-orb-mb-v3-ltm]]、[[s-wu-2017-sequential-mbon-protein-synthesis]]、[[s-aso-2014-mb-architecture]]、[[s-chen-2026-kruppel-mb-neuroblast]]、[[s-toppe-2026-mb-autophagy-prescale]]
-- 待開頁面：`e-imp-rbp`、`e-201y-gal4`、`e-mb315c-gal4`
+- 待開頁面：`e-imp-rbp`、[[e-201y-gal4]]、`e-mb315c-gal4`
 
 ## 出處
 

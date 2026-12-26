@@ -360,7 +360,7 @@ DA1 與 DC3 各占全部連結的 **5.1%**，是最常見的兩個；分布明�
 - 綜述：[[syn-contradictions]]（空缺 3.44；**2026-12-08 另新增矛盾 1.28 ——本篇摘要的「不同類別的 KC 也不像是優先整合來自特定嗅小球組合的輸入」與 [[s-chan-2026-biased-connectivity-categorization]] 的圖 1D 正面牴觸，兩篇的洗牌模型不同，未裁決**）、[[syn-changelog]]
 - 來源：[[s-chan-2026-biased-connectivity-categorization]]（2026，**本篇摘要那一句的反例**：αβ 與 α′β′ 接「食物氣味 PN」比洗牌多，*p* < 0.001；它的洗牌不保留嗅小球的連結豐度，而本篇的保留——裁決只需把其中一篇的分組套進另一篇的洗牌，見矛盾 1.28）
 - [[numbers]] — 本篇貢獻了 200 顆 KC 的追蹤規模、爪數與覆蓋率、嗅小球分布與配對統計
-- 待開頁面：`e-gh146-gal4`（投射神經元驅動品系；本篇與庫內數篇使用，值得回查門檻）、`e-synaptobrevin-gal4`、`e-fruitless-gal4`、`c-glomerulus`（嗅小球）、[[e-projection-neuron]]、`c-microglomerulus`、`e-texas-red-dextran`
+- 待開頁面：[[e-gh146-gal4]]（投射神經元驅動品系；本篇與庫內數篇使用，值得回查門檻）、`e-synaptobrevin-gal4`、`e-fruitless-gal4`、`c-glomerulus`（嗅小球）、[[e-projection-neuron]]、`c-microglomerulus`、`e-texas-red-dextran`
 
 ## 出處
 

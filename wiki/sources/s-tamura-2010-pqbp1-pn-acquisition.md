@@ -224,7 +224,7 @@ flowchart TD
 - [[e-ok107-gal4]]、[[e-gal80ts]]、[[e-w1118]] — 本篇使用之驅動品系、溫控工具與野生型背景（`w(CS10)`）
 - [[e-superior-protocerebrum]] — 本篇圖 7 以 SMP 作為抗 dNR1 免疫染色之標準化參考區
 - [[s-lin-2014-apl-sparse-decorrelation]] — 同樣討論 `GH146`（含 APL）與 `NP225`（純 PN）之分工
-- 待開頁面：`e-dpqbp1`、`e-nmda-receptor`、`e-gh146-gal4`、`e-np225-gal4`、`e-c747-gal4`
+- 待開頁面：`e-dpqbp1`、`e-nmda-receptor`、[[e-gh146-gal4]]、`e-np225-gal4`、`e-c747-gal4`
 
 ## 出處
 

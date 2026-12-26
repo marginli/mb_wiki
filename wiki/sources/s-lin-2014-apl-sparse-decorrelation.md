@@ -520,7 +520,7 @@ KC 分三大類：γ 只投射到水平葉；αβ 與 α′β′ 的軸突分叉
 - 主題：[[t-stereotypy-to-individualization]]
 - 同一條線的來源：[[s-honegger-2011-sparse-coding-population]]（稀疏編碼的族群層級量測）、[[s-chen-2026-sleep-sk-pattern-separation]]（睡眠 → APL → 稀疏度 → 樣式分離）、[[s-charonitakis-2026-dishabituation-circuit]]（APL 的行為功能與連結體計數）、[[s-lazar-2026-olfactory-intelligence]]、[[s-minnick-2026-untrained-connectome]]（兩篇模型）、[[s-tully-1985-classical-conditioning]]（本篇引它說明不呈現 CS− 時表現較低）
 - [[numbers]] — 本篇貢獻了族群稀疏度與氣味間相關的六組條件值、三類 KC 阻斷的葉反應比值、行為分數，以及 δ-DL 選擇所依據的 ORN／PN 放電率
-- 待開頁面：`e-gh146-gal4`（投射神經元驅動品系，本篇用它做 APL 交集與 PN 造影；庫內另有 5 篇提到，**是否「實際使用」需逐篇清點，排入下一次門檻回查**）、`e-np2631-gal4`、`e-np225-gal4`、`e-r35b12-gal4`、`e-r64c08-gal4`、`e-gad`（麩胺酸脫羧酶；庫內 6 篇提到）、`e-rdl`（GABA_A 受體；庫內 5 篇提到）、`e-synapto-phluorin`（spH；庫內 3 篇提到）、`e-flp-frt`（Flp／FRT 交集策略；庫內 3 篇提到）、`e-single-fly-chamber`（Claridge-Chang 2009 的單果蠅行為室）、`c-inter-odor-correlation`（氣味間相關；⚠️ **本項原寫「本篇是庫內第一篇實際算它的來源」，是錯的**——[[s-chen-2026-sleep-sk-pattern-separation]] 已經算過，本篇是第二篇，兩篇的分母不同（像素對細胞 ROI）。目前被 [[c-pattern-separation]] 的「層次二」涵蓋）、`c-feedback-inhibition`（回饋抑制）
+- 待開頁面：[[e-gh146-gal4]]（投射神經元驅動品系，本篇用它做 APL 交集與 PN 造影；庫內另有 5 篇提到，**是否「實際使用」需逐篇清點，排入下一次門檻回查**）、`e-np2631-gal4`、`e-np225-gal4`、`e-r35b12-gal4`、`e-r64c08-gal4`、`e-gad`（麩胺酸脫羧酶；庫內 6 篇提到）、`e-rdl`（GABA_A 受體；庫內 5 篇提到）、`e-synapto-phluorin`（spH；庫內 3 篇提到）、`e-flp-frt`（Flp／FRT 交集策略；庫內 3 篇提到）、`e-single-fly-chamber`（Claridge-Chang 2009 的單果蠅行為室）、`c-inter-odor-correlation`（氣味間相關；⚠️ **本項原寫「本篇是庫內第一篇實際算它的來源」，是錯的**——[[s-chen-2026-sleep-sk-pattern-separation]] 已經算過，本篇是第二篇，兩篇的分母不同（像素對細胞 ROI）。目前被 [[c-pattern-separation]] 的「層次二」涵蓋）、`c-feedback-inhibition`（回饋抑制）
 
 ## 出處
 

@@ -59,4 +59,4 @@ MB247 是一段蕈狀體的調控序列，用它做成的工具在庫內有三�
 - 工具與受體：[[e-dopamine-receptor]]、[[e-dumb2]]、[[e-shibire-ts]]、[[e-gal80ts]]
 - 概念：[[c-acquisition-vs-retrieval]]、[[c-mb-compartment]]
 - 來源：[[s-vogt-2014-shared-visual-olfactory-circuits]]、[[s-ichinose-2015-reward-recurrent-circuit]]、[[s-matsuno-2026-age-related-memory-generalization]]、[[s-nobel-2025-mate-copying-ltsm]]
-- 待開頁面：`e-mb247-gal80`、`e-mb247-switch`、`e-201y-gal4`、`e-mb247-dsred`
+- 待開頁面：`e-mb247-gal80`、`e-mb247-switch`、[[e-201y-gal4]]、`e-mb247-dsred`

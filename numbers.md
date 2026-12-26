@@ -4368,3 +4368,23 @@ PI ＝ 選無氣味臂的百分比 − 選氣味臂的百分比；\* ＝ 與同�
 | 3′UTR 充分性與 γ5 區室化（Figs. 4–5） | 四條 3′UTR（`lk6`/`pabp`/`prof`/`act5C`）均顯著提升 `gfp` 軸突點數（`p = 0.0097 / <0.0001 / 0.0377 / 0.0113`, n=8–14）；6 種標靶富集於 γ5（`act5C`/`arc1`/`pabp`/`eIF4A`/`prof`/`cg15098`）；`MB315C > Kir2.1` 使 *arc1* γ5 正規化富集由 100 降至約 60（`p < 0.0001`, n=16 vs 15） | Kruskal–Wallis + Dunn's；圖 5D 為雙尾 Mann–Whitney | `MB315C > Kir2.1` 無 `Gal80^ts` 且缺 `Gal4/+` 對照；圖 5 橫軸誤印 `cg15018`、`MB315>Kir2.1` |
 | `imp-ΔPLD` 結合與軸突定位（Fig. 6） | WT vs `imp-ΔPLD` 3′UTR iCLIP 決定係數 **`R² > 0.95`**；10 種標靶中 **5 種**軸突定位顯著下降（`arc1` `<0.0001` 近歸零、`eIF4A` `0.0058`、`cg15098` `0.0008`、`prof` `<0.0001`、`act5C` `0.0035`），另 5 種 `ns`（`p = 0.0719–0.9330`, n=17–25） | 雙尾 Mann–Whitney | 全篇未直接量測軸突局部蛋白質合成速率 |
 | `imp-ΔPLD` 求偶制約 STM/LTM 與 `201Y` 救援（Fig. 7） | LTM：CS 約 **0.18**（n=32）vs `imp-ΔPLD` 約 **0.00**（n=36，`p = 0.0024`）；STM：約 **0.42**（n=22）vs 約 **0.38**（n=24，`p = 0.4713`）；救援組 `201Y > gfp-imp` 約 **0.17**（n=67）vs CS 約 **0.14**（n=132, `p = 0.7706`）、vs `201Y/+` 約 **0.04**（n=52, `p = 0.0389`）、vs `UAS-gfp-imp/+` 約 **0.08**（n=108, **`p = 0.1547`**） | 3×2 h 間隔訓練，30 min STM / 24 h LTM；t 檢定（7A–B）與 ANOVA + Dunnett（7C） | ⚠️ 圖 7C 在 `UAS-gfp-imp/+` 上誤標 `*` 但圖說 `p = 0.1547`；縱軸誤標 `%`；未公布 `CI_naive` |
+
+
+### [[s-perron-2026-orion-draper-mb-remodeling]]（Perron, Boulanger & Dura 2026, *Front. Cell Dev. Biol.* 13: 1664285）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 成蟲 7 天齡 γ 葉修剪外顯率（Fig. 1） | `drpr^indel3` **100%** 未修剪與碎片殘留（n=36）；`orion^1` **100%**（n>20）；`drpr^Δ5` **15%** 異常（`201Y-GFP`，n>20）／**28%** 異常（anti-Dlp，n>20）；`Nimc1^1; eater^1` **0%**（n>20） | 7 d 成蠅全腦共軛焦（`201Y > mCD8-GFP` + 抗 Fas2 1:10 或抗 Dlp 1:200）；重複 ≥3 次 | 圖 1A WT 未報 n；多組僅報 `n>20` 且無統計檢定；WB 方法誤寫 `20 mL` 與 `10% agarose gel` |
+| 三齡幼蟲膜錨定 Orion-CD2 招募 Drpr（Fig. 2） | Drpr 面積／MB 面積：`UAS-orion-myc` 約 **0.004** vs `UAS-orion-CD2-myc` 約 **0.24**（分布 ~0.07–0.46，`****P < 0.0001`，各 n=28）；背葉頂端 myc 強度 `10604 ± 561` vs `11114 ± 842`（25 次量測／5 MB，`p = 0.84`） | `orion^1; 201Y-GAL4-GFP` L3 幼蟲，Imaris XT，雙尾 Mann–Whitney U test | ⚠️ 圖 2C 誤差線寬度（約 ±0.10）實為 SD 而非圖說所寫 SEM |
+| 6 h APF 軸突端滴定無頭背葉（Fig. 3I） | `Orion-CD2` **100%** headless（n=61）；`drpr^indel3` 救回 **100%** preserved（n=40）；`UAS-drpr` 救回約 **62%** preserved（n=61，`****P < 0.0001`）；WT（n=46）、`drpr^indel3`（n=16）、`UAS-drpr`（n=92）均 **100%** preserved | `201Y-GAL4-GFP` 盲評 preserved vs headless；圖說 Chi-squared test（方法節寫 Fisher exact test） | 品系清單漏列面板 B 與 D 且編號錯位 |
+| 24 h APF 膠細胞端滴定背葉面積（Fig. 4J–K） | 對照 `repo-GAL4-GFP` 約 **140**（n=46）、`UAS-drpr` 約 **125**（n=34, `ns`）、`Orion-CD2` 約 **530**（n=41, `****`）、`Orion-CD2 + UAS-drpr` 約 **200**（n=39, `****` vs `Orion-CD2`）、`orion^ΔC` 約 **560**（n=30, `****`）、`drpr^indel3` 約 **630**（n=38, `****`） | `repo-GAL4` + anti-Dlp，Fiji 手動設閾值 `Analyze particle`，雙尾 Mann–Whitney U test | 縱軸無物理單位、圖 4K 未提多重比較校正、未交代盲測且以 `repo-GAL4` 推論星狀膠細胞 |
+
+
+### [[s-segu-2025-tequila-sleep-memory]]（Segu, Sansaria & Kannan 2025, *eNeuro* 12(8): ENEURO.0566-24.2025）
+
+| 指標 | 數值 | 定義／量測方式 | 註記 |
+|---|---|---|---|
+| 2 天齡 `tequila^f01792` 睡眠（Fig. 1C–H） | 雄：夜間睡眠增（`t(61)=8.135, p<0.001`）、日間段長降（`t(59)=4.213, p<0.001`）、日間段數增（`t(61)=7.041, p<0.001`）；雌：日間睡眠增（`t(53)=3.319, p=0.002`）、夜間增（`p<0.001`）、日間段長降（`p=0.03`）、日間段數增（`t(52)=10.97, p<0.001`） | DAM2 5 mm 管、連測 5 d LD、>5 min 不動＝睡眠（每組 25–32 隻）；SCAMP＋Python 拆淺眠（5–<10 min）／深眠（>10 min） | ⚠️ Significance Statement 稱 `no effect on sleep duration` 與圖 1–2 直接矛盾 |
+| 雄蠅 Y 迷宮 24 h 趨向 LTM 與 3 h STM（Fig. 1I–J） | 24 h LTM：`w^1118` 中位數約 **+0.05** vs `teq^f01792` 約 **−0.09**（`t(28)=3.599, p=0.001`，每組約 n=15）；3 h STM `ns`（約 +0.04 vs +0.06，n≈7–8） | 2–5 d 雄蠅（60–75 隻/組），12 h 飢餓、2 M 蔗糖＋OCT/MCH 1:1000，90 s 選擇 | 野生型基準 PI 貼近 0；缺感官趨向對照；圖 1J 橫軸誤印 `teq^f01972` |
+| THIP（0.1 mg/ml）誘眠與機械剝奪（Fig. 4） | 兩組日間睡眠增（`p=0.008 / <0.001`）；`teq^f01792` 平均段長增（`p<0.01`，Kruskal–Wallis/Dunn）、段數 `ns`；LTM 由約 **−0.04** 升至約 **+0.08**（`t(20)=2.320, p=0.03`）；加 48 h 機械剝奪跌回約 **−0.05**（`t(4)=7.096, p<0.002`, n=3） | 睡眠錄 24 h；記憶給藥落於訓練前（方法 36+12 h vs 結果 48 h） | ⚠️ 圖 4F `df=20` 與方法寫 6–7 重複矛盾；圖 4G 統計寫 `unpaired t test followed by Tukey` 且誤植組名 |
+| `MB247-GAL4 > teqRNAi` 睡眠與 LTM（Fig. 5） | 24 h 全天睡眠未見日間片段化（但圖 5B、5D 對 `MB247/+` 標 `***`）；3 h STM `ns`；24 h LTM 顯著下降（`p=0.003` vs `MB247/+`、`p=0.03` vs `teqRNAi/+`，ANOVA + Tukey） | `MB247-GAL4` × `TRiP.GL01328`（無 `Gal80^ts`、未驗 qPCR 敲低效率） | 圖 5 未拆日夜睡眠；圖 5A 橫軸誤印 `00 00 12 00 00` |

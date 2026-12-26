@@ -214,7 +214,7 @@ flowchart TD
 - [[numbers]] — 登記 `K394R`、`HDAC6 O/E`、`tau O/E`、`tau^K/O` 與雙突變之 β 葉越線與異常率及各批樣本數
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-ok107-gal4]]、[[e-c305a-gal4]]、[[e-w1118]]
 - 相關來源：[[s-marquilly-2026-appl-vnd-mb-axon]]、[[s-chen-2026-kruppel-mb-neuroblast]]、[[s-chung-2026-e93-kc-identity]]
-- 待開頁面：`e-tau`（果蠅微管相關蛋白 Tau，待第二篇實際操弄來源）、`e-hdac6`、`e-201y-gal4`、`e-anti-fasii`
+- 待開頁面：`e-tau`（果蠅微管相關蛋白 Tau，待第二篇實際操弄來源）、`e-hdac6`、[[e-201y-gal4]]、`e-anti-fasii`
 
 ## 出處
 
