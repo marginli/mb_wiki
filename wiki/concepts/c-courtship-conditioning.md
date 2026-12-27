@@ -1,7 +1,7 @@
 ---
 title: 求偶制約與它的兩個指標（courtship conditioning, CI and MI）
 created: 2026-12-04
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [concept, active, mb-memory-dynamics]
 confidence: medium
 ---
@@ -36,6 +36,7 @@ confidence: medium
 | [[s-jones-2026-bap60-swi-snf-ltm]] | 公蠅羽化後**單獨養 5 天**（96 孔盤，每孔 500 µL 食物），再與已交配母蠅同處：**長期 7 小時、短期 2 小時**（⚠️ **圖 1a 的時程示意圖畫「Training (1h)」，與方法節的 2 小時不一致**） | 休息 **20–24 小時**（長期）或 **1 小時**（短期）後，換一隻**新的已交配母蠅**，錄 10 分鐘 | 當成 *Bap60* 與 *pros* 兩個基因在成蟲蕈狀體裡的功能讀數，共 8 格 | 兩個基因都是**長期記憶歸零、短期記憶指數顯著上升**（*Bap60*：長期 MI 約 21.8 → 約 −4.8、短期約 19.5 → 約 36；*pros*：長期約 21.6 → 約 2.6、短期約 19.7 → 約 35.8）。**⚠️ 兩組的天真 CI 都低於同格對照（短期差 0.055 與 0.02，長期差 0.145 與 0.125），而論文只用它排除感覺與運動缺陷** |
 | [[s-zhou-2012-octopamine-oamb-courtship-conditioning]] | 公蠅隔離 **5–7 天**（`shi^ts` 18 °C 10–15 天；`TrpA` 22 °C 6–10 天），與 18–24 h 前交配之母蠅共處 **1 小時**（僅測立即短期記憶） | 訓練後**立即**換一隻**去頭處女母蠅**，錄影 **10 分鐘**（稱指標為 LI，公式與 MI 同但對單隻受訓雄蠅逐隻計分取平均 ± SEM） | 章魚胺（*Tβh^nM18^*、`Tdc2-Gal4`）與受體 OAMB（`OAMB-Gal4`、`oamb-/-`、`c739` 回補）之求偶制約功能讀數 | *Tβh* 突變與沉默 `Tdc2` 損害立即求偶記憶；活化 `Tdc2` 產生人工求偶抑制（LI 約 0.76）；`oamb-/-` 與沉默 `OAMB-Gal4` 亦損記憶（⚠️ 但圖 3A 單親本 `OAMB-Gal4/+` 於 29 °C LI ≈ 0.26 與實驗組 0.27 幾乎無異，圖 3D 回補組字母 `a,b` 與 `oamb-/-` `b,c` 重疊） |
 | [[s-de-queiroz-2025-axonal-rna-ltm]] | 雄蠅隔離 **5 天**，與 3 隻不同已交配雌蠅進行 **3×2 h 間隔訓練（休息 30 min）**（補充 `deGradFP` 為單輪 1 h STM／6 h LTM） | 訓練後 **30 min**（STM）或 **24 h**（LTM），25 mm 小室錄影 **12.5 min**（自 2.5 min 起 Fiji 自動計 CI），計算逐隻抑制指數 `1 − CI_trained/CI_naive` | `imp-ΔPLD` 軸突 RNA 運輸突變株與 `201Y > gfp-imp` 救援之行為驗證（圖 7） | `imp-ΔPLD` 專一損害 24 h LTM（約 0.18 → 約 0.00，*p* = 0.0024，n=32, 36）而保留 30 min STM（約 0.42 vs 0.38，*p* = 0.4713，n=22, 24）；⚠️ 圖 7C 救援組（約 0.17）對 `UAS-gfp-imp/+`（約 0.08）圖面標 `*` 但圖說實為 `p = 0.1547`（ns），且未公布 `CI_naive` |
+| [[s-raun-2025-trithorax-mb-metabolism-ltm]] | 與同實驗室 Jones 2025/2026 同架構：天真雄蠅與未接受之已交配母蠅配對 **1 h（STM）或 7 h（LTM）** | 休息 **1 h（STM）或 20 h（LTM）**後配對新已交配母蠅測 **10 min CI**，MI 比較採 10,000 次自助重抽檢定 | COMPASS（`Set1`/`trr`/`trx`/`Mnn1`）、Trx 目標基因（`Dgp-1`/`Ldh`/`MFS3`/`Hr51`）與代謝酵素（`GlyP`/`PyK`/`Pdp`/`Cs1`）敲低及 `UAS-Ldh` 救援讀數 | `trx`、`Dgp-1`、`Ldh`、`MFS3`、`Pdp`、`Cs1` 專一損害 LTM 並保留 STM；`UAS-Ldh` 於 `trx^RNAi` 救回 LTM（MI 約 0.16 → 0.32，n.s. vs 對照 0.39）。⚠️ 主圖 1A、4E、7C 僅繪相對 MI 無誤差棒，且 `Mnn1^RNAi-1` 顯著降 STM（`***`） |
 
 數值見 [[numbers]]。
 
@@ -60,5 +61,5 @@ confidence: medium
 
 - 概念：[[c-performance-index]]（陷阱 16 說明兩套分數為什麼不能並排）、[[c-memory-consolidation]]（求偶記憶把鞏固與維持分成兩段）、[[c-acquisition-vs-retrieval]]、[[c-transcriptional-memory-trace]]（三篇裡有兩篇用這套測驗產生轉錄資料）
 - 實體：[[e-gal80ts]]（三篇都用它把操作限制在成蟲期）、[[e-r14h06-gal4]]、[[e-intact]]、[[e-canton-s]]（兩篇的背景品系都與 Canton-S 有關）、[[e-tnt]]（Jones 2025 的阻斷工具）、[[e-shibire-ts]]（Kurata 2026 的阻斷工具）
-- 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-zhou-2012-octopamine-oamb-courtship-conditioning]]、[[s-de-queiroz-2025-axonal-rna-ltm]]；另見非聯結式拘束壓力誘發之雄性求偶抑制 [[s-sato-2026-confinement-stress-dopamine-courtship]]（同用 CI 與冷凍致死野生型處女雌蠅，但不涉及雌蠅拒絕學習）
+- 來源：[[s-raun-2025-trithorax-mb-metabolism-ltm]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-jones-2026-bap60-swi-snf-ltm]]、[[s-zhou-2012-octopamine-oamb-courtship-conditioning]]、[[s-de-queiroz-2025-axonal-rna-ltm]]；另見非聯結式拘束壓力誘發之雄性求偶抑制 [[s-sato-2026-confinement-stress-dopamine-courtship]]（同用 CI 與冷凍致死野生型處女雌蠅，但不涉及雌蠅拒絕學習）
 - 待開頁面：`c-ltm-maintenance`（維持期，目前只有 Kurata 2026 一篇實際操作）、`e-mated-female`（已交配母蠅這個 US 的性質）、`c-social-isolation`（訓練前的單獨飼養）

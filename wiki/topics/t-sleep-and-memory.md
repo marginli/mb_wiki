@@ -1,7 +1,7 @@
 ---
 title: 睡眠與記憶：睡不夠一定記不住嗎？
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-28
 tags: [topic, active, sleep-arousal]
 confidence: medium
 ---
@@ -24,6 +24,7 @@ confidence: medium
 | [[s-chen-2026-sleep-sk-pattern-separation]] | **學習之前**（夜間 12 h 閉迴路剝奪＋補眠 3 h） | 相似混合氣味（OCT:MCH 4:1 vs 1:4）辨別學習 | 剝奪睡眠 → APL 後超極化加深 → Kenyon 細胞（KC）稀疏度下降 → 相似氣味分不開；補眠或敲降 APL 的 SK 通道可救回 | **正文兩張行為圖共九個面板全為組內前後比較**；本庫補算的跨組檢定顯示「剝奪造成缺損」不顯著（*p* = 0.1025），「SK 敲降救援」顯著（*p* = 0.0347） |
 | [[s-kumar-2026-amp-sleep-plasticity]] | **終生慢性缺失**（四群先天免疫抗菌胜肽 AMP 突變株） | 5–30 min 嫌惡味覺短期記憶（果糖配奎寧） | Group A、B、Bomanin 睡少且記憶差（THIP 或 L14:D10 增眠可顯著改善 Bomanin 味覺記憶）；但睡最少的 **Group C 記憶完全正常且中樞腦 Brp 反而較低** | 正文完全不提蕈狀體；Brp 測雄蠅、味覺記憶測已交配雌蠅；膠細胞敲降只測睡眠與補眠、**未測記憶** |
 | [[s-wu-2025-octopamine-brp-heterogeneity]] | **學習之外的結構層次**（夜間 12 h 開迴路震盪剝奪） | 無行為記憶實驗 | 剝奪 12 h 使 γ 葉 KC 內源 Brp 區室異質性顯著下降；*Tβh* 突變株內無顯著變化 | 零行為與零電生理量測；未做基因型 × 剝奪的雙因子交互作用檢定 |
+| [[s-huang-2025-inc-pka-sleep-memory]] | **終生嚴重短眠＋修飾子救援**（*insomniac* 突變株與 `Dc0/+`、MB `PKA.R1^BDK`） | 0 h STM、3 h MTM/ARM/ASM 嫌惡嗅覺記憶（及求偶學習） | 嚴重失眠（日眠 390–560 min）反伴隨**增強**記憶與蕈狀體過度生長；`Dc0^H2/+` 專一救回睡眠與壽命卻**進一步推高** 3 h MTM 與 ARM | **全篇未測 24 h LTM** 與 120 V 電擊趨避；睡眠／形態測雄蠅而嗅覺記憶測混合性別；局部 MB `PKA.R1^BDK` 反降 `inc^1` MTM |
 
 ## 路線一：學完之後的那一夜，多巴胺干擾如何靠打碎睡眠毀掉長期記憶
 
@@ -63,7 +64,7 @@ confidence: medium
 
 ## 相關
 
-- 核心來源：[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-kumar-2026-amp-sleep-plasticity]]
+- 核心來源：[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-huang-2025-inc-pka-sleep-memory]]
 - 相關來源：[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-aso-2014-mbon-valence]]
 - 概念與實體：[[c-sleep-regulation]]、[[c-memory-consolidation]]、[[c-sparse-coding]]、[[c-pattern-separation]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-oa-vpm3]]、[[e-tbh]]
 - 綜述：[[syn-contradictions]]（空缺 3.74、3.85）

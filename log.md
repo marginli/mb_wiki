@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-28] ingest | 每日自動收錄 3 篇（Yin 2025、Huang 2025、Raun 2025；Rabah 2025 被安全過濾器中止）
+
+- 週一平日收錄日，收錄 3/3 篇（第 2 名額原排 Rabah 2025，完成全文抽取與 7 圖裁切檢視後於撰寫來源頁前遭安全過濾器中止，依規則不繞過不重送，保留 `處理中`＋`被擋（2026-12-28）` 並由當日新找之 Huang 2025 接替），三篇均跑獨立驗收 1 輪並全數核實採納（規模 301 → **304 頁**；來源 119 → **122**）：
+  1. `2025-The circadian genes are required in DAL neurons for Drosophila long-term memory formation.pdf`（*Front Neurosci* 19: 1623251，CC BY，4 圖裁切 `assets/yin2025-fig1..4.jpg`）→ [[s-yin-2025-circadian-genes-dal-ltm]]（歸入 `mb-memory-dynamics`；同步更新 [[e-dal-neuron]]、[[e-g0431-gal4]]、[[c-sleep-regulation]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2025-Enhanced memory despite severe sleep loss in Drosophila insomniac mutants.pdf`（*PLoS Biol* 23(3): e3003076，CC BY，7 圖裁切 `assets/huang2025-fig1..7.jpg`）→ [[s-huang-2025-inc-pka-sleep-memory]]（歸入 `sleep-arousal`、`mb-learning`；同步更新 [[t-sleep-and-memory]]、[[c-sleep-regulation]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納並重裁 `fig5`/`fig6`/`fig7`）。
+  3. `2025-Trithorax regulates long-term memory in Drosophila through epigenetic maintenance of mushroom body metabolic state and translation capacity.pdf`（*PLoS Biol* 23(1): e3003004，CC BY，7 圖裁切 `assets/raun2025-fig1..7.jpg`）→ [[s-raun-2025-trithorax-mb-metabolism-ltm]]（歸入 `mb-memory-dynamics`；同步更新 [[c-energy-metabolism-memory]]、[[c-courtship-conditioning]]、[[e-r14h06-gal4]]、[[e-intact]]、[[c-sleep-regulation]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+
 ## [2026-12-27] ingest | 週日門檻回查日：收錄 2 篇（Perron 2026、Segu 2025）＋門檻回查新開 3 實體頁
 
 - 週日門檻回查日，收錄 2/2 篇並完成 1 輪門檻回查（新開 3 實體頁），均跑獨立驗收輪並全數核實採納（規模 296 → **301 頁**；來源 117 → **119**、實體 127 → **130**）：

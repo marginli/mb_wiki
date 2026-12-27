@@ -1,7 +1,7 @@
 ---
 title: R14H06 驅動品系（R14H06-GAL4／GMR14H06）
 created: 2026-12-03
-updated: 2026-12-09
+updated: 2026-12-28
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -30,6 +30,7 @@ R14H06 是 Janelia GAL4 收藏（Rubin 系列）裡的一段增強子片段，�
 | [[s-jones-2025-memory-transcriptome-time-course]] | **成蟲**；(1) 驅動 `UAS-Unc84::2xGFP` 做 INTACT 細胞核純化；(2) 驅動 RNAi 做 48 個候選基因的功能篩選，需避開發育期時搭 [[e-gal80ts]] | (1) 把蕈狀體的細胞核從一整顆頭裡撈出來定序；(2) 成蟲期專一剔除 *Hr38*、*sr* 等基因後測求偶長期記憶 | 正文寫 **a mushroom body-specific enhancer of *Adcy1***。篩選中與 [[e-mb247-gal4]] 混用（補充圖 S8 的八個子圖各用不同驅動品系）。**沒有給顆數，也沒有說涵蓋哪幾類 KC** |
 | [[s-reyes-2026-vpm3-sleep-arousal]] | **成蟲**；`14H06-GAL4` 驅動 `UAS-Shi^ts1^`，或驅動四種章魚胺受體的 RNAi | (1) 在 31 °C 關掉輸出，同時活化章魚胺神經元 VPM3（n ＝ 138）；(2) 在同一批細胞敲低 Octβ1R、Octβ2R、Octβ3R、Oamb 並量睡眠 | 該篇一律稱它為「γ KCs」。(1) 阻斷部分壓抑了 VPM3 造成的夜間失眠（圖 6F，`***`）；(2) 敲低 Octβ2R（兩條 RNAi）、Oamb 與 Octβ3R 都增加睡眠（圖 8F–8H）。**同樣沒有給顆數，也沒有說涵蓋哪幾類 γ KC** |
 | [[s-jones-2026-bap60-swi-snf-ltm]] | **成蟲**；(1) 驅動 `UAS-Unc84::GFP` 做 [[e-intact]] 細胞核純化（RNA-seq 與 CUT&RUN 都用）；(2) 驅動 `UAS-Bap60 RNAi`（BDSC #32503）或 `UAS-pros RNAi`（BDSC #42538）做成蟲期專一敲低，搭 [[e-gal80ts]]；(3) 驅動帶標籤的 Brm 基因體構築以定位 SWI/SNF | (1) 把蕈狀體細胞核撈出來做轉錄體與 Brm 的 CUT&RUN；(2) 訓練前 24 小時敲低 *Bap60* 或 *pros*，測求偶短期與長期記憶 | 正文寫 **"specifically expressed in postmitotic MB neurons, including MBα/b and MBγ neurons"**，引 Jones 2018、Jones 2025、Chubak 2019，**品系編號與 Jones 2025 相同（BDSC #48677）**。**本篇是庫內第一篇明說它同時涵蓋 α/β 與 γ 兩型的來源**，而這一點在本篇裡有實質後果：求偶記憶主要靠 MBγ、Pros 的已知功能在 MBα/β，**本篇因此無法分辨 *pros* 是在哪一型裡被需要的**（該篇自陳）。**依舊沒有給顆數，也沒有展示表現圖譜** |
+| [[s-raun-2025-trithorax-mb-metabolism-ltm]] | **成蟲**（與 Jones 2025/2026 同實驗室，BDSC #48677）；驅動 `UAS-Unc84::GFP`（INTACT）、各類 `UAS-RNAi`（常搭 `UAS-Dcr2`／`tubP-Gal80^ts`）、`UAS-Ldh`、`UAS-MetRS*::GFP`（FUNCAT）與 `UAS-Laconic`/`UAS-Pyronic`（FRET） | (1) INTACT 核內 RNA-seq、H3K4me1/3 ChIP-seq 與 ATAC-seq；(2) 成蟲專一敲低 `trx`/`Mnn1`/`Hr51` 及 `Ldh` 救援測求偶 LTM；(3) MBγ vs MBα 葉 FUNCAT 轉譯與乳酸／丙酮酸 FRET 定量 | 方法節稱 `MB-specific enhancer for the adenyl cyclase gene rutabaga (BDSC #48677)`，圖 1C `mCD8::GFP` 影像清楚可見 α/β 與 γ 葉；仍未報告精確 KC 顆數 |
 
 **五篇都沒有量它標了幾顆 KC。涵蓋哪幾類 KC 則有一筆資訊**：[[s-jones-2026-bap60-swi-snf-ltm]] 正文寫它涵蓋 **MBγ 與一部分 MBα/β**（引 Jones 2018、Jones 2025、Chubak 2019），而 [[s-reyes-2026-vpm3-sleep-arousal]] 一律稱它為「γ KCs」——**兩種說法不一致，而且都是斷言、都沒有附表現圖譜**。α′/β′ 則五篇都沒有提：？待查。數值見 [[numbers]]。
 

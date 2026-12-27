@@ -1,7 +1,7 @@
 ---
 title: INTACT 細胞核純化法（isolation of nuclei tagged in a specific cell type）
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-28
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -28,6 +28,7 @@ confidence: medium
 |---|---|---|---|
 | [[s-jones-2025-memory-transcriptome-time-course]] | [[e-r14h06-gal4]]（成蟲蕈狀體）；篩選時與 [[e-mb247-gal4]] 混用 | **RNA-seq**（受訓公蠅取八個時間點，差異表現做得了六個比較）與 **ATAC-seq**（染色質可及性） | 找出 **756 個**蕈狀體訓練誘導基因（其中只在蕈狀體上升的是 **333 個**，另 423 個在整顆頭也上升）。**ATAC-seq 只做天真果蠅、兩個生物重複、各約 50 隻**——所以那份染色質圖譜說的是「隨時準備好被打開」，不是「訓練打開了染色質」 |
 | [[s-jones-2026-bap60-swi-snf-ltm]] | [[e-r14h06-gal4]]（同一條） | **RNA-seq**（訓練後 1 小時一個時間點，四個條件）與 **CUT&RUN**（Brm、H3K4me3、IgG） | RNA-seq *N* ＝ 2／條件；CUT&RUN 每重複約 50 顆頭、平均 20,529,279 條讀序，得 **6,504 個** Brm 結合區。**CUT&RUN 改用 Pan Mouse IgG Dynabeads 預接小鼠抗 GFP，不是 RNA-seq 那支抗體** |
+| [[s-raun-2025-trithorax-mb-metabolism-ltm]] | [[e-r14h06-gal4]]（同一條，同 Kramer 實驗室） | **RNA-seq**（`trx^RNAi` N=7、`trr^RNAi` N=5、`Set1^RNAi` N=4 及對照 N=8/5）、**H3K4me1/H3K4me3 ChIP-seq** 與 **ATAC-seq**（N=2） | 每重複取 50–70 隻雄蠅頭；測得 14,655 個 ATAC-seq 共識開放峰、48 個 `trx^RNAi` 下降 H3K4me3 峰與 861 個下調基因，並與整頭（WH）核內 RNA-seq 比較選出 4 個 MB 富集逾 2 倍之直接目標基因（*Dgp-1*、*Hr51*、*Ldh*、*MFS3*） |
 
 數值見 [[numbers]]。
 
@@ -51,6 +52,6 @@ confidence: medium
 
 - 實體：[[e-r14h06-gal4]]（兩篇共用的驅動品系）、[[e-mb247-gal4]]、[[e-gal80ts]]、[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-gcamp]]（庫內另一種「只看特定細胞」的手段，但量的是活動不是基因）
 - 概念：[[c-transcriptional-memory-trace]]（兩篇用它產生的主要結果）、[[c-activity-regulated-gene]]、[[c-memory-engram]]
-- 來源：[[s-jones-2025-memory-transcriptome-time-course]]、[[s-jones-2026-bap60-swi-snf-ltm]]
+- 來源：[[s-raun-2025-trithorax-mb-metabolism-ltm]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-jones-2026-bap60-swi-snf-ltm]]
 - [[numbers]]
 - 待開頁面：`e-atac-seq`、`e-cut-and-run`、`e-unc84-gfp`、`e-camel`、`c-rnai-knockdown-efficiency`
