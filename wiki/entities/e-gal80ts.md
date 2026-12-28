@@ -1,7 +1,7 @@
 ---
 title: 溫度開關型 GAL4 抑制蛋白（Gal80<sup>ts</sup>）
 created: 2026-11-13
-updated: 2026-12-11
+updated: 2026-12-29
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
@@ -20,7 +20,7 @@ confidence: medium
 
 ## 是什麼
 
-**Gal80<sup>ts</sup> 是溫度敏感版的 GAL80：低溫時它壓住 GAL4，把 GAL4 驅動的操作整個關掉；移到高溫它失效，操作才開始。** 它的用途是把基因操作限制在果蠅生命的某一段（通常是成蟲期），用來排除「從發育期就缺少這個基因」造成的腦部缺陷。**「庫內誰用了它」表目前有十四列**（2026-12-11 重新清點：Pribbenow 2022、Kaldun 2025、Ofstad 2011、Francés 2026、Wang 2023、Matsuno 2026、Jones 2025、Kurata 2026、Jones 2026、Cervantes-Sandoval 2017、Charonitakis 2026、Manoim Wolkovitz 2026、**Wang 2026（飢餓與攻擊）**、**Lin 2014**；**本句原寫「庫內四篇」，後改「八列」「九列」「十列」「十二列」，五次都是表格長大了敘述沒跟著改——2026-12-11 這一次漏掉的是 2026-12-10 加進來的 Wang 2026**）。角色分成**五**種：Pribbenow 2022 與 Kaldun 2025 拿它當**對照實驗**（主結果用的是全程作用的操作，Gal80<sup>ts</sup> 那一組只回答「主結果會不會其實是發育缺陷」）；[[s-ofstad-2011-visual-place-learning]] 則**把它用在主實驗上**——該篇全部的靜音結果都是在成蟲期 40 小時誘導 [[e-kir2-1]] 得到的，沒有全程作用的版本；[[s-frances-2026-sugar-sensor-ltm]] 是第三種：它的**每一組 RNAi 都走這條路**，而「不誘發」那一組同時充當主結果的對照，兩種角色合而為一。**第四種有兩篇，都以生理為讀數**：[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 用它推遲 [[e-kir2-1]] 的表現，讀數是下游神經元的鈣訊號；[[s-lin-2014-apl-sparse-decorrelation]] 用它把 TeTx 限制在成蟲期，讀數是 KC 的鈣反應與族群稀疏度。**第五種也只有 [[s-lin-2014-apl-sparse-decorrelation]]**，而且與第四種重疊：**用它讓一個在發育期會致命或致殘的工具（破傷風毒素輕鏈）得以使用**——這不是為了排除發育期的干擾，而是為了讓實驗做得成。其餘各列的讀數是行為或分子。
+**Gal80<sup>ts</sup> 是溫度敏感版的 GAL80：低溫時它壓住 GAL4，把 GAL4 驅動的操作整個關掉；移到高溫它失效，操作才開始。** 它的用途是把基因操作限制在果蠅生命的某一段（通常是成蟲期），用來排除「從發育期就缺少這個基因」造成的腦部缺陷。**「庫內誰用了它」表目前有十五列**（2026-12-29 加入 Hawley 2025；前十四列為 Pribbenow 2022、Kaldun 2025、Ofstad 2011、Francés 2026、Wang 2023、Matsuno 2026、Jones 2025、Kurata 2026、Jones 2026、Cervantes-Sandoval 2017、Charonitakis 2026、Manoim Wolkovitz 2026、**Wang 2026（飢餓與攻擊）**、**Lin 2014**）。角色分成**五**種：Pribbenow 2022 與 Kaldun 2025 拿它當**對照實驗**（主結果用的是全程作用的操作，Gal80<sup>ts</sup> 那一組只回答「主結果會不會其實是發育缺陷」）；[[s-ofstad-2011-visual-place-learning]] 則**把它用在主實驗上**——該篇全部的靜音結果都是在成蟲期 40 小時誘導 [[e-kir2-1]] 得到的，沒有全程作用的版本；[[s-frances-2026-sugar-sensor-ltm]] 是第三種：它的**每一組 RNAi 都走這條路**，而「不誘發」那一組同時充當主結果的對照，兩種角色合而為一。**第四種有兩篇，都以生理為讀數**：[[s-cervantes-sandoval-2017-kc-dan-reciprocal]] 用它推遲 [[e-kir2-1]] 的表現，讀數是下游神經元的鈣訊號；[[s-lin-2014-apl-sparse-decorrelation]] 用它把 TeTx 限制在成蟲期，讀數是 KC 的鈣反應與族群稀疏度。**第五種也只有 [[s-lin-2014-apl-sparse-decorrelation]]**，而且與第四種重疊：**用它讓一個在發育期會致命或致殘的工具（破傷風毒素輕鏈）得以使用**——這不是為了排除發育期的干擾，而是為了讓實驗做得成。其餘各列的讀數是行為或分子。
 
 **不要和空間用的 GAL80 混為一談。** 庫內另有幾篇用不帶溫度開關的 GAL80 在空間上扣掉某群細胞（[[s-burke-2012-octopamine-dopamine-reward]] 與 [[s-felsenberg-2017-re-evaluation]] 的 `c061-GAL4;MBGAL80`＝用 c061 標記但擋掉蕈狀體內的表現；[[s-aso-2014-mb-architecture]] 的 MB247-GAL80、R58E02-GAL80）。那是「哪些細胞」的工具，不是「哪一段時間」的工具。
 
@@ -61,6 +61,7 @@ Kaldun 2025 說明了為什麼要等這麼久：**受體的半衰期沒有人量
 | [[s-charonitakis-2026-dishabituation-circuit]] | 把 `APL-Gal4` 驅動的 RNAi 限制在成蟲期，分別敲低 GABA 合成酶 Gad（VDRC #32344）與章魚胺合成酶 Tbh（兩條獨立 RNAi：VDRC #51667、BDSC #27667） | **把 APL 的兩種傳遞物質分開**：敲低 Gad 廢掉酵母味（同模態）去習慣化、電擊的不受影響；敲低 Tbh 兩種去習慣化都還在，只是酵母味那一格沒回到天真水準。**這是本庫第一次看到有人把 APL 的 GABA 與章魚胺在行為上分開** |
 | [[s-manoim-2026-voltage-dependent-machr-b]] | 把「鎖在高活性狀態」的 mAChR-B-DP 限制在成蟲期表現，檢驗學習缺陷是不是發育期造成的 | 成蟲期限定表現的效果與慢性表現「相似」（原文 similar effects），作者據此排除發育期解釋。**數值在圖 S5，本庫未取得該圖**（封包有值）；論文正文沒有給這個對照的任何數字或檢定結果 |
 | [[s-wang-2026-hunger-aggression-mbon11]] | `tub-GAL80^ts^` 搭 `Kir2.1`，在成蟲期沉默 MBON11 | **30 °C 誘導兩天、25 °C 測試**，三條 MBON11 品系都重現了撲擊下降（補充圖 2b）。⚠️ **該篇只有這一組做了成蟲期的時間限定**：光遺傳與 RNAi 各組沒有時間限定，所以不能排除發育期的影響（論文未討論） |
+| [[s-hawley-2025-hdac4-oligomerization-condensation]] | `tubP-GAL80^ts` 搭 [[e-ok107-gal4]]（18 °C 發育、羽化後移至 30 °C 誘導 72 h），於成蟲 Kenyon 細胞定量 `HDAC4` 寡聚化突變體、`3SA` 變體與 `MEF2-RNAi` 之核內凝聚體（Figs. 2, 3B/I/M, 7A–D） | 排除發育期毒性以乾淨計數核內凝聚體（`F65A`/`9QA`/`9QAΔQ` 減少、`S69F` 倍增；`MEF2-RNAi` 減少 `3SA` 凝聚體）；且成蟲短期誘導（約 8.0 個／核，小於繞射極限）多於全程 `OK107`（約 6.5 個／核，體積更大），支持隨時間融合長大。⚠️ 圖 2A 示意圖畫羽化後先於 18 °C 靜置 3 天，圖說文字未提 |
 
 數值見 [[numbers]]。
 

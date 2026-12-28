@@ -55,6 +55,8 @@ confidence: medium
 | [[s-welch-2026-k394-tubulin-tau-mb]] | 在蕈狀體過量表現野生型 `UAS-αTub84B`（救援 `K394R`）、`UAS-HDAC6` 或 `UAS-tau::HA`（BDSC #854），檢驗 0–2 日齡雄腦 β 葉中線越線與畸形（Figs. 1e–f, 2, 4） | 野生型 `αTub84B` 將 `K394R` 完全越線由約 35% 壓回 <10%（*P* = 0.488）；`HDAC6 O/E` 誘發較弱越線；`tau O/E + K394R` 造成 91% 異常 β 葉。⚠️ 全篇過量表現組皆缺 `OK107/+` 與 `UAS/+` 單親本對照 |
 | [[s-toppe-2026-mb-autophagy-prescale]] | 驅動 `UAS-Atg5-RNAi`（BDSC #34899）做 10 日齡雌腦全腦無標記蛋白體、頭部 RNA-seq、全腦 `Ref(2)P` 染色與雌雄壽命（Figs. 3C–D, 5–7） | 全腦檢出 ~3,500 蛋白（471 升／172 降）與廣泛非細胞自主 `Ref(2)P` 堆積；但壽命上 `ok107 > Atg5-RNAi` 雌雄皆短命於 `UAS-Atg5-RNAi/+` 對照（僅更專一的 `vt30559` 雄蠅延壽），且蛋白體與 RNA-seq 皆缺 `UAS/+` 對照 |
 | [[s-martinez-cordera-2025-sucrose-preference-memory]] | 在 [[e-dumb2]]（`Dop1R1`）突變背景驅動內源 UAS 補回多巴胺 D1 受體（`dumb²/dumb²; OK107/+`），測 3 min 30:30 預暴露後 4:4 蔗糖偏好強化（Fig. 5） | 救援組由 Naive 25.41% 升至 Exp 41.44%（*p* = 0.0104，與 `OK107/+` 對照 26.07% → 43.53% 相當）；惟未檢定救援 Exp vs 突變 Exp 跨組差異，且未用 `Gal80^ts` 排除發育期或非蕈狀體表現 |
+| [[s-keret-2025-scz-screen-mmp-mb-remodeling]] | 神經元側 RNAi 篩選 29 個思覺失調症同源基因（搭配獨立 `R71G10-QF2 > QUAS-mtdT:3xHA` 標記成蟲 γ-KC）及單／雙敲 `Mmp1`/`Mmp2`（BDSC #854，Figs. 2, 4, 5） | 29 個基因中 4 致死、11 修剪缺陷、1 形態異常、13 WT-like；`Mmp2` RNAi（BL#61309）顯著受損（7/10, *P* = 0.009），`Mmp1` RNAi 未達顯著（6/10, *P* = 0.289），且所有組合皆顯著輕於全膠細胞 `Repo-Gal4` 敲降；⚠️ 第二條 VDRC `Mmp2` RNAi 在 `OK107` 下陰性（Fig S6C），對照 `luciferase` RNAi 亦僅 9/12 完全野生型 |
+| [[s-hawley-2025-hdac4-oligomerization-condensation]] | 搭配 [[e-gal80ts]] 於成蟲期（30 °C 72 h）或全程（25 °C／18 °C 活體成像）驅動 `UAS-HDAC4` 寡聚化突變體、鎖核 `3SA` 變體、`MEF2-RNAi` 與 `Aβ42` 對照，定量 Kenyon 細胞核內凝聚體數、尺寸、動態移動與 FSB/THT 類澱粉染色（BDSC #854，Figs. 2, 3, 7） | 寡聚化突變 `F65A`/`9QA`/`9QAΔQ` 顯著減少核內凝聚體、`S69F` 幾乎倍增；`HDAC4^WT-GFP` 100 s 內 137/174 具動態移動、3 次融合，FSB/THT 陰性（`Aβ42` 陽性）；⚠️ 本篇全部蕈狀體 β 葉融合發育表型卻改由全神經元 `elav-GAL4` 驅動，未以 `OK107` 測試 β 葉融合 |
 
 數值見 [[numbers]]。
 

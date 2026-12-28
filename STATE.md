@@ -1,7 +1,12 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-28（週一平日收錄日全數完成：收錄 3/3 篇 [[s-yin-2025-circadian-genes-dal-ltm]]、[[s-huang-2025-inc-pka-sleep-memory]]、[[s-raun-2025-trithorax-mb-metabolism-ltm]] 並各跑獨立驗收全數採納；原第 2 名額 `Rabah 2025` 完成全文抽取與 7 圖裁切檢視後於撰寫來源頁前遭安全過濾器中止，依規則不繞過不重送，保留 `處理中`＋`被擋（2026-12-28）` 並由當日新找之 `Huang 2025` 接替。規模 301 → **304 頁**，**122 來源**／9 主題／41 概念／130 實體／2 綜述；待收錄清單剩 **0 篇可收** ＋ 被擋的 Haynes 2015 與 Rabah 2025。）
+更新：2026-12-29（週二平日收錄日全數完成：收錄當日新找 2/2 篇 [[s-keret-2025-scz-screen-mmp-mb-remodeling]]、[[s-hawley-2025-hdac4-oligomerization-condensation]] 並各跑獨立驗收全數採納；因待收錄清單清空故第 3 名額空置。規模 304 → **306 頁**，**124 來源**／9 主題／41 概念／130 實體／2 綜述；待收錄清單剩 **0 篇可收** ＋ 被擋的 Haynes 2015 與 Rabah 2025。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-29（週二平日收錄日 2/2 篇全數完成；待收錄清空故第 3 名額空置）：**
+  1. **Keret, Meltzer, Marmor-Kollet & Schuldiner 2025（*Life Sci Alliance* 8(12): e202503504，CC BY 4.0，5 圖裁切 `assets/keret2025-fig1..5.jpg`）** → [[s-keret-2025-scz-screen-mmp-mb-remodeling]]（零行為或學習實驗，歸入 `mb-development` 第 6 篇）。從 339 個人類思覺失調症 GWAS 基因（252 果蠅同源）出發，結合 γ-KC 與 L3 星狀膠細胞轉錄體進行雙側 RNAi 篩選（KC 側 11/29、膠細胞側 7/8，共中 `Mmp2` 與 `Syx13`），以單／雙敲降與顯性負效應確立果蠅 `Mmp1`/`Mmp2` 於膠細胞與神經元兩端皆參與 γ 軸突修剪（以膠細胞來源與 `Mmp2` 為主力），`mmp2^Δ54-120.C` MARCM 神經母細胞選殖無缺陷支持非細胞自主作用且不影響 `EcR-B1`；同步更新 [[e-ok107-gal4]]；獨立驗收 1 輪全採納。
+  2. **Hawley, Sutherland-Smith, Savoian & Fitzsimons 2025（*Open Biol.* 15: 250095，CC BY 4.0，7 圖裁切 `assets/hawley2025-fig1..7.jpg`）** → [[s-hawley-2025-hdac4-oligomerization-condensation]]（零行為或學習實驗，歸入 `mb-development` 第 7 篇）。以結構導向點突變（`F65A`、`9QA`/`9QAΔQ`、`S69F`）、截短版 `M1-L285` 與鎖核版 `3SA ± ΔMEF2` 確立果蠅 HDAC4 N 端 α 螺旋自我寡聚化、C 端區域與轉錄因子 MEF2 共同驅動核內動態生物分子凝聚體形成（活體 100 s 137/174 移動、3 次融合，FSB/THT 類澱粉染料陰性），且削弱寡聚化與破壞 MEF2 結合可減輕 `elav-GAL4` 驅動之蕈狀體 β 葉融合與複眼畸形；同步更新 [[e-ok107-gal4]]、[[e-gal80ts]]；獨立驗收 1 輪全採納。
+- **收工檢查全綠：** `scan.py` 異常 0、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。明日（2026-12-30 週三）平日額度 3 篇（江安世優先佇列已全數收錄並補完每日報告，隔日起自動恢復寫當日新找 2 篇每日報告並收錄新找論文）。
 
 - **每日自動收錄 2026-12-28（週一平日額度 3/3 篇全數完成；Rabah 2025 被安全過濾器中止）：**
   1. **Yin, Cui, Johnstone, Top, Boekhoff-Falk & Zhou 2025（*Front Neurosci* 19: 1623251，CC BY，4 圖裁切 `assets/yin2025-fig1..4.jpg`）** → [[s-yin-2025-circadian-genes-dal-ltm]]（歸入 `mb-memory-dynamics`）。非江安世實驗室首度於 [[e-dal-neuron]]（[[e-g0431-gal4]]）獨立證實訓後成蟲專一誘導 `CYC^Δ`/`CLK^Δ` 或 `cyc`/`clk` RNAi 摧毀 3 d 嫌惡 LTM 鞏固，且對比全身 `tim^0`/`cyc^0` 正常 3 d 記憶提出周邊時鐘失同步假說；同步更新 [[e-dal-neuron]]、[[e-g0431-gal4]]、[[c-sleep-regulation]]；獨立驗收 1 輪全採納。

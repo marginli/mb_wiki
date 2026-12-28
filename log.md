@@ -2,6 +2,12 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-29] ingest | 每日自動收錄 2 篇（Keret 2025、Hawley 2025；待收錄清空故第 3 名額空置）
+
+- 週二平日收錄日，待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 304 → **306 頁**；來源 122 → **124**）：
+  1. `2025-A Drosophila screen of schizophrenia genes highlights neural and glial MMPs in neuronal remodeling.pdf`（*Life Sci Alliance* 8(12): e202503504，CC BY 4.0，5 圖裁切 `assets/keret2025-fig1..5.jpg`）→ [[s-keret-2025-scz-screen-mmp-mb-remodeling]]（零行為實驗，歸入 `mb-development` 第 6 篇；同步更新 [[e-ok107-gal4]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2025-N-terminal oligomerization drives HDAC4 nuclear condensation and neurodevelopmental dysfunction in Drosophila.pdf`（*Open Biol.* 15: 250095，CC BY 4.0，7 圖裁切 `assets/hawley2025-fig1..7.jpg`）→ [[s-hawley-2025-hdac4-oligomerization-condensation]]（零行為實驗，歸入 `mb-development` 第 7 篇；同步更新 [[e-ok107-gal4]]、[[e-gal80ts]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+
 ## [2026-12-28] ingest | 每日自動收錄 3 篇（Yin 2025、Huang 2025、Raun 2025；Rabah 2025 被安全過濾器中止）
 
 - 週一平日收錄日，收錄 3/3 篇（第 2 名額原排 Rabah 2025，完成全文抽取與 7 圖裁切檢視後於撰寫來源頁前遭安全過濾器中止，依規則不繞過不重送，保留 `處理中`＋`被擋（2026-12-28）` 並由當日新找之 Huang 2025 接替），三篇均跑獨立驗收 1 輪並全數核實採納（規模 301 → **304 頁**；來源 119 → **122**）：
