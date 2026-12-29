@@ -2,6 +2,12 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-30] ingest | 每日自動收錄 2 篇（Hiramatsu 2025、Lützkendorf 2025；待收錄清空故第 3 名額空置）
+
+- 週三平日收錄日，江安世優先佇列已全數清空恢復正常流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 306 → **308 頁**；來源 124 → **126**）：
+  1. `2025-Synaptic enrichment and dynamic regulation of the two opposing dopamine receptors within the same neurons.pdf`（*eLife* 13: RP98358，CC BY，9 圖裁切 `assets/hiramatsu2025-fig1..9.jpg`）→ [[s-hiramatsu-2025-dopamine-receptor-localization]]（歸入 `mb-learning`；同步更新 [[e-dopamine-receptor]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2025-Blobby is a synaptic active zone assembly protein required for memory in Drosophila.pdf`（*Nat Commun* 16: 271，CC BY 4.0，8 圖裁切 `assets/lutzkendorf2025-fig1..8.jpg`）→ [[s-lutzkendorf-2025-blobby-az-memory]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 `numbers.md`、`index.md`；獨立驗收 1 輪全採納，並補抓 Fig. 6J–P 圖說與原圖散點全面不符之重大事故）。
+
 ## [2026-12-29] ingest | 每日自動收錄 2 篇（Keret 2025、Hawley 2025；待收錄清空故第 3 名額空置）
 
 - 週二平日收錄日，待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 304 → **306 頁**；來源 122 → **124**）：

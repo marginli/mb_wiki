@@ -1,7 +1,12 @@
 # 果蠅學習記憶知識庫（mb_wiki）
-更新：2026-12-29（週二平日收錄日全數完成：收錄當日新找 2/2 篇 [[s-keret-2025-scz-screen-mmp-mb-remodeling]]、[[s-hawley-2025-hdac4-oligomerization-condensation]] 並各跑獨立驗收全數採納；因待收錄清單清空故第 3 名額空置。規模 304 → **306 頁**，**124 來源**／9 主題／41 概念／130 實體／2 綜述；待收錄清單剩 **0 篇可收** ＋ 被擋的 Haynes 2015 與 Rabah 2025。）
+更新：2026-12-30（週三平日收錄日全數完成：江安世優先佇列已清空恢復正常流程，收錄當日新找 2/2 篇 [[s-hiramatsu-2025-dopamine-receptor-localization]]、[[s-lutzkendorf-2025-blobby-az-memory]] 並各跑獨立驗收全數採納；因待收錄清單清空故第 3 名額空置。規模 306 → **308 頁**，**126 來源**／9 主題／41 概念／130 實體／2 綜述；待收錄清單剩 **0 篇可收** ＋ 被擋的 Haynes 2015 與 Rabah 2025。）
 
 ## 現在在跑什麼
+
+- **每日自動收錄 2026-12-30（週三平日收錄日 2/2 篇全數完成；待收錄清空故第 3 名額空置）：**
+  1. **Hiramatsu, Saito, Kondo, Katow, Yamagata, Wu & Tanimoto 2025（*eLife* 13: RP98358，CC BY，9 圖裁切 `assets/hiramatsu2025-fig1..9.jpg`）** → [[s-hiramatsu-2025-dopamine-receptor-localization]]（歸入 `mb-learning`）。以 CRISPR 內源 `7×GFP11` split-GFP 繪製成蟲蕈狀體 KC、[[e-mbon-gamma1pedc]]、PAM 與 PPL1 中內源 Dop1R1 與 Dop2R 的細胞型專一次細胞定位圖譜——KC 軸突葉（α3、β2）與 PAM-β′1 末梢均同時濃縮兩種受體且 Dop2R LI 顯著高於 Dop1R1，Airyscan 與 `Brp^short::mStraw` 示兩者共見於 KC 突觸前與突觸後（但非每個活性區皆有）；飢餓於 PAM-γ5 上調 Dop1R1（10–48 h）、於 PPL1-α3 上調 Dop2R（24 h），且 `MB504B > Dop2R-RNAi` 降 3 h 糖記憶（約 0.35–0.37 → 0.21，`*`）；同步更新 [[e-dopamine-receptor]]；獨立驗收 1 輪全採納。
+  2. **Lützkendorf, Matkovic-Rachid, Liu ... Wahl & Sigrist 2025（*Nat Commun* 16: 271，CC BY 4.0，8 圖裁切 `assets/lutzkendorf2025-fig1..8.jpg`）** → [[s-lutzkendorf-2025-blobby-az-memory]]（歸入 `mb-learning`、`mb-memory-dynamics`）。自成蟲腦突觸體 BRP-IP 質譜鑑定並命名晚期活性區支架組裝蛋白 Blobby（`CG42795`），於幼蟲 NMJ 證實其居 BRP 核心（距 NC82 17–20 nm）、比 BRP 更晚納入新生 AZ，缺失導致 AZ 減近三成、BRP 奈米環鋸齒變形、異位晚期支架團塊（「blobs」）、60 nm 切片 T-bar 暴跌（0.24→0.05）與誘發電流腰斬（釋放位點減、1.5 mM Ca²⁺ `Prel` 0.74→0.59，囊泡停靠與 EGTA-AM 敏感度未變）；成蟲羽化後於 KC 剪除 Blobby（`VT30559` + `Gal80^ts,Cas9/blobbygRNA`）對 5 min STM 未達顯著（*p* = 0.0574）卻幾乎摧毀 1 h／3 h MTM（~0.05／~+0.02，`***`）；重大稽核含 Fig. 6J–P 與 Fig. 7F 圖說數字皆與原圖散點全面不符、方法節四項實驗無結果、單一 gRNA 缺救援；獨立驗收 1 輪全採納。
+- **收工檢查全綠：** `scan.py` 異常 0、`links.py` 壞連結 0／反引號 0／孤兒頁 0、`build_site.py` 完整重建、`git ls-files` 無 PDF。明日（2026-12-31 週四）平日額度 3 篇（繼續正常每日流程：找文 2 篇 → 寫當日新找 2 篇每日報告 → 收錄新找論文）。
 
 - **每日自動收錄 2026-12-29（週二平日收錄日 2/2 篇全數完成；待收錄清空故第 3 名額空置）：**
   1. **Keret, Meltzer, Marmor-Kollet & Schuldiner 2025（*Life Sci Alliance* 8(12): e202503504，CC BY 4.0，5 圖裁切 `assets/keret2025-fig1..5.jpg`）** → [[s-keret-2025-scz-screen-mmp-mb-remodeling]]（零行為或學習實驗，歸入 `mb-development` 第 6 篇）。從 339 個人類思覺失調症 GWAS 基因（252 果蠅同源）出發，結合 γ-KC 與 L3 星狀膠細胞轉錄體進行雙側 RNAi 篩選（KC 側 11/29、膠細胞側 7/8，共中 `Mmp2` 與 `Syx13`），以單／雙敲降與顯性負效應確立果蠅 `Mmp1`/`Mmp2` 於膠細胞與神經元兩端皆參與 γ 軸突修剪（以膠細胞來源與 `Mmp2` 為主力），`mmp2^Δ54-120.C` MARCM 神經母細胞選殖無缺陷支持非細胞自主作用且不影響 `EcR-B1`；同步更新 [[e-ok107-gal4]]；獨立驗收 1 輪全採納。
