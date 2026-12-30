@@ -30,6 +30,7 @@ confidence: medium
 |---|---|---|---|
 | [[s-wang-2023-forgotten-memory-retrieval]] | 該頁未記編號 | **30 °C**，訓練前 12 小時至訓練後 24 小時 | 掃過 23 條驅動品系、共 24 條次 |
 | [[s-ullah-2025-contradictory-memory]] | BDSC #38623（`UAS-ricin^cs^`） | **31 °C**，訓練後的鞏固期 | `VT49246`（KCαβ）、`VT30604`（KCα′β′）、`R16A06`（KCγ） |
+| [[s-larnerd-2025-ethanol-memory-like-circuits]] | S1 Table 未附（？待查） | **29 °C**（18 °C 飼養），48 h 慢性乙醇暴露期／24 h 間隔期／全程 | `nSyb,Gal80^ts`（成蟲全神經元）、`R13F02`（全 KC）、`R28H05`（KCαβ）、`DPM^VT`（`VT64246`，DPM） |
 
 ## 庫內誰用了它
 
@@ -37,6 +38,7 @@ confidence: medium
 |---|---|---|
 | [[s-wang-2023-forgotten-memory-retrieval]] | 一次 90 V 嫌惡訓練後，找出「忘掉的記憶」需要在哪些細胞裡合成新蛋白質。先以 CHX 建立「需要」，再以 RICIN<sup>CS</sup> 掃 23 條品系 | **只有 VT49246（KCαβ，p ＝ 0.0015）與 MB082C（MBON-α3）兩條造成失敗，其餘 21 條不受影響**；包括橢圓體、投射神經元、膠細胞、KCγ、KCα′β′ 與十一條 MBON 品系。**DAL 神經元也不受影響**，與長期記憶文獻（Chen 2012）分道 |
 | [[s-ullah-2025-contradictory-memory]] | 牴觸訓練（同一氣味先後配電擊與糖）後，找出 24 小時記憶需要在哪些 KC 裡合成新蛋白質 | **訓練順序決定答案**：P + R（先電後糖）只需要 KCγ（圖 4C，n ＝ 9、11、11；P ＝ 0.005、0.009），KCαβ 與 KCα′β′ 都不需要（圖 4A、4B，四個 P 值 0.993、0.769、0.965、0.173）；**R + P（先糖後電）則三型 KC 全部需要**（圖 4D，n ＝ 6、7、6、6；P ＝ 0.004、0.035、0.023） |
+| [[s-larnerd-2025-ethanol-memory-like-circuits]] | 定位 48 h 低濃度（16%）慢性乙醇耐受所需的新蛋白質合成位點與時間窗 | 成蟲全神經元阻斷降低慢性耐受（Fig 6A，分岔括號 `*`）；全 KC 與 αβ 葉於暴露期、間隔期或全程皆無效（Fig 6B、9B）；**僅 DPM 神經元在 48 h 暴露期間（非 24 h 間隔期）需要蛋白質合成**（Fig 9A 中，分岔括號 `*`），與經典 LTM 需 KC 蛋白質合成截然不同 |
 
 數值見 [[numbers]]。
 
@@ -53,6 +55,6 @@ confidence: medium
 - 工具：[[e-shibire-ts]]（同樣靠溫度切換，但擋的是輸出不是轉譯）、[[e-dtrpa1]]、[[e-gal80ts]]、[[e-split-gal4]]
 - 細胞與品系：[[e-kenyon-cell]]、[[e-mbon-alpha3]]
 - 概念：[[c-memory-consolidation]]（需要蛋白質合成的 LTM 怎麼判定）、[[c-arm-asm]]、[[c-acquisition-vs-retrieval]]
-- 來源：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]
+- 來源：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-ullah-2025-contradictory-memory]]、[[s-larnerd-2025-ethanol-memory-like-circuits]]
 - 工具（已開頁）：[[e-cycloheximide]]（CHX／CXM，**庫內四篇實際餵食且濃度都是 35 mM**：[[s-wang-2023-forgotten-memory-retrieval]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-ullah-2025-contradictory-memory]]、[[s-hsu-2026-lead-ltm]]；2026-12-07 開頁，本句原寫「三篇」）、[[e-vt49246-gal4]]（KCαβ 驅動品系）
 - 待開頁面：`e-mb082c`

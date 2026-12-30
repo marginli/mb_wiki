@@ -2,6 +2,12 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2026-12-31] ingest | 每日自動收錄 2 篇（Larnerd 2025、Jiang 2026；待收錄清空故第 3 名額空置）
+
+- 週四平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（取自 12-30 候補；被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 308 → **310 頁**；來源 126 → **128**）：
+  1. `2025-Memory-like states created by the first ethanol experience are encoded into the Drosophila mushroom body learning and memory circuitry in an ethanol-specific manner.pdf`（*PLoS Genet* 21(2): e1011582，CC BY，11 圖裁切 `assets/larnerd2025-fig1..11.jpg`）→ [[s-larnerd-2025-ethanol-memory-like-circuits]]（歸入 `mb-learning`、`mb-memory-dynamics`；同步更新 [[e-ricin-cs]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納，重大更正原初稿誤讀分岔括號慣例與 Fig 5B′ 中間表型並同步修正當日每日報告）。
+  2. `2026-Dietary Essential Amino Acid Deprivation Enhances Intermediate-Term Memory with Altered Dh44 Neuronal Activity and Autophagy-Lysosomal Markers in Drosophila melanogaster.pdf`（*Nutrients* 18(24): 4129，CC BY，6 圖裁切 `assets/jiang2026-fig1..6.jpg`）→ [[s-jiang-2026-eaa-deprivation-itm-dh44]]（歸入 `mb-memory-dynamics`；同步更新 [[c-energy-metabolism-memory]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納，重大更正 Fig 4B 縱軸數量級為 `×10⁵` 而非 `×10⁶` 並同步修正當日每日報告、重裁 `fig1` 底緣）。
+
 ## [2026-12-30] ingest | 每日自動收錄 2 篇（Hiramatsu 2025、Lützkendorf 2025；待收錄清空故第 3 名額空置）
 
 - 週三平日收錄日，江安世優先佇列已全數清空恢復正常流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 306 → **308 頁**；來源 124 → **126**）：

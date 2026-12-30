@@ -1,7 +1,7 @@
 ---
 title: 記憶形成的能量代謝（energy metabolism of memory formation）
 created: 2026-12-04
-updated: 2026-12-28
+updated: 2026-12-31
 tags: [concept, active, mb-memory-dynamics]
 confidence: low
 ---
@@ -36,6 +36,7 @@ confidence: low
 | [[s-wang-2026-hunger-aggression-mbon11]] | 撲擊頻率與 MBON11 的膜興奮性 | 三套飢餓操作：標準飢餓（7 或 14 小時）、營養專一飢餓（純蔗糖或純酵母養 2 天）、蛋白質飢餓的四級刻度（蔗糖／＋胺基酸／＋蛋白胨／＋酵母，養 3 天，**一律在同一種測試食物上測**） | **本庫第一篇把代謝狀態的分級寫成一個可量化的增益參數的來源。** 蛋白質飢餓的梯度在整體檢定上顯著（Kruskal-Wallis *P* ＝ 2.02 × 10⁻⁴），**但逐對檢定只有端點那一對撐得住**（三種蛋白質補充之間只有＋胺基酸對＋酵母 *P* ＝ 4.21 × 10⁻² 顯著）。飢餓時長與撲擊的增益斜率單調上升：0.88／1.37／2.00（0／7／14 小時） |
 | [[s-pavlowsky-2025-fatty-acid-oxidation-memory]] | **ATP 消耗斜率**（`AT1.03NL` ＋ 5 mM 疊氮鈉，90%–30% 斜率 `s⁻¹`，量在**蕈狀體胞體與 β′2 區室**）＋皮質膠細胞 `BODIPY` 脂滴＋3D-STED 粒線體四分位分布 | **5× 集中訓練（5× massed）**（對照 5× 間隔與非配對訓練）；訓練後即時／1 h 造影，行為測 24 h | **首度為本庫補上「皮質膠細胞端」與「神經元脂肪酸 β-氧化」實證**：成蟲皮質膠細胞（`R54H02`）敲降 `ACC`/`Apolpp`/`Apoltp` 或蕈狀體（`VT30559`）敲降 `LRP1`/`Bmm`/`FABP`/`CPT1`/`MTPα`/`HAD1` 全數專一損害 5× 集中記憶、不損 5× 間隔 LTM；集中訓練加速胞體（`P = 0.0057`）與 β′2（`P = 0.0243`）ATP 消耗，受 `MTPα`/`LRP1` 消除；敲降 `Drp1` 增大粒線體即可經 `CPT1` 提升集中記憶，但代價是損害間隔 LTM |
 | [[s-raun-2025-trithorax-mb-metabolism-ltm]] | **靜態乳酸／丙酮酸 FRET 比值**（`UAS-Laconic` 與 `UAS-Pyronic`，量在 **MBγ 與 MBα 葉**，經 4% PFA 固定 30–45 min 後切片成像）＋代謝酵素 RNAi（`GlyP`、`PyK`、`Ldh`、`Pdp`、`Cs1`） | **未受訓穩態造影**；行為為 **7 h 求偶長期記憶（20 h 後測）**與 1 h 短期記憶 | **本庫第一篇以求偶 LTM 與 MBγ 葉乳酸／Ldh 為主角的來源**：`trx^RNAi` 與 `Ldh^RNAi` 皆使 MBγ 葉 Laconic FRET 升高（乳酸降、`*`/`****`）、Pyronic FRET 降低（丙酮酸升、`***`/`*`），MBα 葉無變；敲降 `Ldh`/`Pdp`/`Cs1` 專一損求偶 LTM，`GlyP`/`PyK` 無效，且 `UAS-Ldh` 單獨即可拯救 `trx^RNAi` 之 LTM。**⚠️ 造影取自 PFA 固定腦而非活體通量，且方法節（`CFP/YFP`）與圖 7 圖說（`YFP/CFP`）公式互為倒數** |
+| [[s-jiang-2026-eaa-deprivation-itm-dh44]] | **化學全定義飼料胺基酸類別剝奪**（ALL／−EAA／−NEAA／−EAA−NEAA，7 天）＋全頭 WB（p-4E-BP/4E-BP、Atg8a-II/I、Ref(2)p）＋雄蠅 KC 體層影像（Ref(2)p、GFP-LAMP、LysoTracker）＋全頭 3′ mRNA-seq | **單次 90 V 嫌惡嗅覺制約**，測 **3 min STM** 與 **3 h ITM**（未做冷休克） | **首度為本庫補上「必需胺基酸剝奪」軸線**：7 天 −EAA 專一提升 3 h ITM（PI 約 0.35 → 0.46，`**`）而不顯著改變 STM，伴隨頭部 mTORC1 暴跌（0.15 倍）、自噬溶體靜態標記朝向清理增強方向改變、全頭轉錄組僅富集代謝途徑（*ref(2)P* 與 *Atg8a* 轉錄無變），以及腦間部 6 顆 Dh44 神經元 CaLexA 訊號減半（約 1.42×10⁵ → 0.68×10⁵，`**`）；敲降 *Dh44* 或 *CG13248* 皆增強 ITM，但與 −EAA 疊加反而回落。**⚠️ 未在 −EAA 下操弄自噬驗證因果、無自噬通量量測、非等氮設計，且 CaLexA 受低 mTORC1 轉譯下降混淆** |
 
 ## 已知的問題
 
@@ -62,6 +63,6 @@ confidence: low
 - [[e-mushroom-body]]、[[c-mb-compartment]]
 - [[syn-contradictions]]（3.52）
 - [[e-dal-neuron]]、[[c-memory-consolidation]]
-- 來源：[[s-raun-2025-trithorax-mb-metabolism-ltm]]、[[s-pavlowsky-2025-fatty-acid-oxidation-memory]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-hsu-2026-lead-ltm]]
+- 來源：[[s-jiang-2026-eaa-deprivation-itm-dh44]]、[[s-raun-2025-trithorax-mb-metabolism-ltm]]、[[s-pavlowsky-2025-fatty-acid-oxidation-memory]]、[[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-jones-2025-memory-transcriptome-time-course]]、[[s-hsu-2026-lead-ltm]]
 - [[numbers]]
 - 待開頁面：`c-oxidative-stress-memory`、`e-rogfp2-orp1`、`e-pyronic`（丙酮酸 FRET 感測器）、`c-flim`（螢光生命期成像）、`e-alat`（丙胺酸轉胺酶）、`e-ldh`（乳酸脫氫酶）、`c-glia-neuron-metabolic-coupling`（膠細胞送燃料給神經元）
