@@ -2,6 +2,12 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2027-01-01] ingest | 每日自動收錄 2 篇（Patton 2026、Wu 2026；待收錄清空故第 3 名額空置）
+
+- 週五平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 310 → **312 頁**；來源 128 → **130**）：
+  1. `2026-A J-domain protein enhances memory by promoting physiological amyloid formation in Drosophila.pdf`（*PNAS* 123(5): e2516310123，CC BY-NC-ND 4.0，7 圖 300 dpi 整頁原樣重製 `assets/patton2026-fig1..7.jpg`）→ [[s-patton-2026-funes-orb2-amyloid]]（歸入 `mb-memory-dynamics`；同步更新 [[e-arabinose]]〔補上庫內首筆 1 M D-阿拉伯糖 24 h 實測〕、[[e-mb247-gal4]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2026-Profiling presynaptic scaffolds using split-GFP reconstitution reveals cell-type-specific spatial configurations in the fly brain.pdf`（*eLife* 14: RP107663，CC BY，7 圖 300 dpi 裁切 `assets/wu2026-fig1..7.jpg`）→ [[s-wu-2026-brp-az-spatial-plasticity]]（歸入 `mb-learning`；同步更新 [[e-r13f02]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納，含更正 Fig. 6C `α/β` 與 `α′/β′` X 軸反序讀值與 DPM 中位數 `~0.03–0.04` 並同步更正當日每日報告）。
+
 ## [2026-12-31] ingest | 每日自動收錄 2 篇（Larnerd 2025、Jiang 2026；待收錄清空故第 3 名額空置）
 
 - 週四平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（取自 12-30 候補；被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 308 → **310 頁**；來源 126 → **128**）：
