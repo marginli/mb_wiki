@@ -2,6 +2,12 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2027-01-02] ingest | 每日自動收錄 2 篇（Kathman 2026、Das 2026；待收錄清空故第 3 名額空置）
+
+- 週六平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 312 → **314 頁**；來源 130 → **132**）：
+  1. `2026-Neural dynamics for working memory and evidence integration during olfactory navigation in Drosophila.pdf`（*Nat Commun* 17: 9082，CC BY-NC-ND 4.0，6 圖 300 dpi 整頁原樣重製 `assets/kathman2026-fig1..6.jpg`）→ [[s-kathman-2026-fb-working-memory-navigation]]（歸入 `mb-memory-dynamics`；同步更新 [[e-trackball-assay]]、`numbers.md`、`index.md`；獨立驗收 1 輪全採納）。
+  2. `2026-Pathogenic mutations in clathrin heavy chain disrupt synapse architecture and learning in Drosophila.pdf`（*iScience* 29: 116317，CC BY-NC 4.0，5 圖 300 dpi 裁切 `assets/das2026-fig1..5.jpg`）→ [[s-das-2026-clathrin-mutations-synapse-learning]]（歸入 `mb-learning`、`mb-development`，`confidence: medium`；同步更新 `numbers.md`、`index.md` 並同步校正當日每日報告 Fig. 4B/4D 讀值；獨立驗收 1 輪全採納並重裁 `das2026-fig5.jpg` 下緣去殘字）。
+
 ## [2027-01-01] ingest | 每日自動收錄 2 篇（Patton 2026、Wu 2026；待收錄清空故第 3 名額空置）
 
 - 週五平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 310 → **312 頁**；來源 128 → **130**）：

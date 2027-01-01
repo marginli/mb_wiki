@@ -1,14 +1,14 @@
 ---
 title: 頭固定的浮球行為裝置（trackball／spherical treadmill）
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2027-01-02
 tags: [entity, active, cross-domain]
 confidence: medium
 ---
 
 # 頭固定的浮球行為裝置（trackball／spherical treadmill）
 
-**果蠅的頭固定在顯微鏡下、腳踩一顆浮在氣流上的小球；牠走路轉身時球會轉，由球的轉動推算牠「想往哪裡走」。這讓同一隻果蠅能一邊被量腦、一邊表現行為。** 庫內三篇用它，但用途不同：一篇只拿它量行為（成像在另一批果蠅上）、一篇用它讓送氣管隨果蠅轉身而轉（閉迴路氣味），一篇用它驅動視覺與風的虛擬實境並同時成像。
+**果蠅的頭固定在顯微鏡下、腳踩一顆浮在氣流上的小球；牠走路轉身時球會轉，由球的轉動推算牠「想往哪裡走」。這讓同一隻果蠅能一邊被量腦、一邊表現行為。** 庫內四篇用它，但用途不同：一篇只拿它量行為（成像在另一批果蠅上）、一篇用它讓送氣管隨果蠅轉身而轉（閉迴路氣味），一篇用它驅動視覺與風的虛擬實境並同時成像，最新一篇更把真實近地表紊流氣味煙羽錄影接進閉迴路風向系統並同步拍攝中央複合體扇形體。
 
 ## 是什麼
 
@@ -21,6 +21,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 兩支光學滑鼠，120 Hz | 否（氣味固定從右前方 45° 送入，200 ml/min） | 氣味 | **否**：成像用的光會干擾果蠅對氣味的行為，行為與成像分開兩批 |
 | [[s-handler-2019-dopamine-receptor-timing]] | 該頁未寫讀球方式：？待查 | **是**：馬達把送氣管轉到果蠅想轉的方向 | 氣味（蘋果醋 10 s）＋紅光活化 PAM | **是**（第六套）：同時量逆風位移與 γ4 MBON 的 ΔF/F |
 | [[s-basnak-2025-head-direction-cue-learning]] | FicTrac 2.1.1，50 Hz | **是**：LED 全景上的亮條與送風管都隨球轉；另可設反轉增益（−1） | 亮條（亮 15/15、暗 1/15）、風 0.2 m/s | **是**：雙光子成像 EPG |
+| [[s-kathman-2026-fb-working-memory-navigation]] | FicTrac，100 Hz（9 mm 氣浮球） | **是**：步進馬達旋轉三通道接頭控制風向（另可轉風 ±90°）；虛擬煙羽試驗中氣味亦閉迴路 | 0.5% 蘋果醋（15 s 脈衝或虛擬近地表紊流煙羽）、風 8/25/33 cm/s | **是**：雙光子成像扇形體 `VT062617`／`52G12`（GCaMP7f） |
 
 ## 庫內誰用了它
 
@@ -29,6 +30,7 @@ confidence: medium
 | [[s-huang-2024-dopamine-memory-dynamics]] | 「球上記憶測驗」：訓練前測 3 次、訓練 6 回合、訓練後 5 分鐘與 1 或 3 小時各測 3 次，讀轉向 | 每組 10–12 隻；行為讀數與電壓成像來自不同果蠅 |
 | [[s-handler-2019-dopamine-receptor-timing]] | 閉迴路氣味：果蠅轉身，送氣管跟著轉，讀逆風位移 | 順向配對後逆風位移約 +11 mm、γ4 反應約 −0.15 ΔF/F；逆向配對相反 |
 | [[s-basnak-2025-head-direction-cue-learning]] | 閉迴路的視覺＋風虛擬實境；送風裝置的旋轉接頭「概念上類似」Handler 2019 的裝置 | 頭向細胞活動峰隨線索亮度、熟悉度改變；反轉增益下部分果蠅在 800 秒內重新對應 |
+| [[s-kathman-2026-fb-working-memory-navigation]] | 閉迴路風向＋單次氣味脈衝或真實近地表紊流煙羽錄影；單次試驗內馬達快速轉向可能累積 0–90° 追蹤誤差 | 扇形體 `VT062617` 活動峰具證據整合與氣味後持續性（$\tau = 5.59 \pm 0.55$ s），熄滅後果蠅偏離目標方向 |
 
 ## 已知的問題
 
@@ -38,6 +40,6 @@ confidence: medium
 
 ## 相關
 
-- 來源：[[s-huang-2024-dopamine-memory-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-basnak-2025-head-direction-cue-learning]]
+- 來源：[[s-huang-2024-dopamine-memory-dynamics]]、[[s-handler-2019-dopamine-receptor-timing]]、[[s-basnak-2025-head-direction-cue-learning]]、[[s-kathman-2026-fb-working-memory-navigation]]
 - 主題：[[t-visual-learning-circuits]]、[[t-timing-rules]]
 - 工具：[[e-gcamp]]
