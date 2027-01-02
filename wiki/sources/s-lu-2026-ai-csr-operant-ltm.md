@@ -189,7 +189,7 @@ flowchart TD
 - [[c-memory-consolidation]] — 立即低分、24 小時升高之延遲鞏固現象
 - [[c-transcriptional-memory-trace]]、[[c-activity-regulated-gene]]、[[s-jones-2025-memory-transcriptome-time-course]] — *Hr38* 作為 LTM 轉錄痕跡之跨研究對照
 - [[e-kenyon-cell]]、[[e-mbon]]、[[e-gal80ts]]、[[e-w1118]] — 本篇使用之主要腦區與遺傳工具
-- 待開頁面：`e-altoms`、`e-hr38`、`e-wnt5`、`e-vt64246-gal4`
+- 待開頁面：`e-altoms`、`e-hr38`、`e-wnt5`、[[e-vt64246-gal4]]
 
 ## 出處
 

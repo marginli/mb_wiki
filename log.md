@@ -2,6 +2,13 @@
 
 只追加，新的在最上面。動作僅三種：`ingest` / `query` / `lint`（另有人類的 `裁決`）。
 
+## [2027-01-03] ingest | 週日門檻回查日：收錄 2 篇（Parweez 2025、Rajamani 2025）＋門檻回查新開 3 實體頁
+
+- 週日門檻回查日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；收錄當日新找 2/2 篇（皆取自候補清單；被擋的 Haynes 2015 與 Rabah 2025 依規則跳過）並完成 1 輪週日門檻回查（新開 3 實體頁），均跑獨立驗收 1 輪並全數核實採納（規模 314 → **319 頁**；來源 132 → **134**、實體 130 → **133**）：
+  1. `2025-Engineered spermidine-secreting Saccharomyces boulardii enhances olfactory memory in Drosophila melanogaster.pdf`（*Front. Neurosci.* 19: 1628160，CC BY，5 圖 300 dpi 裁切 `assets/parweez2025-fig1..5.jpg`）→ [[s-parweez-2025-spermidine-yeast-memory]]（歸入 `mb-learning`，`confidence: medium`；同步更新 `numbers.md`、`index.md` 並修正當日每日報告 Fig 1D 樣本數 `3–4 批`；獨立驗收 1 輪全採納並重裁 `parweez2025-fig1.jpg` 下緣）。
+  2. `2025-Mitochondrial-specific perturbation of Drosophila RNase Z in neurons leads to motor impairments, disrupted learning and neurodegeneration.pdf`（*PLoS Genet* 21(11): e1011938，CC BY，11 圖 300 dpi 裁切 `assets/rajamani2025-fig1..11.jpg`）→ [[s-rajamani-2025-mt-rnasez-mb-learning]]（歸入 `mb-learning`、`mb-development`，`confidence: medium`；同步更新 `numbers.md`、`index.md` 並修正當日每日報告 Fig 6G STM 讀值 `約 −0.03`；獨立驗收 1 輪全採納並重裁 `rajamani2025-fig8.jpg` 底緣）。
+  3. **週日門檻回查（第二類，積欠未驗收頁維持 0）**：開出 [[e-vt30559-gal4]]（6 篇來源使用）、[[e-vt64246-gal4]]（6 篇來源使用，獨立驗收補回帶前導零拼法 `VT064246-GAL4` 之 [[s-yan-2026-pam-dpm-sleep-ltm]]）與 [[e-repo-gal4]]（5 篇來源使用），同步將全庫 15 個來源頁之反引號轉為內部連結；三頁經獨立驗收 1 輪全數核實採納（0 退回）。
+
 ## [2027-01-02] ingest | 每日自動收錄 2 篇（Kathman 2026、Das 2026；待收錄清空故第 3 名額空置）
 
 - 週六平日收錄日，江安世優先佇列 (A) = 0、(B) = 0，持續正常每日流程；待收錄清單僅含當日新找 2 篇（被擋的 Haynes 2015 與 Rabah 2025 依規則跳過），完成 2/2 篇收錄並各跑獨立驗收 1 輪全數採納（規模 312 → **314 頁**；來源 130 → **132**）：

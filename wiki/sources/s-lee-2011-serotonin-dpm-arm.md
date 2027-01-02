@@ -211,7 +211,7 @@ flowchart TD
 - [[s-yang-2016-additive-arm-mb-subsets]] — 同團隊後續：將本篇通路擴展為雙平行 ARM 加成迴路
 - [[s-lin-2022-crebb-5ht1a-mb-gating]] — 同團隊後續：揭示早期 α/β 葉 `5-HT1A` 反而抑制 24 h LTM
 - [[s-krashes-2008-appetitive-ltm-single-session]]、[[s-yan-2026-pam-dpm-sleep-ltm]] — DPM 於鞏固期之角色對話
-- 待開頁面：`e-d5ht1a`、`e-vt64246-gal4`、`e-amnesiac`、`e-ddc`
+- 待開頁面：`e-d5ht1a`、[[e-vt64246-gal4]]、`e-amnesiac`、`e-ddc`
 
 ## 出處
 

@@ -460,7 +460,7 @@ flowchart TD
 - 實體：[[e-r58e02]]、[[e-r48b04-gal4]]、[[e-r15a04-gal4]]、[[e-arabinose]]（2026-12-09 依門檻開頁，三篇使用）、[[e-gr64f-gal4]]（同日開頁，三篇使用）、[[e-vt1211]]、[[e-r13f02]]、[[e-th-gal4]]、[[e-tdc2-gal4]]、[[e-dpm-neuron]]、[[e-lateral-horn]]、[[e-pam-cluster]]、[[e-mbon-beta2mp]]、[[e-mbon-gamma5beta2a]]、[[e-dtrpa1]]、[[e-shibire-ts]]、[[e-cschrimson]]、[[e-gcamp]]、[[e-t-maze]]、[[e-canton-s]]、[[e-split-gal4]]
 - [[numbers]] — 本篇貢獻了 T 迷宮食慾制約的完整參數、十個行為實驗的柱高與顯著性結構、以及兩套鈣成像的取像參數
 - 矛盾與空缺：[[syn-contradictions]] 3.76（阻斷 PAM 輸出時有沒有同時給氣味，決定記憶變高還是不變）
-- 待開頁面：`c-us-re-exposure`、`c-context-dependent-retrieval`、`e-trh-gal4`、`e-chat-gal4`、`e-repo-gal4`、`e-5015-gal4`、`e-l-nna`、`e-stytra`、`e-caiman`、`e-jgcamp8f`
+- 待開頁面：`c-us-re-exposure`、`c-context-dependent-retrieval`、`e-trh-gal4`、`e-chat-gal4`、[[e-repo-gal4]]、`e-5015-gal4`、`e-l-nna`、`e-stytra`、`e-caiman`、`e-jgcamp8f`
 
 ## 出處
 

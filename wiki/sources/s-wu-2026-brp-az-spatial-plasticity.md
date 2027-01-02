@@ -217,7 +217,7 @@ flowchart TD
 - 實體：[[e-r13f02]]、[[e-mb008b]]、[[e-mb504b]]、[[e-gh146-gal4]]、[[e-kenyon-cell]]、[[e-dpm-neuron]]、[[e-apl-neuron]]、[[e-dopamine-receptor]]
 - 來源：[[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-hiramatsu-2025-dopamine-receptor-localization]]、[[s-lutzkendorf-2025-blobby-az-memory]]、[[s-sachidanandan-2026-rab3-presynaptic-depression]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]
 - [[numbers]] — 登記 DPM/APL 活性區計數（~19,300 / ~11,800 vs. hemibrain 17,530 / 10,789）、五類細胞三種相關係數 *R*、以及 90 min 四區室 Mann–Whitney＋FDR P 值
-- 待開頁面：`e-bruchpilot`（多篇使用，留待週日門檻回查開頁）、`c-split-gfp-tagging`、`e-mb009b`、`e-mb370b`、`e-vt64246-gal4`、`e-cacophony`
+- 待開頁面：`e-bruchpilot`（多篇使用，留待週日門檻回查開頁）、`c-split-gfp-tagging`、`e-mb009b`、`e-mb370b`、[[e-vt64246-gal4]]、`e-cacophony`
 
 ## 出處
 

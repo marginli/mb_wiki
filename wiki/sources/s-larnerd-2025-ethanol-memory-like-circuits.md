@@ -272,7 +272,7 @@ flowchart TD
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-apl-neuron]]、[[e-dpm-neuron]]、[[e-radish]]、[[e-nmdar]]、[[e-ricin-cs]]、[[e-creb]]、[[e-shibire-ts]]、[[e-gal80ts]]、[[e-rutabaga]]、[[e-gh146-gal4]]、[[e-201y-gal4]]、[[e-r13f02]]、[[e-tbh]]
 - 主題：[[t-dopamine-to-plasticity]]、[[t-mbon-to-action]]
 - 來源：[[s-yang-2016-additive-arm-mb-subsets]]、[[s-lee-2011-serotonin-dpm-arm]]、[[s-wu-2007-ellipsoid-body-nmdar-ltm]]、[[s-xia-2005-nmda-receptors-olfactory-memory]]、[[s-krashes-2008-appetitive-ltm-single-session]]、[[s-lin-2014-apl-sparse-decorrelation]]
-- 待開頁面：`e-amnesiac`、`e-rdl`、`e-sirt1`、`e-kayak`、`e-vt43924-gal4`、`e-vt64246-gal4`、`e-r11d09-gal4`、`e-r28h05-gal4`、`e-r35b12-gal4`
+- 待開頁面：`e-amnesiac`、`e-rdl`、`e-sirt1`、`e-kayak`、`e-vt43924-gal4`、[[e-vt64246-gal4]]、`e-r11d09-gal4`、`e-r28h05-gal4`、`e-r35b12-gal4`
 
 ---
 

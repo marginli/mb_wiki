@@ -225,7 +225,7 @@ flowchart TD
 - [[s-hsu-2026-lead-ltm]] — 同樣提及 Rabah et al. 2025 的 H₂O₂／長期記憶路徑
 - [[syn-contradictions]] — 登記本篇單篇自身不一致 3 項
 - [[numbers]] — 登記本篇 CRISPR 刪除大小、β 葉缺失率、MARCM 選殖數與 LTM 統計值
-- 待開頁面：`e-appl`、`e-vnd`、`e-vt30559-gal4`、`e-crispr-cas9`、`e-marcm`
+- 待開頁面：`e-appl`、`e-vnd`、[[e-vt30559-gal4]]、`e-crispr-cas9`、`e-marcm`
 
 ## 出處
 

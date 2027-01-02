@@ -206,4 +206,4 @@ citation: "Kumar R, Madhav G, Balasubramanian P, Tadimalla A, Lakhiani R, Joshi 
 - 來源：[[s-yan-2026-pam-dpm-sleep-ltm]]、[[s-chen-2026-sleep-sk-pattern-separation]]、[[s-reyes-2026-vpm3-sleep-arousal]]、[[s-aso-2014-mbon-valence]]、[[s-kurata-2026-clock-neuron-octopamine-ltm]]
 - 綜述：[[syn-contradictions]]、[[syn-changelog]]
 - 登記簿：[[numbers]]、[[intake]]
-- 待開頁面：[[e-thip]]（Gaboxadol／THIP，已有 Yan 2026 與本篇兩篇實際使用，達門檻）、`c-arousal-threshold`（喚醒閾值，已有 Reyes 2026 與本篇兩篇實測，達門檻）、`c-sleep-homeostasis`、`e-dam-system`、`e-repo-gal4`、`c-gustatory-conditioning`
+- 待開頁面：[[e-thip]]（Gaboxadol／THIP，已有 Yan 2026 與本篇兩篇實際使用，達門檻）、`c-arousal-threshold`（喚醒閾值，已有 Reyes 2026 與本篇兩篇實測，達門檻）、`c-sleep-homeostasis`、`e-dam-system`、[[e-repo-gal4]]、`c-gustatory-conditioning`

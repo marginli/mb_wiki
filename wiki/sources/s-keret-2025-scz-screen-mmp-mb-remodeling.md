@@ -218,7 +218,7 @@ flowchart TD
 ### 六、未來
 
 - **論文自陳方向**：找出 MMP1/MMP2 在蕈狀體修剪中的具體細胞外基質或黏附分子（如 FasII）受質；建立三套獨立二元系統檢驗 MMP 是否為星狀膠細胞侵入軸突束所必需；探討修剪前下調的 SCZ 候選基因之過表現效應；以及對其餘陽性命中（如兩側共中 `Syx13`）展開機制研究。
-- **本庫關注的後續**：本篇與 [[s-perron-2026-orion-draper-mb-remodeling]] 共同建構了 `mb-development` 中「γ 軸突修剪與膠細胞交互作用」的分子軸線——前者確立 Orion–Draper 辨識／吞噬軸，本篇補上膠細胞與神經元分泌之 MMP1/MMP2 細胞外重塑軸。後續若收錄探討星狀膠細胞侵入解束或 FasII 降解之來源，可與本篇直接串接；`e-repo-gal4` 已累計多篇來源（[[s-warnecke-2026-us-re-exposure-devaluation]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-perron-2026-orion-draper-mb-remodeling]] 與本篇）實際使用，將於下個週日門檻回查日列為優先候選實體頁。
+- **本庫關注的後續**：本篇與 [[s-perron-2026-orion-draper-mb-remodeling]] 共同建構了 `mb-development` 中「γ 軸突修剪與膠細胞交互作用」的分子軸線——前者確立 Orion–Draper 辨識／吞噬軸，本篇補上膠細胞與神經元分泌之 MMP1/MMP2 細胞外重塑軸。後續若收錄探討星狀膠細胞侵入解束或 FasII 降解之來源，可與本篇直接串接；[[e-repo-gal4]] 已累計多篇來源（[[s-warnecke-2026-us-re-exposure-devaluation]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-perron-2026-orion-draper-mb-remodeling]] 與本篇）實際使用，將於下個週日門檻回查日列為優先候選實體頁。
 - **尚未被回答的問題**：MMP1 與 MMP2 在蕈狀體修剪中的直接切割受質為何？皮質膠細胞與鞘膜膠細胞各自貢獻多少 MMP？發育期 MMP 缺失造成未修剪 γ 軸突殘留至成蟲後，是否會實質損害成蟲嗅覺學習與記憶？
 
 ---
@@ -229,7 +229,7 @@ flowchart TD
 - [[e-mushroom-body]]、[[e-kenyon-cell]] — 變態期 γ 葉軸突修剪之目標結構
 - [[e-ok107-gal4]] — 本篇神經元側 RNAi 篩選與組合敲降之全 KC 驅動品系（BDSC #854）
 - [[s-perron-2026-orion-draper-mb-remodeling]]、[[s-welch-2026-k394-tubulin-tau-mb]]、[[s-marquilly-2026-appl-vnd-mb-axon]]、[[s-chen-2026-kruppel-mb-neuroblast]]、[[s-chung-2026-e93-kc-identity]] — 同屬 `mb-development` 研究問題群
-- 待開頁面：`e-repo-gal4`、`e-alrm-gal4`、`e-mmp1`、`e-mmp2`、`e-r71g10-qf2`、`e-marcm`、`c-neuronal-pruning`
+- 待開頁面：[[e-repo-gal4]]、`e-alrm-gal4`、`e-mmp1`、`e-mmp2`、`e-r71g10-qf2`、`e-marcm`、`c-neuronal-pruning`
 
 ## 出處
 

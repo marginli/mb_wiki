@@ -182,7 +182,7 @@ flowchart TD
 - [[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-gal80ts]]
 - [[s-frances-2026-sugar-sensor-ltm]]、[[s-roussel-2026-nadph-flim-metabolism]]、[[s-yang-2016-additive-arm-mb-subsets]]
 - [[numbers]] — 登記本篇 5× massed vs 5× spaced 行為、AT1.03NL ATP 斜率、LD 密度與 3D-STED 粒線體四分位數值
-- 待開頁面：`e-vt30559-gal4`（已由 Toppe 2026 與本篇兩篇使用，達門檻留待週日門檻回查開頁）、`c-glia-neuron-metabolic-coupling`、`e-at1-03nl`
+- 待開頁面：[[e-vt30559-gal4]]（已由 Toppe 2026 與本篇兩篇使用，達門檻留待週日門檻回查開頁）、`c-glia-neuron-metabolic-coupling`、`e-at1-03nl`
 
 ---
 

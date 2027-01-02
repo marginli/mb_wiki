@@ -185,7 +185,7 @@ flowchart TD
 - [[e-mushroom-body]]、[[e-kenyon-cell]] — 變態期 γ 神經元軸突修剪與膠細胞吞噬清除之主角結構
 - [[s-marquilly-2026-appl-vnd-mb-axon]]、[[s-chen-2026-kruppel-mb-neuroblast]]、[[s-chung-2026-e93-kc-identity]]、[[s-welch-2026-k394-tubulin-tau-mb]] — 同屬 `mb-development` 研究問題群
 - [[e-w1118]] — 本篇圖 1F 野生型對照（`w^1118 (Canton-S)`）
-- 待開頁面：[[e-201y-gal4]]、`e-repo-gal4`、`e-draper`、`e-orion`、`c-neuronal-pruning`
+- 待開頁面：[[e-201y-gal4]]、[[e-repo-gal4]]、`e-draper`、`e-orion`、`c-neuronal-pruning`
 
 ## 出處
 

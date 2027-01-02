@@ -227,7 +227,7 @@ flowchart TD
 - [[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-w1118]]
 - [[s-wu-2025-octopamine-brp-heterogeneity]]、[[s-kumar-2026-amp-sleep-plasticity]]、[[s-reyes-2026-vpm3-sleep-arousal]]
 - [[numbers]] — 登記本篇蛋白體（3,500 檢出、471 升／172 降）、RNA-seq（10,262 轉錄本、<6% 重疊）與睡眠／壽命關鍵數值
-- 待開頁面：`e-bruchpilot`（已由多篇使用，留待門檻回查開頁）、`e-vt30559-gal4`、`c-autophagy`
+- 待開頁面：`e-bruchpilot`（已由多篇使用，留待門檻回查開頁）、[[e-vt30559-gal4]]、`c-autophagy`
 
 ---
 

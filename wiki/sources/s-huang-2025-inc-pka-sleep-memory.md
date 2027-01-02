@@ -211,7 +211,7 @@ flowchart TD
 - [[s-toppe-2026-mb-autophagy-prescale]] — 同實驗室（Sigrist 團隊）蕈狀體自噬／Brp／睡眠與壽命論文
 - [[s-kumar-2026-amp-sleep-plasticity]] — 抗菌胜肽 Group C 短眠卻保留味覺記憶之跨篇對照
 - [[s-gervasi-2010-pka-dynamics]] — 蕈狀體 PKA 動態一手來源
-- 待開頁面：`e-insomniac`、`e-dc0`、`e-vt30559-gal4`
+- 待開頁面：`e-insomniac`、`e-dc0`、[[e-vt30559-gal4]]
 
 ## 出處
 

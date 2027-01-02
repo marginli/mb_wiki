@@ -235,7 +235,7 @@ flowchart TD
 - 實體：[[e-mushroom-body]]、[[e-kenyon-cell]]、[[e-gal80ts]]、[[e-w1118]]、[[e-t-maze]]
 - 概念：[[c-memory-consolidation]]、[[c-performance-index]]、[[c-kc-mbon-plasticity]]
 - 相關來源：[[s-toppe-2026-mb-autophagy-prescale]]、[[s-huang-2025-inc-pka-sleep-memory]]、[[s-sachidanandan-2026-rab3-presynaptic-depression]]、[[s-hiramatsu-2026-vesicle-pool-retrograde-amnesia]]、[[s-tully-1985-classical-conditioning]]
-- 待開頁面：`e-bruchpilot`、`e-blobby`、`e-unc13a`、`e-rim-bp`、`e-cacophony`、`e-vt30559-gal4`、`e-ok6-gal4`
+- 待開頁面：`e-bruchpilot`、`e-blobby`、`e-unc13a`、`e-rim-bp`、`e-cacophony`、[[e-vt30559-gal4]]、`e-ok6-gal4`
 
 ## 出處
 
